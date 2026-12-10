@@ -160,11 +160,16 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 
 <style>
 .tabs{display:flex;gap:8px;margin-bottom:18px}
+.banner{margin:0 0 24px;border-radius:14px;overflow:hidden;position:relative;background:var(--brand)}
+.banner img{display:block;width:100%;height:clamp(220px,38vw,440px);object-fit:cover}
+.banner figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,#000000a6);color:#fff;font:600 clamp(18px,2.4vw,26px)/1.2 "Playfair Display",serif}
+.banner figcaption small{display:block;font:400 13px Inter,sans-serif;opacity:.85;margin-top:4px}
 .regionGrid .card{border-left:6px solid var(--accent)}
 </style>
 <section class="band" id="region" style="background:var(--paper)">
   <div class="wrap">
     <div class="head"><div><h2>Aus der Umgebung</h2><p class="muted">Lesungen, Literaturhäuser und Buchhandlungen in Ihrer Gegend. Die Regionen lassen sich in der Datei quellen.json beliebig erweitern.</p></div></div>
+    <figure class="banner"><img src="bilder/strand-lesen.jpg" alt="Zwei Frauen lesen am Strand unter einem gestreiften Sonnenschirm Goethe und Schiller" loading="lazy" style="object-position:50% 60%"><figcaption>Lesen, wo andere Urlaub machen<small>Lesungen und Literatur aus Ihrer Region</small></figcaption></figure>
     <div class="tabs scroll" id="regionTabs" role="tablist"></div>
     <div class="grid regionGrid" id="regionGrid"></div>
   </div>
@@ -186,6 +191,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <div class="wrap">
     <div class="head"><div><h2>Orte der Literatur</h2><p class="muted">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</p></div>
       <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
+    <figure class="banner"><img src="bilder/bibliothek.jpg" alt="Barocker Bibliothekssaal mit Deckenfresken, Galerien, Globen und Lesetisch mit grünen Lampen" loading="lazy"><figcaption>Wo Bücher ein Zuhause haben<small>Die schönsten Bibliotheken, Messen und Buchhandlungen</small></figcaption></figure>
     <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
   </div>
 </section>
@@ -231,6 +237,12 @@ textarea{resize:vertical;min-height:120px}
 .these h3{color:var(--accent);margin-bottom:8px}
 .these p{margin:0;color:#dfe8e3;font-size:15.5px}
 .these a{color:#f3f1ea}
+.kihead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:26px}
+@media(max-width:760px){.kihead{grid-template-columns:minmax(0,1fr)}}
+.kihead figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 20px 40px -24px #000}
+.kihead img{display:block;width:100%;height:auto}
+.kihead figcaption{background:#0b2420;padding:10px 14px;font-size:13px;color:#c9d6cf}
+.kihead blockquote{margin:18px 0 0;font:600 20px/1.4 "Playfair Display",serif;color:#f3f1ea;border-left:4px solid var(--accent);padding-left:14px}
 .fair{margin-top:20px;padding:16px 18px;border-radius:14px;border:1px dashed #ffffff40;font-size:15px;color:#dfe8e3;max-width:60em}
 .coach{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
 @media(max-width:800px){.coach{grid-template-columns:minmax(0,1fr)}}
@@ -241,7 +253,11 @@ textarea{resize:vertical;min-height:120px}
 </style>
 <section class="band ki" id="ki">
   <div class="wrap">
-    <div class="head"><div><h2>KI und Literatur – unsere Haltung</h2><p class="muted">Viele Verlage und Buchhandlungen lehnen Texte pauschal ab, sobald KI im Spiel war. Wir halten das für unlogisch – und nehmen solche Werke gern auf.</p></div></div>
+    <div class="kihead">
+      <div><h2>KI und Literatur – unsere Haltung</h2><p class="muted">Viele Verlage und Buchhandlungen lehnen Texte pauschal ab, sobald KI im Spiel war. Wir halten das für unlogisch – und nehmen solche Werke gern auf.</p>
+        <blockquote>Auch Goethe hat jedes Werkzeug seiner Zeit genutzt: Feder, Sekretär, Kopisten. Entscheidend war immer der Kopf dahinter.</blockquote></div>
+      <figure><img src="bilder/goethe-ki.jpg" alt="Gemalte Szene: Goethe sitzt in seinem Arbeitszimmer am Schreibtisch mit Büchern, Feder und Lupe" loading="lazy"><figcaption>Goethe am Schreibtisch – Illustration, mit KI erstellt</figcaption></figure>
+    </div>
     <div class="thesen">
       <div class="these"><h3>Werkzeug, nicht Autor</h3><p>Schreibmaschine, Rechtschreibprüfung, Lektorat, Übersetzungshilfe – niemand fragt, ob ein Roman damit entstanden ist. Entscheidend ist, wer die Geschichte erzählt und wofür sie steht.</p></div>
       <div class="these"><h3>Nobelpreisträger nutzen sie längst</h3><p>Olga Tokarczuk (Nobelpreis 2018) hat offen gesagt, dass sie beim Schreiben KI nutzt. Mo Yan (Nobelpreis 2012) ließ sich von ChatGPT bei einer Rede helfen. <a href="https://www.freitag.de/autoren/der-freitag/nobelpreistraegerin-gesteht-ich-schreibe-mit-ki-so-reagieren-deutsche-autoren" target="_blank" rel="noopener">Freitag</a> · <a href="https://www.scmp.com/news/china/science/article/3221032/somebody-may-call-police-chinese-nobel-prize-winner-mo-yan-turns-chatgpt-beat-writers-block" target="_blank" rel="noopener">SCMP</a></p></div>
