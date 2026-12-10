@@ -30,6 +30,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 </head>
 <body>
 
@@ -60,7 +61,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <nav class="nav">
     <a class="logo" href="#heute"><i></i>Lesezeichen</a>
     <div class="scroll">
-      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
+      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
@@ -219,6 +220,32 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
       <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
     <figure class="banner"><img src="bilder/bibliothek.jpg" alt="Barocker Bibliothekssaal mit Deckenfresken, Galerien, Globen und Lesetisch mit grünen Lampen" loading="lazy"><figcaption><span data-i18n="lib_cap">Wo Bücher ein Zuhause haben</span><small><span data-i18n="lib_small">Die schönsten Bibliotheken, Messen und Buchhandlungen</span></small></figcaption></figure>
     <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
+  </div>
+</section>
+
+<style>
+.mapwrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -28px #0000004d}
+#map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
+.mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.mchip{display:inline-flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px #0003}
+.mstatus{position:absolute;left:12px;bottom:12px;z-index:500;background:#fffffff0;color:#14201d;padding:8px 12px;border-radius:12px;font:500 14px Inter,sans-serif;box-shadow:0 4px 14px #0002;max-width:calc(100% - 24px)}
+.cities{display:flex;gap:6px;margin-top:12px}
+.leaflet-popup-content{font:14px/1.45 Inter,sans-serif}
+.leaflet-popup-content b{font:700 16px "Playfair Display",serif}
+</style>
+<section class="band" id="karte">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="map_h">Bibliotheken, Buchhandlungen und Antiquariate</span></h2><p class="muted"><span data-i18n="map_p">Alle in OpenStreetMap verzeichneten Orte für Bücher – live geladen für den Kartenausschnitt. Zoomen Sie in eine Stadt oder nutzen Sie Ihren Standort.</span></p></div></div>
+    <div class="mbar">
+      <button class="chip mchip" data-t="lib" aria-pressed="true"><i class="dot" style="background:#1f6fb2"></i><span data-i18n="m_lib">Bibliotheken</span><small id="cLib">0</small></button>
+      <button class="chip mchip" data-t="shop" aria-pressed="true"><i class="dot" style="background:#17423b"></i><span data-i18n="m_shop">Buchhandlungen</span><small id="cShop">0</small></button>
+      <button class="chip mchip" data-t="anti" aria-pressed="true"><i class="dot" style="background:#c27c0e"></i><span data-i18n="m_anti">Antiquariate</span><small id="cAnti">0</small></button>
+      <button class="btn" id="meBtn" type="button"><span data-i18n="m_me">Mein Standort</span></button>
+    </div>
+    <div class="mapwrap"><div id="map" role="region" aria-label="Karte"></div><div class="mstatus" id="mStatus" role="status"></div></div>
+    <div class="cities scroll" id="cities"></div>
+    <p class="note"><span data-i18n="m_src">Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Fehlt ein Laden? Jeder kann ihn auf openstreetmap.org eintragen – dann erscheint er hier automatisch.</span></p>
   </div>
 </section>
 
@@ -404,6 +431,7 @@ footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 {
 const CFG={repo:"friesh-stack/literatur-news",mail:"friesh@gmx.de"};
@@ -557,7 +585,53 @@ function renderAll(){renderStats();landBar();renderNews();renderWorld();renderRe
   NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));
   renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();
 })();
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();renderAll();updLinks()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();renderAll();updLinks();mDraw();if(MAP)mLoad()});
+
+
+/* Karte (OpenStreetMap + Overpass) */
+const MC={lib:"#1f6fb2",shop:"#17423b",anti:"#c27c0e"};
+const CITIES=[["Hamburg",53.551,9.993],["Oldenburg",53.143,8.214],["Rügen",54.37,13.5],["Berlin",52.52,13.405],["München",48.137,11.575],["Wien",48.208,16.373],["Zürich",47.377,8.54],["Venezia",45.438,12.335],["Roma",41.903,12.496],["Paris",48.857,2.352],["Madrid",40.417,-3.704],["København",55.676,12.568],["Stockholm",59.329,18.069],["Oslo",59.914,10.752],["London",51.507,-0.128]];
+const START={de:0,en:14,it:7,fr:9,es:10,da:11,sv:12,no:13};
+let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true},mData=[],mTimer=null,mReq=0;
+function mType(tg){if(tg.amenity==="library")return"lib";if(tg.second_hand==="only"||tg.second_hand==="yes"||/antiquar|antikvar|antiqua|second.?hand|bouquin|usato|brugt/i.test(tg.name||""))return"anti";return"shop"}
+function mStatus(x){const el=$("#mStatus");el.textContent=x;el.hidden=!x}
+function mDraw(){
+  if(!LAYER)return;LAYER.clearLayers();const c={lib:0,shop:0,anti:0};
+  for(const p of mData){c[p.t]++;if(!mShow[p.t])continue;
+    const tg=p.tags,addr=[[tg["addr:street"],tg["addr:housenumber"]].filter(Boolean).join(" "),[tg["addr:postcode"],tg["addr:city"]].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+    const web=tg.website||tg["contact:website"];
+    const html=`<b>${esc(tg.name||t("m_noname"))}</b><br><span style="color:${MC[p.t]}">${esc(t(p.t==="lib"?"m_lib1":p.t==="anti"?"m_anti1":"m_shop1"))}</span>${addr?`<br>${esc(addr)}`:""}${tg.opening_hours?`<br>${esc(t("m_open"))}: ${esc(tg.opening_hours)}`:""}${web&&/^https?:\/\//i.test(web)?`<br><a href="${esc(web)}" target="_blank" rel="noopener">${esc(t("m_web"))}</a>`:""}<br><a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lon}" target="_blank" rel="noopener">${esc(t("m_route"))}</a>`;
+    L.circleMarker([p.lat,p.lon],{radius:7,color:"#fff",weight:2,fillColor:MC[p.t],fillOpacity:.92}).bindPopup(html).addTo(LAYER)}
+  $("#cLib").textContent=c.lib;$("#cShop").textContent=c.shop;$("#cAnti").textContent=c.anti;
+}
+async function mLoad(){
+  if(!MAP)return;
+  if(MAP.getZoom()<12){mData=[];mDraw();mStatus(t("m_zoom"));return}
+  const b=MAP.getBounds(),bb=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(x=>x.toFixed(4)).join(",");
+  const q=`[out:json][timeout:25];(nwr["amenity"="library"](${bb});nwr["shop"="books"](${bb}););out center tags 600;`;
+  const id=++mReq;mStatus(t("m_load"));
+  for(const host of ["https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"]){
+    try{const r=await fetch(host,{method:"POST",body:"data="+encodeURIComponent(q),headers:{"Content-Type":"application/x-www-form-urlencoded"}});if(!r.ok)throw 0;
+      const j=await r.json();if(id!==mReq)return;
+      mData=(j.elements||[]).map(e=>({lat:e.lat??e.center?.lat,lon:e.lon??e.center?.lon,tags:e.tags||{}})).filter(p=>p.lat!=null).map(p=>({...p,t:mType(p.tags)}));
+      mDraw();mStatus(mData.length?t("m_found",{n:mData.length}):t("m_none"));return}catch(e){}
+  }
+  if(id===mReq)mStatus(t("m_err"));
+}
+function initMap(){
+  if(MAP||typeof L==="undefined"||!$("#map"))return;
+  const c=CITIES[START[LANG]??0];
+  MAP=L.map("map",{scrollWheelZoom:false}).setView([c[1],c[2]],13);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(MAP);
+  LAYER=L.layerGroup().addTo(MAP);
+  MAP.on("moveend",()=>{clearTimeout(mTimer);mTimer=setTimeout(mLoad,600)});
+  mLoad();
+}
+$("#cities").innerHTML=CITIES.map(([n],i)=>`<button class="chip" data-c="${i}">${esc(n)}</button>`).join("");
+$("#cities").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b||!MAP)return;const c=CITIES[+b.dataset.c];MAP.setView([c[1],c[2]],13)});
+document.querySelectorAll(".mchip").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.t;mShow[k]=!mShow[k];b.setAttribute("aria-pressed",mShow[k]);mDraw()}));
+$("#meBtn").addEventListener("click",()=>{if(!navigator.geolocation||!MAP){mStatus(t("m_nogeo"));return}navigator.geolocation.getCurrentPosition(p=>MAP.setView([p.coords.latitude,p.coords.longitude],14),()=>mStatus(t("m_nogeo")),{timeout:10000})});
+const mObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){initMap();mObs.disconnect()}},{rootMargin:"300px"});mObs.observe($("#karte"));
 
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
