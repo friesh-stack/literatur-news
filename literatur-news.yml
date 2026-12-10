@@ -1,0 +1,33 @@
+name: Literatur-News taeglich
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # 05:17 Uhr deutscher Winterzeit (06:17 im Sommer)
+  workflow_dispatch:        # zusaetzlich per Knopf "Run workflow" startbar
+  issues:
+    types: [labeled]        # sofort laufen, wenn ein Werk freigegeben wird
+
+permissions:
+  contents: write
+  issues: read
+
+jobs:
+  holen:
+    if: github.event_name != 'issues' || github.event.label.name == 'werk-freigegeben'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Meldungen und Werke einsammeln
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/news_holen.py
+      - name: Speichern, falls sich etwas geaendert hat
+        run: |
+          git config user.name "lesezeichen-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add news.json werke.json
+          git diff --cached --quiet || git commit -m "Literatur-News $(date +%F)"
+          git push

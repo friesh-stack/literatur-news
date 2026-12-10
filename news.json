@@ -1,0 +1,213 @@
+{
+ "aktualisiert": "2026-12-10T05:17:00+01:00",
+ "beispiel": true,
+ "meldungen": [
+  {
+   "titel": "Literaturhäuser stellen ihr Winterprogramm mit Lesungen und Gesprächen vor",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-10T05:00:00+01:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Unabhängige Verlage zeigen ihre Neuerscheinungen für das Frühjahr",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-10T03:00:00+01:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Debütromane: Diese jungen Stimmen sind in diesem Jahr aufgefallen",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-10T01:00:00+01:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Wiener Lesereihe lädt zu Abenden mit Lyrik und Musik ein",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T23:00:00+01:00",
+   "land": "AT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Schweizer Buchhandlungen setzen auf Lesecafés und Autorenabende",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T21:00:00+01:00",
+   "land": "CH",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Premio letterario: la giuria annuncia la rosa dei finalisti",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T19:00:00+01:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Festival del libro: incontri con autori e traduttori",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T17:00:00+01:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Rentrée littéraire : les libraires présentent leurs coups de cœur",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T15:00:00+01:00",
+   "land": "FR",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Ferias del libro: las editoriales independientes ganan visitantes",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T13:00:00+01:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Nye danske romaner om havet og kystlivet",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T11:00:00+01:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Läsfrämjande projekt når fler unga läsare",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T09:00:00+01:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Norske forlag satser på oversatt skjønnlitteratur",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T07:00:00+01:00",
+   "land": "NO",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Booksellers report strong interest in translated fiction",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T05:00:00+01:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Independent bookstores host winter author tours",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T03:00:00+01:00",
+   "land": "US",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "International literary prizes: longlists announced for the coming season",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-09T01:00:00+01:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Translators call for clearer credit on book covers worldwide",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T23:00:00+01:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Prix littéraires : les jurys internationaux dévoilent leurs sélections",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T21:00:00+01:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Literatura en español: autores latinoamericanos en las ferias europeas",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T19:00:00+01:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Winterlesung im Gutshaus: Inselgeschichten von Mönchgut",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T17:00:00+01:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
+  },
+  {
+   "titel": "Bibliothek auf Rügen startet einen Lesekreis für Erwachsene",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T15:00:00+01:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
+  },
+  {
+   "titel": "Literaturhaus Hamburg: Abende mit neuen Romanen",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T13:00:00+01:00",
+   "land": "DE",
+   "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "Oldenburger Lesetage: Programm für Schulen und Familien",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T11:00:00+01:00",
+   "land": "DE",
+   "region": "oldenburg",
+   "international": false
+  },
+  {
+   "titel": "Venezia: letture in biblioteca sulla storia della laguna",
+   "quelle": "Beispielquelle",
+   "link": "",
+   "datum": "2026-12-08T09:00:00+01:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lesezeichen – Literatur-News</title>
+<meta name="claude:search" content="Eine Literatur-Nachrichtenseite, die täglich Meldungen aus verschiedenen Ländern, aus der Region und aus aller Welt sammelt. Man filtert nach Land, sucht in den Meldungen, sieht Bilder literarischer Orte und kann eigene Werke, Lesungen oder Buchtipps einreichen. Dazu eine Haltung zu KI beim Schreiben und ein Coaching-Angebot für angehende Autoren. Gestaltet wie ein Bücherregal in Leinengrün mit goldenem Lesebändchen; ähnlich einem Feuilleton oder News-Aggregator.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, belesen, wie ein gutes Feuilleton am Morgen
+   IDEA: ein Bücherregal mit Lesebändchen – jede Meldung ist ein Buchrücken, den man herauszieht
+   PICTURE: Regal aus Buchrücken mit goldenem Lesebändchen im Kopf der Seite, darunter Orte der Literatur
+   COLOUR and TYPE: Leinengrün, Papierweiß, Blattgold; Playfair Display + Inter (friesh-Handschrift)
+   LAYOUT: grünes Kopfband mit Regal, Länderleiste, Meldungsraster, Galerie, Werke, Mitmachen, Footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);
+--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--line:light-dark(#dcdcd2,#2a3834)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--brand-deep);color:#f3f1ea;position:relative;overflow:hidden}
+.nav{display:flex;gap:4px;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid #ffffff22}
+.logo{font:700 22px "Playfair Display",serif;margin-right:auto;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo{flex:none}.logo i{flex:none}
+.nav{flex-wrap:wrap}@media(max-width:700px){.nav .scroll{flex:1 1 100%;margin:0 -8px}}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.nav .scroll{display:flex;gap:2px}
+.nav .scroll a{padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;color:#dfe8e3}
+.nav .scroll a:hover{background:#ffffff18}
+@media(min-width:900px){.top .nav{position:sticky;top:0}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end;padding:clamp(28px,5vw,64px) max(5vw,16px) 0;max-width:1240px;margin:0 auto}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin-bottom:16px}
+.hero p{font-size:17px;max-width:34em;color:#d7e2dc;margin:0 0 20px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 28px}
+.stats b{display:block;font:700 32px "Playfair Display",serif;color:var(--accent)}
+.stats span{font-size:14px;color:#c9d6cf}
+.shelf{width:100%;height:auto;display:block}
+.ribbon{transform-origin:top;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2.5deg)}}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero .art{order:2}}
+</style>
+<header class="top">
+  <nav class="nav">
+    <a class="logo" href="#heute"><i></i>Lesezeichen</a>
+    <div class="scroll">
+      <a href="#heute">Heute</a><a href="#welt">Weltweit</a><a href="#region">Region</a><a href="#orte">Orte</a><a href="#werke">Werke</a><a href="#ki">KI &amp; Literatur</a><a href="#coaching">Coaching</a><a href="#mitmachen">Mitmachen</a><a href="#technik">So läuft's</a>
+    </div>
+  </nav>
+  <div class="hero">
+    <div>
+      <h1>Literatur-News aus Ihrem Land und aus aller Welt</h1>
+      <p>Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</p>
+      <div class="stats">
+        <div><b id="stCount">–</b><span>Meldungen heute</span></div>
+        <div><b id="stLands">–</b><span>Länder</span></div>
+        <div><b id="stDate">–</b><span>zuletzt aktualisiert</span></div>
+      </div>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg class="shelf" viewBox="0 0 640 360">
+        <defs>
+          <linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".25" stop-color="#fff" stop-opacity=".14"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
+          <g id="band"><rect x="0" y="0" width="100%" height="6" fill="#e9a42a" opacity=".85"/></g>
+        </defs>
+        <rect x="0" y="330" width="640" height="30" fill="#0b2420"/><rect x="0" y="326" width="640" height="6" fill="#2f5a51"/>
+        <g>
+          <rect x="18" y="120" width="44" height="206" fill="#c9d8cf"/><rect x="18" y="120" width="44" height="206" fill="url(#sp)"/><rect x="18" y="150" width="44" height="5" fill="#17423b"/><rect x="18" y="290" width="44" height="5" fill="#17423b"/>
+          <rect x="64" y="86" width="56" height="240" fill="#e9a42a"/><rect x="64" y="86" width="56" height="240" fill="url(#sp)"/><rect x="74" y="120" width="36" height="60" rx="3" fill="none" stroke="#5a3d06" stroke-width="2"/>
+          <rect x="122" y="140" width="34" height="186" fill="#f3f1ea"/><rect x="122" y="140" width="34" height="186" fill="url(#sp)"/><rect x="122" y="170" width="34" height="3" fill="#b44a33"/>
+          <rect x="158" y="104" width="50" height="222" fill="#2f6b5e"/><rect x="158" y="104" width="50" height="222" fill="url(#sp)"/><rect x="158" y="128" width="50" height="4" fill="#e9a42a"/><rect x="158" y="296" width="50" height="4" fill="#e9a42a"/>
+          <rect x="210" y="70" width="62" height="256" fill="#b44a33"/><rect x="210" y="70" width="62" height="256" fill="url(#sp)"/><rect x="222" y="110" width="38" height="90" rx="4" fill="#f3f1ea" opacity=".9"/>
+          <rect x="274" y="132" width="40" height="194" fill="#d6c7a4"/><rect x="274" y="132" width="40" height="194" fill="url(#sp)"/>
+          <rect x="316" y="96" width="48" height="230" fill="#1f3d5c"/><rect x="316" y="96" width="48" height="230" fill="url(#sp)"/><rect x="316" y="120" width="48" height="4" fill="#d6c7a4"/>
+          <g transform="rotate(-14 420 326)"><rect x="372" y="118" width="46" height="208" fill="#f3f1ea"/><rect x="372" y="118" width="46" height="208" fill="url(#sp)"/><rect x="372" y="150" width="46" height="5" fill="#2f6b5e"/></g>
+          <rect x="452" y="150" width="190" height="34" fill="#2f6b5e"/><rect x="452" y="150" width="190" height="34" fill="url(#sp)"/>
+          <rect x="462" y="186" width="178" height="40" fill="#e9a42a"/><rect x="462" y="186" width="178" height="40" fill="url(#sp)"/>
+          <rect x="446" y="228" width="194" height="46" fill="#c9d8cf"/><rect x="446" y="228" width="194" height="46" fill="url(#sp)"/>
+          <rect x="456" y="276" width="184" height="50" fill="#b44a33"/><rect x="456" y="276" width="184" height="50" fill="url(#sp)"/>
+        </g>
+        <path class="ribbon" d="M236 70 L236 20 L250 20 L250 70 Z" fill="#e9a42a" transform="translate(0,0)"/>
+        <path class="ribbon" d="M234 326 L234 352 L241 346 L248 352 L248 326 Z" fill="#e9a42a"/>
+        <circle cx="560" cy="108" r="34" fill="#0b2420"/><circle cx="560" cy="108" r="30" fill="#2f6b5e"/>
+        <path d="M530 108h60M560 78v60M538 90q22 10 44 0M538 126q22-10 44 0" stroke="#c9d8cf" stroke-width="2" fill="none"/>
+        <ellipse cx="560" cy="108" rx="14" ry="30" stroke="#c9d8cf" stroke-width="2" fill="none"/>
+        <rect x="556" y="142" width="8" height="8" fill="#0b2420"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<style>
+.lands{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.lands{top:63px}}
+.lands .row{display:flex;gap:8px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip small{opacity:.7;margin-left:4px}
+</style>
+<div class="lands"><div class="row scroll" id="landBar" role="toolbar" aria-label="Land wählen"></div></div>
+
+<style>
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.head p{margin:6px 0 0;max-width:40em}
+.search{display:flex;gap:8px;flex:1 1 260px;max-width:420px}
+.search input{flex:1;min-height:44px;font:16px Inter,sans-serif;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--line);box-shadow:0 1px 2px #0000000d,0 8px 24px -16px #0000002e;text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card h3{font-size:19px;line-height:1.25}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted);align-items:center}
+.tag{padding:2px 9px;border-radius:999px;background:var(--brand-2);color:var(--ink);font-weight:600;font-size:12px;white-space:nowrap}
+.card .src{margin-top:auto;font-size:14px;font-weight:600;color:var(--brand)}
+:root[data-theme=dark] .card .src{color:#9fd1c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .src{color:#9fd1c0}}
+.note{font-size:13px;color:var(--muted);margin:14px 0 0}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
+.more{margin-top:18px;text-align:center}
+</style>
+<main>
+<section class="band" id="heute">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="newsTitle">Heute aus allen Ländern</h2><p class="muted">Überschrift, Quelle und Link – den ganzen Artikel lesen Sie beim Original.</p></div>
+      <label class="search"><span class="sr" hidden>Suchen</span><input id="q" type="search" placeholder="Autor, Preis, Verlag suchen …" aria-label="Meldungen durchsuchen"></label>
+    </div>
+    <div class="grid" id="newsGrid"></div>
+    <div class="more"><button class="btn" id="moreBtn" hidden>Weitere Meldungen zeigen</button></div>
+    <p class="note" id="newsNote"></p>
+  </div>
+</section>
+
+<style>
+.world{background:var(--brand-deep);color:#f3f1ea}
+.world .card{background:#ffffff0d;border-color:#ffffff22;color:#f3f1ea;box-shadow:none}
+.world .card .src{color:var(--accent)!important}.world .meta{color:#c9d6cf}.world .tag{background:#ffffff1f;color:#f3f1ea}
+.world .muted{color:#c9d6cf}
+</style>
+<section class="band world" id="welt">
+  <div class="wrap">
+    <div class="head"><div><h2>Weltweit</h2><p class="muted">Internationale Preise, große Neuerscheinungen und Debatten – aus englisch-, französisch- und spanischsprachigen Feuilletons.</p></div></div>
+    <div class="grid" id="worldGrid"></div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.regionGrid .card{border-left:6px solid var(--accent)}
+</style>
+<section class="band" id="region" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="head"><div><h2>Aus der Umgebung</h2><p class="muted">Lesungen, Literaturhäuser und Buchhandlungen in Ihrer Gegend. Die Regionen lassen sich in der Datei quellen.json beliebig erweitern.</p></div></div>
+    <div class="tabs scroll" id="regionTabs" role="tablist"></div>
+    <div class="grid regionGrid" id="regionGrid"></div>
+  </div>
+</section>
+
+<style>
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(78%,340px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:var(--brand);color:#f3f1ea;position:relative}
+.gal .ph{aspect-ratio:4/3;background:linear-gradient(160deg,#2f6b5e,#17423b 60%,#0b2420);display:grid;place-items:center}
+.gal .ph svg{width:38%;opacity:.55}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{padding:12px 14px 14px}
+.gal figcaption b{display:block;font:700 18px "Playfair Display",serif}
+.gal figcaption span{font-size:13px;color:#c9d6cf}
+.gal figcaption a{font-size:12px;color:#c9d6cf}
+.galnav{display:flex;gap:8px}
+</style>
+<section class="band" id="orte">
+  <div class="wrap">
+    <div class="head"><div><h2>Orte der Literatur</h2><p class="muted">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</p></div>
+      <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
+  </div>
+</section>
+
+<style>
+.werke{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.werk{padding:22px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;position:relative}
+.werk::before{content:"";position:absolute;top:-1px;right:22px;width:14px;height:34px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.werk blockquote{margin:0;font:600 18px/1.45 "Playfair Display",serif}
+.werk .by{font-size:14px;color:var(--muted)}
+</style>
+<section class="band" id="werke">
+  <div class="wrap">
+    <div class="head"><div><h2>Werke unserer Leserinnen und Leser</h2><p class="muted">Romane, Gedichtbände, Kurzgeschichten und Sachbücher – vorgestellt von denen, die sie geschrieben haben. Jeder Eintrag wird vor dem Erscheinen geprüft.</p></div>
+      <a class="btn gold" href="#mitmachen">Eigenes Werk vorstellen</a></div>
+    <div class="werke" id="werkGrid"></div>
+    <p class="note" id="werkNote"></p>
+  </div>
+</section>
+
+<style>
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+.ideas{display:grid;gap:12px;margin-top:18px}
+.idea{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.idea svg{width:44px;height:44px}
+.idea b{display:block}
+form{display:grid;gap:14px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--bg);border:1px solid var(--line);box-shadow:0 18px 40px -28px #0000004d}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.f input,label.f select,label.f textarea{font:16px Inter,sans-serif;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{resize:vertical;min-height:120px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.ok{font-size:14px;color:var(--brand);min-height:1.4em;margin:0}
+.count{font-weight:400;color:var(--muted);font-size:13px}
+</style>
+<style>
+.ki{background:var(--brand-deep);color:#f3f1ea}
+.ki .muted{color:#c9d6cf}
+.thesen{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.these{padding:22px;border-radius:14px;background:#ffffff0d;border:1px solid #ffffff22}
+.these h3{color:var(--accent);margin-bottom:8px}
+.these p{margin:0;color:#dfe8e3;font-size:15.5px}
+.these a{color:#f3f1ea}
+.fair{margin-top:20px;padding:16px 18px;border-radius:14px;border:1px dashed #ffffff40;font-size:15px;color:#dfe8e3;max-width:60em}
+.coach{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:800px){.coach{grid-template-columns:minmax(0,1fr)}}
+.coach ul{margin:14px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+.coach li{padding-left:28px;position:relative}
+.coach li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:18px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.coach svg{width:100%;height:auto;max-height:300px}
+</style>
+<section class="band ki" id="ki">
+  <div class="wrap">
+    <div class="head"><div><h2>KI und Literatur – unsere Haltung</h2><p class="muted">Viele Verlage und Buchhandlungen lehnen Texte pauschal ab, sobald KI im Spiel war. Wir halten das für unlogisch – und nehmen solche Werke gern auf.</p></div></div>
+    <div class="thesen">
+      <div class="these"><h3>Werkzeug, nicht Autor</h3><p>Schreibmaschine, Rechtschreibprüfung, Lektorat, Übersetzungshilfe – niemand fragt, ob ein Roman damit entstanden ist. Entscheidend ist, wer die Geschichte erzählt und wofür sie steht.</p></div>
+      <div class="these"><h3>Nobelpreisträger nutzen sie längst</h3><p>Olga Tokarczuk (Nobelpreis 2018) hat offen gesagt, dass sie beim Schreiben KI nutzt. Mo Yan (Nobelpreis 2012) ließ sich von ChatGPT bei einer Rede helfen. <a href="https://www.freitag.de/autoren/der-freitag/nobelpreistraegerin-gesteht-ich-schreibe-mit-ki-so-reagieren-deutsche-autoren" target="_blank" rel="noopener">Freitag</a> · <a href="https://www.scmp.com/news/china/science/article/3221032/somebody-may-call-police-chinese-nobel-prize-winner-mo-yan-turns-chatgpt-beat-writers-block" target="_blank" rel="noopener">SCMP</a></p></div>
+      <div class="these"><h3>Auch die großen Preise</h3><p>Philippe Jaenada, Prix Goncourt 2026, hat KI dreimal für seinen Roman genutzt. Rie Kudan gewann 2024 den Akutagawa-Preis mit einem Roman, der zu etwa 5 % aus ChatGPT-Sätzen besteht. <a href="https://orf.at/stories/3447208" target="_blank" rel="noopener">ORF</a> · <a href="https://de.euronews.com/culture/2024/01/19/romanautorin-gewinnt-japans-renommiertesten-literaturpreis-und-macht-schockierende-enthull" target="_blank" rel="noopener">Euronews</a></p></div>
+      <div class="these"><h3>Ein Verbot trifft die Ehrlichen</h3><p>Ob ein Satz mit KI-Hilfe entstanden ist, lässt sich kaum sicher feststellen. Ein pauschales Nein bestraft vor allem die, die offen damit umgehen.</p></div>
+      <div class="these"><h3>Leser wollen gute Bücher</h3><p>Eine Geschichte berührt oder sie berührt nicht. Über die Qualität eines Buches entscheiden Leserinnen und Leser, nicht das Werkzeug.</p></div>
+      <div class="these"><h3>Offenheit statt Verbot</h3><p>Bei uns kennzeichnen Autorinnen und Autoren freiwillig, ob KI geholfen hat. So weiß jeder, was er liest, und niemand muss sich verstecken.</p></div>
+    </div>
+    <p class="fair">Fair bleiben: Die Kritik an KI hat auch berechtigte Punkte. Dazu gehören das Urheberrecht an den Trainingsdaten, mit denen die Modelle gelernt haben, und die Sorge um die Einkommen von Übersetzern und Autoren. Deshalb setzen wir auf Kennzeichnung und eigene Stimme statt auf Massenware.</p>
+  </div>
+</section>
+
+<section class="band" id="coaching">
+  <div class="wrap coach">
+    <div>
+      <h2>Coaching für angehende Autorinnen und Autoren</h2>
+      <p class="muted">Sie schreiben an Ihrem ersten Roman, an Gedichten oder an Ihren Lebenserinnerungen? Wir begleiten Sie von der Idee bis zum fertigen Buch – mit und ohne KI.</p>
+      <ul>
+        <li>Idee, Figuren und Aufbau schärfen</li>
+        <li>Manuskript-Feedback und Lektoratshilfe</li>
+        <li>KI sinnvoll einsetzen: recherchieren, überarbeiten, die eigene Stimme behalten</li>
+        <li>Wege zur Veröffentlichung: Verlag, Self-Publishing, Lesungen</li>
+        <li>Vorstellung Ihres Werks hier auf Lesezeichen</li>
+      </ul>
+      <a class="btn gold" href="#mitmachen" id="coachBtn">Coaching anfragen</a>
+    </div>
+    <svg viewBox="0 0 320 240" aria-hidden="true">
+      <rect x="20" y="196" width="280" height="14" rx="4" fill="#17423b"/>
+      <path d="M60 196V70q50-16 100 6 50-22 100-6v126q-50-16-100 6-50-22-100-6z" fill="#e3ece6" stroke="#17423b" stroke-width="3"/>
+      <path d="M160 76v126" stroke="#17423b" stroke-width="3"/>
+      <path d="M78 98h64M78 116h56M78 134h64M78 152h40M178 98h64M178 116h50M178 134h64" stroke="#56645f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M214 34l40 40-70 70-28 8 8-28z" fill="#e9a42a" stroke="#5a3d06" stroke-width="3"/>
+      <path d="M156 152l8-28 20 20z" fill="#f3f1ea"/>
+      <path d="M232 52l18-18 22 22-18 18z" fill="#b44a33"/>
+      <path d="M118 70v40l8-7 8 7V66" fill="#e9a42a"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band" id="mitmachen" style="background:var(--paper)">
+  <div class="wrap join">
+    <div>
+      <h2>Mitmachen</h2>
+      <p class="muted">Lesezeichen lebt von seinen Leserinnen und Lesern. So können Sie sich einklinken:</p>
+      <div class="ideas">
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#17423b"/><path d="M12 12h14a6 6 0 016 6v14H18a6 6 0 01-6-6z" fill="#f3f1ea"/><path d="M27 12v12l3-2 3 2V14" fill="#e9a42a"/></svg><div><b>Eigenes Werk vorstellen</b><span class="muted small">Titel, Kurzbeschreibung, ein Satz daraus und ein Link zu Verlag oder Shop.</span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#e9a42a"/><rect x="12" y="13" width="20" height="19" rx="3" fill="#fff"/><rect x="12" y="13" width="20" height="5" fill="#17423b"/><circle cx="22" cy="25" r="3" fill="#b44a33"/></svg><div><b>Lesung oder Veranstaltung melden</b><span class="muted small">Termine aus Ihrer Region erscheinen unter „Aus der Umgebung“.</span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#b44a33"/><path d="M14 16h16v10H20l-6 5z" fill="#f3f1ea"/></svg><div><b>Buchtipp der Woche</b><span class="muted small">Ein Buch, das Sie begeistert hat – drei Sätze genügen.</span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2f6b5e"/><path d="M14 30l3-9 11-11 6 6-11 11z" fill="#f3f1ea"/><path d="M14 30l3-9 6 6z" fill="#e9a42a"/></svg><div><b>Schreibwettbewerb im Monat</b><span class="muted small">Ein Thema pro Monat, max. 300 Wörter. Die schönsten Texte stellen wir hier vor.</span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#1f3d5c"/><circle cx="18" cy="17" r="5" fill="#f3f1ea"/><path d="M9 33q9-12 18 0z" fill="#f3f1ea"/><circle cx="30" cy="19" r="4" fill="#e9a42a"/><path d="M24 33q6-10 13 0z" fill="#e9a42a"/></svg><div><b>Coaching anfragen</b><span class="muted small">Begleitung für Ihr erstes Buch – vom Manuskript bis zur Veröffentlichung.</span></div></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <h3>Beitrag einreichen</h3>
+      <label class="f">Art des Beitrags
+        <select id="fArt"><option>Werk vorstellen</option><option>Lesung / Veranstaltung</option><option>Buchtipp</option><option>Schreibwettbewerb</option><option>Coaching anfragen</option></select></label>
+      <div class="two">
+        <label class="f">Ihr Name <input id="fName" autocomplete="name" required></label>
+        <label class="f">Ort / Region <input id="fOrt" placeholder="z. B. Thiessow, Rügen"></label>
+      </div>
+      <div class="two">
+        <label class="f">Titel <input id="fTitel" required></label>
+        <label class="f">Gattung / Datum <input id="fGattung" placeholder="Roman · oder 14.02., 19 Uhr"></label>
+      </div>
+      <label class="f">Beschreibung <span class="count" id="fCount">0 / 600</span>
+        <textarea id="fText" maxlength="600" placeholder="Worum geht es? Für wen ist es?"></textarea></label>
+      <label class="f">Lieblingssatz (optional) <input id="fSatz" maxlength="200"></label>
+      <label class="f">Link zu Verlag, Shop oder Veranstaltung (optional) <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
+      <label class="f">KI-Unterstützung
+        <select id="fKi"><option>Ohne KI geschrieben</option><option>Mit KI-Unterstützung</option><option>Keine Angabe</option></select></label>
+      <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="fOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> Ich habe die Rechte an Text und Angaben und bin einverstanden, dass der Beitrag nach Prüfung veröffentlicht wird.</label>
+      <div class="acts">
+        <a class="btn gold" id="sendGh" href="#" target="_blank" rel="noopener">Über GitHub einreichen</a>
+        <a class="btn" id="sendMail" href="#">Per E-Mail senden</a>
+        <button class="btn" type="button" id="copyBtn">Text kopieren</button>
+      </div>
+      <p class="ok" id="fMsg" role="status"></p>
+      <p class="note" style="margin:0">E-Mail: friesh@gmx.de · Ihr Entwurf bleibt in diesem Browser gespeichert, bis Sie ihn absenden.</p>
+    </form>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;counter-reset:s}
+.step{padding:20px;border-radius:14px;border:1px solid var(--line);position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:700 15px Inter,sans-serif}
+.step p{margin:6px 0 0;color:var(--muted);font-size:15px}
+code{background:var(--paper);padding:1px 6px;border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+</style>
+<section class="band" id="technik">
+  <div class="wrap">
+    <div class="head"><div><h2>So kommt jeden Morgen Neues auf die Seite</h2><p class="muted">Ohne Server, ohne laufende Kosten – alles läuft über GitHub Pages.</p></div></div>
+    <div class="steps">
+      <div class="step"><h3>Quellen festlegen</h3><p>In <code>quellen.json</code> stehen pro Land, Region und für „Weltweit“ die Nachrichten-Feeds und Suchbegriffe in der jeweiligen Landessprache.</p></div>
+      <div class="step"><h3>Täglich einsammeln</h3><p>Eine GitHub Action startet jeden Morgen um 5:17 Uhr, holt die Feeds ab und schreibt nur Überschrift, Quelle, Datum und Link in <code>news.json</code>.</p></div>
+      <div class="step"><h3>Beiträge prüfen</h3><p>Eingereichte Werke landen als GitHub-Eintrag. Sie vergeben das Label <code>werk-freigegeben</code> – am nächsten Morgen steht das Werk auf der Seite.</p></div>
+      <div class="step"><h3>Seite zeigt alles an</h3><p>Diese Seite lädt <code>news.json</code> und <code>werke.json</code> und holt die Bilder der Orte direkt von Wikipedia.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer a{color:#f3f1ea}
+footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
+</style>
+<footer class="band">
+  <div class="wrap">
+    <div><b>Lesezeichen</b><br>Ein friesh-stack Projekt · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut</div>
+    <nav aria-label="Schwester-Seiten">
+      <a href="https://myburano.com">Auch in Italien: Burano</a>
+      <a href="https://friesh-stack.github.io/venezia">Venice Chronicle</a>
+      <a href="https://friesh-stack.github.io/">Gemacht mit friesh-Apps</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+{
+const CFG={repo:"friesh-stack/literatur-news",mail:"friesh@gmx.de"};
+const LANDS={DE:"Deutschland",AT:"Österreich",CH:"Schweiz",IT:"Italien",FR:"Frankreich",ES:"Spanien",DK:"Dänemark",SE:"Schweden",NO:"Norwegen",GB:"Großbritannien",US:"USA"};
+const REGIONS={ruegen:"Rügen & Vorpommern",hamburg:"Hamburg",oldenburg:"Oldenburg",venedig:"Venedig & Lagune"};
+const ORTE=[
+ ["Abbey_library_of_Saint_Gall","Stiftsbibliothek St. Gallen","Schweiz"],
+ ["Duchess_Anna_Amalia_Library","Herzogin Anna Amalia Bibliothek","Weimar"],
+ ["Biblioteca_Marciana","Biblioteca Marciana","Venedig"],
+ ["Library_of_Trinity_College_Dublin","Bibliothek des Trinity College","Dublin"],
+ ["Frankfurt_Book_Fair","Frankfurter Buchmesse","Frankfurt am Main"],
+ ["Shakespeare_and_Company_(bookstore)","Shakespeare and Company","Paris"],
+ ["Black_Diamond_(library)","Der Schwarze Diamant","Kopenhagen"],
+ ["Stockholm_Public_Library","Stadtbibliothek Stockholm","Stockholm"],
+ ["Gutenberg_Bible","Gutenberg-Bibel","Mainz"],
+ ["Austrian_National_Library","Österreichische Nationalbibliothek","Wien"]];
+const FALLBACK={aktualisiert:null,beispiel:true,meldungen:[]};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lz_"+k,JSON.stringify(v))}catch(e){}}};
+const fmt=d=>{const t=new Date(d);return isNaN(t)?"":t.toLocaleDateString("de-DE",{day:"numeric",month:"short"})};
+let NEWS=FALLBACK,land=store.get("land","alle"),region=store.get("region","ruegen"),shown=12;
+
+async function loadJson(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
+
+function card(m,showLand=true){
+  return `<a class="card" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">
+    <div class="meta">${showLand&&m.land?`<span class="tag">${esc(LANDS[m.land]||m.land)}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
+    <h3>${esc(m.titel)}</h3>
+    ${m.anriss?`<div class="muted small">${esc(m.anriss)}</div>`:""}
+    <div class="src">${esc(m.quelle||"Quelle")} ›</div></a>`;
+}
+function landBar(){
+  const all=NEWS.meldungen.filter(m=>!m.international&&!m.region);
+  const cnt=c=>all.filter(m=>m.land===c).length;
+  const items=[["alle","Alle Länder",all.length],...Object.keys(LANDS).map(c=>[c,LANDS[c],cnt(c)])];
+  $("#landBar").innerHTML=items.map(([c,n,k])=>`<button class="chip" data-l="${c}" aria-pressed="${c===land}">${esc(n)}<small>${k}</small></button>`).join("");
+}
+function renderNews(){
+  const q=$("#q").value.trim().toLowerCase();
+  let list=NEWS.meldungen.filter(m=>!m.international&&!m.region&&(land==="alle"||m.land===land));
+  if(q)list=list.filter(m=>(m.titel+" "+(m.quelle||"")+" "+(m.anriss||"")).toLowerCase().includes(q));
+  $("#newsTitle").textContent=land==="alle"?"Heute aus allen Ländern":"Heute aus "+(LANDS[land]||land);
+  $("#newsGrid").innerHTML=list.length?list.slice(0,shown).map(m=>card(m,land==="alle")).join(""):`<div class="empty">Keine Meldungen${q?" zu „"+esc(q)+"“":""} – morgen früh kommen neue.</div>`;
+  $("#moreBtn").hidden=list.length<=shown;
+}
+function renderWorld(){
+  const w=NEWS.meldungen.filter(m=>m.international);
+  $("#worldGrid").innerHTML=w.length?w.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">Noch keine internationalen Meldungen.</div>`;
+}
+function renderRegion(){
+  $("#regionTabs").innerHTML=Object.entries(REGIONS).map(([k,n])=>`<button class="chip" role="tab" data-r="${k}" aria-pressed="${k===region}" aria-selected="${k===region}">${esc(n)}</button>`).join("");
+  const r=NEWS.meldungen.filter(m=>m.region===region);
+  $("#regionGrid").innerHTML=r.length?r.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">Aus ${esc(REGIONS[region])} liegt heute nichts vor. Kennen Sie eine Lesung? <a href="#mitmachen">Melden Sie sie hier.</a></div>`;
+}
+function renderStats(){
+  const ms=NEWS.meldungen;
+  $("#stCount").textContent=ms.length;
+  $("#stLands").textContent=new Set(ms.map(m=>m.land).filter(Boolean)).size;
+  const d=NEWS.aktualisiert?new Date(NEWS.aktualisiert):null;
+  $("#stDate").textContent=d&&!isNaN(d)?d.toLocaleDateString("de-DE",{day:"numeric",month:"short"}):"–";
+  $("#newsNote").textContent=NEWS.beispiel?"Vorschau mit Beispielmeldungen – nach dem ersten Lauf der Automatik stehen hier die echten Nachrichten des Tages.":(ms.length?"":"news.json wurde nicht gefunden. Die Seite muss über GitHub Pages geöffnet werden.");
+}
+function renderGallery(){
+  const book=`<svg viewBox="0 0 64 48"><path d="M4 8q14-6 28 2v36q-14-8-28-2zM60 8q-14-6-28 2v36q14-8 28-2z" fill="#f3f1ea"/></svg>`;
+  $("#gal").innerHTML=ORTE.map(([t,n,o],i)=>`<figure><div class="ph" id="ph${i}">${book}</div><figcaption><b>${esc(n)}</b><span>${esc(o)}</span><br><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(t)}" target="_blank" rel="noopener">Wikipedia · Bild: Wikimedia Commons</a></figcaption></figure>`).join("");
+  ORTE.forEach(async([t],i)=>{
+    try{const r=await fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(t));if(!r.ok)return;
+      const j=await r.json();const src=j.thumbnail&&j.thumbnail.source;if(!src)return;
+      const img=new Image();img.alt=j.title||"";img.loading="lazy";img.src=src.replace(/\/\d+px-/,"/640px-");
+      img.onerror=()=>{img.src=src};img.onload=()=>{const ph=$("#ph"+i);ph.textContent="";ph.appendChild(img)};
+    }catch(e){}
+  });
+}
+async function renderWerke(){
+  const d=await loadJson("werke.json",{werke:[]});
+  const w=d.werke||[];
+  $("#werkGrid").innerHTML=w.length?w.map(x=>`<article class="werk">
+    <div class="meta"><span class="tag">${esc(x.art||"Werk")}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">mit KI-Unterstützung</span>`:""}</div>
+    <h3>${esc(x.titel)}</h3>${x.satz?`<blockquote>„${esc(x.satz)}“</blockquote>`:""}
+    <div class="muted small">${esc(x.text)}</div>
+    <div class="by">von ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">mehr erfahren</a>`:""}</div></article>`).join(""):`<div class="empty">Noch keine Werke – stellen Sie als Erste oder Erster Ihres vor.</div>`;
+  $("#werkNote").textContent=d.beispiel?"Beispiel-Einträge zur Veranschaulichung – sie verschwinden, sobald echte Beiträge freigegeben sind.":"";
+}
+
+/* Formular */
+const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fSatz","fLink","fKi"];
+$("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
+const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});
+function text(){const v=id=>$("#"+id).value.trim();
+  return `Art: ${v("fArt")}\nName: ${v("fName")}\nOrt: ${v("fOrt")}\nTitel: ${v("fTitel")}\nGattung/Datum: ${v("fGattung")}\nBeschreibung: ${v("fText")}\nLieblingssatz: ${v("fSatz")}\nLink: ${v("fLink")}\nKI-Hilfe: ${v("fKi")}`}
+function valid(){
+  const miss=[];if(!$("#fName").value.trim())miss.push("Name");if(!$("#fTitel").value.trim())miss.push("Titel");if(!$("#fOk").checked)miss.push("Einverständnis");
+  $("#fMsg").textContent=miss.length?"Bitte noch ausfüllen: "+miss.join(", "):"";return!miss.length}
+function updLinks(){
+  const t=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
+  $("#sendGh").href=`https://github.com/${CFG.repo}/issues/new?labels=werk-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(t)}`;
+  $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(t)}`;
+  $("#fCount").textContent=$("#fText").value.length+" / 600";
+  const d={};F.forEach(id=>d[id]=$("#"+id).value);store.set("draft",d);
+}
+$("#form").addEventListener("input",updLinks);
+$("#form").addEventListener("submit",e=>e.preventDefault());
+["#sendGh","#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent="Danke! Ihr Beitrag wird geprüft und erscheint nach der Freigabe."}));
+$("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent="Text kopiert – per E-Mail an "+CFG.mail+" senden."}catch(e){$("#fMsg").textContent="Kopieren nicht möglich – bitte Text markieren."}});
+updLinks();
+
+/* Bedienung */
+$("#landBar").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;land=b.dataset.l;store.set("land",land);shown=12;landBar();renderNews()});
+$("#regionTabs").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;region=b.dataset.r;store.set("region",region);renderRegion()});
+$("#q").addEventListener("input",()=>{shown=12;renderNews()});
+$("#moreBtn").addEventListener("click",()=>{shown+=12;renderNews()});
+const gal=$("#gal"),step=()=>(gal.firstElementChild?.offsetWidth||300)+16;
+$("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"smooth"}));
+$("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
+gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
+
+(async()=>{
+  NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
+  if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
+  NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));
+  renderStats();landBar();renderNews();renderWorld();renderRegion();
+})();
+renderGallery();renderWerke();
+}
+</script>
+</body>
+</html>

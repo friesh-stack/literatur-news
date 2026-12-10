@@ -1,0 +1,30 @@
+{
+  "_hinweis": "Pro Land, Region und fuer 'weltweit' Feeds eintragen. Entweder {\"url\": \"...\"} fuer einen RSS-Feed oder {\"suche\": \"...\", \"sprache\": \"de\", \"land\": \"DE\"} fuer eine Google-News-Suche in der Landessprache.",
+  "max_pro_feed": 8,
+  "max_alter_tage": 3,
+  "laender": {
+    "DE": [{"suche": "Literatur OR Buchpreis OR Roman OR Lesung", "sprache": "de", "land": "DE"}],
+    "AT": [{"suche": "Literatur OR Buchpreis OR Lesung Österreich", "sprache": "de", "land": "AT"}],
+    "CH": [{"suche": "Literatur OR Buchpreis OR Lesung Schweiz", "sprache": "de", "land": "CH"}],
+    "IT": [{"suche": "letteratura OR premio letterario OR romanzo", "sprache": "it", "land": "IT"}],
+    "FR": [{"suche": "littérature OR prix littéraire OR roman", "sprache": "fr", "land": "FR"}],
+    "ES": [{"suche": "literatura OR premio literario OR novela", "sprache": "es", "land": "ES"}],
+    "DK": [{"suche": "litteratur OR roman OR forfatter", "sprache": "da", "land": "DK"}],
+    "SE": [{"suche": "litteratur OR roman OR författare", "sprache": "sv", "land": "SE"}],
+    "NO": [{"suche": "litteratur OR roman OR forfatter", "sprache": "no", "land": "NO"}],
+    "GB": [{"suche": "literature OR novel OR book prize", "sprache": "en", "land": "GB"}],
+    "US": [{"suche": "literature OR novel OR book award", "sprache": "en", "land": "US"}]
+  },
+  "weltweit": [
+    {"url": "https://www.theguardian.com/books/rss"},
+    {"url": "https://rss.nytimes.com/services/xml/rss/nyt/Books.xml"},
+    {"url": "https://www.goethe.de/en/feed/bdu.rss"},
+    {"suche": "international literary prize OR Nobel literature OR Booker", "sprache": "en", "land": "GB"}
+  ],
+  "regionen": {
+    "ruegen": {"land": "DE", "feeds": [{"suche": "Lesung Rügen OR Literatur Rügen OR Lesung Vorpommern OR Literatur Greifswald", "sprache": "de", "land": "DE"}]},
+    "hamburg": {"land": "DE", "feeds": [{"suche": "Lesung Hamburg OR Literaturhaus Hamburg", "sprache": "de", "land": "DE"}]},
+    "oldenburg": {"land": "DE", "feeds": [{"suche": "Lesung Oldenburg OR Literatur Oldenburg", "sprache": "de", "land": "DE"}]},
+    "venedig": {"land": "IT", "feeds": [{"suche": "letteratura Venezia OR libro Venezia OR presentazione libro Venezia", "sprache": "it", "land": "IT"}]}
+  }
+}

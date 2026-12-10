@@ -1,0 +1,32 @@
+{
+ "beispiel": true,
+ "werke": [
+  {
+   "art": "Roman",
+   "titel": "Das Haus hinter den Dünen",
+   "autor": "Beispiel-Autorin",
+   "ort": "Rügen",
+   "satz": "Der Wind kannte jedes Fenster im Haus beim Namen.",
+   "text": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
+   "link": ""
+  },
+  {
+   "art": "Gedichte",
+   "titel": "Lagunenlicht",
+   "autor": "Beispiel-Autor",
+   "ort": "Burano",
+   "satz": "Die Häuser tragen ihre Farben wie Antworten aufs Grau.",
+   "text": "Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.",
+   "link": ""
+  },
+  {
+   "art": "Lesung",
+   "titel": "Inselgeschichten am Kamin",
+   "autor": "Beispiel-Lesekreis",
+   "ort": "Thiessow",
+   "satz": "",
+   "text": "Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.",
+   "link": ""
+  }
+ ]
+}
