@@ -610,8 +610,8 @@ async function mLoad(){
   const b=MAP.getBounds(),bb=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(x=>x.toFixed(4)).join(",");
   const q=`[out:json][timeout:25];(nwr["amenity"="library"](${bb});nwr["shop"="books"](${bb}););out center tags 600;`;
   const id=++mReq;mStatus(t("m_load"));
-  for(const host of ["https://overpass-api.de/api/interpreter","https://overpass.kumi.systems/api/interpreter"]){
-    try{const r=await fetch(host,{method:"POST",body:"data="+encodeURIComponent(q),headers:{"Content-Type":"application/x-www-form-urlencoded"}});if(!r.ok)throw 0;
+  for(const host of ["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"]){
+    try{const r=await fetch(host+"?data="+encodeURIComponent(q));if(!r.ok)throw 0;
       const j=await r.json();if(id!==mReq)return;
       mData=(j.elements||[]).map(e=>({lat:e.lat??e.center?.lat,lon:e.lon??e.center?.lon,tags:e.tags||{}})).filter(p=>p.lat!=null).map(p=>({...p,t:mType(p.tags)}));
       mDraw();mStatus(mData.length?t("m_found",{n:mData.length}):t("m_none"));return}catch(e){}
