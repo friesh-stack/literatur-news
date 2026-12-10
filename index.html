@@ -432,8 +432,8 @@ function renderGallery(){
   ORTE.forEach(async([t],i)=>{
     try{const r=await fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(t));if(!r.ok)return;
       const j=await r.json();const src=j.thumbnail&&j.thumbnail.source;if(!src)return;
-      const img=new Image();img.alt=j.title||"";img.loading="lazy";img.src=src.replace(/\/\d+px-/,"/640px-");
-      img.onerror=()=>{img.src=src};img.onload=()=>{const ph=$("#ph"+i);ph.textContent="";ph.appendChild(img)};
+      const img=new Image();img.alt=j.title||"";img.decoding="async";img.src=src.replace(/\/\d+px-/,"/500px-");
+      img.onerror=()=>{img.onerror=null;img.src=src};img.onload=()=>{const ph=$("#ph"+i);ph.textContent="";ph.appendChild(img)};
     }catch(e){}
   });
 }
