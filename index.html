@@ -59,7 +59,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <nav class="nav">
     <a class="logo" href="#heute"><i></i>Lesezeichen</a>
     <div class="scroll">
-      <a href="#heute">Heute</a><a href="#welt">Weltweit</a><a href="#region">Region</a><a href="#orte">Orte</a><a href="#werke">Werke</a><a href="#ki">KI &amp; Literatur</a><a href="#coaching">Coaching</a><a href="#mitmachen">Mitmachen</a><a href="#technik">So läuft's</a>
+      <a href="#heute">Heute</a><a href="#welt">Weltweit</a><a href="#bestseller">Bestseller</a><a href="#region">Region</a><a href="#orte">Orte</a><a href="#werke">Werke</a><a href="#ki">KI &amp; Literatur</a><a href="#coaching">Coaching</a><a href="#mitmachen">Mitmachen</a><a href="#technik">So läuft's</a>
     </div>
   </nav>
   <div class="hero">
@@ -155,6 +155,30 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <div class="wrap">
     <div class="head"><div><h2>Weltweit</h2><p class="muted">Internationale Preise, große Neuerscheinungen und Debatten – aus englisch-, französisch- und spanischsprachigen Feuilletons.</p></div></div>
     <div class="grid" id="worldGrid"></div>
+  </div>
+</section>
+
+<style>
+.best{background:var(--paper)}
+.kats{display:flex;gap:8px;margin-bottom:20px}
+.blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:10px 24px;list-style:none;margin:0;padding:0}
+.bk{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.bk .nr{font:700 30px/1 "Playfair Display",serif;color:var(--brand);text-align:center}
+:root[data-theme=dark] .bk .nr{color:var(--accent)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bk .nr{color:var(--accent)}}
+.bk b{display:block;font:700 17px/1.25 "Playfair Display",serif}
+.bk span{font-size:14px;color:var(--muted)}
+.bk .tag{margin-left:6px}
+.bhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:6px 0 12px}
+.bhead h3{font-size:22px}
+.bgroup+.bgroup{margin-top:30px}
+</style>
+<section class="band best" id="bestseller">
+  <div class="wrap">
+    <div class="head"><div><h2>Die Top 20: Was gerade gelesen wird</h2><p class="muted">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</p></div><p class="muted small" id="bStand"></p></div>
+    <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen"></div>
+    <div id="bOut"></div>
+    <p class="note">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser. <a href="#mitmachen">Comic-Tipp einreichen</a></p>
   </div>
 </section>
 
@@ -513,6 +537,21 @@ gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:st
   renderStats();landBar();renderNews();renderWorld();renderRegion();
 })();
 renderGallery();renderWerke();
+
+/* Bestseller */
+const KATS=[["alle","Alle"],["roman","Roman"],["krimi","Krimi & Thriller"],["sachbuch","Sachbuch"],["fantasy","Fantasy & Romantasy"],["comic","Comic & Manga"],["kinder","Kinder & Jugend"]];
+let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[]};
+function renderBest(){
+  const b=BUCH.buecher||[];
+  $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(n)}<small>${c}</small></button>`}).join("");
+  const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
+  const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[L,list.filter(x=>x.liste===id)]).filter(g=>g[1].length);
+  $("#bOut").innerHTML=groups.length?groups.map(([L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(L.name)}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">Quelle: ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div></li>`).join("")}</ol></div>`).join(""):`<div class="empty">In dieser Gattung steht diese Woche kein Titel in den Listen. <a href="#mitmachen">Schicken Sie uns Ihren Tipp.</a></div>`;
+  const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
+  $("#bStand").textContent=d&&!isNaN(d)?"Stand: "+d.toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
+}
+$("#katBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;kat=b.dataset.k;store.set("kat",kat);renderBest()});
+loadJson("buecher.json",BUCH).then(d=>{BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
 }
 </script>
 </body>

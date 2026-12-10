@@ -1,0 +1,337 @@
+{
+ "stand": "2026-12-10",
+ "listen": {
+  "belletristik": {
+   "name": "Belletristik",
+   "quelle": "SPIEGEL-Bestsellerliste Hardcover, wie bei jpc.de angezeigt",
+   "link": "https://www.spiegel.de/kultur/literatur/bestseller-buecher-belletristik-sachbuch-auf-spiegel-liste-a-458623.html"
+  },
+  "sachbuch": {
+   "name": "Sachbuch",
+   "quelle": "Sachbuch-Bestseller Hardcover, buchfreund.de",
+   "link": "https://www.buchfreund.de/de/bestseller/sachbuch-hardcover"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Daniel Kehlmann",
+   "titel": "Afrika",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Sebastian Fitzek",
+   "titel": "Der Nachtzug",
+   "kat": "krimi",
+   "info": "Psychothriller"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Juli Zeh",
+   "titel": "Pony Show",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Dörte Hansen",
+   "titel": "Broder",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Shida Bazyar",
+   "titel": "Die Lücken",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 6,
+   "autor": "Martin Suter",
+   "titel": "Ein und Alles",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Charlotte Link",
+   "titel": "Kalte Tage",
+   "kat": "krimi",
+   "info": "Kate-Linville-Reihe, Band 6"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 8,
+   "autor": "Nele Neuhaus",
+   "titel": "Alles wird Asche",
+   "kat": "krimi",
+   "info": "Bodenstein-Kirchhoff-Krimi, Band 12"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 9,
+   "autor": "Bonnie Garmus",
+   "titel": "Peck & Peck",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 10,
+   "autor": "Clara Lösel",
+   "titel": "Ich dachte, sowas fühl nur ich",
+   "kat": "roman",
+   "info": "Belletristik"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 11,
+   "autor": "Dana Vowinckel",
+   "titel": "Anton und Alma",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 12,
+   "autor": "Hannah Häffner",
+   "titel": "Die Riesinnen",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 13,
+   "autor": "Vanessa Göcking",
+   "titel": "Frau Elises Stand der kleinen Weihnachtswunder",
+   "kat": "roman",
+   "info": "Weihnachtsroman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 14,
+   "autor": "Volker Klüpfel, Michael Kobr",
+   "titel": "Blendwerk",
+   "kat": "krimi",
+   "info": "Kluftinger, Band 14"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 15,
+   "autor": "Jo Nesbø",
+   "titel": "Kill Shot",
+   "kat": "krimi",
+   "info": "Harry-Hole-Krimi, Band 14"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 16,
+   "autor": "Robert Harris",
+   "titel": "Agrippa",
+   "kat": "roman",
+   "info": "Historischer Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 17,
+   "autor": "Caroline Wahl",
+   "titel": "1999 Meter über dem Meer",
+   "kat": "roman",
+   "info": "Roman"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 18,
+   "autor": "Sabine Ebert",
+   "titel": "Marthe. Die Erinnerungen der Hebamme",
+   "kat": "roman",
+   "info": "Historischer Roman, Hebammen-Saga Band 6"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 19,
+   "autor": "Rebecca Yarros",
+   "titel": "Flammengeküsst",
+   "kat": "fantasy",
+   "info": "Romantasy, 13 Geschichten"
+  },
+  {
+   "liste": "belletristik",
+   "platz": 20,
+   "autor": "Suzanne Collins",
+   "titel": "Die Tribute von Panem L. Der Tag bricht an",
+   "kat": "fantasy",
+   "info": "Dystopie"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Matthias Brandt",
+   "titel": "Nein sagen",
+   "kat": "sachbuch",
+   "info": "Erinnerungen"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Joachim Sauer",
+   "titel": "Mein richtiges Leben",
+   "kat": "sachbuch",
+   "info": "Erinnerungen"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Andrea Wulf",
+   "titel": "Der Reisende",
+   "kat": "sachbuch",
+   "info": "Biografie Georg Forster"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Robert Habeck",
+   "titel": "Arctic Meltdown",
+   "kat": "sachbuch",
+   "info": "Reise & Geopolitik"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Anne Fleck, Katharina Fleck",
+   "titel": "HEALTHY!",
+   "kat": "sachbuch",
+   "info": "Gesundheit"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 6,
+   "autor": "Annette Dittert",
+   "titel": "Dear Britain",
+   "kat": "sachbuch",
+   "info": "Reportage"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 7,
+   "autor": "Ulf Poschardt",
+   "titel": "Shitbürgertum – Der Untergang",
+   "kat": "sachbuch",
+   "info": "Essay"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 8,
+   "autor": "Richard David Precht",
+   "titel": "Auserzählt?",
+   "kat": "sachbuch",
+   "info": "Essay über KI und Kultur"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 9,
+   "autor": "Manfred Lütz",
+   "titel": "Churchills Augen",
+   "kat": "sachbuch",
+   "info": "Psychologie"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 10,
+   "autor": "Sandra Maischberger u. a.",
+   "titel": "Was würde Helmut Schmidt dazu sagen?",
+   "kat": "sachbuch",
+   "info": "Politik"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 11,
+   "autor": "Freddie Mercury, Mary Austin",
+   "titel": "Ein Leben in Songs",
+   "kat": "sachbuch",
+   "info": "Musik"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 12,
+   "autor": "Clara Lösel",
+   "titel": "Wehe du gibst auf",
+   "kat": "sachbuch",
+   "info": "Ratgeber"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 13,
+   "autor": "Konstantin Richter",
+   "titel": "Dreihundert Männer",
+   "kat": "sachbuch",
+   "info": "Wirtschaftsgeschichte"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 14,
+   "autor": "Nele Pollatschek",
+   "titel": "Wie ich so glücklich wurde",
+   "kat": "sachbuch",
+   "info": "Essay"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 15,
+   "autor": "Sylvester Stallone",
+   "titel": "The Steps",
+   "kat": "sachbuch",
+   "info": "Autobiografie"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 16,
+   "autor": "Diane Messner, Reinhold Messner",
+   "titel": "Lebenszeit",
+   "kat": "sachbuch",
+   "info": "Erinnerungen"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 17,
+   "autor": "John Strelecky",
+   "titel": "Die 1-Minuten-Methode",
+   "kat": "sachbuch",
+   "info": "Ratgeber"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 18,
+   "autor": "Hubertus Meyer-Burckhardt",
+   "titel": "Das Buch meines Lebens haben Klügere geschrieben",
+   "kat": "sachbuch",
+   "info": "Zitate"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 19,
+   "autor": "Constantin Schreiber",
+   "titel": "Die Kraft des Islam",
+   "kat": "sachbuch",
+   "info": "Gesellschaft"
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 20,
+   "autor": "Charles Spencer",
+   "titel": "Swan Song",
+   "kat": "sachbuch",
+   "info": "Familienerinnerungen"
+  }
+ ]
+}
