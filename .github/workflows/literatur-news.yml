@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 4 * * *"   # 05:17 Uhr deutscher Winterzeit (06:17 im Sommer)
   workflow_dispatch:        # zusaetzlich per Knopf "Run workflow" startbar
+  push:
+    branches: [main]
+    paths: ["quellen.json", "scripts/**"]   # sofort laufen, wenn Quellen geaendert werden
   issues:
     types: [labeled]        # sofort laufen, wenn ein Werk freigegeben wird
 
