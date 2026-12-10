@@ -43,6 +43,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .nav .scroll{display:flex;gap:2px}
 .nav .scroll a{padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;color:#dfe8e3}
 .nav .scroll a:hover{background:#ffffff18}
+.lang{flex:none;min-height:40px;margin-left:6px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
 @media(min-width:900px){.top .nav{position:sticky;top:0}}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end;padding:clamp(28px,5vw,64px) max(5vw,16px) 0;max-width:1240px;margin:0 auto}
 .hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin-bottom:16px}
@@ -59,17 +60,18 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <nav class="nav">
     <a class="logo" href="#heute"><i></i>Lesezeichen</a>
     <div class="scroll">
-      <a href="#heute">Heute</a><a href="#welt">Weltweit</a><a href="#bestseller">Bestseller</a><a href="#region">Region</a><a href="#orte">Orte</a><a href="#werke">Werke</a><a href="#ki">KI &amp; Literatur</a><a href="#coaching">Coaching</a><a href="#mitmachen">Mitmachen</a><a href="#technik">So läuft's</a>
+      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
+    <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
   <div class="hero">
     <div>
-      <h1>Literatur-News aus Ihrem Land und aus aller Welt</h1>
-      <p>Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</p>
+      <h1><span data-i18n="h1">Literatur-News aus Ihrem Land und aus aller Welt</span></h1>
+      <p><span data-i18n="hero_p">Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</span></p>
       <div class="stats">
-        <div><b id="stCount">–</b><span>Meldungen heute</span></div>
-        <div><b id="stLands">–</b><span>Länder</span></div>
-        <div><b id="stDate">–</b><span>zuletzt aktualisiert</span></div>
+        <div><b id="stCount">–</b><span><span data-i18n="st_count">Meldungen heute</span></span></div>
+        <div><b id="stLands">–</b><span><span data-i18n="st_lands">Länder</span></span></div>
+        <div><b id="stDate">–</b><span><span data-i18n="st_date">zuletzt aktualisiert</span></span></div>
       </div>
     </div>
     <div class="art" aria-hidden="true">
@@ -136,11 +138,11 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 <section class="band" id="heute">
   <div class="wrap">
     <div class="head">
-      <div><h2 id="newsTitle">Heute aus allen Ländern</h2><p class="muted">Überschrift, Quelle und Link – den ganzen Artikel lesen Sie beim Original.</p></div>
-      <label class="search"><span class="sr" hidden>Suchen</span><input id="q" type="search" placeholder="Autor, Preis, Verlag suchen …" aria-label="Meldungen durchsuchen"></label>
+      <div><h2 id="newsTitle">Heute aus allen Ländern</h2><p class="muted"><span data-i18n="news_p">Überschrift, Quelle und Link – den ganzen Artikel lesen Sie beim Original.</span></p></div>
+      <label class="search"><span class="sr" hidden>Suchen</span><input id="q" type="search" placeholder="Autor, Preis, Verlag suchen …" data-i18n-ph="q_ph" aria-label="Meldungen durchsuchen"></label>
     </div>
     <div class="grid" id="newsGrid"></div>
-    <div class="more"><button class="btn" id="moreBtn" hidden>Weitere Meldungen zeigen</button></div>
+    <div class="more"><button class="btn" id="moreBtn" hidden><span data-i18n="more">Weitere Meldungen zeigen</span></button></div>
     <p class="note" id="newsNote"></p>
   </div>
 </section>
@@ -153,7 +155,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 </style>
 <section class="band world" id="welt">
   <div class="wrap">
-    <div class="head"><div><h2>Weltweit</h2><p class="muted">Internationale Preise, große Neuerscheinungen und Debatten – aus englisch-, französisch- und spanischsprachigen Feuilletons.</p></div></div>
+    <div class="head"><div><h2><span data-i18n="n_welt">Weltweit</span></h2><p class="muted"><span data-i18n="welt_p">Internationale Preise, große Neuerscheinungen und Debatten – aus englisch-, französisch- und spanischsprachigen Feuilletons.</span></p></div></div>
     <div class="grid" id="worldGrid"></div>
   </div>
 </section>
@@ -175,10 +177,10 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 </style>
 <section class="band best" id="bestseller">
   <div class="wrap">
-    <div class="head"><div><h2>Die Top 20: Was gerade gelesen wird</h2><p class="muted">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</p></div><p class="muted small" id="bStand"></p></div>
+    <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
     <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen"></div>
     <div id="bOut"></div>
-    <p class="note">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser. <a href="#mitmachen">Comic-Tipp einreichen</a></p>
+    <p class="note"><span data-i18n="best_note">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
   </div>
 </section>
 
@@ -192,8 +194,8 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 </style>
 <section class="band" id="region" style="background:var(--paper)">
   <div class="wrap">
-    <div class="head"><div><h2>Aus der Umgebung</h2><p class="muted">Lesungen, Literaturhäuser und Buchhandlungen in Ihrer Gegend. Die Regionen lassen sich in der Datei quellen.json beliebig erweitern.</p></div></div>
-    <figure class="banner"><img src="bilder/strand-lesen.jpg" alt="Zwei Frauen lesen am Strand unter einem gestreiften Sonnenschirm Goethe und Schiller" loading="lazy" style="object-position:50% 60%"><figcaption>Lesen, wo andere Urlaub machen<small>Lesungen und Literatur aus Ihrer Region</small></figcaption></figure>
+    <div class="head"><div><h2><span data-i18n="reg_h">Aus der Umgebung</span></h2><p class="muted"><span data-i18n="reg_p">Lesungen, Literaturhäuser und Buchhandlungen in Ihrer Gegend.</span></p></div></div>
+    <figure class="banner"><img src="bilder/strand-lesen.jpg" alt="Zwei Frauen lesen am Strand unter einem gestreiften Sonnenschirm Goethe und Schiller" loading="lazy" style="object-position:50% 60%"><figcaption><span data-i18n="reg_cap">Lesen, wo andere Urlaub machen</span><small><span data-i18n="reg_small">Lesungen und Literatur aus Ihrer Region</span></small></figcaption></figure>
     <div class="tabs scroll" id="regionTabs" role="tablist"></div>
     <div class="grid regionGrid" id="regionGrid"></div>
   </div>
@@ -213,9 +215,9 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 </style>
 <section class="band" id="orte">
   <div class="wrap">
-    <div class="head"><div><h2>Orte der Literatur</h2><p class="muted">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</p></div>
+    <div class="head"><div><h2><span data-i18n="orte_h">Orte der Literatur</span></h2><p class="muted"><span data-i18n="orte_p">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</span></p></div>
       <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
-    <figure class="banner"><img src="bilder/bibliothek.jpg" alt="Barocker Bibliothekssaal mit Deckenfresken, Galerien, Globen und Lesetisch mit grünen Lampen" loading="lazy"><figcaption>Wo Bücher ein Zuhause haben<small>Die schönsten Bibliotheken, Messen und Buchhandlungen</small></figcaption></figure>
+    <figure class="banner"><img src="bilder/bibliothek.jpg" alt="Barocker Bibliothekssaal mit Deckenfresken, Galerien, Globen und Lesetisch mit grünen Lampen" loading="lazy"><figcaption><span data-i18n="lib_cap">Wo Bücher ein Zuhause haben</span><small><span data-i18n="lib_small">Die schönsten Bibliotheken, Messen und Buchhandlungen</span></small></figcaption></figure>
     <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
   </div>
 </section>
@@ -229,8 +231,8 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 </style>
 <section class="band" id="werke">
   <div class="wrap">
-    <div class="head"><div><h2>Werke unserer Leserinnen und Leser</h2><p class="muted">Romane, Gedichtbände, Kurzgeschichten und Sachbücher – vorgestellt von denen, die sie geschrieben haben. Jeder Eintrag wird vor dem Erscheinen geprüft.</p></div>
-      <a class="btn gold" href="#mitmachen">Eigenes Werk vorstellen</a></div>
+    <div class="head"><div><h2><span data-i18n="werke_h">Werke unserer Leserinnen und Leser</span></h2><p class="muted"><span data-i18n="werke_p">Romane, Gedichtbände, Kurzgeschichten und Sachbücher – vorgestellt von denen, die sie geschrieben haben. Jeder Eintrag wird vor dem Erscheinen geprüft.</span></p></div>
+      <a class="btn gold" href="#mitmachen"><span data-i18n="werke_btn">Eigenes Werk vorstellen</span></a></div>
     <div class="werke" id="werkGrid"></div>
     <p class="note" id="werkNote"></p>
   </div>
@@ -278,35 +280,35 @@ textarea{resize:vertical;min-height:120px}
 <section class="band ki" id="ki">
   <div class="wrap">
     <div class="kihead">
-      <div><h2>KI und Literatur – unsere Haltung</h2><p class="muted">Viele Verlage und Buchhandlungen lehnen Texte pauschal ab, sobald KI im Spiel war. Wir halten das für unlogisch – und nehmen solche Werke gern auf.</p>
-        <blockquote>Auch Goethe hat jedes Werkzeug seiner Zeit genutzt: Feder, Sekretär, Kopisten. Entscheidend war immer der Kopf dahinter.</blockquote></div>
-      <figure><img src="bilder/goethe-ki.jpg" alt="Gemalte Szene: Goethe sitzt in seinem Arbeitszimmer am Schreibtisch mit Büchern, Feder und Lupe" loading="lazy"><figcaption>Goethe am Schreibtisch – Illustration, mit KI erstellt</figcaption></figure>
+      <div><h2><span data-i18n="ki_h">KI und Literatur – unsere Haltung</span></h2><p class="muted"><span data-i18n="ki_p">Viele Verlage und Buchhandlungen lehnen Texte pauschal ab, sobald KI im Spiel war. Wir halten das für unlogisch – und nehmen solche Werke gern auf.</span></p>
+        <blockquote><span data-i18n="ki_quote">Auch Goethe hat jedes Werkzeug seiner Zeit genutzt: Feder, Sekretär, Kopisten. Entscheidend war immer der Kopf dahinter.</span></blockquote></div>
+      <figure><img src="bilder/goethe-ki.jpg" alt="Gemalte Szene: Goethe sitzt in seinem Arbeitszimmer am Schreibtisch mit Büchern, Feder und Lupe" loading="lazy"><figcaption><span data-i18n="ki_cap">Goethe am Schreibtisch – Illustration, mit KI erstellt</span></figcaption></figure>
     </div>
     <div class="thesen">
-      <div class="these"><h3>Werkzeug, nicht Autor</h3><p>Schreibmaschine, Rechtschreibprüfung, Lektorat, Übersetzungshilfe – niemand fragt, ob ein Roman damit entstanden ist. Entscheidend ist, wer die Geschichte erzählt und wofür sie steht.</p></div>
-      <div class="these"><h3>Nobelpreisträger nutzen sie längst</h3><p>Olga Tokarczuk (Nobelpreis 2018) hat offen gesagt, dass sie beim Schreiben KI nutzt. Mo Yan (Nobelpreis 2012) ließ sich von ChatGPT bei einer Rede helfen. <a href="https://www.freitag.de/autoren/der-freitag/nobelpreistraegerin-gesteht-ich-schreibe-mit-ki-so-reagieren-deutsche-autoren" target="_blank" rel="noopener">Freitag</a> · <a href="https://www.scmp.com/news/china/science/article/3221032/somebody-may-call-police-chinese-nobel-prize-winner-mo-yan-turns-chatgpt-beat-writers-block" target="_blank" rel="noopener">SCMP</a></p></div>
-      <div class="these"><h3>Auch die großen Preise</h3><p>Philippe Jaenada, Prix Goncourt 2026, hat KI dreimal für seinen Roman genutzt. Rie Kudan gewann 2024 den Akutagawa-Preis mit einem Roman, der zu etwa 5 % aus ChatGPT-Sätzen besteht. <a href="https://orf.at/stories/3447208" target="_blank" rel="noopener">ORF</a> · <a href="https://de.euronews.com/culture/2024/01/19/romanautorin-gewinnt-japans-renommiertesten-literaturpreis-und-macht-schockierende-enthull" target="_blank" rel="noopener">Euronews</a></p></div>
-      <div class="these"><h3>Ein Verbot trifft die Ehrlichen</h3><p>Ob ein Satz mit KI-Hilfe entstanden ist, lässt sich kaum sicher feststellen. Ein pauschales Nein bestraft vor allem die, die offen damit umgehen.</p></div>
-      <div class="these"><h3>Leser wollen gute Bücher</h3><p>Eine Geschichte berührt oder sie berührt nicht. Über die Qualität eines Buches entscheiden Leserinnen und Leser, nicht das Werkzeug.</p></div>
-      <div class="these"><h3>Offenheit statt Verbot</h3><p>Bei uns kennzeichnen Autorinnen und Autoren freiwillig, ob KI geholfen hat. So weiß jeder, was er liest, und niemand muss sich verstecken.</p></div>
+      <div class="these"><h3><span data-i18n="t1h">Werkzeug, nicht Autor</span></h3><p><span data-i18n="t1p">Schreibmaschine, Rechtschreibprüfung, Lektorat, Übersetzungshilfe – niemand fragt, ob ein Roman damit entstanden ist. Entscheidend ist, wer die Geschichte erzählt und wofür sie steht.</span></p></div>
+      <div class="these"><h3><span data-i18n="t2h">Nobelpreisträger nutzen sie längst</span></h3><p><span data-i18n="t2p">Olga Tokarczuk (Nobelpreis 2018) hat offen gesagt, dass sie beim Schreiben KI nutzt. Mo Yan (Nobelpreis 2012) ließ sich von ChatGPT bei einer Rede helfen.</span> <a href="https://www.freitag.de/autoren/der-freitag/nobelpreistraegerin-gesteht-ich-schreibe-mit-ki-so-reagieren-deutsche-autoren" target="_blank" rel="noopener">Freitag</a> · <a href="https://www.scmp.com/news/china/science/article/3221032/somebody-may-call-police-chinese-nobel-prize-winner-mo-yan-turns-chatgpt-beat-writers-block" target="_blank" rel="noopener">SCMP</a></p></div>
+      <div class="these"><h3><span data-i18n="t3h">Auch die großen Preise</span></h3><p><span data-i18n="t3p">Philippe Jaenada, Prix Goncourt 2026, hat KI dreimal für seinen Roman genutzt. Rie Kudan gewann 2024 den Akutagawa-Preis mit einem Roman, der zu etwa 5 % aus ChatGPT-Sätzen besteht.</span> <a href="https://orf.at/stories/3447208" target="_blank" rel="noopener">ORF</a> · <a href="https://de.euronews.com/culture/2024/01/19/romanautorin-gewinnt-japans-renommiertesten-literaturpreis-und-macht-schockierende-enthull" target="_blank" rel="noopener">Euronews</a></p></div>
+      <div class="these"><h3><span data-i18n="t4h">Ein Verbot trifft die Ehrlichen</span></h3><p><span data-i18n="t4p">Ob ein Satz mit KI-Hilfe entstanden ist, lässt sich kaum sicher feststellen. Ein pauschales Nein bestraft vor allem die, die offen damit umgehen.</span></p></div>
+      <div class="these"><h3><span data-i18n="t5h">Leser wollen gute Bücher</span></h3><p><span data-i18n="t5p">Eine Geschichte berührt oder sie berührt nicht. Über die Qualität eines Buches entscheiden Leserinnen und Leser, nicht das Werkzeug.</span></p></div>
+      <div class="these"><h3><span data-i18n="t6h">Offenheit statt Verbot</span></h3><p><span data-i18n="t6p">Bei uns kennzeichnen Autorinnen und Autoren freiwillig, ob KI geholfen hat. So weiß jeder, was er liest, und niemand muss sich verstecken.</span></p></div>
     </div>
-    <p class="fair">Fair bleiben: Die Kritik an KI hat auch berechtigte Punkte. Dazu gehören das Urheberrecht an den Trainingsdaten, mit denen die Modelle gelernt haben, und die Sorge um die Einkommen von Übersetzern und Autoren. Deshalb setzen wir auf Kennzeichnung und eigene Stimme statt auf Massenware.</p>
+    <p class="fair"><span data-i18n="fair">Fair bleiben: Die Kritik an KI hat auch berechtigte Punkte. Dazu gehören das Urheberrecht an den Trainingsdaten, mit denen die Modelle gelernt haben, und die Sorge um die Einkommen von Übersetzern und Autoren. Deshalb setzen wir auf Kennzeichnung und eigene Stimme statt auf Massenware.</span></p>
   </div>
 </section>
 
 <section class="band" id="coaching">
   <div class="wrap coach">
     <div>
-      <h2>Coaching für angehende Autorinnen und Autoren</h2>
-      <p class="muted">Sie schreiben an Ihrem ersten Roman, an Gedichten oder an Ihren Lebenserinnerungen? Wir begleiten Sie von der Idee bis zum fertigen Buch – mit und ohne KI.</p>
+      <h2><span data-i18n="co_h">Coaching für angehende Autorinnen und Autoren</span></h2>
+      <p class="muted"><span data-i18n="co_p">Sie schreiben an Ihrem ersten Roman, an Gedichten oder an Ihren Lebenserinnerungen? Wir begleiten Sie von der Idee bis zum fertigen Buch – mit und ohne KI.</span></p>
       <ul>
-        <li>Idee, Figuren und Aufbau schärfen</li>
-        <li>Manuskript-Feedback und Lektoratshilfe</li>
-        <li>KI sinnvoll einsetzen: recherchieren, überarbeiten, die eigene Stimme behalten</li>
-        <li>Wege zur Veröffentlichung: Verlag, Self-Publishing, Lesungen</li>
-        <li>Vorstellung Ihres Werks hier auf Lesezeichen</li>
+        <li><span data-i18n="co_l1">Idee, Figuren und Aufbau schärfen</span></li>
+        <li><span data-i18n="co_l2">Manuskript-Feedback und Lektoratshilfe</span></li>
+        <li><span data-i18n="co_l3">KI sinnvoll einsetzen: recherchieren, überarbeiten, die eigene Stimme behalten</span></li>
+        <li><span data-i18n="co_l4">Wege zur Veröffentlichung: Verlag, Self-Publishing, Lesungen</span></li>
+        <li><span data-i18n="co_l5">Vorstellung Ihres Werks hier auf Lesezeichen</span></li>
       </ul>
-      <a class="btn gold" href="#mitmachen" id="coachBtn">Coaching anfragen</a>
+      <a class="btn gold" href="#mitmachen" id="coachBtn"><span data-i18n="co_btn">Coaching anfragen</span></a>
     </div>
     <svg viewBox="0 0 320 240" aria-hidden="true">
       <rect x="20" y="196" width="280" height="14" rx="4" fill="#17423b"/>
@@ -324,42 +326,42 @@ textarea{resize:vertical;min-height:120px}
 <section class="band" id="mitmachen" style="background:var(--paper)">
   <div class="wrap join">
     <div>
-      <h2>Mitmachen</h2>
-      <p class="muted">Lesezeichen lebt von seinen Leserinnen und Lesern. So können Sie sich einklinken:</p>
+      <h2><span data-i18n="n_mit">Mitmachen</span></h2>
+      <p class="muted"><span data-i18n="mit_p">Lesezeichen lebt von seinen Leserinnen und Lesern. So können Sie sich einklinken:</span></p>
       <div class="ideas">
-        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#17423b"/><path d="M12 12h14a6 6 0 016 6v14H18a6 6 0 01-6-6z" fill="#f3f1ea"/><path d="M27 12v12l3-2 3 2V14" fill="#e9a42a"/></svg><div><b>Eigenes Werk vorstellen</b><span class="muted small">Titel, Kurzbeschreibung, ein Satz daraus und ein Link zu Verlag oder Shop.</span></div></div>
-        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#e9a42a"/><rect x="12" y="13" width="20" height="19" rx="3" fill="#fff"/><rect x="12" y="13" width="20" height="5" fill="#17423b"/><circle cx="22" cy="25" r="3" fill="#b44a33"/></svg><div><b>Lesung oder Veranstaltung melden</b><span class="muted small">Termine aus Ihrer Region erscheinen unter „Aus der Umgebung“.</span></div></div>
-        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#b44a33"/><path d="M14 16h16v10H20l-6 5z" fill="#f3f1ea"/></svg><div><b>Buchtipp der Woche</b><span class="muted small">Ein Buch, das Sie begeistert hat – drei Sätze genügen.</span></div></div>
-        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2f6b5e"/><path d="M14 30l3-9 11-11 6 6-11 11z" fill="#f3f1ea"/><path d="M14 30l3-9 6 6z" fill="#e9a42a"/></svg><div><b>Schreibwettbewerb im Monat</b><span class="muted small">Ein Thema pro Monat, max. 300 Wörter. Die schönsten Texte stellen wir hier vor.</span></div></div>
-        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#1f3d5c"/><circle cx="18" cy="17" r="5" fill="#f3f1ea"/><path d="M9 33q9-12 18 0z" fill="#f3f1ea"/><circle cx="30" cy="19" r="4" fill="#e9a42a"/><path d="M24 33q6-10 13 0z" fill="#e9a42a"/></svg><div><b>Coaching anfragen</b><span class="muted small">Begleitung für Ihr erstes Buch – vom Manuskript bis zur Veröffentlichung.</span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#17423b"/><path d="M12 12h14a6 6 0 016 6v14H18a6 6 0 01-6-6z" fill="#f3f1ea"/><path d="M27 12v12l3-2 3 2V14" fill="#e9a42a"/></svg><div><b><span data-i18n="werke_btn">Eigenes Werk vorstellen</span></b><span class="muted small"><span data-i18n="i1s">Titel, Kurzbeschreibung, ein Satz daraus und ein Link zu Verlag oder Shop.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#e9a42a"/><rect x="12" y="13" width="20" height="19" rx="3" fill="#fff"/><rect x="12" y="13" width="20" height="5" fill="#17423b"/><circle cx="22" cy="25" r="3" fill="#b44a33"/></svg><div><b><span data-i18n="i2b">Lesung oder Veranstaltung melden</span></b><span class="muted small"><span data-i18n="i2s">Termine aus Ihrer Region erscheinen unter „Aus der Umgebung“.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#b44a33"/><path d="M14 16h16v10H20l-6 5z" fill="#f3f1ea"/></svg><div><b><span data-i18n="i3b">Buchtipp der Woche</span></b><span class="muted small"><span data-i18n="i3s">Ein Buch, das Sie begeistert hat – drei Sätze genügen.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2f6b5e"/><path d="M14 30l3-9 11-11 6 6-11 11z" fill="#f3f1ea"/><path d="M14 30l3-9 6 6z" fill="#e9a42a"/></svg><div><b><span data-i18n="i4b">Schreibwettbewerb im Monat</span></b><span class="muted small"><span data-i18n="i4s">Ein Thema pro Monat, max. 300 Wörter. Die schönsten Texte stellen wir hier vor.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#1f3d5c"/><circle cx="18" cy="17" r="5" fill="#f3f1ea"/><path d="M9 33q9-12 18 0z" fill="#f3f1ea"/><circle cx="30" cy="19" r="4" fill="#e9a42a"/><path d="M24 33q6-10 13 0z" fill="#e9a42a"/></svg><div><b><span data-i18n="co_btn">Coaching anfragen</span></b><span class="muted small"><span data-i18n="i5s">Begleitung für Ihr erstes Buch – vom Manuskript bis zur Veröffentlichung.</span></span></div></div>
       </div>
     </div>
     <form id="form" novalidate>
-      <h3>Beitrag einreichen</h3>
-      <label class="f">Art des Beitrags
-        <select id="fArt"><option>Werk vorstellen</option><option>Lesung / Veranstaltung</option><option>Buchtipp</option><option>Schreibwettbewerb</option><option>Coaching anfragen</option></select></label>
+      <h3><span data-i18n="f_h">Beitrag einreichen</span></h3>
+      <label class="f"><span data-i18n="f_art">Art des Beitrags</span>
+        <select id="fArt"><option value="Werk vorstellen" data-i18n="o_werk">Werk vorstellen</option><option value="Lesung / Veranstaltung" data-i18n="o_lesung">Lesung / Veranstaltung</option><option value="Buchtipp" data-i18n="o_tipp">Buchtipp</option><option value="Schreibwettbewerb" data-i18n="o_wett">Schreibwettbewerb</option><option value="Coaching anfragen" data-i18n="co_btn">Coaching anfragen</option></select></label>
       <div class="two">
-        <label class="f">Ihr Name <input id="fName" autocomplete="name" required></label>
-        <label class="f">Ort / Region <input id="fOrt" placeholder="z. B. Thiessow, Rügen"></label>
+        <label class="f"><span data-i18n="f_name">Ihr Name</span> <input id="fName" autocomplete="name" required></label>
+        <label class="f"><span data-i18n="f_ort">Ort / Region</span> <input id="fOrt" placeholder="z. B. Thiessow, Rügen" data-i18n-ph="f_ort_ph"></label>
       </div>
       <div class="two">
-        <label class="f">Titel <input id="fTitel" required></label>
-        <label class="f">Gattung / Datum <input id="fGattung" placeholder="Roman · oder 14.02., 19 Uhr"></label>
+        <label class="f"><span data-i18n="f_titel">Titel</span> <input id="fTitel" required></label>
+        <label class="f"><span data-i18n="f_gatt">Gattung / Datum</span> <input id="fGattung" placeholder="Roman · oder 14.02., 19 Uhr" data-i18n-ph="f_gatt_ph"></label>
       </div>
-      <label class="f">Beschreibung <span class="count" id="fCount">0 / 600</span>
-        <textarea id="fText" maxlength="600" placeholder="Worum geht es? Für wen ist es?"></textarea></label>
-      <label class="f">Lieblingssatz (optional) <input id="fSatz" maxlength="200"></label>
-      <label class="f">Link zu Verlag, Shop oder Veranstaltung (optional) <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
-      <label class="f">KI-Unterstützung
-        <select id="fKi"><option>Ohne KI geschrieben</option><option>Mit KI-Unterstützung</option><option>Keine Angabe</option></select></label>
-      <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="fOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> Ich habe die Rechte an Text und Angaben und bin einverstanden, dass der Beitrag nach Prüfung veröffentlicht wird.</label>
+      <label class="f"><span data-i18n="f_desc">Beschreibung</span> <span class="count" id="fCount">0 / 600</span>
+        <textarea id="fText" maxlength="600" placeholder="Worum geht es? Für wen ist es?" data-i18n-ph="f_desc_ph"></textarea></label>
+      <label class="f"><span data-i18n="f_satz">Lieblingssatz (optional)</span> <input id="fSatz" maxlength="200"></label>
+      <label class="f"><span data-i18n="f_link">Link zu Verlag, Shop oder Veranstaltung (optional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="f_ki">KI-Unterstützung</span>
+        <select id="fKi"><option value="Ohne KI geschrieben" data-i18n="o_ohne">Ohne KI geschrieben</option><option value="Mit KI-Unterstützung" data-i18n="o_mit">Mit KI-Unterstützung</option><option value="Keine Angabe" data-i18n="o_keine">Keine Angabe</option></select></label>
+      <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="fOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> <span data-i18n="f_ok">Ich habe die Rechte an Text und Angaben und bin einverstanden, dass der Beitrag nach Prüfung veröffentlicht wird.</span></label>
       <div class="acts">
-        <a class="btn gold" id="sendGh" href="#" target="_blank" rel="noopener">Über GitHub einreichen</a>
-        <a class="btn" id="sendMail" href="#">Per E-Mail senden</a>
-        <button class="btn" type="button" id="copyBtn">Text kopieren</button>
+        <a class="btn gold" id="sendGh" href="#" target="_blank" rel="noopener"><span data-i18n="b_gh">Über GitHub einreichen</span></a>
+        <a class="btn" id="sendMail" href="#"><span data-i18n="b_mail">Per E-Mail senden</span></a>
+        <button class="btn" type="button" id="copyBtn"><span data-i18n="b_copy">Text kopieren</span></button>
       </div>
       <p class="ok" id="fMsg" role="status"></p>
-      <p class="note" style="margin:0">E-Mail: friesh@gmx.de · Ihr Entwurf bleibt in diesem Browser gespeichert, bis Sie ihn absenden.</p>
+      <p class="note" style="margin:0"><span data-i18n="f_note">E-Mail: friesh@gmx.de · Ihr Entwurf bleibt in diesem Browser gespeichert, bis Sie ihn absenden.</span></p>
     </form>
   </div>
 </section>
@@ -373,12 +375,12 @@ code{background:var(--paper);padding:1px 6px;border-radius:6px;font-size:14px;ov
 </style>
 <section class="band" id="technik">
   <div class="wrap">
-    <div class="head"><div><h2>So kommt jeden Morgen Neues auf die Seite</h2><p class="muted">Ohne Server, ohne laufende Kosten – alles läuft über GitHub Pages.</p></div></div>
+    <div class="head"><div><h2><span data-i18n="tech_h">So kommt jeden Morgen Neues auf die Seite</span></h2><p class="muted"><span data-i18n="tech_p">Ohne Server, ohne laufende Kosten – alles läuft über GitHub Pages.</span></p></div></div>
     <div class="steps">
-      <div class="step"><h3>Quellen festlegen</h3><p>In <code>quellen.json</code> stehen pro Land, Region und für „Weltweit“ die Nachrichten-Feeds und Suchbegriffe in der jeweiligen Landessprache.</p></div>
-      <div class="step"><h3>Täglich einsammeln</h3><p>Eine GitHub Action startet jeden Morgen um 5:17 Uhr, holt die Feeds ab und schreibt nur Überschrift, Quelle, Datum und Link in <code>news.json</code>.</p></div>
-      <div class="step"><h3>Beiträge prüfen</h3><p>Eingereichte Werke landen als GitHub-Eintrag. Sie vergeben das Label <code>werk-freigegeben</code> – am nächsten Morgen steht das Werk auf der Seite.</p></div>
-      <div class="step"><h3>Seite zeigt alles an</h3><p>Diese Seite lädt <code>news.json</code> und <code>werke.json</code> und holt die Bilder der Orte direkt von Wikipedia.</p></div>
+      <div class="step"><h3><span data-i18n="s1h">Quellen festlegen</span></h3><p data-i18n="s1p">In <code>quellen.json</code> stehen pro Land, Region und für „Weltweit“ die Nachrichten-Feeds und Suchbegriffe in der jeweiligen Landessprache.</p></div>
+      <div class="step"><h3><span data-i18n="s2h">Täglich einsammeln</span></h3><p data-i18n="s2p">Eine GitHub Action startet jeden Morgen um 5:17 Uhr, holt die Feeds ab und schreibt nur Überschrift, Quelle, Datum und Link in <code>news.json</code>.</p></div>
+      <div class="step"><h3><span data-i18n="s3h">Beiträge prüfen</span></h3><p data-i18n="s3p">Eingereichte Werke landen als GitHub-Eintrag. Sie vergeben das Label <code>werk-freigegeben</code> – am nächsten Morgen steht das Werk auf der Seite.</p></div>
+      <div class="step"><h3><span data-i18n="s4h">Seite zeigt alles an</span></h3><p data-i18n="s4p">Diese Seite lädt <code>news.json</code> und <code>werke.json</code> und holt die Bilder der Orte direkt von Wikipedia.</p></div>
     </div>
   </div>
 </section>
@@ -393,11 +395,11 @@ footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
 </style>
 <footer class="band">
   <div class="wrap">
-    <div><b>Lesezeichen</b><br>Ein friesh-stack Projekt · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut</div>
+    <div><b>Lesezeichen</b><br><span data-i18n="foot">Ein friesh-stack Projekt</span> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut</div>
     <nav aria-label="Schwester-Seiten">
-      <a href="https://myburano.com">Auch in Italien: Burano</a>
+      <a href="https://myburano.com"><span data-i18n="f_burano">Auch in Italien: Burano</span></a>
       <a href="https://friesh-stack.github.io/venezia">Venice Chronicle</a>
-      <a href="https://friesh-stack.github.io/">Gemacht mit friesh-Apps</a>
+      <a href="https://friesh-stack.github.io/"><span data-i18n="f_apps">Gemacht mit friesh-Apps</span></a>
     </nav>
   </div>
 </footer>
@@ -428,60 +430,73 @@ const ORTE=[
  ["George_Peabody_Library","George Peabody Library","Baltimore"],
  ["Tianjin_Binhai_Library","Binhai-Bibliothek","Tianjin"],
  ["Wiblingen_Abbey","Bibliothekssaal Kloster Wiblingen","Ulm"]];
+let I18N={},LANG="de";
+const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
+const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+let DN=null;const landName=c=>{try{DN=DN||new Intl.DisplayNames([LOC[LANG]||"de-DE"],{type:"region"});return DN.of(c)}catch(e){return LANDS[c]||c}};
+const regName=k=>t("r_"+k);
+const ORIG={};
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]});
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k="ph:"+el.dataset.i18nPh;if(!(k in ORIG))ORIG[k]=el.placeholder;el.placeholder=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][el.dataset.i18nPh])??ORIG[k]});
+  DN=null;
+}
 const FALLBACK={aktualisiert:null,beispiel:true,meldungen:[]};
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
 const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lz_"+k,JSON.stringify(v))}catch(e){}}};
-const fmt=d=>{const t=new Date(d);return isNaN(t)?"":t.toLocaleDateString("de-DE",{day:"numeric",month:"short"})};
+const fmt=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"})};
 let NEWS=FALLBACK,land=store.get("land","alle"),region=store.get("region","ruegen"),shown=12;
 
 async function loadJson(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
 
 function card(m,showLand=true){
   return `<a class="card" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">
-    <div class="meta">${showLand&&m.land?`<span class="tag">${esc(LANDS[m.land]||m.land)}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
+    <div class="meta">${showLand&&m.land?`<span class="tag">${esc(landName(m.land))}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
     <h3>${esc(m.titel)}</h3>
     ${m.anriss?`<div class="muted small">${esc(m.anriss)}</div>`:""}
-    <div class="src">${esc(m.quelle||"Quelle")} ›</div></a>`;
+    <div class="src">${esc(m.quelle||t("d_src"))} ›</div></a>`;
 }
 function landBar(){
   const all=NEWS.meldungen.filter(m=>!m.international&&!m.region);
   const cnt=c=>all.filter(m=>m.land===c).length;
-  const items=[["alle","Alle Länder",all.length],...Object.keys(LANDS).map(c=>[c,LANDS[c],cnt(c)])];
+  const items=[["alle",t("d_alllands"),all.length],...Object.keys(LANDS).map(c=>[c,landName(c),cnt(c)])];
   $("#landBar").innerHTML=items.map(([c,n,k])=>`<button class="chip" data-l="${c}" aria-pressed="${c===land}">${esc(n)}<small>${k}</small></button>`).join("");
 }
 function renderNews(){
   const q=$("#q").value.trim().toLowerCase();
   let list=NEWS.meldungen.filter(m=>!m.international&&!m.region&&(land==="alle"||m.land===land));
   if(q)list=list.filter(m=>(m.titel+" "+(m.quelle||"")+" "+(m.anriss||"")).toLowerCase().includes(q));
-  $("#newsTitle").textContent=land==="alle"?"Heute aus allen Ländern":"Heute aus "+(LANDS[land]||land);
-  $("#newsGrid").innerHTML=list.length?list.slice(0,shown).map(m=>card(m,land==="alle")).join(""):`<div class="empty">Keine Meldungen${q?" zu „"+esc(q)+"“":""} – morgen früh kommen neue.</div>`;
+  $("#newsTitle").textContent=land==="alle"?t("d_all"):t("d_from",{x:landName(land)});
+  $("#newsGrid").innerHTML=list.length?list.slice(0,shown).map(m=>card(m,land==="alle")).join(""):`<div class="empty">${q?t("d_none_q",{q:esc(q)}):t("d_none")}</div>`;
   $("#moreBtn").hidden=list.length<=shown;
 }
 function renderWorld(){
   const w=NEWS.meldungen.filter(m=>m.international);
-  $("#worldGrid").innerHTML=w.length?w.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">Noch keine internationalen Meldungen.</div>`;
+  $("#worldGrid").innerHTML=w.length?w.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">${t("d_world_none")}</div>`;
 }
 function renderRegion(){
-  $("#regionTabs").innerHTML=Object.entries(REGIONS).map(([k,n])=>`<button class="chip" role="tab" data-r="${k}" aria-pressed="${k===region}" aria-selected="${k===region}">${esc(n)}</button>`).join("");
+  $("#regionTabs").innerHTML=Object.keys(REGIONS).map(k=>`<button class="chip" role="tab" data-r="${k}" aria-pressed="${k===region}" aria-selected="${k===region}">${esc(regName(k))}</button>`).join("");
   const r=NEWS.meldungen.filter(m=>m.region===region);
-  $("#regionGrid").innerHTML=r.length?r.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">Aus ${esc(REGIONS[region])} liegt heute nichts vor. Kennen Sie eine Lesung? <a href="#mitmachen">Melden Sie sie hier.</a></div>`;
+  $("#regionGrid").innerHTML=r.length?r.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">${t("d_reg_none",{r:esc(regName(region))})}</div>`;
 }
 function renderStats(){
   const ms=NEWS.meldungen;
   $("#stCount").textContent=ms.length;
   $("#stLands").textContent=new Set(ms.map(m=>m.land).filter(Boolean)).size;
   const d=NEWS.aktualisiert?new Date(NEWS.aktualisiert):null;
-  $("#stDate").textContent=d&&!isNaN(d)?d.toLocaleDateString("de-DE",{day:"numeric",month:"short"}):"–";
-  $("#newsNote").textContent=NEWS.beispiel?"Vorschau mit Beispielmeldungen – nach dem ersten Lauf der Automatik stehen hier die echten Nachrichten des Tages.":(ms.length?"":"news.json wurde nicht gefunden. Die Seite muss über GitHub Pages geöffnet werden.");
+  $("#stDate").textContent=d&&!isNaN(d)?d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"}):"–";
+  $("#newsNote").textContent=NEWS.beispiel?t("d_sample"):(ms.length?"":t("d_nojson"));
 }
 function renderGallery(){
   const book=`<svg viewBox="0 0 64 48"><path d="M4 8q14-6 28 2v36q-14-8-28-2zM60 8q-14-6-28 2v36q14-8 28-2z" fill="#f3f1ea"/></svg>`;
-  $("#gal").innerHTML=ORTE.map(([t,n,o],i)=>`<figure><div class="ph" id="ph${i}">${book}</div><figcaption><b>${esc(n)}</b><span>${esc(o)}</span><br><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(t)}" target="_blank" rel="noopener">Wikipedia · Bild: Wikimedia Commons</a></figcaption></figure>`).join("");
-  ORTE.forEach(async([t],i)=>{
-    try{const r=await fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(t));if(!r.ok)return;
-      const j=await r.json();const src=j.thumbnail&&j.thumbnail.source;if(!src)return;
+  $("#gal").innerHTML=ORTE.map(([wt,n,o],i)=>`<figure><div class="ph" id="ph${i}">${book}</div><figcaption><b id="gn${i}">${esc(n)}</b><span>${esc(o)}</span><br><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(wt)}" target="_blank" rel="noopener">${esc(t("wiki_cap"))}</a></figcaption></figure>`).join("");
+  ORTE.forEach(async([wt],i)=>{
+    try{const r=await fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(wt));if(!r.ok)return;
+      const j=await r.json();if(LANG!=="de"&&j.title){const g=$("#gn"+i);if(g)g.textContent=j.title}const src=j.thumbnail&&j.thumbnail.source;if(!src)return;
       const img=new Image();img.alt=j.title||"";img.decoding="async";img.src=src.replace(/\/\d+px-/,"/500px-");
       img.onerror=()=>{img.onerror=null;img.src=src};img.onload=()=>{const ph=$("#ph"+i);ph.textContent="";ph.appendChild(img)};
     }catch(e){}
@@ -491,11 +506,11 @@ async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
   const w=d.werke||[];
   $("#werkGrid").innerHTML=w.length?w.map(x=>`<article class="werk">
-    <div class="meta"><span class="tag">${esc(x.art||"Werk")}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">mit KI-Unterstützung</span>`:""}</div>
+    <div class="meta"><span class="tag">${esc(x.art||"Werk")}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(x.titel)}</h3>${x.satz?`<blockquote>„${esc(x.satz)}“</blockquote>`:""}
     <div class="muted small">${esc(x.text)}</div>
-    <div class="by">von ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">mehr erfahren</a>`:""}</div></article>`).join(""):`<div class="empty">Noch keine Werke – stellen Sie als Erste oder Erster Ihres vor.</div>`;
-  $("#werkNote").textContent=d.beispiel?"Beispiel-Einträge zur Veranschaulichung – sie verschwinden, sobald echte Beiträge freigegeben sind.":"";
+    <div class="by">${esc(t("w_by"))} ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
+  $("#werkNote").textContent=d.beispiel?t("w_sample"):"";
 }
 
 /* Formular */
@@ -505,19 +520,19 @@ const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=dr
 function text(){const v=id=>$("#"+id).value.trim();
   return `Art: ${v("fArt")}\nName: ${v("fName")}\nOrt: ${v("fOrt")}\nTitel: ${v("fTitel")}\nGattung/Datum: ${v("fGattung")}\nBeschreibung: ${v("fText")}\nLieblingssatz: ${v("fSatz")}\nLink: ${v("fLink")}\nKI-Hilfe: ${v("fKi")}`}
 function valid(){
-  const miss=[];if(!$("#fName").value.trim())miss.push("Name");if(!$("#fTitel").value.trim())miss.push("Titel");if(!$("#fOk").checked)miss.push("Einverständnis");
-  $("#fMsg").textContent=miss.length?"Bitte noch ausfüllen: "+miss.join(", "):"";return!miss.length}
+  const miss=[];if(!$("#fName").value.trim())miss.push(t("fm_name"));if(!$("#fTitel").value.trim())miss.push(t("fm_titel"));if(!$("#fOk").checked)miss.push(t("fm_ok"));
+  $("#fMsg").textContent=miss.length?t("fm_miss")+miss.join(", "):"";return!miss.length}
 function updLinks(){
-  const t=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
-  $("#sendGh").href=`https://github.com/${CFG.repo}/issues/new?labels=werk-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(t)}`;
-  $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(t)}`;
+  const body=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
+  $("#sendGh").href=`https://github.com/${CFG.repo}/issues/new?labels=werk-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(body)}`;
   $("#fCount").textContent=$("#fText").value.length+" / 600";
   const d={};F.forEach(id=>d[id]=$("#"+id).value);store.set("draft",d);
 }
 $("#form").addEventListener("input",updLinks);
 $("#form").addEventListener("submit",e=>e.preventDefault());
-["#sendGh","#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent="Danke! Ihr Beitrag wird geprüft und erscheint nach der Freigabe."}));
-$("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent="Text kopiert – per E-Mail an "+CFG.mail+" senden."}catch(e){$("#fMsg").textContent="Kopieren nicht möglich – bitte Text markieren."}});
+["#sendGh","#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent=t("fm_thanks")}));
+$("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();
 
 /* Bedienung */
@@ -530,25 +545,32 @@ $("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"
 $("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
 gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
 
+function renderAll(){renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
 (async()=>{
+  I18N=await loadJson("i18n.json",{});
+  const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
+  LANG=saved||(LOC[nav2]?nav2:(nav2==="de"?"de":"en"));
+  if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
+  $("#langSel").value=LANG;applyLang();renderBest();
   NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
   if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
   NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));
-  renderStats();landBar();renderNews();renderWorld();renderRegion();
+  renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();
 })();
-renderGallery();renderWerke();
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();renderAll();updLinks()});
 
 /* Bestseller */
-const KATS=[["alle","Alle"],["roman","Roman"],["krimi","Krimi & Thriller"],["sachbuch","Sachbuch"],["fantasy","Fantasy & Romantasy"],["comic","Comic & Manga"],["kinder","Kinder & Jugend"]];
-let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[]};
+const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
+let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true};
 function renderBest(){
+  if(!$("#katBar"))return;
   const b=BUCH.buecher||[];
-  $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(n)}<small>${c}</small></button>`}).join("");
+  $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
   const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
-  const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[L,list.filter(x=>x.liste===id)]).filter(g=>g[1].length);
-  $("#bOut").innerHTML=groups.length?groups.map(([L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(L.name)}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">Quelle: ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div></li>`).join("")}</ol></div>`).join(""):`<div class="empty">In dieser Gattung steht diese Woche kein Titel in den Listen. <a href="#mitmachen">Schicken Sie uns Ihren Tipp.</a></div>`;
+  const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[id,L,list.filter(x=>x.liste===id)]).filter(g=>g[2].length);
+  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
   const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
-  $("#bStand").textContent=d&&!isNaN(d)?"Stand: "+d.toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
+  $("#bStand").textContent=d&&!isNaN(d)?t("b_stand")+" "+d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
 }
 $("#katBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;kat=b.dataset.k;store.set("kat",kat);renderBest()});
 loadJson("buecher.json",BUCH).then(d=>{BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
