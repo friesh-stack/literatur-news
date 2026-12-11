@@ -84,6 +84,7 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 <main class="band"><div class="wrap" id="out"></div></main>
 <dialog id="demoDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_demo_h">So funktioniert der E-Book-Kauf</span></h3><p><span data-i18n="ap_demo_t">Auf einer echten Autorenseite führt dieser Knopf zu Ihrem eigenen Bezahllink, z. B. bei Payhip, Gumroad, Digistore24 oder PayPal. Nach der Zahlung erhalten Leserinnen und Leser sofort den Download.</span></p><form method="dialog"><button class="btn gold">OK</button></form></dialog>
 <footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt</div></footer>
+<script src="partner.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -112,9 +113,10 @@ function one(x,wi){
   $("#sample").hidden=!(DATA.beispiel||x.beispiel);$("#sample").textContent=t("ap_sample");
   if(!b){document.title=x.name+" – Lesezeichen";$("#hName").textContent=x.name;$("#hText").textContent=x.kurz||"";$("#hMeta").textContent=x.ort||"";$("#out").innerHTML=`<section class="sec"><h2>${esc(t("ap_about"))}</h2><p>${esc(x.bio||"")}</p></section><div class="empty">${esc(t("ap_nobooks"))}</div>`+cta();return}
   document.title=b.titel+" – "+x.name+" – Lesezeichen";
-  const shops=(b.shops||[]).filter(s=>safeUrl(s.url)).map(s=>`<a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name||"Shop")}</a>`).join("");
+  let anyAff=false;
+  const shops=(b.shops||[]).filter(s=>safeUrl(s.url)).map(s=>{const w=Partner.wrap(s.url);if(w.aff)anyAff=true;return `<a class="btn ghost" href="${esc(w.url)}" target="_blank" rel="${w.aff?"sponsored noopener":"noopener"}">${esc(s.name||"Shop")}${w.aff?" *":""}</a>`}).join("");
   const eb=b.ebook||{},ebOk=safeUrl(eb.url),ebShow=ebOk||eb.demo;
-  const buy=(eb.preis||shops)?`<div class="buy">${eb.preis?`<div class="row"><span class="pr">${esc(eb.preis)}</span><span class="fm">${esc(t("ap_ebook_l"))}${eb.formate?" · "+esc(eb.formate):""}</span></div>${ebShow?(ebOk?`<a class="btn gold" href="${esc(eb.url)}" target="_blank" rel="noopener">⬇ ${esc(t("ap_buy_eb"))}</a>`:`<button class="btn gold" type="button" id="demoBtn">⬇ ${esc(t("ap_buy_eb"))}</button>`):""}`:""}${shops?`<span class="lbl">${esc(t("ap_buy_print"))}</span><div class="row">${shops}</div>`:""}<p class="note">${esc(t("ap_pay"))}</p></div>`:"";
+  const buy=(eb.preis||shops)?`<div class="buy">${eb.preis?`<div class="row"><span class="pr">${esc(eb.preis)}</span><span class="fm">${esc(t("ap_ebook_l"))}${eb.formate?" · "+esc(eb.formate):""}</span></div>${ebShow?(ebOk?`<a class="btn gold" href="${esc(eb.url)}" target="_blank" rel="noopener">⬇ ${esc(t("ap_buy_eb"))}</a>`:`<button class="btn gold" type="button" id="demoBtn">⬇ ${esc(t("ap_buy_eb"))}</button>`):""}`:""}${shops?`<span class="lbl">${esc(t("ap_buy_print"))}</span><div class="row">${shops}</div>`:""}<p class="note">${esc(t("ap_pay"))}</p>${anyAff?`<p class="note">* ${esc(t("aff_note"))}</p>`:""}</div>`:"";
   $("#hero").innerHTML=`<div class="bhero">${cover(b,x.name)}<div><div class="bmeta">${b.art?`<span class="tag">${esc(b.art)}</span>`:""}${b.status?`<span class="tag">${esc(b.status)}</span>`:""}</div><h1>${esc(b.titel)}</h1>${b.untertitel?`<p class="sub">${esc(b.untertitel)}</p>`:""}<p class="by">${esc(t("ap_by"))} <a href="#ueber">${esc(x.name)}</a>${x.ort?" · "+esc(x.ort):""}</p><p>${esc(b.text||"")}</p>${buy}</div></div>`;
   const facts=[[t("ap_f_art"),b.art],[t("ap_f_jahr"),b.jahr],[t("ap_f_seiten"),b.seiten],[t("ap_f_verlag"),b.verlag],["ISBN",b.isbn]].filter(f=>f[1]);
   const probe=b.leseprobe?String(b.leseprobe).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join(""):"";
@@ -127,7 +129,7 @@ function one(x,wi){
   const d=$("#demoBtn");if(d)d.addEventListener("click",()=>{try{$("#demoDlg").showModal()}catch(e){$("#demoDlg").setAttribute("open","")}});
   window.scrollTo(0,0);
 }
-function render(){const q=new URLSearchParams(location.search),id=q.get("id");const x=id&&(DATA.autoren||[]).find(a=>a.id===id);if(x)one(x,+q.get("w")||0);else list()}
+async function render(){await Partner.load();const q=new URLSearchParams(location.search),id=q.get("id");const x=id&&(DATA.autoren||[]).find(a=>a.id===id);if(x)one(x,+q.get("w")||0);else list()}
 (async()=>{
   I18N=await load("i18n.json",{});
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;

@@ -31,10 +31,12 @@ jobs:
         env:
           GOOGLE_BOOKS_KEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
         run: python scripts/buecher_anreichern.py || true
+      - name: RSS-Feed für den Wochenbrief
+        run: python scripts/feed.py || true
       - name: Speichern, falls sich etwas geaendert hat
         run: |
           git config user.name "lesezeichen-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add news.json werke.json autoren.json buecher.json
+          git add news.json werke.json autoren.json buecher.json feed.xml
           git diff --cached --quiet || git commit -m "Literatur-News $(date +%F)"
           git push

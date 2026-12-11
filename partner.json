@@ -1,0 +1,11 @@
+{
+ "hinweis": "Partner-IDs hier eintragen. Leere Felder = normale Links ohne Provision. Bei Thalia und genialokal läuft das Partnerprogramm über Awin (awin.com).",
+ "amazon": {"tags": {"amazon.de": "", "amazon.it": "", "amazon.fr": "", "amazon.es": "", "amazon.co.uk": "", "amazon.se": ""}},
+ "awin": {"affid": ""},
+ "shops": [
+  {"id": "amazon", "name": "Amazon", "suche": "https://www.{amazon}/s?k={q}&i=stripbooks"},
+  {"id": "thalia", "name": "Thalia", "host": "thalia.de", "suche": "https://www.thalia.de/suche?sq={q}", "awin_mid": "", "laender": ["DE", "AT"]},
+  {"id": "genialokal", "name": "Buchhandlung vor Ort (genialokal)", "host": "genialokal.de", "suche": "https://www.genialokal.de/suche/?q={q}", "awin_mid": "17358", "laender": ["DE"]}
+ ],
+ "newsletter": {"form_action": "", "feld_email": "EMAIL", "extra": {"email_address_check": "", "locale": "{lang}"}}
+}
