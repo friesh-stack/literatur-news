@@ -476,6 +476,8 @@ footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
     <nav aria-label="Schwester-Seiten">
       <a href="https://myburano.com"><span data-i18n="f_burano">Auch in Italien: Burano</span></a>
       <a href="https://friesh-stack.github.io/venezia">Venice Chronicle</a>
+      <a href="https://eu-b2r.com" id="lkEU">eu-b2r.com · Europa</a>
+      <a href="https://db2r.de" id="lkDE">db2r.de · Deutschland</a>
       <a href="https://friesh-stack.github.io/"><span data-i18n="f_apps">Gemacht mit friesh-Apps</span></a>
     </nav>
   </div>
@@ -511,6 +513,7 @@ const ORTE=[
 let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
+const DE_SITE=/(^|\.)db2r\.de$/i.test(location.hostname);
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 let DN=null;const landName=c=>{try{DN=DN||new Intl.DisplayNames([LOC[LANG]||"de-DE"],{type:"region"});return DN.of(c)}catch(e){return LANDS[c]||c}};
 const regName=k=>t("r_"+k);
@@ -627,8 +630,10 @@ function renderAll(){renderStats();landBar();renderNews();renderWorld();renderRe
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=saved||(LOC[nav2]?nav2:(nav2==="de"?"de":"en"));
-  if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
+  LANG=saved||(DE_SITE?"de":(LOC[nav2]?nav2:(nav2==="de"?"de":"en")));
+  if(DE_SITE&&store.get("land",null)==null)land="DE";
+  else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
+  if(DE_SITE){document.title="Lesezeichen Deutschland – Literatur-News";const l=document.getElementById("lkDE");if(l)l.remove()}else{const l=document.getElementById("lkEU");if(l)l.remove()}
   $("#langSel").value=LANG;applyLang();renderBest();
   NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
   if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
