@@ -1,0 +1,41 @@
+{
+ "beispiel": true,
+ "autoren": [
+  {
+   "id": "beispiel-lena-duenberg",
+   "name": "Lena Dünberg",
+   "ort": "Thiessow, Rügen",
+   "sprache": "de",
+   "kurz": "Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.",
+   "bio": "Lena Dünberg ist eine erfundene Beispiel-Autorin. So sieht eine Autorenseite auf Lesezeichen aus: kurze Vorstellung, die eigenen Werke mit Leseprobe, Bestell-Links zu Buchhandel und Online-Shops und – wenn gewünscht – ein E-Book zum direkten Kauf beim Autor.",
+   "web": "",
+   "werke": [
+    {
+     "titel": "Das Haus hinter den Dünen",
+     "art": "Roman",
+     "jahr": "2026",
+     "isbn": "",
+     "text": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
+     "satz": "Der Wind kannte jedes Fenster im Haus beim Namen.",
+     "leseprobe": "Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.",
+     "shops": [
+      {"name": "Amazon", "url": "https://www.amazon.de/s?k=Das+Haus+hinter+den+D%C3%BCnen"},
+      {"name": "Buchhandel (genialokal)", "url": "https://www.genialokal.de/"}
+     ],
+     "ebook": {"preis": "4,99 €", "url": ""}
+    },
+    {
+     "titel": "Inselgeschichten am Kamin",
+     "art": "Erzählungen",
+     "jahr": "2025",
+     "isbn": "",
+     "text": "Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.",
+     "satz": "",
+     "leseprobe": "",
+     "shops": [],
+     "ebook": {"preis": "", "url": ""}
+    }
+   ]
+  }
+ ]
+}

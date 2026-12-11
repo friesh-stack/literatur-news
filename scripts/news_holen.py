@@ -118,6 +118,50 @@ def werke_holen():
     return {"aktualisiert": datetime.now(timezone.utc).isoformat(), "werke": werke}
 
 
+def autoren_holen():
+    """Freigegebene Autorenprofile (Label 'autor-freigegeben'): JSON-Block aus der Autoren-App im Issue."""
+    repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not repo or not token:
+        return None
+    url = f"https://api.github.com/repos/{repo}/issues?labels=autor-freigegeben&state=all&per_page=100"
+    req = urllib.request.Request(url, headers={**UA, "Authorization": f"Bearer {token}",
+                                               "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        issues = json.load(r)
+    def s(v, n):
+        return str(v or "").strip()[:n]
+    def u(v):
+        v = s(v, 400)
+        return v if v.startswith("https://") else ""
+    autoren, ids = [], set()
+    for i in sorted(issues, key=lambda x: x["created_at"]):
+        m = re.search(r"```(?:json)?\s*(\{.*\})\s*```", i.get("body") or "", re.S)
+        if not m:
+            continue
+        try:
+            a = json.loads(m.group(1))
+        except ValueError:
+            continue
+        name = s(a.get("name"), 80)
+        if not name:
+            continue
+        aid = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") or f"autor-{i['number']}"
+        if aid in ids:
+            aid = f"{aid}-{i['number']}"
+        ids.add(aid)
+        werke = []
+        for w in (a.get("werke") or [])[:30]:
+            eb = w.get("ebook") or {}
+            werke.append({"titel": s(w.get("titel"), 160), "art": s(w.get("art"), 40), "jahr": s(w.get("jahr"), 10),
+                          "isbn": s(w.get("isbn"), 20), "text": s(w.get("text"), 800), "satz": s(w.get("satz"), 240),
+                          "leseprobe": s(w.get("leseprobe"), 3000),
+                          "shops": [{"name": s(x.get("name"), 40), "url": u(x.get("url"))} for x in (w.get("shops") or [])[:6] if u(x.get("url"))],
+                          "ebook": {"preis": s(eb.get("preis"), 20), "url": u(eb.get("url"))}})
+        autoren.append({"id": aid, "name": name, "ort": s(a.get("ort"), 80), "sprache": s(a.get("sprache"), 5),
+                        "kurz": s(a.get("kurz"), 200), "bio": s(a.get("bio"), 1500), "web": u(a.get("web")), "werke": werke})
+    return {"aktualisiert": datetime.now(timezone.utc).isoformat(), "autoren": autoren}
+
+
 def main():
     cfg = json.load(open(os.path.join(BASIS, "quellen.json"), encoding="utf-8"))
     alle = []
@@ -154,6 +198,15 @@ def main():
             print(f"werke.json: {len(w['werke'])} Werke")
     except Exception as ex:
         print(f"Werke nicht aktualisiert: {ex}", file=sys.stderr)
+
+    try:
+        a = autoren_holen()
+        if a is not None and a["autoren"]:
+            with open(os.path.join(BASIS, "autoren.json"), "w", encoding="utf-8") as fh:
+                json.dump(a, fh, ensure_ascii=False, indent=1)
+            print(f"autoren.json: {len(a['autoren'])} Autorenprofile")
+    except Exception as ex:
+        print(f"Autoren nicht aktualisiert: {ex}", file=sys.stderr)
 
 
 if __name__ == "__main__":

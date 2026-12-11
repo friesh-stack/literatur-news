@@ -61,7 +61,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <nav class="nav">
     <a class="logo" href="#heute"><i></i>Lesezeichen</a>
     <div class="scroll">
-      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
+      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#autoren"><span data-i18n="n_autoren">Autoren</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
@@ -172,6 +172,22 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .bk b{display:block;font:700 17px/1.25 "Playfair Display",serif}
 .bk span{font-size:14px;color:var(--muted)}
 .bk .tag{display:inline-block;margin-top:5px;white-space:normal}
+.bkbtn{all:unset;box-sizing:border-box;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;cursor:pointer}
+.bkbtn:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:10px}
+.bk:hover{border-color:var(--brand)}
+.bk .pv{font-size:12px;font-weight:600;color:var(--brand);white-space:nowrap}
+.bk{display:block}
+dialog.bd{width:min(760px,94vw);max-height:90vh;border:0;border-radius:14px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px #000a}
+dialog.bd::backdrop{background:#0b2420b3}
+.bd .in{padding:22px;display:grid;gap:14px}
+.bd .top{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:start}
+.bd .cov{width:110px;aspect-ratio:2/3;border-radius:6px;background:var(--brand-2);object-fit:cover;box-shadow:0 8px 20px -10px #0008}
+.bd h3{font-size:24px}
+.bd .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:22px;cursor:pointer}
+.bd .blurb{font-size:15px;color:var(--ink);max-height:12em;overflow:auto;padding-right:6px}
+.bd .acts{display:flex;flex-wrap:wrap;gap:8px}
+#gbv{width:100%;height:min(560px,60vh);display:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+@media(max-width:520px){.bd .top{grid-template-columns:80px minmax(0,1fr)}.bd .cov{width:80px}}
 .bhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:6px 0 12px}
 .bhead h3{font-size:22px}
 .bgroup+.bgroup{margin-top:30px}
@@ -262,6 +278,32 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
       <a class="btn gold" href="#mitmachen"><span data-i18n="werke_btn">Eigenes Werk vorstellen</span></a></div>
     <div class="werke" id="werkGrid"></div>
     <p class="note" id="werkNote"></p>
+  </div>
+</section>
+
+<style>
+.au{background:var(--paper)}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-bottom:22px}
+.tool{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit}
+.tool:hover{border-color:var(--brand)}
+.tool svg{width:48px;height:48px}
+.tool h3{font-size:21px}
+.tool p{margin:0;color:var(--muted);font-size:15px}
+.tool b.go{margin-top:auto;color:var(--brand);font-size:15px}
+.vg{padding:18px 20px;border-radius:14px;border-left:6px solid var(--accent);background:var(--bg);max-width:62em}
+.vg a{font-weight:600}
+.aulist{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+</style>
+<section class="band au" id="autoren">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="au_h">Für Autorinnen und Autoren</span></h2><p class="muted"><span data-i18n="au_p">Eine eigene Seite, eine App für Ihre Daten und ein Werkzeug, das nach unerlaubten Kopien sucht.</span></p></div></div>
+    <div class="aulist" id="auList"></div>
+    <div class="tools">
+      <a class="tool" href="autor.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#17423b"/><circle cx="24" cy="18" r="7" fill="#f3f1ea"/><path d="M11 39q13-18 26 0z" fill="#e9a42a"/></svg><h3><span data-i18n="au_page_h">Eigene Autorenseite</span></h3><p><span data-i18n="au_page_p">Kurzvorstellung, Werke, Leseprobe, Bestell-Links zu Amazon und Buchhandel – und auf Wunsch ein E-Book zum direkten Kauf.</span></p><b class="go"><span data-i18n="au_go_page">Autorenseiten ansehen</span> ›</b></a>
+      <a class="tool" href="autoren-app.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#e9a42a"/><rect x="13" y="9" width="22" height="30" rx="4" fill="#fff"/><rect x="17" y="24" width="14" height="10" rx="2" fill="#17423b"/><path d="M20 24v-3a4 4 0 018 0v3" fill="none" stroke="#17423b" stroke-width="2.5"/></svg><h3><span data-i18n="au_app_h">Autoren-App</span></h3><p><span data-i18n="au_app_p">Werke, Verträge, Einnahmen und Werknachweis verwalten. Alle Daten bleiben auf Ihrem Gerät – nichts wird hochgeladen.</span></p><b class="go"><span data-i18n="au_go_app">App öffnen</span> ›</b></a>
+      <a class="tool" href="rechte-check.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#b44a33"/><circle cx="21" cy="21" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M28 28l9 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><h3><span data-i18n="au_chk_h">Rechte-Check</span></h3><p><span data-i18n="au_chk_p">Sucht Stellen aus Ihrem Buch in Google Books, im Netz und auf Marktplätzen und erstellt einen Bericht mit Musterschreiben.</span></p><b class="go"><span data-i18n="au_go_chk">Recherche starten</span> ›</b></a>
+    </div>
+    <div class="vg"><b><span data-i18n="au_vg_h">Gut zu wissen</span></b><p style="margin:6px 0 0"><span data-i18n="au_vg_p">Ihr Urheberrecht entsteht automatisch mit dem Schreiben – eine Anmeldung ist weder nötig noch möglich. Ratsam ist trotzdem: ein kostenloser Wahrnehmungsvertrag mit der <a href="https://www.vgwort.de" target="_blank" rel="noopener">VG Wort</a>, die Tantiemen etwa für Ausleihe und Kopien auszahlt, eine Mitgliedschaft im <a href="https://www.selfpublisher-verband.de" target="_blank" rel="noopener">Selfpublisher-Verband</a> für Beratung und Netzwerk und ein datierter Werknachweis Ihrer Manuskripte. Den erstellt die Autoren-App.</span></p></div>
   </div>
 </section>
 
@@ -420,6 +462,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
 footer a{color:#f3f1ea}
 footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
 </style>
+<dialog class="bd" id="bDlg" aria-labelledby="bdT"><button class="x" id="bdX" aria-label="Schließen">×</button><div class="in">
+  <div class="top"><img class="cov" id="bdC" alt=""><div><p class="muted small" id="bdR"></p><h3 id="bdT"></h3><p class="muted" id="bdA"></p></div></div>
+  <div><p class="muted small" id="bdBl"></p><div class="blurb" id="bdB"></div></div>
+  <div class="acts" id="bdActs"></div>
+  <div id="gbv"></div>
+  <p class="note" id="bdN"></p>
+</div></dialog>
 <footer class="band">
   <div class="wrap">
     <div><b>Lesezeichen</b><br><span data-i18n="foot">Ein friesh-stack Projekt</span> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut</div>
@@ -633,6 +682,47 @@ document.querySelectorAll(".mchip").forEach(b=>b.addEventListener("click",()=>{c
 $("#meBtn").addEventListener("click",()=>{if(!navigator.geolocation||!MAP){mStatus(t("m_nogeo"));return}navigator.geolocation.getCurrentPosition(p=>MAP.setView([p.coords.latitude,p.coords.longitude],14),()=>mStatus(t("m_nogeo")),{timeout:10000})});
 const mObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){initMap();mObs.disconnect()}},{rootMargin:"300px"});mObs.observe($("#karte"));
 
+
+/* Buchvorschau (Google Books) */
+let gbLoaded=null,gbViewer=null,bCache={};
+function gbScript(){if(gbLoaded)return gbLoaded;gbLoaded=new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="https://www.google.com/books/jsapi.js";sc.onload=()=>{try{google.books.load({language:LANG});google.books.setOnLoadCallback(ok)}catch(e){no(e)}};sc.onerror=no;document.head.appendChild(sc)});return gbLoaded}
+const strip=h=>{const d=document.createElement("div");d.innerHTML=String(h||"");return d.textContent.trim()};
+async function gbFind(b){
+  const k=b.titel+"|"+b.autor;if(bCache[k])return bCache[k];
+  const au=b.autor.split(/,| u\. a\./)[0].trim();
+  const q=`intitle:"${b.titel.split(/[.:]/)[0]}" inauthor:"${au.split(" ").pop()}"`;
+  const r=await fetch("https://www.googleapis.com/books/v1/volumes?maxResults=8&printType=books&q="+encodeURIComponent(q));
+  const j=await r.json();const it=j.items||[];
+  const best=it.find(v=>v.accessInfo&&v.accessInfo.embeddable&&v.accessInfo.viewability!=="NO_PAGES")||it.find(v=>v.volumeInfo&&v.volumeInfo.description)||it[0]||null;
+  return bCache[k]=best;
+}
+async function openBook(i){
+  const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg");
+  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+b.info:"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
+  $("#bdC").removeAttribute("src");$("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=t("bk_loading");
+  try{dl.showModal()}catch(e){dl.setAttribute("open","")}
+  let v=null;try{v=await gbFind(b)}catch(e){}
+  if(!dl.open)return;
+  if(!v){$("#bdN").textContent=t("bk_nores");return}
+  const vi=v.volumeInfo||{},ai=v.accessInfo||{},si=v.saleInfo||{};
+  const img=vi.imageLinks&&(vi.imageLinks.thumbnail||vi.imageLinks.smallThumbnail);if(img)$("#bdC").src=img.replace(/^http:/,"https:");
+  const d=strip(vi.description);if(d){$("#bdBl").textContent=t("bk_blurb");$("#bdB").textContent=d.length>900?d.slice(0,900).replace(/\s+\S*$/,"")+" …":d}
+  const acts=[];const can=ai.embeddable&&ai.viewability&&ai.viewability!=="NO_PAGES";
+  if(can)acts.push(`<button class="btn gold" type="button" id="bdRead">${esc(t("bk_read"))}</button>`);
+  if(vi.previewLink||vi.infoLink)acts.push(`<a class="btn" href="${esc(safeUrl((vi.previewLink||vi.infoLink).replace(/^http:/,"https:")))}" target="_blank" rel="noopener">${esc(t("bk_gb"))}</a>`);
+  if(si.buyLink)acts.push(`<a class="btn" href="${esc(safeUrl(si.buyLink))}" target="_blank" rel="noopener">${esc(t("bk_buy"))}</a>`);
+  $("#bdActs").innerHTML=acts.join("");$("#bdN").textContent=can?t("bk_toc"):t("bk_none");
+  const rb=$("#bdRead");if(rb)rb.addEventListener("click",async()=>{const box=$("#gbv");box.style.display="block";box.textContent=t("bk_loading");
+    try{await gbScript();box.textContent="";gbViewer=new google.books.DefaultViewer(box);gbViewer.load(v.id,()=>{box.textContent=t("bk_none")})}catch(e){box.textContent=t("bk_none")}});
+}
+$("#bOut").addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b)openBook(+b.dataset.bi)});
+$("#bdX").addEventListener("click",()=>$("#bDlg").close());
+$("#bDlg").addEventListener("click",e=>{if(e.target.id==="bDlg")$("#bDlg").close()});
+
+
+/* Autorenliste */
+loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList").innerHTML=a.map(x=>`<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="autor.html?id=${encodeURIComponent(x.id)}">${esc(x.name)}</a>`).join("")});
+
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
 let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true};
@@ -642,7 +732,7 @@ function renderBest(){
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
   const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
   const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[id,L,list.filter(x=>x.liste===id)]).filter(g=>g[2].length);
-  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
+  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
   const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
   $("#bStand").textContent=d&&!isNaN(d)?t("b_stand")+" "+d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
 }

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rechte-Check – Lesezeichen</title>
+<meta name="description" content="Rechte-Check: sucht Stellen aus Ihrem Buch in Google Books, Open Library, im Netz und auf Marktplätzen und erstellt einen Bericht mit Musterschreiben.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+.top{background:var(--brand-deep);color:#f3f1ea;padding:0 0 26px}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,14px);max-width:1100px;margin:0 auto}
+.logo{font:700 21px "Playfair Display",serif;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
+.hero{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 0}
+.hero h1{font-size:clamp(32px,5vw,48px)}.hero p{color:#d7e2dc;max-width:46em}
+main{max-width:1100px;margin:0 auto;padding:22px max(4vw,14px) 60px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin-bottom:16px}
+.box h2{font-size:25px;margin-bottom:6px}.box h3{font-size:19px;margin:14px 0 6px}
+.muted{color:var(--muted)}.small{font-size:14px}
+.f{display:grid;gap:6px;font-weight:600;font-size:15px;margin-top:12px}
+.f input,.f textarea,.f select{font:16px Inter,sans-serif;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{resize:vertical;min-height:120px}
+.three{display:grid;grid-template-columns:2fr 2fr 1fr;gap:0 14px}
+@media(max-width:700px){.three{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.sent{display:grid;gap:8px;margin-top:10px}
+.sent label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.sent input{width:20px;height:20px;margin-top:2px}
+.res{display:grid;gap:8px;margin-top:10px}
+.hit{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.hit img,.hit .ph{width:56px;height:80px;object-fit:cover;border-radius:4px;background:var(--brand-2)}
+.hit b{font-family:"Playfair Display",serif;font-size:17px;display:block}
+.flag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:#b44a3326;color:var(--warn)}
+.okf{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--brand-2)}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:8px}
+.links a{display:flex;align-items:center;min-height:44px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);text-decoration:none;font-size:14px;background:var(--bg)}
+.links a:hover{border-color:var(--brand)}
+.links a.done{opacity:.55}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td a{overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-radius:10px;padding:12px;font-size:13px;max-height:340px;overflow:auto}
+.msg{min-height:1.4em;font-size:14px;color:var(--brand);margin:10px 0 0}
+.law{border-left:6px solid var(--accent)}
+.prog{height:6px;border-radius:3px;background:var(--brand-2);overflow:hidden;margin-top:10px}.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+@media(max-width:600px){.hit{grid-template-columns:44px minmax(0,1fr)}.hit .btn{grid-column:1/-1}.hit img,.hit .ph{width:44px;height:64px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav"><a class="logo" href="./"><i></i>Lesezeichen</a>
+    <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select></nav>
+  <div class="hero"><h1><span data-i18n="rc_h">Rechte-Check</span></h1><p><span data-i18n="rc_p">Finden Sie heraus, ob Ihr Buch oder Teile davon ohne Erlaubnis verbreitet werden. Die automatische Prüfung durchsucht Google Books und Open Library, dazu gibt es Suchlinks für Web, Marktplätze und Bilder. Ihre Eingaben bleiben auf Ihrem Gerät.</span></p></div>
+</header>
+<main>
+  <div class="box">
+    <h2><span data-i18n="rc_1">1. Ihr Buch</span></h2>
+    <div class="three">
+      <label class="f"><span data-i18n="rc_titel">Titel</span><input id="iT"></label>
+      <label class="f"><span data-i18n="rc_autor">Autorin / Autor (wie auf dem Buch)</span><input id="iA"></label>
+      <label class="f">ISBN<input id="iI" inputmode="numeric"></label>
+    </div>
+    <label class="f"><span data-i18n="rc_text">Textstellen aus Ihrem Buch (ein paar Absätze einfügen)</span><textarea id="iX"></textarea></label>
+    <div class="acts"><button class="btn" type="button" id="pick"><span data-i18n="rc_pick">Markante Sätze auswählen</span></button></div>
+    <div class="sent" id="sent"></div>
+  </div>
+
+  <div class="box">
+    <h2><span data-i18n="rc_2">2. Automatische Prüfung</span></h2>
+    <p class="muted small"><span data-i18n="rc_2p">Sucht Ihre Sätze wortgleich im Volltext von Google Books und Ihren Titel in Google Books und Open Library. Treffer unter fremdem Namen werden markiert.</span></p>
+    <div class="acts"><button class="btn gold" type="button" id="run"><span data-i18n="rc_run">Prüfung starten</span></button></div>
+    <div class="prog" id="prog" hidden><i></i></div>
+    <p class="msg" id="runMsg" role="status"></p>
+    <div class="res" id="res"></div>
+  </div>
+
+  <div class="box">
+    <h2><span data-i18n="rc_3">3. Weitere Suchen</span></h2>
+    <p class="muted small"><span data-i18n="rc_3p">Diese Suchen öffnen sich in neuen Tabs. Bereits geöffnete Links werden blass – so behalten Sie den Überblick.</span></p>
+    <h3><span data-i18n="rc_web">Wortgleiche Sätze im Netz</span></h3><div class="links" id="lWeb"></div>
+    <h3><span data-i18n="rc_files">Unerlaubte Downloads</span></h3><div class="links" id="lFiles"></div>
+    <h3><span data-i18n="rc_shops">Marktplätze und E-Book-Shops</span></h3><div class="links" id="lShops"></div>
+    <h3><span data-i18n="rc_img">Cover-Bildersuche</span></h3><p class="muted small"><span data-i18n="rc_imgp">Laden Sie dort Ihr Cover hoch – so finden Sie Kopien mit anderem Titel.</span></p><div class="links" id="lImg"></div>
+  </div>
+
+  <div class="box">
+    <h2><span data-i18n="rc_4">4. Funde festhalten</span></h2>
+    <div class="three">
+      <label class="f">URL<input id="fU" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="rc_f_art">Art</span><select id="fA"><option value="download" data-i18n="rc_o_dl">Download / Raubkopie</option><option value="shop" data-i18n="rc_o_shop">Verkauf unter fremdem Namen</option><option value="text" data-i18n="rc_o_text">Text kopiert / Plagiat</option><option value="cover" data-i18n="rc_o_cover">Cover verwendet</option><option value="other" data-i18n="rc_o_other">Sonstiges</option></select></label>
+      <label class="f"><span data-i18n="rc_f_status">Status</span><select id="fS"><option value="neu" data-i18n="rc_s_neu">neu</option><option value="gemeldet" data-i18n="rc_s_gem">gemeldet</option><option value="entfernt" data-i18n="rc_s_weg">entfernt</option></select></label>
+    </div>
+    <label class="f"><span data-i18n="rc_f_note">Notiz</span><input id="fN"></label>
+    <div class="acts"><button class="btn gold" type="button" id="fAdd"><span data-i18n="rc_f_add">Fund speichern</span></button></div>
+    <div style="overflow-x:auto;margin-top:12px"><table id="fTab"></table></div>
+  </div>
+
+  <div class="box">
+    <h2><span data-i18n="rc_5">5. Bericht und Musterschreiben</span></h2>
+    <div class="acts"><button class="btn gold" type="button" id="rep"><span data-i18n="rc_rep">Bericht erstellen</span></button><button class="btn" type="button" id="notice"><span data-i18n="rc_notice">Musterschreiben an den Anbieter</span></button><button class="btn" type="button" id="copy"><span data-i18n="rc_copy">Kopieren</span></button><button class="btn" type="button" id="dl"><span data-i18n="rc_dl">Als Datei speichern</span></button></div>
+    <pre id="out"></pre>
+    <p class="msg" id="outMsg" role="status"></p>
+  </div>
+
+  <div class="box law">
+    <b><span data-i18n="rc_law_h">Wichtig</span></b>
+    <p class="small" style="margin:6px 0 0"><span data-i18n="rc_law">Dieses Werkzeug ersetzt keine Rechtsberatung. Nicht jeder Treffer ist eine Verletzung – Zitate mit Quellenangabe sind erlaubt. Sichern Sie Funde mit Datum und Screenshot. Plattformen wie Amazon, Google und eBay haben eigene Meldeformulare für Urheberrechtsverletzungen. Bei größeren Fällen hilft eine Fachanwältin oder ein Fachanwalt für Urheberrecht.</span></p>
+  </div>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="lz_rechtecheck_v1",LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+const AMZ={de:"amazon.de",en:"amazon.co.uk",it:"amazon.it",fr:"amazon.fr",es:"amazon.es",da:"amazon.de",sv:"amazon.se",no:"amazon.se"};
+let I18N={},LANG="de";const ORIG={};
+const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+let S={t:"",a:"",i:"",x:"",sent:[],hits:[],funde:[],opened:{},lastRun:null};
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x)S={...S,...x}}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();
+const sameAuthor=list=>{const me=norm(S.a).split(" ").filter(w=>w.length>2);if(!me.length)return null;return(list||[]).some(a=>{const n=norm(a);return me.every(w=>n.includes(w))||n.includes(me[me.length-1])})};
+
+/* Eingaben */
+[["#iT","t"],["#iA","a"],["#iI","i"],["#iX","x"]].forEach(([id,k])=>{const el=$(id);el.value=S[k]||"";el.addEventListener("input",()=>{S[k]=el.value;save();renderLinks()})});
+function pickSentences(){
+  const raw=S.x.replace(/\s+/g," ").split(/(?<=[.!?…»«"”])\s+/).map(s=>s.trim().replace(/^[»«"„“”'‚‘’–-]+|[»«"„“”'‚‘’–-]+$/g,""));
+  const cand=raw.filter(s=>{const n=s.split(" ").length;return n>=7&&n<=32});
+  const score=s=>s.split(" ").filter(w=>w.length>6).length*2+Math.min(s.length,180)/30;
+  S.sent=[...new Set(cand)].sort((a,b)=>score(b)-score(a)).slice(0,6).map(s=>({s,on:true}));save();renderSent();renderLinks();
+}
+function renderSent(){$("#sent").innerHTML=S.sent.length?S.sent.map((x,i)=>`<label><input type="checkbox" data-si="${i}" ${x.on?"checked":""}><span>${esc(x.s)}</span></label>`).join(""):`<p class="muted small">${esc(t("rc_nosent"))}</p>`}
+$("#pick").addEventListener("click",pickSentences);
+$("#sent").addEventListener("change",e=>{const c=e.target.closest("[data-si]");if(!c)return;S.sent[+c.dataset.si].on=c.checked;save();renderLinks()});
+const active=()=>S.sent.filter(x=>x.on).map(x=>x.s);
+const shortQ=s=>{const w=s.split(" ");return w.length>14?w.slice(0,14).join(" "):s};
+
+/* Suchlinks */
+function L(name,url){const done=S.opened[url];return `<a href="${esc(url)}" target="_blank" rel="noopener" data-u="${esc(url)}" class="${done?"done":""}">${esc(name)}</a>`}
+function renderLinks(){
+  const e=encodeURIComponent,ti=S.t.trim(),au=S.a.trim(),q=[ti,au].filter(Boolean).join(" ");
+  $("#lWeb").innerHTML=active().length?active().map((s,i)=>{const p=`"${shortQ(s)}"`;return L(`Google · ${t("rc_sentence")} ${i+1}`,"https://www.google.com/search?q="+e(p))+L(`Bing · ${t("rc_sentence")} ${i+1}`,"https://www.bing.com/search?q="+e(p))+L(`DuckDuckGo · ${t("rc_sentence")} ${i+1}`,"https://duckduckgo.com/?q="+e(p))}).join(""):`<p class="muted small">${esc(t("rc_nosent"))}</p>`;
+  $("#lFiles").innerHTML=ti?[L("Google: PDF / EPUB","https://www.google.com/search?q="+e(`"${ti}" ${au} (pdf OR epub OR mobi)`)),L(`Google: ${t("rc_free")}`,"https://www.google.com/search?q="+e(`"${ti}" ${au} ${t("rc_freeq")}`)),L("Google: filetype:pdf","https://www.google.com/search?q="+e(`"${ti}" filetype:pdf`)),L("Bing: PDF / EPUB","https://www.bing.com/search?q="+e(`"${ti}" ${au} pdf epub`)),L("Telegram (Google)","https://www.google.com/search?q="+e(`"${ti}" site:t.me`))].join(""):`<p class="muted small">${esc(t("rc_needtitle"))}</p>`;
+  const az=AMZ[LANG]||"amazon.de";
+  $("#lShops").innerHTML=ti?[L(az,`https://www.${az}/s?k=${e(ti)}`),L("eBay","https://www.ebay.de/sch/i.html?_nkw="+e(q)),L("Google Play Books","https://play.google.com/store/search?c=books&q="+e(q)),L("Kobo","https://www.kobo.com/de/de/search?query="+e(q)),L("Google Books","https://www.google.com/search?tbm=bks&q="+e(`"${ti}"`)),L("Open Library","https://openlibrary.org/search?q="+e(ti)),L("AbeBooks","https://www.abebooks.de/servlet/SearchResults?kn="+e(q))].concat(S.i.trim()?[L("ISBN · Google","https://www.google.com/search?q="+e(S.i.trim()))]:[]).join(""):`<p class="muted small">${esc(t("rc_needtitle"))}</p>`;
+  $("#lImg").innerHTML=[L("Google Lens","https://lens.google.com/"),L("TinEye","https://tineye.com/"),L("Bing Visual Search","https://www.bing.com/visualsearch")].join("");
+}
+document.addEventListener("click",e=>{const a=e.target.closest(".links a[data-u]");if(!a)return;S.opened[a.dataset.u]=Date.now();save();a.classList.add("done")});
+
+/* Automatische Prüfung */
+async function gb(q){const r=await fetch("https://www.googleapis.com/books/v1/volumes?maxResults=20&q="+encodeURIComponent(q));if(!r.ok)throw r.status;return(await r.json()).items||[]}
+async function ol(title){const r=await fetch("https://openlibrary.org/search.json?limit=20&fields=key,title,author_name,first_publish_year,publisher&title="+encodeURIComponent(title));if(!r.ok)throw r.status;return(await r.json()).docs||[]}
+async function run(){
+  if(!S.t.trim()&&!active().length){$("#runMsg").textContent=t("rc_needinput");return}
+  if(!S.a.trim()){$("#runMsg").textContent=t("rc_needauthor");$("#iA").focus();return}
+  const jobs=[];active().forEach(s=>jobs.push(["sent",s]));if(S.t.trim()){jobs.push(["title",S.t.trim()]);jobs.push(["ol",S.t.trim()])}
+  const hits=new Map();$("#prog").hidden=false;let n=0,fail=0;
+  for(const [kind,q] of jobs){
+    $("#runMsg").textContent=t("rc_running",{n:n+1,m:jobs.length});
+    try{
+      if(kind==="ol"){for(const d of await ol(q)){const k="ol:"+d.key;if(!hits.has(k))hits.set(k,{src:"Open Library",title:d.title,authors:d.author_name||[],year:d.first_publish_year||"",link:"https://openlibrary.org"+d.key,img:"",why:t("rc_why_title")})}}
+      else{const items=await gb(kind==="sent"?`"${shortQ(q)}"`:`intitle:"${q}"`);for(const v of items){const vi=v.volumeInfo||{},k="gb:"+v.id;if(kind==="title"&&norm(vi.title).indexOf(norm(q))<0)continue;const h=hits.get(k)||{src:"Google Books",title:vi.title+(vi.subtitle?": "+vi.subtitle:""),authors:vi.authors||[],year:(vi.publishedDate||"").slice(0,4),link:(vi.infoLink||"").replace(/^http:/,"https:"),img:vi.imageLinks&&vi.imageLinks.smallThumbnail?vi.imageLinks.smallThumbnail.replace(/^http:/,"https:"):"",why:""};
+        h.why=kind==="sent"?t("rc_why_text"):(h.why||t("rc_why_title"));hits.set(k,h)}}
+    }catch(e){fail++}
+    n++;$("#prog i").style.width=(100*n/jobs.length)+"%";await new Promise(r=>setTimeout(r,350));
+  }
+  S.hits=[...hits.values()].map(h=>({...h,mine:sameAuthor(h.authors)}));S.hits.sort((a,b)=>(a.mine===b.mine?0:a.mine?1:-1));S.lastRun=new Date().toISOString();save();
+  const sus=S.hits.filter(h=>!h.mine).length;$("#runMsg").textContent=t("rc_done",{n:S.hits.length,s:sus})+(fail?" "+t("rc_fail",{f:fail}):"");$("#prog").hidden=true;renderHits();
+}
+function renderHits(){$("#res").innerHTML=S.hits.map((h,i)=>`<div class="hit">${h.img?`<img src="${esc(h.img)}" alt="" loading="lazy">`:`<span class="ph"></span>`}<div><b>${esc(h.title)}</b><span class="small">${esc((h.authors||[]).join(", ")||"–")}${h.year?" · "+esc(h.year):""} · ${esc(h.src)}</span><br>${h.mine?`<span class="okf">${esc(t("rc_mine"))}</span>`:`<span class="flag">${esc(t("rc_sus"))}</span>`} <span class="muted small">${esc(h.why)}</span></div><div class="acts" style="margin:0">${/^https:\/\//.test(h.link)?`<a class="btn sm" href="${esc(h.link)}" target="_blank" rel="noopener">${esc(t("rc_open"))}</a>`:""}${h.mine?"":`<button class="btn sm" type="button" data-hi="${i}">${esc(t("rc_tofund"))}</button>`}</div></div>`).join("")}
+$("#run").addEventListener("click",run);
+$("#res").addEventListener("click",e=>{const b=e.target.closest("[data-hi]");if(!b)return;const h=S.hits[+b.dataset.hi];S.funde.push({u:h.link,a:"shop",s:"neu",n:`${h.title} – ${(h.authors||[]).join(", ")} (${h.src})`,d:new Date().toISOString()});save();renderFunde();b.disabled=true;b.textContent="✓"});
+
+/* Funde */
+function renderFunde(){$("#fTab").innerHTML=S.funde.length?`<thead><tr><th>${esc(t("rc_date"))}</th><th>URL</th><th>${esc(t("rc_f_art"))}</th><th>${esc(t("rc_f_status"))}</th><th></th></tr></thead><tbody>${S.funde.map((f,i)=>`<tr><td>${esc(new Date(f.d).toLocaleDateString(LOCN[LANG]))}</td><td>${/^https?:\/\//.test(f.u)?`<a href="${esc(f.u)}" target="_blank" rel="noopener">${esc(f.u)}</a>`:esc(f.u)}<div class="muted small">${esc(f.n)}</div></td><td>${esc(t("rc_a_"+f.a))}</td><td><select data-fs="${i}" style="min-height:36px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink)">${["neu","gemeldet","entfernt"].map(s=>`<option value="${s}" ${f.s===s?"selected":""}>${esc(t("rc_st_"+s))}</option>`).join("")}</select></td><td><button class="btn sm" type="button" data-fd="${i}" aria-label="${esc(t("rc_del"))}">×</button></td></tr>`).join("")}</tbody>`:`<tbody><tr><td class="muted">${esc(t("rc_nofund"))}</td></tr></tbody>`}
+$("#fAdd").addEventListener("click",()=>{const u=$("#fU").value.trim();if(!u){$("#fU").focus();return}S.funde.push({u,a:$("#fA").value,s:$("#fS").value,n:$("#fN").value.trim(),d:new Date().toISOString()});save();$("#fU").value="";$("#fN").value="";renderFunde()});
+$("#fTab").addEventListener("change",e=>{const s=e.target.closest("[data-fs]");if(s){S.funde[+s.dataset.fs].s=s.value;save()}});
+$("#fTab").addEventListener("click",e=>{const b=e.target.closest("[data-fd]");if(b){S.funde.splice(+b.dataset.fd,1);save();renderFunde()}});
+
+/* Bericht & Musterschreiben */
+function report(){const now=new Date().toLocaleString(LOCN[LANG]);const sus=S.hits.filter(h=>!h.mine);
+  return [t("rc_r_title"),`${t("rc_r_date")}: ${now}`,"",`${t("rc_titel")}: ${S.t}`,`${t("rc_autor")}: ${S.a}`,S.i?`ISBN: ${S.i}`:"","",`${t("rc_r_sent")}:`,...active().map((s,i)=>`  ${i+1}. ${s}`),"",
+  `${t("rc_r_auto")} (${S.lastRun?new Date(S.lastRun).toLocaleString(LOCN[LANG]):"–"}): ${t("rc_done",{n:S.hits.length,s:sus.length})}`,...sus.map(h=>`  – ${h.title} | ${(h.authors||[]).join(", ")||"–"} | ${h.src} | ${h.link}`),"",
+  `${t("rc_r_funde")}:`,...(S.funde.length?S.funde.map(f=>`  – ${new Date(f.d).toLocaleDateString(LOCN[LANG])} | ${t("rc_a_"+f.a)} | ${t("rc_st_"+f.s)} | ${f.u}${f.n?" | "+f.n:""}`):["  –"]),"",
+  `${t("rc_r_links")}: ${Object.keys(S.opened).length}`,"",t("rc_law_short")].filter(x=>x!==null).join("\n")}
+function notice(){const f=S.funde.filter(x=>x.s!=="entfernt");return t("rc_n_text",{titel:S.t||"…",autor:S.a||"…",isbn:S.i?` (ISBN ${S.i})`:"",urls:(f.length?f.map(x=>"  – "+x.u).join("\n"):"  – …"),datum:new Date().toLocaleDateString(LOCN[LANG])})}
+$("#rep").addEventListener("click",()=>{$("#out").textContent=report();$("#outMsg").textContent=""});
+$("#notice").addEventListener("click",()=>{$("#out").textContent=notice();$("#outMsg").textContent=t("rc_n_hint")});
+$("#copy").addEventListener("click",async()=>{if(!$("#out").textContent)$("#out").textContent=report();try{await navigator.clipboard.writeText($("#out").textContent);$("#outMsg").textContent=t("rc_copied")}catch(e){$("#outMsg").textContent=t("rc_nocopy")}});
+$("#dl").addEventListener("click",()=>{if(!$("#out").textContent)$("#out").textContent=report();const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([$("#out").textContent],{type:"text/plain;charset=utf-8"}));a.download=`rechte-check-${new Date().toISOString().slice(0,10)}.txt`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)});
+
+function renderAll(){renderSent();renderLinks();renderHits();renderFunde()}
+(async()=>{
+  try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
+  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
+  LANG=saved||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();load();
+  [["#iT","t"],["#iA","a"],["#iI","i"],["#iX","x"]].forEach(([id,k])=>$(id).value=S[k]||"");renderAll();
+})();
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+}
+</script>
+</body>
+</html>

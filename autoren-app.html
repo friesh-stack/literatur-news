@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autoren-App – Lesezeichen</title>
+<meta name="description" content="Autoren-App: Werke, Verträge, Einnahmen und Werknachweis verwalten. Alle Daten bleiben lokal auf Ihrem Gerät.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+.top{background:var(--brand-deep);color:#f3f1ea}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,14px);max-width:1100px;margin:0 auto}
+.logo{font:700 21px "Playfair Display",serif;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
+.safe{display:flex;gap:10px;align-items:center;max-width:1100px;margin:0 auto;padding:0 max(4vw,14px) 14px;font-size:14px;color:#d7e2dc}
+.safe svg{flex:none;width:22px;height:22px}
+.tabs{display:flex;gap:4px;overflow-x:auto;max-width:1100px;margin:0 auto;padding:0 max(4vw,14px)}
+.tabs button{flex:none;min-height:46px;padding:0 16px;border:0;border-radius:12px 12px 0 0;background:transparent;color:#dfe8e3;font:600 15px Inter,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--paper);color:var(--ink)}
+main{max-width:1100px;margin:0 auto;padding:22px max(4vw,14px) 60px}
+.panel{display:none}.panel.on{display:block}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin-bottom:16px}
+.box h2{font-size:26px;margin-bottom:6px}.box h3{font-size:20px;margin:6px 0}
+.muted{color:var(--muted)}.small{font-size:14px}
+.f{display:grid;gap:6px;font-weight:600;font-size:15px;margin-top:12px}
+.f input,.f textarea,.f select{font:16px Inter,sans-serif;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{resize:vertical;min-height:96px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}
+.btn.red{color:var(--warn)}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.priv{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:#b44a3322;color:var(--warn)}
+.pub{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--brand-2)}
+.list{display:grid;gap:10px;margin-top:12px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.item b{font-family:"Playfair Display",serif;font-size:18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+td.n,th.n{text-align:right;white-space:nowrap}
+.sum{font:700 22px "Playfair Display",serif;margin-top:10px}
+.hash{font:13px ui-monospace,Menlo,monospace;overflow-wrap:anywhere}
+.msg{min-height:1.4em;font-size:14px;color:var(--brand);margin:10px 0 0}
+.tip{border-left:6px solid var(--accent)}
+.tip li{margin:6px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-radius:10px;padding:12px;font-size:13px;max-height:260px;overflow:auto}
+@media(max-width:600px){table{font-size:13px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav">
+    <a class="logo" href="./"><i></i><span data-i18n="aa_title">Autoren-App</span></a>
+    <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select>
+  </nav>
+  <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe">Alle Daten bleiben in diesem Browser auf Ihrem Gerät. Nichts wird an Lesezeichen oder andere gesendet – außer Sie veröffentlichen Ihr Profil selbst.</span></p>
+  <div class="tabs" role="tablist" id="tabs">
+    <button role="tab" data-p="profil" aria-selected="true"><span data-i18n="aa_t_profil">Profil</span></button>
+    <button role="tab" data-p="werke" aria-selected="false"><span data-i18n="aa_t_werke">Werke</span></button>
+    <button role="tab" data-p="privat" aria-selected="false"><span data-i18n="aa_t_privat">Privat & Verträge</span></button>
+    <button role="tab" data-p="geld" aria-selected="false"><span data-i18n="aa_t_geld">Einnahmen</span></button>
+    <button role="tab" data-p="nachweis" aria-selected="false"><span data-i18n="aa_t_nachweis">Werknachweis</span></button>
+    <button role="tab" data-p="sichern" aria-selected="false"><span data-i18n="aa_t_sichern">Sichern</span></button>
+    <button role="tab" data-p="veroeff" aria-selected="false"><span data-i18n="aa_t_veroeff">Veröffentlichen</span></button>
+  </div>
+</header>
+<main>
+
+<section class="panel on" id="p-profil">
+  <div class="box">
+    <h2><span data-i18n="aa_profil_h">Ihr öffentliches Profil</span></h2>
+    <p class="muted small"><span class="pub" data-i18n="aa_public">öffentlich</span> <span data-i18n="aa_profil_p">Diese Angaben erscheinen auf Ihrer Autorenseite, sobald Sie sie veröffentlichen.</span></p>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_name">Name oder Pseudonym</span><input data-k="name" autocomplete="name"></label>
+      <label class="f"><span data-i18n="aa_ort">Ort / Region</span><input data-k="ort"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_kurz">Ein Satz über Sie</span><input data-k="kurz" maxlength="200"></label>
+    <label class="f"><span data-i18n="aa_bio">Kurzvorstellung</span><textarea data-k="bio" maxlength="1500"></textarea></label>
+    <label class="f"><span data-i18n="aa_web">Website (optional)</span><input data-k="web" type="url" inputmode="url" placeholder="https://"></label>
+  </div>
+  <div class="box tip">
+    <h3><span data-i18n="aa_tip_h">Ihre Rechte schützen – unsere Empfehlung</span></h3>
+    <ul class="small" id="tipList">
+      <li><span data-i18n="aa_tip1">Das Urheberrecht entsteht automatisch mit dem Schreiben. Wichtig ist, dass Sie Ihre Urheberschaft belegen können – dafür gibt es hier den Werknachweis.</span></li>
+      <li id="tipCms"></li>
+      <li><span data-i18n="aa_tip3">Selfpublisher-Verband oder Schriftstellerverband: Beratung zu Verträgen, Recht und Vermarktung sowie ein Netzwerk.</span> <a href="https://www.selfpublisher-verband.de" target="_blank" rel="noopener">selfpublisher-verband.de</a></li>
+      <li><span data-i18n="aa_tip4">Bei konkreten Rechtsverletzungen eine Fachanwältin oder einen Fachanwalt für Urheberrecht fragen. Diese App ersetzt keine Rechtsberatung.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="panel" id="p-werke">
+  <div class="box">
+    <h2><span data-i18n="aa_werke_h">Ihre Werke</span></h2>
+    <p class="muted small"><span data-i18n="aa_werke_p">Öffentliche Angaben erscheinen auf Ihrer Autorenseite, private (rot markiert) bleiben nur hier.</span></p>
+    <div class="list" id="wList"></div>
+    <div class="acts"><button class="btn gold" type="button" id="wNew"><span data-i18n="aa_w_new">Neues Werk</span></button></div>
+  </div>
+  <div class="box" id="wEdit" hidden>
+    <h3 id="wEditH"></h3>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_w_titel">Titel</span> <input data-w="titel"></label>
+      <label class="f"><span data-i18n="aa_w_art">Gattung</span> <input data-w="art" placeholder="Roman, Lyrik, Sachbuch …"></label>
+      <label class="f"><span data-i18n="aa_w_jahr">Erscheinungsjahr</span> <input data-w="jahr" inputmode="numeric"></label>
+      <label class="f">ISBN <input data-w="isbn"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_w_text">Kurzbeschreibung</span> <textarea data-w="text" maxlength="800"></textarea></label>
+    <label class="f"><span data-i18n="aa_w_satz">Lieblingssatz</span> <input data-w="satz" maxlength="240"></label>
+    <label class="f"><span data-i18n="aa_w_probe">Leseprobe (max. 3000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="3000"></textarea></label>
+    <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Bestell-Links</span></h3>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s1n" placeholder="Amazon"></label><label class="f">Link <input data-w="s1u" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s2n" placeholder="Thalia, Hugendubel, genialokal …"></label><label class="f">Link <input data-w="s2u" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s3n" placeholder="Tolino, Kobo, Apple Books …"></label><label class="f">Link <input data-w="s3u" type="url" placeholder="https://"></label>
+    </div>
+    <h3 style="margin-top:16px"><span data-i18n="aa_w_ebook">E-Book direkt verkaufen</span></h3>
+    <p class="muted small"><span data-i18n="aa_w_ebook_p">Lesezeichen wickelt keine Zahlungen ab. Tragen Sie den Link zu Ihrem Bezahl- oder Download-Shop ein, z. B. Ihr eigener Shop, Payhip, Gumroad oder Ihr Vertrieb.</span></p>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_w_preis">Preis</span> <input data-w="ebPreis" placeholder="4,99 €"></label>
+      <label class="f"><span data-i18n="aa_w_eblink">Link zum Kauf</span> <input data-w="ebUrl" type="url" placeholder="https://"></label>
+    </div>
+    <h3 style="margin-top:16px"><span class="priv" data-i18n="aa_private">privat</span></h3>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_w_vg">VG-Wort-Zählmarke / Meldenummer</span> <input data-w="vg"></label>
+      <label class="f"><span data-i18n="aa_w_verlag">Verlag / Vertrieb</span> <input data-w="verlag"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_w_notiz">Notizen</span> <textarea data-w="notiz"></textarea></label>
+    <div class="acts"><button class="btn gold" type="button" id="wSave"><span data-i18n="aa_save">Speichern</span></button><button class="btn" type="button" id="wCancel"><span data-i18n="aa_cancel">Abbrechen</span></button><button class="btn red" type="button" id="wDel"><span data-i18n="aa_del">Löschen</span></button></div>
+  </div>
+</section>
+
+<section class="panel" id="p-privat">
+  <div class="box">
+    <h2><span data-i18n="aa_privat_h">Private Angaben</span> <span class="priv" data-i18n="aa_private">privat</span></h2>
+    <p class="muted small"><span data-i18n="aa_privat_p">Nur für Sie: für Verträge, Rechnungen und Meldungen. Diese Angaben werden nie veröffentlicht.</span></p>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_realname">Bürgerlicher Name</span><input data-k="realname"></label>
+      <label class="f"><span data-i18n="aa_mail">E-Mail</span><input data-k="mail" type="email"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_adresse">Anschrift</span><textarea data-k="adresse" style="min-height:70px"></textarea></label>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_steuer">Steuernummer / USt-IdNr.</span><input data-k="steuer"></label>
+      <label class="f"><span data-i18n="aa_vgnr">VG-Wort-Karteinummer</span><input data-k="vgnr"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_vertraege">Verträge & Absprachen (Verlag, Lektorat, Cover, Übersetzung)</span><textarea data-k="vertraege" style="min-height:140px"></textarea></label>
+  </div>
+</section>
+
+<section class="panel" id="p-geld">
+  <div class="box">
+    <h2><span data-i18n="aa_geld_h">Einnahmen & Tantiemen</span> <span class="priv" data-i18n="aa_private">privat</span></h2>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_g_datum">Datum</span><input id="gD" type="date"></label>
+      <label class="f"><span data-i18n="aa_g_quelle">Quelle</span><input id="gQ" placeholder="Amazon KDP, VG Wort, Lesung …"></label>
+      <label class="f"><span data-i18n="aa_g_werk">Werk</span><input id="gW" list="wDl"></label>
+      <label class="f"><span data-i18n="aa_g_betrag">Betrag (€)</span><input id="gB" inputmode="decimal" placeholder="0,00"></label>
+    </div>
+    <datalist id="wDl"></datalist>
+    <div class="acts"><button class="btn gold" type="button" id="gAdd"><span data-i18n="aa_g_add">Eintragen</span></button></div>
+    <div class="scroll" style="overflow-x:auto;margin-top:14px"><table id="gTab"></table></div>
+    <p class="sum" id="gSum"></p>
+  </div>
+</section>
+
+<section class="panel" id="p-nachweis">
+  <div class="box">
+    <h2><span data-i18n="aa_n_h">Werknachweis</span></h2>
+    <p class="small"><span data-i18n="aa_n_p">Wählen Sie Ihre Manuskript-Datei. Die App berechnet einen digitalen Fingerabdruck (SHA-256) mit Datum. Die Datei selbst verlässt Ihr Gerät nicht. Senden Sie den Fingerabdruck per E-Mail an sich selbst oder hinterlegen Sie ihn bei einer Anwältin oder einem Notar – so können Sie später belegen, dass Sie diese Fassung zu diesem Zeitpunkt besaßen.</span></p>
+    <label class="f"><span data-i18n="aa_n_file">Manuskript-Datei</span><input type="file" id="nFile"></label>
+    <p class="msg" id="nMsg" role="status"></p>
+    <div class="list" id="nList"></div>
+  </div>
+</section>
+
+<section class="panel" id="p-sichern">
+  <div class="box">
+    <h2><span data-i18n="aa_s_h">Sicherung</span></h2>
+    <p class="small"><span data-i18n="aa_s_p">Ihre Daten liegen nur in diesem Browser. Wenn Sie den Browser-Speicher löschen oder das Gerät wechseln, sind sie weg. Speichern Sie deshalb regelmäßig eine Sicherungsdatei – am besten mit Passwort verschlüsselt.</span></p>
+    <label class="f"><span data-i18n="aa_s_pw">Passwort für die Sicherung (empfohlen)</span><input type="password" id="sPw" autocomplete="new-password"></label>
+    <div class="acts"><button class="btn gold" type="button" id="sExp"><span data-i18n="aa_s_exp">Sicherungsdatei speichern</span></button></div>
+    <label class="f" style="margin-top:22px"><span data-i18n="aa_s_imp">Sicherung wiederherstellen</span><input type="file" id="sImp" accept=".json,application/json"></label>
+    <p class="msg" id="sMsg" role="status"></p>
+    <div class="acts"><button class="btn red" type="button" id="sWipe"><span data-i18n="aa_s_wipe">Alle Daten auf diesem Gerät löschen</span></button></div>
+  </div>
+</section>
+
+<section class="panel" id="p-veroeff">
+  <div class="box">
+    <h2><span data-i18n="aa_v_h">Autorenseite veröffentlichen</span></h2>
+    <p class="small"><span data-i18n="aa_v_p">Hier sehen Sie genau, was veröffentlicht würde: nur Ihr Profil und die öffentlichen Angaben Ihrer Werke. Private Felder sind nicht enthalten. Nach Prüfung erscheint Ihre Seite auf Lesezeichen.</span></p>
+    <pre id="vPre"></pre>
+    <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="vOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> <span data-i18n="aa_v_ok">Ich bin die Urheberin bzw. der Urheber oder habe die Rechte an allen Texten und bin mit der Veröffentlichung einverstanden.</span></label>
+    <div class="acts">
+      <a class="btn gold" id="vGh" href="#" target="_blank" rel="noopener"><span data-i18n="aa_v_gh">Über GitHub einreichen</span></a>
+      <a class="btn" id="vMail" href="#"><span data-i18n="aa_v_mail">Per E-Mail senden</span></a>
+      <button class="btn" type="button" id="vCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button>
+    </div>
+    <p class="msg" id="vMsg" role="status"></p>
+    <p class="muted small">E-Mail: friesh@gmx.de</p>
+  </div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const KEY="lz_autorenapp_v1",REPO="friesh-stack/literatur-news",MAIL="friesh@gmx.de";
+const LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+const CMS={de:["VG Wort","https://www.vgwort.de"],at:["Literar-Mechana","https://www.literar.at"],ch:["ProLitteris","https://www.prolitteris.ch"],en:["ALCS","https://www.alcs.co.uk"],it:["SIAE","https://www.siae.it"],fr:["SOFIA","https://www.la-sofia.org"],es:["CEDRO","https://www.cedro.org"],da:["Copydan Tekst & Node","https://www.tekstognode.dk"],sv:["ALIS","https://www.alis.se"],no:["Kopinor","https://www.kopinor.no"]};
+let I18N={},LANG="de";const ORIG={};
+const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+const blank=()=>({v:1,p:{},werke:[],geld:[],nachweis:[]});
+let D=blank(),storeOk=true;
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object")D={...blank(),...x}}catch(e){storeOk=false}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){storeOk=false}}
+const money=n=>new Intl.NumberFormat(LOCN[LANG]||"de-DE",{style:"currency",currency:"EUR"}).format(n||0);
+
+/* Tabs */
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(!b)return;$$("#tabs [data-p]").forEach(x=>x.setAttribute("aria-selected",x===b));$$(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+b.dataset.p));if(b.dataset.p==="veroeff")renderPub();try{localStorage.setItem("lz_aa_tab",b.dataset.p)}catch(e){}});
+
+/* Profil & Privat: Felder data-k */
+function fillFields(){$$("[data-k]").forEach(el=>el.value=D.p[el.dataset.k]||"")}
+$$("[data-k]").forEach(el=>el.addEventListener("input",()=>{D.p[el.dataset.k]=el.value;save()}));
+function renderTips(){const cc=(navigator.language||"").toLowerCase();const k=cc.endsWith("-at")?"at":cc.endsWith("-ch")?"ch":(CMS[LANG]?LANG:"de");const [n,u]=CMS[k];$("#tipCms").innerHTML=`${esc(t("aa_tip2",{n}))} <a href="${u}" target="_blank" rel="noopener">${esc(u.replace("https://",""))}</a>`}
+
+/* Werke */
+let wIdx=-1;
+function renderWerke(){
+  $("#wList").innerHTML=D.werke.length?D.werke.map((w,i)=>`<div class="item"><div><b>${esc(w.titel||"–")}</b><div class="muted small">${esc([w.art,w.jahr,w.isbn?"ISBN "+w.isbn:""].filter(Boolean).join(" · "))}</div></div><button class="btn" type="button" data-wi="${i}">${esc(t("aa_edit"))}</button></div>`).join(""):`<p class="muted">${esc(t("aa_w_empty"))}</p>`;
+  $("#wDl").innerHTML=D.werke.map(w=>`<option value="${esc(w.titel)}">`).join("");
+}
+function editWerk(i){wIdx=i;const w=i>=0?D.werke[i]:{};$("#wEdit").hidden=false;$("#wEditH").textContent=i>=0?(w.titel||""):t("aa_w_new");
+  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+$("#wList").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(b)editWerk(+b.dataset.wi)});
+$("#wNew").addEventListener("click",()=>editWerk(-1));
+$("#wCancel").addEventListener("click",()=>{$("#wEdit").hidden=true});
+$("#wSave").addEventListener("click",()=>{const w={};$$("[data-w]").forEach(el=>w[el.dataset.w]=el.value.trim());if(!w.titel){$("[data-w=titel]").focus();return}if(wIdx>=0)D.werke[wIdx]=w;else D.werke.push(w);save();$("#wEdit").hidden=true;renderWerke()});
+$("#wDel").addEventListener("click",()=>{if(wIdx<0)return;const b=$("#wDel");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_del_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_del"))}</span>`},4000);return}D.werke.splice(wIdx,1);save();$("#wEdit").hidden=true;renderWerke()});
+
+/* Einnahmen */
+function renderGeld(){
+  const rows=[...D.geld].map((g,i)=>({...g,i})).sort((a,b)=>String(b.d).localeCompare(String(a.d)));
+  $("#gTab").innerHTML=rows.length?`<thead><tr><th>${esc(t("aa_g_datum"))}</th><th>${esc(t("aa_g_quelle"))}</th><th>${esc(t("aa_g_werk"))}</th><th class="n">${esc(t("aa_g_betrag"))}</th><th></th></tr></thead><tbody>${rows.map(g=>`<tr><td>${esc(g.d?new Date(g.d+"T12:00").toLocaleDateString(LOCN[LANG]):"")}</td><td>${esc(g.q)}</td><td>${esc(g.w)}</td><td class="n">${esc(money(g.b))}</td><td class="n"><button class="btn" style="min-height:36px;padding:0 10px" type="button" data-gi="${g.i}" aria-label="${esc(t("aa_del"))}">×</button></td></tr>`).join("")}</tbody>`:"";
+  const y=new Date().getFullYear(),tot=D.geld.reduce((s,g)=>s+(+g.b||0),0),yr=D.geld.filter(g=>String(g.d).startsWith(y)).reduce((s,g)=>s+(+g.b||0),0);
+  $("#gSum").textContent=D.geld.length?t("aa_g_sum",{y,a:money(yr),b:money(tot)}):"";
+}
+(()=>{const n=new Date();$("#gD").value=`${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`})();
+$("#gAdd").addEventListener("click",()=>{const b=parseFloat($("#gB").value.replace(/\./g,"").replace(",","."));if(!isFinite(b)){$("#gB").focus();return}D.geld.push({d:$("#gD").value,q:$("#gQ").value.trim(),w:$("#gW").value.trim(),b});save();$("#gB").value="";renderGeld()});
+$("#gTab").addEventListener("click",e=>{const b=e.target.closest("[data-gi]");if(!b)return;D.geld.splice(+b.dataset.gi,1);save();renderGeld()});
+
+/* Werknachweis */
+const hex=buf=>[...new Uint8Array(buf)].map(x=>x.toString(16).padStart(2,"0")).join("");
+function renderNach(){$("#nList").innerHTML=D.nachweis.map((n,i)=>`<div class="item"><div><b>${esc(n.name)}</b><div class="muted small">${esc(new Date(n.at).toLocaleString(LOCN[LANG]))} · ${esc((n.size/1024).toFixed(1))} KB</div><div class="hash">SHA-256: ${esc(n.hash)}</div></div><button class="btn" type="button" data-ni="${i}">${esc(t("aa_n_copy"))}</button></div>`).join("")}
+$("#nFile").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;$("#nMsg").textContent=t("aa_n_calc");
+  try{const h=hex(await crypto.subtle.digest("SHA-256",await f.arrayBuffer()));D.nachweis.unshift({name:f.name,size:f.size,hash:h,at:new Date().toISOString()});save();renderNach();$("#nMsg").textContent=t("aa_n_done")}catch(err){$("#nMsg").textContent=t("aa_err")}e.target.value=""});
+$("#nList").addEventListener("click",async e=>{const b=e.target.closest("[data-ni]");if(!b)return;const n=D.nachweis[+b.dataset.ni];
+  const txt=`${t("aa_n_cert")}\n\n${t("aa_name")}: ${D.p.realname||D.p.name||""}\n${t("aa_n_file")}: ${n.name} (${n.size} Bytes)\nSHA-256: ${n.hash}\n${t("aa_g_datum")}: ${new Date(n.at).toISOString()}\n`;
+  try{await navigator.clipboard.writeText(txt);$("#nMsg").textContent=t("aa_copied")}catch(err){$("#nMsg").textContent=txt}});
+
+/* Sicherung (optional AES-GCM) */
+const enc=new TextEncoder(),dec=new TextDecoder(),b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))),unb64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+async function keyFrom(pw,salt){const base=await crypto.subtle.importKey("raw",enc.encode(pw),"PBKDF2",false,["deriveKey"]);return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:250000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["encrypt","decrypt"])}
+function download(name,text){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type:"application/json"}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+$("#sExp").addEventListener("click",async()=>{try{const pw=$("#sPw").value;const day=new Date().toISOString().slice(0,10);let out;
+  if(pw){const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));const k=await keyFrom(pw,salt);const c=await crypto.subtle.encrypt({name:"AES-GCM",iv},k,enc.encode(JSON.stringify(D)));out={lesezeichen_autorenapp:1,verschluesselt:true,salt:b64(salt),iv:b64(iv),daten:b64(c)}}
+  else out={lesezeichen_autorenapp:1,verschluesselt:false,daten:D};
+  download(`autoren-app-sicherung-${day}.json`,JSON.stringify(out));$("#sMsg").textContent=pw?t("aa_s_okenc"):t("aa_s_ok")}catch(e){$("#sMsg").textContent=t("aa_err")}});
+$("#sImp").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;try{const x=JSON.parse(await f.text());let d;
+  if(x.verschluesselt){const pw=$("#sPw").value;if(!pw){$("#sMsg").textContent=t("aa_s_needpw");return}const k=await keyFrom(pw,unb64(x.salt));d=JSON.parse(dec.decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:unb64(x.iv)},k,unb64(x.daten))))}else d=x.daten;
+  if(!d||typeof d!=="object")throw 0;D={...blank(),...d};save();renderAll();$("#sMsg").textContent=t("aa_s_restored")}catch(err){$("#sMsg").textContent=t("aa_s_bad")}e.target.value=""});
+$("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_s_wipe_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_s_wipe"))}</span>`},5000);return}D=blank();try{localStorage.removeItem(KEY)}catch(e){}renderAll();$("#sMsg").textContent=t("aa_s_wiped")});
+
+/* Veröffentlichen: nur öffentliche Felder */
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",werke:D.werke.map(w=>({titel:w.titel,art:w.art,jahr:w.jahr,isbn:w.isbn,text:w.text,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||""}}))}}
+function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
+function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
+  let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
+  $("#vGh").href=gh.length<7800?gh:`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}`;$("#vGh").dataset.long=gh.length>=7800?"1":"";
+  $("#vMail").href=`mailto:${MAIL}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(txt.slice(0,1800))}`}
+function okPub(){if(!D.p.name){$("#vMsg").textContent=t("aa_v_noname");return false}if(!$("#vOk").checked){$("#vMsg").textContent=t("aa_v_needok");return false}return true}
+$("#vGh").addEventListener("click",async e=>{if(!okPub()){e.preventDefault();return}if($("#vGh").dataset.long){try{await navigator.clipboard.writeText(pubText())}catch(err){}$("#vMsg").textContent=t("aa_v_long")}else $("#vMsg").textContent=t("aa_v_thanks")});
+$("#vMail").addEventListener("click",e=>{if(!okPub())e.preventDefault();else $("#vMsg").textContent=t("aa_v_mailnote")});
+$("#vCopy").addEventListener("click",async()=>{if(!okPub())return;try{await navigator.clipboard.writeText(pubText());$("#vMsg").textContent=t("aa_copied")}catch(e){$("#vMsg").textContent=t("aa_err")}});
+
+function renderAll(){fillFields();renderTips();renderWerke();renderGeld();renderNach();if($("#p-veroeff").classList.contains("on"))renderPub();if(!storeOk)$("#sMsg").textContent=t("aa_nostore")}
+(async()=>{
+  try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
+  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
+  LANG=saved||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();
+  load();renderAll();
+  let tab=null;try{tab=localStorage.getItem("lz_aa_tab")}catch(e){}if(tab&&$(`#tabs [data-p="${tab}"]`))$(`#tabs [data-p="${tab}"]`).click();
+})();
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+}
+</script>
+</body>
+</html>
