@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Literatur- &amp; Plagiatsprüfung – Lesezeichen</title>
+<meta name="description" content="Buch oder Dokument hochladen (PDF, DOCX, TXT), nach identischen Wortfolgen in Google Books, wissenschaftlichen Veröffentlichungen und im Internet suchen, Übereinstimmungen markieren und einen Prüfbericht als PDF erstellen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834);--yel:light-dark(#fff1a8,#5a4a0c);--red:light-dark(#ffc9bd,#6b2316)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0}
+a{color:inherit}
+.top{background:var(--brand-deep);color:#f3f1ea;padding:0 0 26px}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,14px);max-width:1100px;margin:0 auto}
+.logo{text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.wm{display:flex;flex-direction:column;line-height:1}.dm{font:700 22px/1 "Playfair Display",serif;color:#fff}.dm b{color:var(--accent)}.wm small{font:500 11px/1.2 Inter,sans-serif;color:#c9d6cf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.nav a.l{padding:10px 12px;border-radius:10px;text-decoration:none;color:#dfe8e3}.nav a.l:hover{background:#ffffff18}
+.lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
+.hero{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 0}
+.hero h1{font-size:clamp(32px,5vw,48px)}.hero p{color:#d7e2dc;max-width:46em}
+.feat{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:8px;margin-top:18px;padding:0;list-style:none}
+.feat a{display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 12px;border-radius:12px;background:#ffffff12;border:1px solid #ffffff26;text-decoration:none;font-size:14.5px;color:#f3f1ea}
+.feat a:hover{background:#ffffff22;border-color:var(--accent)}
+.feat b{flex:none;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent);color:#1d1503;font-size:13px}
+main{max-width:1100px;margin:0 auto;padding:22px max(4vw,14px) 60px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,3vw,26px);margin-bottom:16px;scroll-margin-top:12px}
+.box h2{font-size:25px;margin-bottom:6px}.box h3{font-size:19px;margin:16px 0 8px}
+.box:target{box-shadow:0 0 0 3px var(--accent)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.drop{display:grid;place-items:center;gap:6px;text-align:center;padding:28px 16px;border:2px dashed var(--line);border-radius:14px;cursor:pointer;background:var(--paper)}
+.drop.over{border-color:var(--accent);background:var(--brand-2)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.drop b{font:700 20px "Playfair Display",serif}
+.f{display:grid;gap:6px;font-weight:600;font-size:15px;margin-top:12px}
+.f input,.f select{font:16px Inter,sans-serif;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 14px}@media(max-width:640px){.two{grid-template-columns:minmax(0,1fr)}}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;font-size:15px}
+.opt:has(input:checked){border-color:var(--brand);background:var(--brand-2)}
+.opt input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand)}
+.opt small{display:block;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}
+.btn.sm{min-height:36px;padding:0 12px;font-size:14px}
+.btn[disabled]{opacity:.5;cursor:default}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.info{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:14px}
+.info span{padding:4px 10px;border-radius:999px;background:var(--brand-2)}
+.prog{height:8px;border-radius:4px;background:var(--brand-2);overflow:hidden;margin-top:12px}.prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.msg{min-height:1.4em;font-size:14px;color:var(--brand);margin:10px 0 0}
+.demo{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--accent);color:#1d1503}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px;margin:14px 0}
+.stat{padding:14px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}
+.stat b{display:block;font:700 30px/1.1 "Playfair Display",serif;color:var(--brand)}
+.stat span{font-size:13px;color:var(--muted)}
+.stat.hot b{color:var(--warn)}
+.bar{height:10px;border-radius:5px;background:var(--brand-2);overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--warn))}
+.matches{display:grid;gap:8px}
+.m{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%}
+.m:hover,.m[aria-expanded=true]{border-color:var(--brand)}
+.m .pg{font:700 17px "Playfair Display",serif}
+.m .wc{font-weight:700;padding:3px 10px;border-radius:999px;font-size:13px;white-space:nowrap}
+.wc.y{background:var(--yel)}.wc.r{background:var(--red)}
+.m .src{font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.det{padding:12px 14px;margin:-2px 0 4px;border-radius:0 0 12px 12px;border:1px solid var(--line);border-top:none;background:var(--paper);font-size:14.5px}
+.det p{margin:0 0 8px}.det a{overflow-wrap:anywhere}
+mark{border-radius:3px;padding:0 2px;color:inherit}mark.y{background:var(--yel)}mark.r{background:var(--red)}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:13px;margin:6px 0 10px}.legend span{display:flex;gap:6px;align-items:center}.legend i{width:16px;height:12px;border-radius:3px;display:inline-block}
+.text{max-height:460px;overflow:auto;padding:16px;border-radius:12px;background:var(--paper);border:1px solid var(--line);font:16px/1.75 Georgia,serif;white-space:pre-wrap}
+.text .pb{display:block;font:600 12px Inter,sans-serif;color:var(--muted);margin:10px 0 2px}
+.law{border-left:6px solid var(--accent)}
+details.adv{margin-top:12px}details.adv summary{cursor:pointer;font-weight:600;min-height:32px}
+footer{max-width:1100px;margin:0 auto;padding:0 max(4vw,14px) 40px;font-size:14px;color:var(--muted)}
+@media(max-width:600px){.m{grid-template-columns:60px minmax(0,1fr)}.m .wc{grid-column:2;justify-self:start}}
+/* Prüfbericht (Drucken / PDF) */
+#report{display:none}
+@media print{
+  body{background:#fff;color:#000}
+  .top,main,footer{display:none!important}
+  #report{display:block;font:11pt/1.5 Georgia,serif;color:#000}
+  #report h1{font:700 20pt "Playfair Display",Georgia,serif;margin:0 0 4pt}
+  #report h2{font:700 13pt Inter,sans-serif;margin:14pt 0 6pt}
+  #report table{width:100%;border-collapse:collapse;font:9.5pt Inter,sans-serif}
+  #report td,#report th{border-bottom:.5pt solid #999;padding:4pt;text-align:left;vertical-align:top}
+  #report td a{color:#000;word-break:break-all}
+  #report .k{display:grid;grid-template-columns:repeat(4,1fr);gap:6pt;margin:8pt 0}
+  #report .k div{border:.5pt solid #999;padding:6pt}#report .k b{display:block;font-size:15pt}
+  #report blockquote{margin:4pt 0 8pt;padding:4pt 8pt;border-left:3pt solid #c33;background:#fde6e0;font-size:10pt}
+  #report blockquote.y{border-color:#d9b300;background:#fff6c4}
+  #report .note{font:8.5pt Inter,sans-serif;color:#333;margin-top:14pt}
+  @page{margin:16mm}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav"><a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="pl_brand">Plagiatsprüfung</span></small></span></a>
+    <a class="l" href="rechte-check.html"><span data-i18n="au_chk_h">Rechte-Check</span></a>
+    <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select></nav>
+  <div class="hero">
+    <h1><span data-i18n="pl_h">Literatur- &amp; Plagiatsprüfung</span></h1>
+    <p><span data-i18n="pl_p">Laden Sie Ihr Buch hoch und finden Sie heraus, ob Passagen daraus anderswo wortgleich auftauchen. Ihr Text bleibt auf Ihrem Gerät – zur Suche werden nur einzelne kurze Wortfolgen verschickt.</span></p>
+    <ul class="feat" aria-label="Funktionsumfang">
+      <li><a href="#s1"><b>1</b><span data-i18n="pl_f1">PDF-, Word- oder TXT-Datei hochladen</span></a></li>
+      <li><a href="#s2"><b>2</b><span data-i18n="pl_f2">Gesamtes Buch automatisch analysieren</span></a></li>
+      <li><a href="#s2"><b>3</b><span data-i18n="pl_f3">Nach identischen Wortfolgen im Internet suchen</span></a></li>
+      <li><a href="#s3"><b>4</b><span data-i18n="pl_f4">Zusammenhängende Übereinstimmungen erkennen</span></a></li>
+      <li><a href="#s4"><b>5</b><span data-i18n="pl_f5">Kopierte Textpassagen gelb oder rot markieren</span></a></li>
+      <li><a href="#s3"><b>6</b><span data-i18n="pl_f6">Originalquelle, Internetadresse und Veröffentlichungsdatum ermitteln</span></a></li>
+      <li><a href="#s3"><b>7</b><span data-i18n="pl_f7">Anzahl der identischen Wörter berechnen</span></a></li>
+      <li><a href="#s5"><b>8</b><span data-i18n="pl_f8">Prüfbericht als PDF erstellen</span></a></li>
+    </ul>
+  </div>
+</header>
+<main>
+  <section class="box" id="s1">
+    <h2><span data-i18n="pl_1">1. Buch oder Dokument hochladen</span></h2>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".pdf,.docx,.txt,application/pdf,text/plain,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M10 4h14l8 8v24H10z" fill="#e9a42a"/><path d="M24 4v8h8" fill="#17423b"/><path d="M21 30V18m-5 5 5-5 5 5" stroke="#17423b" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><b><span data-i18n="pl_drop">Datei auswählen oder hierher ziehen</span></b><span class="muted small">PDF · DOCX · TXT</span></label>
+    <div class="two">
+      <label class="f"><span data-i18n="pl_own_t">Titel Ihres Buches (wird bei Treffern ausgeblendet)</span><input id="ownT"></label>
+      <label class="f"><span data-i18n="pl_own_a">Ihr Name als Autorin / Autor</span><input id="ownA"></label>
+    </div>
+    <div class="info" id="docInfo"></div>
+    <p class="msg" id="loadMsg" role="status"></p>
+    <div class="acts"><button class="btn" type="button" id="demoBtn"><span data-i18n="pl_demo_btn">Beispiel eines Analyseergebnisses ansehen</span></button></div>
+  </section>
+
+  <section class="box" id="s2">
+    <h2><span data-i18n="pl_2">2. Prüfung einstellen und starten</span></h2>
+    <div class="two">
+      <div><h3><span data-i18n="pl_min">Mindestanzahl identischer Wörter</span></h3>
+        <div class="opts" id="minOpts">
+          <label class="opt"><input type="radio" name="min" value="8"><span>8 <span data-i18n="pl_words">Wörter</span><small><span data-i18n="pl_m8">hohe Empfindlichkeit</span></small></span></label>
+          <label class="opt"><input type="radio" name="min" value="11" checked><span>11 <span data-i18n="pl_words">Wörter</span><small><span data-i18n="pl_m11">Standard</span></small></span></label>
+          <label class="opt"><input type="radio" name="min" value="20"><span>20 <span data-i18n="pl_words">Wörter</span><small><span data-i18n="pl_m20">nur längere Passagen</span></small></span></label>
+          <label class="opt"><input type="radio" name="min" value="50"><span>50 <span data-i18n="pl_words">Wörter</span><small><span data-i18n="pl_m50">nur ganze Absätze</span></small></span></label>
+        </div></div>
+      <div><h3><span data-i18n="pl_src">Zu durchsuchende Quellen</span></h3>
+        <div class="opts">
+          <label class="opt"><input type="checkbox" id="srcWeb" checked><span><span data-i18n="pl_s_web">Internet</span><small id="webHint"></small></span></label>
+          <label class="opt"><input type="checkbox" id="srcGb" checked><span>Google Books<small><span data-i18n="pl_s_gb">Volltextsuche in Millionen Büchern</span></small></span></label>
+          <label class="opt"><input type="checkbox" id="srcSci" checked><span><span data-i18n="pl_s_sci">Wissenschaftliche Veröffentlichungen</span><small>OpenAlex</small></span></label>
+        </div>
+        <h3><span data-i18n="pl_depth">Prüftiefe</span></h3>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="depth" value="80" checked><span><span data-i18n="pl_d1">Stichprobe</span><small><span data-i18n="pl_d1s">ca. 80 Stellen, wenige Minuten</span></small></span></label>
+          <label class="opt"><input type="radio" name="depth" value="300"><span><span data-i18n="pl_d2">Gründlich</span><small><span data-i18n="pl_d2s">ca. 300 Stellen</span></small></span></label>
+          <label class="opt"><input type="radio" name="depth" value="0"><span><span data-i18n="pl_d3">Gesamtes Buch</span><small><span data-i18n="pl_d3s">lückenlos – kann bei einem Roman Stunden dauern</span></small></span></label>
+        </div></div>
+    </div>
+    <details class="adv"><summary><span data-i18n="pl_adv">Such-Dienst für das Internet (optional)</span></summary>
+      <p class="small muted"><span data-i18n="pl_adv_p">Für eine vollautomatische Internetsuche brauchen wir einen Such-API-Zugang, z. B. über einen eigenen Cloudflare Worker. Ohne ihn erhalten Sie für jede Fundstelle Suchlinks zum Anklicken.</span></p>
+      <label class="f"><span data-i18n="pl_adv_url">Adresse des Such-Dienstes</span><input id="apiUrl" type="url" placeholder="https://…workers.dev"></label></details>
+    <div class="acts"><button class="btn gold" type="button" id="runBtn" disabled><span data-i18n="pl_run">Prüfung starten</span></button><button class="btn" type="button" id="stopBtn" hidden><span data-i18n="pl_stop">Anhalten</span></button></div>
+    <div class="prog" id="prog" hidden><i></i></div>
+    <p class="msg" id="runMsg" role="status"></p>
+  </section>
+
+  <section class="box" id="s3">
+    <h2><span data-i18n="pl_3">3. Analyseergebnis</span></h2>
+    <div id="resHead"><p class="muted"><span data-i18n="pl_nores">Noch kein Ergebnis. Laden Sie eine Datei hoch oder sehen Sie sich das Beispiel an.</span></p></div>
+    <div class="stats" id="stats" hidden></div>
+    <h3 id="mH" hidden><span data-i18n="pl_found">Gefundene Übereinstimmungen</span></h3>
+    <div class="matches" id="matches"></div>
+  </section>
+
+  <section class="box" id="s4">
+    <h2><span data-i18n="pl_4">4. Markierter Text</span></h2>
+    <div class="legend"><span><i style="background:var(--yel)"></i><span data-i18n="pl_lg_y">gelb: kurze Übereinstimmung</span></span><span><i style="background:var(--red)"></i><span data-i18n="pl_lg_r">rot: lange Passage (ab 40 Wörtern)</span></span></div>
+    <div class="acts" style="margin-top:0"><button class="btn sm" type="button" id="onlyHits" aria-pressed="true"><span data-i18n="pl_only">Nur Fundstellen</span></button><button class="btn sm" type="button" id="allText" aria-pressed="false"><span data-i18n="pl_all">Ganzer Text</span></button></div>
+    <div class="text" id="text" style="margin-top:10px"></div>
+  </section>
+
+  <section class="box" id="s5">
+    <h2><span data-i18n="pl_5">5. Prüfbericht</span></h2>
+    <p class="small muted"><span data-i18n="pl_5p">Der Bericht enthält Datum, Einstellungen, Kennzahlen und alle Fundstellen mit Quelle. Wählen Sie im Druckdialog „Als PDF speichern“.</span></p>
+    <div class="acts"><button class="btn gold" type="button" id="pdfBtn" disabled><span data-i18n="pl_pdf">Prüfbericht als PDF</span></button><a class="btn" href="rechte-check.html"><span data-i18n="pl_to_rc">Funde im Rechte-Check festhalten</span></a></div>
+  </section>
+
+  <section class="box law">
+    <b><span data-i18n="rc_law_h">Wichtig</span></b>
+    <p class="small" style="margin:6px 0 0"><span data-i18n="pl_law">Textübereinstimmungen sind nicht automatisch Urheberrechtsverletzungen: Zitate mit Quellenangabe, gemeinfreie Texte, Redewendungen oder Ihre eigenen früheren Veröffentlichungen sind erlaubt. Die automatische Suche findet nur, was die Quellen öffentlich durchsuchbar machen. Dieses Werkzeug ersetzt keine Rechtsberatung.</span></p>
+  </section>
+</main>
+<footer><span data-i18n="pl_foot">Ein friesh-stack Projekt · Ihr Dokument wird nur in Ihrem Browser verarbeitet.</span> · <a href="./">Lesezeichen</a></footer>
+<div id="report"></div>
+
+<script>
+{
+const h0=location.hostname.toLowerCase().replace(/^www\./,""),m0=h0.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);if(m0)document.getElementById("dm").innerHTML=`<b>${m0[1]}</b>b2r<b>.${m0[2]}</b>`;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
+const LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+let I18N={},LANG="de";const ORIG={};
+const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+const nf=n=>Number(n).toLocaleString(LOCN[LANG]);
+const store={get(k,d){try{const v=localStorage.getItem("lz_pl_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lz_pl_"+k,JSON.stringify(v))}catch(e){}}};
+const WPP=280; /* Wörter pro Seite, wenn die Datei keine Seiten hat */
+const LONG=40; /* ab so vielen Wörtern rot */
+
+/* ---------- Dokument laden ---------- */
+let DOC=null; /* {name,words:[{w,n,p}],pages,est} */
+let RES=null; /* Ergebnis */
+const normW=w=>w.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^\p{L}\p{N}]/gu,"");
+function loadScript(src){return new Promise((ok,no)=>{if(document.querySelector(`script[src="${src}"]`))return ok();const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=()=>no(new Error("Script"));document.head.appendChild(s)})}
+async function readPdf(buf){
+  await loadScript("https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js");
+  pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  const pdf=await pdfjsLib.getDocument({data:buf}).promise,pages=[];
+  for(let i=1;i<=pdf.numPages;i++){const pg=await pdf.getPage(i),tc=await pg.getTextContent();let s="",lastY=null;
+    for(const it of tc.items){const y=it.transform&&it.transform[5];if(lastY!==null&&y!==lastY&&!s.endsWith(" "))s+=" ";s+=it.str;if(it.hasEOL)s+="\n";lastY=y}
+    pages.push(s);$("#loadMsg").textContent=t("pl_reading",{n:i,m:pdf.numPages})}
+  return pages}
+async function readDocx(buf){
+  await loadScript("https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js");
+  const zip=await JSZip.loadAsync(buf),xml=await zip.file("word/document.xml").async("string");
+  const doc=new DOMParser().parseFromString(xml,"application/xml"),W="http://schemas.openxmlformats.org/wordprocessingml/2006/main";
+  const pages=[""];for(const p of doc.getElementsByTagNameNS(W,"p")){let s="";
+    for(const n of p.getElementsByTagNameNS(W,"*")){if(n.localName==="t")s+=n.textContent;else if(n.localName==="tab")s+=" ";else if(n.localName==="br"&&n.getAttribute("w:type")==="page"){pages[pages.length-1]+=s+"\n";s="";pages.push("")}else if(n.localName==="lastRenderedPageBreak"&&pages[pages.length-1].length>200){pages[pages.length-1]+=s;s="";pages.push("")}}
+    pages[pages.length-1]+=s+"\n"}
+  return pages.filter(p=>p.trim()).length>1?pages:[pages.join("")]}
+function build(name,pages,est){
+  const words=[];pages.forEach((txt,pi)=>{for(const m of String(txt).matchAll(/\S+/g)){const n=normW(m[0]);if(!n)continue;words.push({w:m[0],n,p:pi+1})}});
+  if(est)words.forEach((x,i)=>x.p=Math.floor(i/WPP)+1);
+  DOC={name,words,pages:est?Math.max(1,Math.ceil(words.length/WPP)):pages.length,est};RES=null;
+  $("#docInfo").innerHTML=`<span>📄 ${esc(name)}</span><span>${esc(t("pl_i_words",{n:nf(words.length)}))}</span><span>${esc(t(est?"pl_i_pages_est":"pl_i_pages",{n:nf(DOC.pages)}))}</span>`;
+  $("#loadMsg").textContent=words.length?t("pl_loaded"):t("pl_empty");
+  $("#runBtn").disabled=words.length<20;renderAll();
+}
+async function openFile(f){
+  if(!f)return;$("#loadMsg").textContent=t("pl_loading");
+  try{const ext=(f.name.split(".").pop()||"").toLowerCase(),buf=await f.arrayBuffer();
+    if(ext==="pdf")build(f.name,await readPdf(buf),false);
+    else if(ext==="docx"){const p=await readDocx(buf);build(f.name,p,p.length<2)}
+    else if(ext==="txt"||f.type.startsWith("text/")){const s=new TextDecoder("utf-8").decode(buf);const pp=s.split("\f");build(f.name,pp,pp.length<2)}
+    else{$("#loadMsg").textContent=t("pl_badtype");return}
+  }catch(e){$("#loadMsg").textContent=t("pl_err_read")+" ("+String(e.message||e).slice(0,60)+")"}
+}
+$("#file").addEventListener("change",e=>openFile(e.target.files[0]));
+const drop=$("#drop");["dragenter","dragover"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add("over")}));
+["dragleave","drop"].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove("over")}));
+drop.addEventListener("drop",e=>openFile(e.dataTransfer.files[0]));
+[["#ownT","ownT"],["#ownA","ownA"],["#apiUrl","api"]].forEach(([id,k])=>{const el=$(id);el.value=store.get(k,"");el.addEventListener("input",()=>{store.set(k,el.value.trim());if(k==="api")webHint()})});
+function webHint(){$("#webHint").textContent=store.get("api","")?t("pl_s_web_api"):t("pl_s_web_links")}
+
+/* ---------- Suche ---------- */
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const own=(title,authors)=>{const ot=normW(store.get("ownT","")),oa=store.get("ownA","").split(/\s+/).map(normW).filter(x=>x.length>2);
+  if(ot&&normW(title||"").includes(ot))return true;if(oa.length&&(authors||[]).some(a=>oa.every(w=>normW(a).includes(w))))return true;return false};
+const phraseOf=(i,k)=>DOC.words.slice(i,i+k).map(x=>x.w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,"")).filter(Boolean).join(" ");
+async function qGb(ph){const r=await fetch("https://www.googleapis.com/books/v1/volumes?maxResults=5&q="+encodeURIComponent(`"${ph}"`));if(r.status===429)throw new Error("429");if(!r.ok)return[];
+  const j=await r.json();return(j.items||[]).map(v=>{const vi=v.volumeInfo||{};return{src:"Google Books",title:vi.title||"",authors:vi.authors||[],date:vi.publishedDate||"",url:(vi.infoLink||"").replace(/^http:/,"https:")}}).filter(x=>!own(x.title,x.authors))}
+async function qSci(ph){const r=await fetch("https://api.openalex.org/works?per-page=3&select=title,publication_date,doi,id,authorships&search="+encodeURIComponent(`"${ph}"`));if(!r.ok)return[];
+  const j=await r.json();return(j.results||[]).map(w=>({src:"OpenAlex",title:w.title||"",authors:(w.authorships||[]).map(a=>a.author&&a.author.display_name).filter(Boolean).slice(0,3),date:w.publication_date||"",url:w.doi||w.id||""})).filter(x=>!own(x.title,x.authors))}
+async function qWeb(ph){const api=store.get("api","");if(!api)return[];const r=await fetch(api.replace(/\/$/,"")+"/?q="+encodeURIComponent(`"${ph}"`));if(!r.ok)return[];
+  const j=await r.json();return(j.results||[]).slice(0,5).map(x=>({src:x.site||t("pl_s_web"),title:x.title||"",authors:[],date:x.date||"",url:x.url||""})).filter(x=>safeUrl(x.url)&&!own(x.title,[]))}
+async function check(i,k,src){let out=[];const ph=phraseOf(i,k);if(ph.split(" ").length<Math.min(k,6))return out;
+  if(src.gb)out=out.concat(await qGb(ph));await sleep(120);
+  if(src.sci)out=out.concat(await qSci(ph));
+  if(src.web)out=out.concat(await qWeb(ph));
+  return out}
+let STOP=false;
+async function run(){
+  if(!DOC)return;STOP=false;const min=+($("input[name=min]:checked")||{}).value||11,depth=+($("input[name=depth]:checked")||{}).value;
+  const src={web:$("#srcWeb").checked,gb:$("#srcGb").checked,sci:$("#srcSci").checked};
+  const k=Math.min(min,16),N=DOC.words.length;
+  const total=Math.max(1,Math.floor((N-k)/k)+1),n=depth?Math.min(depth,total):total,step=Math.max(k,Math.floor((N-k)/Math.max(1,n-1)));
+  const starts=[];for(let i=0;i+k<=N&&starts.length<n;i+=step)starts.push(i);
+  const hitW=new Uint8Array(N),srcAt=new Map();let done=0,q=0;
+  $("#runBtn").disabled=true;$("#stopBtn").hidden=false;$("#prog").hidden=false;
+  const mark=(i,res)=>{for(let j=i;j<Math.min(N,i+k);j++)hitW[j]=1;const prev=srcAt.get(i)||[];srcAt.set(i,prev.concat(res))};
+  try{
+    for(const i of starts){if(STOP)break;
+      let res=[];try{res=await check(i,k,src);q++}catch(e){if(String(e.message)==="429"){$("#runMsg").textContent=t("pl_limit");await sleep(4000)}}
+      if(res.length){mark(i,res);
+        /* zusammenhängende Passage: Nachbarn prüfen */
+        for(const dir of [-1,1]){let j=i+dir*k,g=0;while(j>=0&&j+k<=N&&g<40&&!STOP){const r2=await check(j,k,src).catch(()=>[]);q++;if(!r2.length)break;mark(j,r2);j+=dir*k;g++}}
+      }
+      done++;$("#prog i").style.width=(100*done/starts.length).toFixed(1)+"%";$("#runMsg").textContent=t("pl_prog",{n:done,m:starts.length});
+      await sleep(150);
+    }
+  }finally{$("#runBtn").disabled=false;$("#stopBtn").hidden=true}
+  /* Passagen bilden */
+  const pass=[];for(let i=0;i<N;){if(!hitW[i]){i++;continue}let j=i;while(j<N&&hitW[j])j++;const L=j-i;
+    if(L>=min){const srcs=[];const seen=new Set();for(let s=i;s<j;s++){(srcAt.get(s)||[]).forEach(x=>{const key=x.url||x.title;if(!seen.has(key)){seen.add(key);srcs.push(x)}})}
+      pass.push({a:i,b:j,words:L,page:DOC.words[i].p,srcs})}
+    i=j}
+  const checked=Math.min(N,starts.length*k+(q-starts.length)*k);
+  RES={date:new Date().toISOString(),min,depthLabel:t(depth===80?"pl_d1":depth===300?"pl_d2":"pl_d3"),src,checked,total:N,pass,demo:false,web:!!store.get("api","")};
+  $("#runMsg").textContent=STOP?t("pl_stopped"):t("pl_done");renderAll();location.hash="#s3";
+}
+$("#runBtn").addEventListener("click",run);$("#stopBtn").addEventListener("click",()=>{STOP=true});
+
+/* ---------- Beispiel ---------- */
+function demo(){
+  const pages=[17,42,86,112,137],wc=[320,185,124,78,35];
+  RES={date:new Date().toISOString(),min:11,depthLabel:t("pl_d3"),src:{web:true,gb:true,sci:true},checked:72500,total:72500,demo:true,web:true,
+    pass:pages.map((p,i)=>({page:p,words:wc[i],srcs:[{src:t("pl_ex_src"),title:t("pl_ex_title",{n:i+1}),authors:[],date:"",url:""}],ex:true}))};
+  RES.matchWords=4350;RES.count=37;renderAll();location.hash="#s3";
+}
+$("#demoBtn").addEventListener("click",demo);
+
+/* ---------- Anzeige ---------- */
+let OPEN=-1,VIEW="hits";
+function webLinks(ph){const q=encodeURIComponent(`"${ph}"`);return[["Google","https://www.google.com/search?q="+q],["Bing","https://www.bing.com/search?q="+q],["DuckDuckGo","https://duckduckgo.com/?q="+q],["Google Books","https://www.google.com/search?tbm=bks&q="+q]]}
+function renderRes(){
+  if(!RES){$("#resHead").innerHTML=`<p class="muted">${esc(t("pl_nores"))}</p>`;$("#stats").hidden=true;$("#mH").hidden=true;$("#matches").innerHTML="";$("#pdfBtn").disabled=true;return}
+  const mw=RES.matchWords??RES.pass.reduce((s,p)=>s+p.words,0),cnt=RES.count??RES.pass.length,pct=RES.total?100*mw/RES.total:0;
+  $("#resHead").innerHTML=(RES.demo?`<p><span class="demo">${esc(t("pl_demo_tag"))}</span> <span class="muted">${esc(t("pl_demo_p"))}</span></p>`:`<p class="muted small">${esc(t("pl_res_meta",{d:new Date(RES.date).toLocaleString(LOCN[LANG]),min:RES.min,depth:RES.depthLabel}))}${RES.checked<RES.total?" · "+esc(t("pl_sample_note",{n:nf(RES.checked),m:nf(RES.total)})):""}</p>`);
+  $("#stats").hidden=false;
+  $("#stats").innerHTML=`<div class="stat"><b>${nf(RES.checked)}</b><span>${esc(t("pl_k_checked"))}</span></div><div class="stat"><b>${nf(cnt)}</b><span>${esc(t("pl_k_pass"))}</span></div><div class="stat"><b>${nf(mw)}</b><span>${esc(t("pl_k_words"))}</span></div><div class="stat ${pct>=5?"hot":""}"><b>${pct.toLocaleString(LOCN[LANG],{maximumFractionDigits:1,minimumFractionDigits:1})} %</b><span>${esc(t("pl_k_pct"))}</span><div class="bar"><i style="width:${Math.min(100,pct*5)}%"></i></div></div>`;
+  $("#mH").hidden=false;$("#pdfBtn").disabled=false;
+  $("#matches").innerHTML=RES.pass.length?RES.pass.map((p,i)=>{const s=p.srcs[0]||{};return `<div><button class="m" type="button" data-mi="${i}" aria-expanded="${OPEN===i}"><span class="pg">${esc(t("pl_page",{n:p.page}))}${DOC&&DOC.est&&!p.ex?"*":""}</span><span><span class="src">${esc(s.src||"")}${s.title?" · "+esc(s.title):""}${s.date?" · "+esc(s.date):""}</span></span><span class="wc ${p.words>=LONG?"r":"y"}">${esc(t("pl_nwords",{n:nf(p.words)}))}</span></button>${OPEN===i?detail(p):""}</div>`}).join(""):`<p class="muted">${esc(t("pl_nohit"))}</p>`;
+}
+function detail(p){
+  if(p.ex)return `<div class="det"><p>${esc(t("pl_ex_det"))}</p></div>`;
+  const txt=DOC.words.slice(p.a,p.b).map(x=>x.w).join(" "),ph=phraseOf(p.a,Math.min(16,p.words));
+  const srcs=p.srcs.map(s=>`<p><b>${esc(s.src)}</b>${s.title?": "+esc(s.title):""}${s.authors&&s.authors.length?" – "+esc(s.authors.join(", ")):""}${s.date?" · "+esc(t("pl_pub",{d:s.date})):""}${safeUrl(s.url)?`<br><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>`:""}</p>`).join("");
+  return `<div class="det"><p><mark class="${p.words>=LONG?"r":"y"}">${esc(txt.length>900?txt.slice(0,900)+" …":txt)}</mark></p>${srcs}${RES.web?"":`<p class="small muted">${esc(t("pl_more_web"))}</p><div class="acts" style="margin-top:6px">${webLinks(ph).map(([n,u])=>`<a class="btn sm" href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div>`}</div>`}
+$("#matches").addEventListener("click",e=>{const b=e.target.closest("[data-mi]");if(!b)return;const i=+b.dataset.mi;OPEN=OPEN===i?-1:i;renderRes()});
+function renderText(){
+  const box=$("#text");
+  if(!DOC){box.innerHTML=`<span class="muted">${esc(RES&&RES.demo?t("pl_text_demo"):t("pl_text_none"))}</span>`;return}
+  const cls=new Array(DOC.words.length);if(RES&&!RES.demo)RES.pass.forEach(p=>{for(let i=p.a;i<p.b;i++)cls[i]=p.words>=LONG?"r":"y"});
+  let out="",cur=null,lastP=0,shown=0;const ctx=30,MAX=60000;
+  const near=new Uint8Array(DOC.words.length);if(VIEW==="hits"&&RES&&!RES.demo)RES.pass.forEach(p=>{for(let i=Math.max(0,p.a-ctx);i<Math.min(DOC.words.length,p.b+ctx);i++)near[i]=1});
+  const any=VIEW==="all"||(RES&&!RES.demo&&RES.pass.length);
+  if(!any){box.innerHTML=`<span class="muted">${esc(RES?t("pl_nohit"):t("pl_text_wait"))}</span>`;return}
+  for(let i=0;i<DOC.words.length&&shown<MAX;i++){
+    if(VIEW==="hits"&&!near[i]){if(cur){out+="</mark>";cur=null}if(i>0&&near[i-1])out+=" […]\n";continue}
+    const w=DOC.words[i];if(w.p!==lastP){if(cur){out+="</mark>";cur=null}out+=`<span class="pb">${esc(t("pl_page",{n:w.p}))}${DOC.est?"*":""}</span>`;lastP=w.p}
+    const c=cls[i]||null;if(c!==cur){if(cur)out+="</mark>";if(c)out+=`<mark class="${c}">`;cur=c}
+    out+=esc(w.w)+" ";shown++}
+  if(cur)out+="</mark>";box.innerHTML=out+(DOC.est?`<p class="small muted">* ${esc(t("pl_est_note",{n:WPP}))}</p>`:"");
+}
+$("#onlyHits").addEventListener("click",()=>{VIEW="hits";$("#onlyHits").setAttribute("aria-pressed","true");$("#allText").setAttribute("aria-pressed","false");renderText()});
+$("#allText").addEventListener("click",()=>{VIEW="all";$("#allText").setAttribute("aria-pressed","true");$("#onlyHits").setAttribute("aria-pressed","false");renderText()});
+
+/* ---------- Bericht ---------- */
+function report(){
+  if(!RES)return;const mw=RES.matchWords??RES.pass.reduce((s,p)=>s+p.words,0),cnt=RES.count??RES.pass.length,pct=RES.total?100*mw/RES.total:0;
+  const srcN=[RES.src.web&&t("pl_s_web"),RES.src.gb&&"Google Books",RES.src.sci&&t("pl_s_sci")].filter(Boolean).join(", ");
+  $("#report").innerHTML=`<h1>${esc(t("pl_rep_h"))}</h1><p>${RES.demo?`<b>${esc(t("pl_demo_tag"))}</b> · `:""}${esc(t("pl_rep_doc"))}: ${esc(DOC&&!RES.demo?DOC.name:t("pl_ex_book"))}<br>${esc(t("pl_rep_date"))}: ${esc(new Date(RES.date).toLocaleString(LOCN[LANG]))}<br>${esc(t("pl_min"))}: ${RES.min} · ${esc(t("pl_depth"))}: ${esc(RES.depthLabel)} · ${esc(t("pl_src"))}: ${esc(srcN)}</p>
+  <div class="k"><div><b>${nf(RES.checked)}</b>${esc(t("pl_k_checked"))}</div><div><b>${nf(cnt)}</b>${esc(t("pl_k_pass"))}</div><div><b>${nf(mw)}</b>${esc(t("pl_k_words"))}</div><div><b>${pct.toLocaleString(LOCN[LANG],{maximumFractionDigits:1,minimumFractionDigits:1})} %</b>${esc(t("pl_k_pct"))}</div></div>
+  <h2>${esc(t("pl_found"))}</h2><table><thead><tr><th>${esc(t("pl_page_h"))}</th><th>${esc(t("pl_words"))}</th><th>${esc(t("pl_rep_src"))}</th></tr></thead><tbody>${RES.pass.map(p=>`<tr><td>${p.page}</td><td>${nf(p.words)}</td><td>${p.srcs.map(s=>`${esc(s.src)}${s.title?": "+esc(s.title):""}${s.date?" ("+esc(s.date)+")":""}${safeUrl(s.url)?`<br><a href="${esc(s.url)}">${esc(s.url)}</a>`:""}`).join("<br>")}</td></tr>`).join("")}</tbody></table>
+  ${!RES.demo&&DOC?`<h2>${esc(t("pl_rep_text"))}</h2>${RES.pass.map(p=>`<p><b>${esc(t("pl_page",{n:p.page}))} · ${esc(t("pl_nwords",{n:nf(p.words)}))}</b></p><blockquote class="${p.words>=LONG?"":"y"}">${esc(DOC.words.slice(p.a,p.b).map(x=>x.w).join(" ").slice(0,1500))}</blockquote>`).join("")}`:""}
+  <p class="note">${esc(t("pl_law"))}</p><p class="note">Lesezeichen · ${esc(location.hostname||"eu-b2r.com")}</p>`;
+  setTimeout(()=>window.print(),50);
+}
+$("#pdfBtn").addEventListener("click",report);
+
+function renderAll(){renderRes();renderText();webHint()}
+(async()=>{
+  try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){I18N={}}
+  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
+  const TL={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};
+  LANG=saved||(m0&&TL[m0[2]])||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();renderAll();
+})();
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+}
+</script>
+</body>
+</html>
