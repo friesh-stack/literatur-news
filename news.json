@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-11T07:19:05.836242+00:00",
+ "aktualisiert": "2026-12-11T08:27:46.464193+00:00",
  "beispiel": false,
  "meldungen": [
   {
@@ -71,15 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeUFRc29ZVFdLYXN0NUdzSjdHQTVOZy1lbE92bklXSVVIYk1pNE5LUFMzSFdud2xtazgwSHc4S3NSSEM2ODBMZTdQam4zeEN6RHA1elhPcmxXemx6c1dZS2pMdC1QT3Q0aFpfTXVVeWZGYzZ0VjN6ZUxlYU1WVUhyaXA4Zm1QVHZZU1ZGTXZBRTl2ODg?oc=5",
    "datum": "2026-12-10T17:34:06+00:00",
    "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Sherlock Holmes als Weihnachtsdetektiv (musikalisch-umrahmte Lesung)",
-   "quelle": "Stadt Dinslaken",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaUtDcTNKS0E2a0pCUXFZbXlSSGxrc25MMWtwM3hTWEwwVUk3UXMxVnVXVlMtc2xGT0xIaUt5alRMV0gtVm1tT2NBdk04WXpYb0R4ZzdjVkhmWDFfOVpqMWlEdEkyUGJfMWdEYnBBOEloZXN2UTlDVm9zSTBxQmdpMVNPOEh6WUM4azBwbWdYU21ha3VueXJzM0NOUTFVeGFXWHN1UC1vTWRwa0loMEV6djRtWVBER0xPSGlj?oc=5",
-   "datum": "2026-12-11T01:41:38+00:00",
-   "land": "AT",
    "region": null,
    "international": false
   },
@@ -165,6 +156,24 @@
    "international": false
   },
   {
+   "titel": "Cyril Collot, écrivain et expert football, est l'invité de Bonjour Lyon",
+   "quelle": "BFM",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWkp1YWs5dmlaZEc4QjBmeUtHZDFEMEZIMDBwQl8zQlhEV2pTNl9lZ3Jfd0FpWVZrSy0tVXpXVmpNRXN2NDdqWUZ6dnVGQXFpdEFvZVdsekhrWld5bWk0Ulg5ZUQ1ZUNrckdPSko4VERrQmt1bDlGZXBmLUxab2FRMUpVSjR3Z29fSmNRek5vODBVTmh0UGFoVFRTcU9LN1NHMHhnMkQtbFFaYm5BYWJnMEYwbnpNalU4Q0p2eXBEYUVidU5RTWx0amxPemQ2M1M1MXVNWDh6MkI0UXRhY2M2TE5LdnZQVG1Q?oc=5",
+   "datum": "2026-12-11T07:50:34+00:00",
+   "land": "FR",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Les beaux livres de littérature sélectionnés par « Le Monde des livres » : Boris Vian, Jules Verne, Saint-Exupéry et Riad Sattouf",
+   "quelle": "Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbzVMRXpwb21YUC15djJCWW5aLWtuN0FYcGpTemFRUU02OTZvaWd6d3poektlUDNsSTd5OHpFU19JYUlIbWNudlpEeFVISVhoa2VrZUlOX2tmLVAwZXc0V0RNM0N1ZkVYVkYwRlFBb1NGMUdENmdwRDVHSHVIQklMWjFrNWdZUGhvTlhfaklsQmtIeklSaFVKT3pSMHo5YVFOOEtfQlJ5SlhESHBVZHlVSTl4dUlsejNJNHBFeHdpTWxaQm1aQTVGdE1ieUdFQzUxMGd5X1hOYVMwZUtCOEdLS1Q3aHRtTDR6Q1Q5YWVGeDhQNHpTVmhKTm1DYzRZN0JSS0t2WVdiZDVQZ2tPc3dJdmNJdUVXMFk?oc=5",
+   "datum": "2026-12-11T07:06:54+00:00",
+   "land": "FR",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Rue du Monde : des grands livres pour les petits",
    "quelle": "Politis.fr",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPci1Fem12RXV2SHcwN0hKU1BUTWxZYzJ0ZFJDdlRpeEI5MmFvNkNlVFJPejlXU2I2VVNIVWczREpXLXZVQWhpUFhTRFRDSzRFYnhDaXNrRC1PNW9pZVE4NVJFdTlrUkg4Yk5ndHhpcnAyWHNQRTE5aHRjSEJtaUxkWjNGeWNMVEcwRlRBaWMzaXJwSUZFb3hEMGdDOFhDaWJM?oc=5",
@@ -194,17 +203,17 @@
   {
    "titel": "Quintin. L’écrivain Mickaël Gendry sera au Marque-Page, samedi",
    "quelle": "maville.com",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORmZVR2czdmV3TEtTZWc0MXZDbnlybGpMRkRpUDFyQXdobVRFeUZoRlZDZ3NsMUlpdzdEOGt4dVRnTExPOFJKaWZGVG9rWWVZZFpoRlNuTFRVMldjTENlU1h5U2NOTlBDTnkxak51QVV1WTI0VzZaMVc4TWhwdC1HVnpkZ05GZHgzOUxDQ2lOWmljSnFzc3Y5RDk5VFB5YjZIaXQxWUVQUHRnMWp2VXFyNWhCaE5yZnpDeFVaby12aEJvQQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMTF2Uk16d3RVZHVoWDUwb3NPbnhINzNfSmI1Y2V3REFBU3N6ZzRQZW1GdzYyS2xzbExpNUEwZDUzZ1pKb3V5dnJBU0FoQUxQNzdCNzBienE3VTUyV19tYUZ6LUlpenktNDhtbzFHeG9yR1ltZkVEdjVCeWZURjFuc1QxWmdxYVYzZGR1aUFyT0NNWnhSMUtQTm8xR0hEblc5NnQ4d25VU05qaHViZk9RNWIwQlhkNzExOWQ3QnRmVWR3eHc?oc=5",
    "datum": "2026-12-11T06:24:00+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Les beaux livres de littérature sélectionnés par « Le Monde des livres » : Boris Vian, Jules Verne, Saint-Exupéry et Riad Sattouf",
-   "quelle": "Le Monde.fr",
-   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNbzVMRXpwb21YUC15djJCWW5aLWtuN0FYcGpTemFRUU02OTZvaWd6d3poektlUDNsSTd5OHpFU19JYUlIbWNudlpEeFVISVhoa2VrZUlOX2tmLVAwZXc0V0RNM0N1ZkVYVkYwRlFBb1NGMUdENmdwRDVHSHVIQklMWjFrNWdZUGhvTlhfaklsQmtIeklSaFVKT3pSMHo5YVFOOEtfQlJ5SlhESHBVZHlVSTl4dUlsejNJNHBFeHdpTWxaQm1aQTVGdE1ieUdFQzUxMGd5X1hOYVMwZUtCOEdLS1Q3aHRtTDR6Q1Q5YWVGeDhQNHpTVmhKTm1DYzRZN0JSS0t2WVdiZDVQZ2tPc3dJdmNJdUVXMFk?oc=5",
-   "datum": "2026-12-11T06:00:10+00:00",
+   "titel": "Littérature : l’œuvre de Rabearivelo à portée de clic",
+   "quelle": "Newsmada",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWRHV0tOUmRIOUhVNHZNcmFleEhCbWRGYmJVQjVoUUtNR2ZTNlBmRUYwTXpWSndENWpKQ3pmOHR6M0tQSk5JbXctT1JyRFlBYVFuclZNeHNSZTlja1IteG5kelBzaWJyOVFGYlBIaGNTTWpiU2Q4enJaNkNCWGZqTndxcXp5bTlNelQwZg?oc=5",
+   "datum": "2026-12-11T05:54:42+00:00",
    "land": "FR",
    "region": null,
    "international": false
@@ -219,20 +228,20 @@
    "international": false
   },
   {
-   "titel": "\"Petite, je voulais être écrivain. Ou écuyère de cirque\" : Flavie Flament reprend la plume dans \"La Parole\", un nouveau livre pour dénoncer les violences sexuelles, dix ans après \"La Consolation\"",
-   "quelle": "franceinfo",
-   "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOb2d2eHA3VUlJTVphQ0FNT3p4b1ZZSzdzOTY4T2NpSXZUaHAxcDBpZUVQOXpLdWdKazBLMUN1R1RJbUpnTl91UEhjZWxvY2ZXZ2tidTVnb0UwTzFPVzJLOHZXaFNvWmRONkhfMTF6a0JSa1VYT0xOUlEtY2pnQXY4a0tGamw5cU1BcjRRZHdFWHU2aW9JX21SeUdBd2t6ZzNydTBqX2dPRGRnYnpCX21ybl9aek40VDZLUXVyTmRuNG9qLUZpVUQyS1RMbFBsVTJOeHk1Q0ROWi0xZ0RlMVhIRmlUZ1pSUmlLQVdfZzZ5ZVgtaVNGZHFVNHhIN3JSWDRiWll6QTBwT25lYU0zWGxITG83NHN1YjlZcm51Yld3ZlhZMFZZdmVldnZRV0ltWkkzLXZJUVR6emRScm5wdnBVajJ1WUxEeDRBQzhJY2J5V2x2RzhPT2l1ZGZyUlJDLWVWcEc2RU9n?oc=5",
-   "datum": "2026-12-11T05:00:02+00:00",
-   "land": "FR",
+   "titel": "Arturo Pérez-Reverte (75 años), escritor: \"A la novela como soporte físico de papel e imprenta y tinta le quedan 10, 15, 20 años\"",
+   "quelle": "El Confidencial",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQa2VKZmFfc0pEUHZBQTNsdTlVc01Oem5aQndLZ2I3SUtiSHA5c2lFUzRnRGh6STBGdU1Ud01vZlNGQk1CNko4eE5RalJYbFNiUE9QY0tzYnh3d2NEcW16dlFuNVlRNlFEMzhZR2RVMFdiT2dwQ3lvSXpTN1F4OGM2dFFBZUx2WEx1dlUydHpkaDBnLW0zUDE4TDlTN2N5cVotVkkzZW1ra1FvTjIxSWRjb2lFaFltTUxtcTg2OFVQN3E4Y1RuTkE?oc=5",
+   "datum": "2026-12-11T07:45:00+00:00",
+   "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "Mazamet. La littérature avec humour et panache avec Jean-Michel Cormary",
-   "quelle": "ladepeche.fr",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzlsT29zZnNMRFFQcjlhN1dHazg2SnRyYzRXTGc2LU5HUlVtUkZIMlpkNEUxc2EwdnJDaTJSZlZ0b3BnSWg2ZHViSFlEZThfdmVienNOR2lBTVVUczZKSHdMTVF3X2pBbFI0SG1QNHUzSmlKZ0Zla3hPZGF5NXV2RE5LRDBtYjN4aGE3c2hmOUV2VzExZVdSMzdGeURZQnZuemFILUNCejExUGJ0Q3Q5dw?oc=5",
-   "datum": "2026-12-11T04:15:00+00:00",
-   "land": "FR",
+   "titel": "Daniel Escandell, nuevo Catedrático de Literatura en Salamanca",
+   "quelle": "boletinbien.com",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeWNfcHFlWnhFX0NHM24xYS1OeGt4clh5R2o1V3BxSTZlWHpuTDg2N0kwaDNwU1U0VERZdno4aXIxUnJwanVFSzJhX0ZyaE5pRHYyR2tvRkdoMG1MazVCVjl6R0lXNDZLVDlrNnlNTEU5U25nV2hlSGE5bnNwNXB2dUpDbks1RUdCNlFZNm1EMXZXOHpyNUpZZmN1SnZKR2tvUENBcFdJckxvRzdjSzFCU256bXB4Vm5RMVJmaTdiQndmYkQ3WFY0RFd6eGlYTTYxVnJVay10OXY1eFZJTzd2VmlNWQ?oc=5",
+   "datum": "2026-12-11T07:29:34+00:00",
+   "land": "ES",
    "region": null,
    "international": false
   },
@@ -241,6 +250,24 @@
    "quelle": "Inout Viajes",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcS16cGdlQzZjY2YtQUxuMl9nMkVaQVBvaUxOVGVGX1VrZldIOWstUnI5QzdQa2dEZ0k4LUxmVFFyN1BYSHV4TzJhVElrMWdyYUlSLVoxVFhVWFViN1F0MnlfTlhFMVNmNHFEQ3JKbWsxLWplZEJNTGpkNDNxMllXM29pNFozaDhwVnRQclltSUxaTlYzdnp5OWtyOXFFRl82cGZaeDlXNFAwYkp1cmdwd0hGTElHTGJqOUdUekRFQnBsMzBvQjl4SG1PQ2xfMTg?oc=5",
    "datum": "2026-12-11T07:17:00+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Ponencia El edadismo, la familia y las relaciones intergeneracionales, de Jesús Benitez Benitez, abogado y escritor",
+   "quelle": "MiCiudadReal.es",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeC1ELVhIUnZRbmFqU3VCR3ZZamNJZS1tT2VjQVpiYjRKMnFidVJOU0RydjNzb1dvanV4STJScGZMenZtV2hnY1pGOUg0TGd3b2NsbHQtN2lmWEZVaWZUZllONzVCT19wTGFHWXBnU05vZEI0ZVVWYkFzTnlsUmdjWTJXclhuVFJJYVhXNXhzVDlHcTJGemxHb3hmWjZ5TkVXRjJmRlg1OTRndlRjazRLaFBFZDRLVC0ycDFQZFRoTmc0YXlkLTVPWndPUV9uc3pLTTJWa0NZbUJCcVZsbFdlYjBKMEp4amM?oc=5",
+   "datum": "2026-12-11T07:14:51+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Arturo Pérez-Reverte (75 años), tras las elecciones en España: \"Un país en el que los que votan son analfabetos no tiene solución\"",
+   "quelle": "Heraldo de Aragón",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZkF3X3llSVdSX2RvTjF0UVFDSy1vZVc3dE05Umd0SExvR2oxZkhVMUhHRVVFQTR0MUdDVTdmTDRZVnYtUDlJSjZNVGo0NjJjVEtaX2U1NDFEMFdTR3Z0Nkd2ZXJrNURJcjZfS25HTUlUXzd5S0pmbkpYYnd1YkJvdldBTnVaRnBCc1RmMUhGTVJFNFlMaVl0VkhDdHZRbUVwR3IwOUo0TDF6Ym1OeXBjY1AwXzZMdUtmRnZGMmRady1KY09HOVdmSVdQeVBkcjliUVo3a3ZxUkhVUnZwZk1KRHVn0gHnAUFVX3lxTE5hZ0V3b2lEZlJjZXZ2RmtuaUpOelN5YUFDQ0ZmRl9pM3o3RVZ6dS1yWEdISVBYTVNxMmNnNGVIeGpMVDNGNHhvb19rSlB2b2RCVVExX0l5UWtRYjE3MUtraks4OFlhWHJZX3RiM2NNcUQ3S2FuWktBaG5kdXY4ZlB1T2Z6MHFXSDlhVlF2NWtvaEF3UGM0cUhIRGxGQm03a1gwUjNnb2ZTd3pnblNXZDlFMmc0Yl9IeE5Dem1zN3RrUmZoYUFvb2lNQVRDRXE4Ml8yREZBa0h6YlF1ZDFDdmltV2VIUVgxaw?oc=5",
+   "datum": "2026-12-11T06:59:14+00:00",
    "land": "ES",
    "region": null,
    "international": false
@@ -266,53 +293,17 @@
   {
    "titel": "Carlos Bardem encuentra en Badajoz el escenario \"trágicamente perfecto\" para su nueva novela",
    "quelle": "La Crónica de Badajoz",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeUhoSENWRGlGTmJFM1V4SEV0WEg2eWd4cHBITXBjcXQ0aVVyekUzNHBscE1hUXA4eVlMdHVBbVFlRGhla2Y0VlFnbkwxdllMMVo2ZHdlSElrck5tOUJaQVdnNEhCTllydHVoU3RjT3ZFYUVXYTlJYXFSbExLTnkxVHNLc0ppemRjQW92X1YxU3BSdHY2SmFHbmJBWU0xNWxZQUFpVDdod0FqZVJ30gGyAUFVX3lxTE1YOG52NWkxME1haVg3M2ZCUWdaZGhIVGxwMnVGWk1MNzBJZnJTMFVNbGlNRUlyWUJqdkNSbUJYUFd3WDY1YndrQjZrclp2d0pwa3pkazhxOWxDLVBLa25JSDBlZ3dwc1RKZU5ONHJVaVFLU1ZtNG92SUp0Rjl5cEV4QmV2MS00WGJBU1FTU085WXp2clltNHdsNXdBdEl6eENqZ05FMmZvNWROTl9RWExQc3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDhudjVpMTBNYWlYNzNmQlFnWmRoSFRscDJ1RlpNTDcwSWZyUzBVTWxpTUVJcllCanZDUm1CWFBXd1g2NWJ3a0I2a3JadndKcGt6ZGs4cTlsQy1QS2tuSUgwZWd3cHNUSmVOTjRyVWlRS1NWbTRvdklKdEY5eXBFeEJldjEtNFhiQVNRU1NPOVl6dnJZbTR3bDV3QXRJenhDamdORTJmbzVkTk5fUVhMUHN30gGyAUFVX3lxTE1YOG52NWkxME1haVg3M2ZCUWdaZGhIVGxwMnVGWk1MNzBJZnJTMFVNbGlNRUlyWUJqdkNSbUJYUFd3WDY1YndrQjZrclp2d0pwa3pkazhxOWxDLVBLa25JSDBlZ3dwc1RKZU5ONHJVaVFLU1ZtNG92SUp0Rjl5cEV4QmV2MS00WGJBU1FTU085WXp2clltNHdsNXdBdEl6eENqZ05FMmZvNWROTl9RWExQc3c?oc=5",
    "datum": "2026-12-11T06:05:08+00:00",
    "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "Luis García Montero: \"Tuve una infancia muy de barrio y de una España subdesarrollada\"",
-   "quelle": "ELLE",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmhVLWlpdjRYZ3BQOWprUGFCeWJuWlRDMlBPVXNFOVpycWhxb1ZTTHZRZjBKcFNxeEk1czYyZTVDeTg5TGlla3hrd0FMQUhnZlZyX1VWOGFjV3VSQXA2TVdMcWlWQnQ1NV9qd3FUdDZsck82TjE0eUxFQy11dHhKX1FDdlNQWnctWjdEbmg2TU9QeC15bWJsNmNtSklDcTI1N0lucHE4TzNNN1pJSWJTNktDNHg?oc=5",
-   "datum": "2026-12-11T06:04:01+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Javier Cercas: \"El caso de Gonzalo Suárez es el de un escritor pionero que se autoexcuyó de la literatura\"",
-   "quelle": "El Mundo",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNW00UkthTzBwc2hBdEpJcWpOMm1CT2htRDZicDFCSTc2Rm50aTk5TnFodURBWk5zbUtJVkNOMks3STBObTNqVExBMWpYQWZ5Tm5JcTVQcHVOU2tTWDkzeVhwSWRWeU5qUjBzckIxQ25LR0VLbnJSdWpvemdGMDI1TkIzY1ZnUVJSV1HSAYoBQVVfeXFMTVFiVlNFTjdNdmZrQlVrQUFnRUNzNlpOU2VjdnVBc3NQTWxRb1dHcnpDNGxvQTFIQ2RYd1gtbkkwUVlVUUxESTlIZzdSVEVFWEUzXzlPTnhHNnpjYzdRYnFnamVGcnpDa3BlWHBxdWVFeE5FNnAtTjVDS3BsNURmX25KMjhvb0NFSWFB?oc=5",
-   "datum": "2026-12-11T06:03:52+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Toromítico publica ‘El pirata garrapata es faraón en tiempos de Tutankamón’, del escritor Juan Muñoz Martín",
-   "quelle": "21Noticias",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTE5jVWowc0QzNWdicG9Md3hadUZDN2p4UVprTkc2c0k1b1F0ZmxyVUpWeEktZTFYZkVIakRxRUk3aUNHdVA2Qjk2ZDZoOTd0WDNvY2VpVXVOdDJXTkxaQUtpT3d4RlVPaXBzamc3S0VTMFZGUmhRSFhRTVF6TFVyYkhhTWtCRmVRUGJUSXB4YzBhT3N5TVlIZDB5R3E1d21VRGxfT2tWRS02WGdaVy12Smhpa29qM2JiZWRPS3VXS19ZRVlDM3JLU2N6TGU1ZW8xaldXVl9n?oc=5",
-   "datum": "2026-12-11T05:09:00+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Amara Castro Cid vuelve a Santiago este sábado con su nueva novela: \"La emigración siempre fue un tema que me fascinó; escuché mucho a los mayores\"",
-   "quelle": "El Correo Gallego",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMnI5aUx3ZkVlVklDdzR2Q2k5cjFYdHdMaFZZRHhMZ2VWVzd2RVNIODlpVW5LYnZaXzdKUlZNN0pzZHNGdnN0VzZZYnF6Rm5zNUVuQ3B2TmJydm1aT0pyazhMeUlMcWppU2RBT0daZ3FXWTdEMmpUcHVIVlM2b3Uwdm1xU3Y4clR1RzBkWGkzc2ZBbGxlc1NkRWJHM04xS3fSAaQBQVVfeXFMUDZhdHIzbllUeEJDQ2stQXJHNXY4dUVLTUI2R3FsaWFYQl81MExrNlFabG1SaXJJODhZbWNtMmdJRm82VXZCaThRUWc1RUJZVzlIdTNMM05EZy0weWtLRzF5eG82d2tyakN1bFRNRVZONkh0ZzFCNkJTbnhCUnpWR01DVTVfTTUtNTBTb0lSVU5lQUxIV0NlRjdPTXV0YnBwZFR5Nlc?oc=5",
-   "datum": "2026-12-11T05:01:33+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Det naive håpet",
-   "quelle": "Klassekampen",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSFcxSC1mSWNQaHhLZjh1eDNPVXMtc2pGa0hEYnplSDg0UVpfQVh1a094c3hYMi14NWw3OWNnT05qZ185UjdHTmgzTEFyRjktVjBuNFNscTZ0REZHOEF3dnk5RzdKRHoyRGpR?oc=5",
-   "datum": "2026-12-11T06:27:17+00:00",
+   "titel": "Åpent for å nominere – hvem bør bli Årets kven 2026?",
+   "quelle": "Ruijan Kaiku",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0RiMXdIZ0VzeUkzcmxtLUhEd1JGTHdlZHFNSlFXdHRIOTRyZVZ2LVZ2d29xTktNT3RXc0FoUU1aZ1VuclpCTGFsYnhoU193U1RsOU9RV3I4M1dzbUgxQk91alZ1ckMySkppTW11YXpraFdqRndfWXA1R2V3blMyclhMSFg?oc=5",
+   "datum": "2026-12-11T08:03:07+00:00",
    "land": "DK",
    "region": null,
    "international": false
@@ -355,9 +346,9 @@
   },
   {
    "titel": "Ti års tilleggsstraff for Rushdie-angriper",
-   "quelle": "Radio Haugaland",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PNjd1SXpDMnBhYjJ1N1JfN3Fxb1NNVW0ycDZmMGdDWndFdnpDNTBKcnFxbEdPbHhyRzdDNzhqNFVxQkh4Z283ZHlyYkttd1NJY0ZFQmJTVllCd210UjJQNlc5R2FMdlBsOGtfVXR3?oc=5",
-   "datum": "2026-12-10T22:59:50+00:00",
+   "quelle": "Aftenposten",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHBabDI1cU5iTnNiZl9XazdDZ09qRkZINVBSWVdTaXpLYnpTVjBmVTR3b2ZiU3VkQ2ZmckJDUFFDbzJkemdYNnJLTVZBMk42aFFubUNINzF6WlZKM2VBdUxSRlo1RmxZVDB5NjJTemppYkR2Y29pLUNBV2F3azhyOUIyQTZQNHE0cGVSWG1HMA?oc=5",
+   "datum": "2026-12-10T22:52:05+00:00",
    "land": "DK",
    "region": null,
    "international": false
@@ -381,10 +372,10 @@
    "international": false
   },
   {
-   "titel": "Anne Carsons frack inför nobelmiddagen följer klädkoden",
-   "quelle": "Sveriges Radio",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQV0dsTlNEdk5MLVJTb2RNRlVPVS1ERk9oam9XcHU5ajktSTBqOHdjSDQ2U0VUOFpaTU9ISGtUSzZ5WmpLeHFDUy1vSlJjREp0VE00czU2R0hnZU9BMV9NZFdCOG5JaTRnTGJVa1d4M3JpZ0xfcjROX3FJMzFjNlRVOUJacXg4VlZ6dTVpZFhjWWg2SDVGSG1Z?oc=5",
-   "datum": "2026-12-11T05:49:53+00:00",
+   "titel": "Albert Bonniers Stipendiefond för svenska författare: 2026 års mottagare",
+   "quelle": "Albert Bonniers Förlag",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUXNKRGhRcXBLYTR2RHlUSTJsTzJTQmpRRVlfbk0ydnNzV0RXWVNsM29KZ21VeE5PQ1ZQWFBOVUpKdlktbnZodWhkbjAtYWpvcXhNZnpaWW85TGhFQldNb2dkVDFDRENZNzRwQkZuUUMzVnFTRWNCanJLeWp3dGFoZjkzM2dCWlRfMm5KRTc2bnFfcWxyX2F6TWlad1RjTFlGN2psdmdhZ2dYWnVtUzhqUjZoYjRwNEU?oc=5",
+   "datum": "2026-12-11T07:23:54+00:00",
    "land": "SE",
    "region": null,
    "international": false
@@ -392,8 +383,8 @@
   {
    "titel": "Pengatjänar-året, varför skånska författare dominerar och tjejers höga IQ",
    "quelle": "Aftonbladet",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51cWNoQjlnZ1RObmY2ZmlCekw1d2wxcGE3T1FvZElMZVdiQ3k5Q1NQXzN6dFIwd00yU1BIN1p5Umw1MnJ6OS0wY0x4ekNGZkVYU0Z1OVBzRlpQb3pMWFdr?oc=5",
-   "datum": "2026-12-11T05:02:21+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82SWxrRjdWc3VWTVQ5QlNEM2NScUVfVWtidzl5Smt3d3M1LUtmSWhHeldBU002eHlyVVc0X2lUY3pEcjBSWVNDeEszRHk5VEhuYWswNGRScjN1U1R4WVVaUUFXcmg2UQ?oc=5",
+   "datum": "2026-12-11T05:45:10+00:00",
    "land": "SE",
    "region": null,
    "international": false
@@ -440,15 +431,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMXlCd0N3anRqRFNyeDd1TnlEdzc4YlFtY3N4SXp6WlVrS2lBTlVyTEctWTdXTURaQ3VsV3BRUllYYVVZN3RZRHZxSHN1RGlzMTd2ZUVDYko1TUlQMjhJcEJsaXU0emZsSXJ2eUdWOV9KNWFrZmF5Z3Qyb2FKZENwRFJjeml6c2xv?oc=5",
    "datum": "2026-12-10T16:51:10+00:00",
    "land": "SE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Nobelprisene utdelt i Stockholm",
-   "quelle": "altaposten.no",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWno2bFI4Z01RM2dXTkJseURKVDVMYjdNRndEQVIxaDR3bVNSa1YyU2ttNjNGQ3RWY3c1XzRxb0RBckJobmJ4aTNueUtqekJyV1RyaE5NdmhVZFhzRzNNNExJbl8weXh0bUI0Y1FodlhzaE52ZUJOYWRZWUJLQjFuZ2pxVkFtZ1U?oc=5",
-   "datum": "2026-12-10T16:50:35+00:00",
-   "land": "NO",
    "region": null,
    "international": false
   },
@@ -660,6 +642,78 @@
    "international": true
   },
   {
+   "titel": "Vrasidas Karalis Wins Kostis Palamas Award at Jean Moreas Literary Awards",
+   "quelle": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdWtpSFhLMkhQZ2dxTUU4ZkZrSVBqeVFTeTB3OWN4QW1IaHlSeHY1VHlCT0p4TWpfRHB4eDZ1NExCRkFBN2wzR3o4Wk5sQkhaUmwwY2R4b3hVa1V0VHNzWWRzUlFTdzBCdHRTbmpZSTF3aTJkVFpyOWNQRWhqdU84NmN3Q0RDUQ?oc=5",
+   "datum": "2026-12-11T07:41:00+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Rejections, apologies, and literary scandals: strange situations that shook the history of the Nobel Prize in Literature",
+   "quelle": "صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOEhPVGpyM1lxc2VpZXc1MkZZTk14VzJtNkU5aVB6NEM3MlFOQnFTZm4wdVpwdExJQjkzU3duRmtoOGpiQTZpMDBwRDR0Y1ZIYlJOWGFBVUZTVzI2c1ItbXQzWTVidUNjRDYtVzdJZnNJZVFZYWdQZjN0RHZLRmE4UUxJdmhNcE5vSEY1bFRwQWpzMHJWWEdsRDM5bTNXdXZIcEN2OU1TLWhCajNGaWVneS1PY1BQTGpRSUxpaXlqSzIxQm9qczJQWExhc1RRbjFxQlFMOEZ1YlRTRURmVVJ1YWpoaDBEVzFvNWlzb2NsYkxXREpKZkhrSmFTZDN2UQ?oc=5",
+   "datum": "2026-12-11T06:16:40+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Anna Moï awarded Romanian Cultural Institute’s Benjamin Fondane Francophone Literature Prize",
+   "quelle": "Romania Insider",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGprS2hZeWJHLW1KUGRoQVJuQnN2Q2NxbnlDYU5mcmdGR0ZuT2Rid2tmczEzTmxCQUxfU2RqYmd5MGNLS1kwRWlSazd0Z2trbncyVVppQXlvUHRkZzl3MUZBdEk2VVMycWFfbHRVTENZNnFQdGFlajM3V3JsNkRQYjhERFJYMjhvQ1JWdlhzeHlFdFZDb1lfTmZYeWRmalFZ?oc=5",
+   "datum": "2026-12-11T05:55:59+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Sully Prudhomme... the French poet who opened the list of Nobel Prize winners in Literature 125 years ago",
+   "quelle": "صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNVlyczAtWG9RaTNCdVk5N1htbWViU3NRb1pMS1QyMFpZNl90Z2N1UV9JSXFucjRRMUZkMUc1VENsd2JIbmlmX0ktZk1mMGZPNFBRQUVGbVRmNW1ITlZzMW9fTHMwUlBvcDVrQklBTXh2VFdwQnFwV0V4VEhwdS1uaVdGaG8zOG96c3VMWFMtenZIc2hNTzZHTW5WUnhyX3l3dFl2c204c2VUTk16TjVpX2RDa3pJQk16NXZ6YU5Ia1drbWpTRHBjb3FtMVFTTm5EZzR5WVB1UUYySjJGMkN4UnFVenhJVkdRU1pCeDRHekc?oc=5",
+   "datum": "2026-12-11T05:27:00+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "University of Sydney’s Professor Vrasidas Karalis wins Kostis Palamas Award",
+   "quelle": "The Greek Herald",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcUkwbmQyOFpySGZiYl9HTkFianh1LWhfMkZrZWx2XzNiQlRzTTg2ZlotTk1LYkp3OE9LaExvdURRX1dvM2pkMmdkclBNdFgtcGJMUXRuem12N2lGSHNzeENTNFFDOXlmRmxzb0RWaU1aX3VOdjBZSFhXeFF1X3hUeVhYeGNYYVR5ZDllMWVIUlNlNGp6NWdmenRVQkJLc3V4UXFZTWoteTJVa2c2NXpidllia1NZNEtI?oc=5",
+   "datum": "2026-12-11T05:12:57+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Sydney professor Vrasidas Karalis honoured with international literary award",
+   "quelle": "Neos Kosmos",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTzZJYnMyNVIwdnNPMG5majlyOE5mRFNLRUE0SkNjNlBESEMtYmZVbVNrQ1hrZW5zVWQ5dUNWTGJycGNGMzNvcEFpTFdSallueXZLajNnSnVaU1M0OWFUQWg5dWlHTEx1eE8yUjV3dE5XLXkwSFpNNGpVclg5cmFGZ2RuaFV1TEh1ZFhTUXpWYU85Qk1SMko2Mmk4WWp0WnZzWlJrTEFSQ0cweEd5TGlKMlZraTQybkRpb0s0MU5uSEhnT3dQdl9UQQ?oc=5",
+   "datum": "2026-12-11T04:58:43+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "The novel 'No Mail to Gaza' by Palestinian writer Mohammad Jabaity wins the Naguib Mahfouz Medal for Literature",
+   "quelle": "جريدة القدس",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBnVlVMMHN0VFhHczRKMUhGYnhfOGpyMENjaWpqTlBwRkd5UE9uaVZRbUxfVmFua3Ftb05nNklnSk02aDZNSHIxSjF3?oc=5",
+   "datum": "2026-12-11T04:24:27+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Canadian Poet Wins Nobel",
+   "quelle": "The Rising Nepal",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1JQ0RZTTBCU0dNRENOVFlkMGlWOU1KaFlST2U5RVNpeEE3amRkbldEaERGT0ZYb3ZnY3VVRGtVclBkMzlRN09vRElWQlZoM0p1Q3c3dXNR?oc=5",
+   "datum": "2026-12-11T04:12:13+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
    "titel": "Lesung und Buchpremiere mit Ina Bhatter | Moderiert von Maria-Christina Piwowarsk in Berlin am 11.12.2026",
    "quelle": "PRINZ Magazin",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYi1PQTNYYVd4WmJ1b2RtRWlObnlKZktNZk5KQWRTVFJpckNIYjJIaVJLa0RfanE2NFEtWVJyVEV6eEdpaVNiN1F3eWdVcDBDamZUMXlDWlFnc3hYY2E5QnBVU0RzQ1VMS1YwVnh2Z2VzSmxjQVZibUltTWhhQjF4T1d0QmtNeG1nTDNfN2NLNEVrM0U0UFZOMmxYSTQxbksxS2k4SExqQVR3T0MtNWNwU3BSc3hnQQ?oc=5",
@@ -673,6 +727,15 @@
    "quelle": "PRINZ Magazin",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNeWQzamszX3lvVEJiYXp1TE96OF9Qc3BFYkVQd1hzNGxoVlVoZThlcHlVazl6bjloVGZieEVYcE41SUJhZmF3Yjg3MUcxWlhXemwtWFh1Y0ROX20zSVVDVWF3X29KMVE?oc=5",
    "datum": "2026-12-11T05:04:37+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
+  },
+  {
+   "titel": "Kultur-Ticker: Die aktuellsten News zur Ostschweizer Kulturszene",
+   "quelle": "St. Galler Tagblatt",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkRoZjRuRzA3QlcxcGE1Tmt4Y0xUZ09GSGlQY2FvbU1wTWh2LVZhR1BDRHhiMEdteGxyVnI0Z0xnTXQxakRXQUN3d1RBTHJjdUhQXzlrdFZRc1lSa0U2d2NseU9HaWVZRmYzYThXXzlsOHVLTVF4bElTUkpmMkNCcDJfS2RfR0ZFWGl2dWdJZks0TEg2U0hySHFESENuNENtTWJrR3l0elZiZjZCN0ZnaUtaUmk?oc=5",
+   "datum": "2026-12-11T02:21:17+00:00",
    "land": "DE",
    "region": "ruegen",
    "international": false
@@ -723,15 +786,6 @@
    "international": false
   },
   {
-   "titel": "Volles Haus: Alena Schröder füllt mit ihrer Lesung den Schwörsaal",
-   "quelle": "Kurierverlag",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2phMC00S1k1UjN6em1Gb0xwamFaUGpRN2xrWllrUGttME5KUWtEWXJDb2hLSXFKM3Zza0s2bFVtTjZNT3ZzRmxmdl9lUGZyd2RFaEVJYjFXZEItdWFMcnJ0ajNsYkRtLURQQXZVUWExRDkzWlhURFRESjJOVDRBbmpPUFB6TkxHaDFZMlJWT0VsemJSbGlPQ1ZLaFZiWjhVRXlFdEdmU0VvMWtFQWIzTllQZ0cwbWExR05EQk9lY3VaTndab2JhYXNKc2p0OVJHQVVMMzgyX2FVYjdZcGdZ?oc=5",
-   "datum": "2026-12-10T08:22:00+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
    "titel": "„Ich bin mittlerweile beim neunten Therapeuten. Mein letzter hat mich einfach geghostet“",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVR5QXZQTUxvN3NvdVlNMWdoRTZSNDMyVWRUT2lnOF9RaXZCbVh3TU5RU3RzMHYxVmVaQlI0UkpaNktmTExDWHlzZzdfSGJ0R3B2Rm5RYWhzTUtzZDdjdk9hYzF2UU1mM3hDR3RnaGo2M0hiMElhTXA3OFNPNl9saEE2NGRJTk5Td1U2RE84M2czenVGdk90bG9HeHdBV1YzV2Y1elo1SWEyaHNpaDBjWlJpR1VqelUtV0tmYTJwRnFUbzRHeFFnaVlVcU9NX1RRZDR2cHBVaXRDbUZGSXc?oc=5",
@@ -747,6 +801,33 @@
    "datum": "2026-12-10T02:09:55+00:00",
    "land": "DE",
    "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "20.12. | Ferdinand von Schirach \"Der stille Freund\": Lesung in der Elbphilharmonie",
+   "quelle": "szene hamburg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3hGTG0wcUkyVzJEdUxOTVpuajdNV0k1dHoyYUFlaUtwR2V2bnBYWi1jNHhkQ2Z3c2lQRFg1M1JWdmh2ZWotWnludjBYREoxQ2MtVHFWU003Rzh0RXlNUXo5ZHN6S0s3NEdsTE02TWZNSlRwYU0tR2N3T3U2Mm1fQzI3ZVhKdk5iLV9aaVczTXBWa0N2YWJoWWZlczc3OWlScUhuWThpdEd6cU42Tnc5TmNtSQ?oc=5",
+   "datum": "2026-12-09T16:13:34+00:00",
+   "land": "DE",
+   "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "Lesung in der Region - MeinBezirk.at - Seite 70",
+   "quelle": "MeinBezirk.at",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdU9wajRfTjJ2enduUmxGVFZ5ZHA2aU04NkJrLXJYVEhROWV1NWVBbXBXenhiU0p1MHk2QlJGdXgyb2ZRT1JiUXBYLUtrQzJfZmdBRUhDcmVDeGVlMTRTVTh3X3dYWWZMU3E5d2R0MjN3SjRqSGotQmJUV3p6MDQwOF9jWlBtTVRqeDIzLWlUZ2tUSzlYNlk4a0xNVDFydkgyRWluTEMybUJUdw?oc=5",
+   "datum": "2026-12-10T11:07:19+00:00",
+   "land": "DE",
+   "region": "oldenburg",
+   "international": false
+  },
+  {
+   "titel": "Volles Haus: Alena Schröder füllt mit ihrer Lesung den Schwörsaal",
+   "quelle": "Kurierverlag",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOb2phMC00S1k1UjN6em1Gb0xwamFaUGpRN2xrWllrUGttME5KUWtEWXJDb2hLSXFKM3Zza0s2bFVtTjZNT3ZzRmxmdl9lUGZyd2RFaEVJYjFXZEItdWFMcnJ0ajNsYkRtLURQQXZVUWExRDkzWlhURFRESjJOVDRBbmpPUFB6TkxHaDFZMlJWT0VsemJSbGlPQ1ZLaFZiWjhVRXlFdEdmU0VvMWtFQWIzTllQZ0cwbWExR05EQk9lY3VaTndab2JhYXNKc2p0OVJHQVVMMzgyX2FVYjdZcGdZ?oc=5",
+   "datum": "2026-12-10T08:22:00+00:00",
+   "land": "DE",
+   "region": "oldenburg",
    "international": false
   },
   {
@@ -781,15 +862,6 @@
    "quelle": "Rosenheim24",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMThCSVQycC16V0o3QzFTRDdPbzV1d1NHX3dQNFpEcFowcnZJcFFqS21KSDFvUDYwb1BWR1NwZGotVWpGVk5FMlZLVG15aUIwZ1ZKcUxKTnB1cHhoRnc2NHJVdGdhMFdVamM5dmEtMHY2TjJFOF9uSEpFWFJsRmhEMklkRU1ITE5hOHZ5VklSNVJFbHN6T1FqamdpTTBNUGlxZDBtTkNhYkRJZzdEd2R4dnduX29lUlBOZmtrLWFvRDZqQlJ1UTVwMXdhMUltZTBOSmZMNEZtOFIzclk?oc=5",
    "datum": "2026-12-09T14:50:00+00:00",
-   "land": "DE",
-   "region": "oldenburg",
-   "international": false
-  },
-  {
-   "titel": "„Geister der Gegenwart“: Philosophische Lesung in der Spitalkirche",
-   "quelle": "Oberpfalz TV",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlFSQURhcHlnZ25Id21YSmdTR2VJQzZXbnRhd3dkcTJVdzViUVVac21QRFVnUjFNZlBPOGg4akNnOEJVZ1hTT3czMmwyU1MwNUNmeGdndlNjLUZfM0ViR2Z0djVWMUVnd2ZKT1dnTGNkUDJNdko3aGkxcmN0THFMWF9OeHNkaFJGRWhTeFQwcGJaVWg0RVB4ZlE2Q0xuaXRB?oc=5",
-   "datum": "2026-12-09T14:09:00+00:00",
    "land": "DE",
    "region": "oldenburg",
    "international": false
