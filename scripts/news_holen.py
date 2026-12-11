@@ -154,9 +154,11 @@ def autoren_holen():
             eb = w.get("ebook") or {}
             werke.append({"titel": s(w.get("titel"), 160), "art": s(w.get("art"), 40), "jahr": s(w.get("jahr"), 10),
                           "isbn": s(w.get("isbn"), 20), "text": s(w.get("text"), 800), "satz": s(w.get("satz"), 240),
-                          "leseprobe": s(w.get("leseprobe"), 3000),
+                          "leseprobe": s(w.get("leseprobe"), 3000), "untertitel": s(w.get("untertitel"), 140),
+                          "status": s(w.get("status"), 60), "seiten": s(w.get("seiten"), 10), "cover": u(w.get("cover")),
+                          "beschreibung": s(w.get("beschreibung"), 3000),
                           "shops": [{"name": s(x.get("name"), 40), "url": u(x.get("url"))} for x in (w.get("shops") or [])[:6] if u(x.get("url"))],
-                          "ebook": {"preis": s(eb.get("preis"), 20), "url": u(eb.get("url"))}})
+                          "ebook": {"preis": s(eb.get("preis"), 20), "url": u(eb.get("url")), "formate": s(eb.get("formate"), 40)}})
         autoren.append({"id": aid, "name": name, "ort": s(a.get("ort"), 80), "sprache": s(a.get("sprache"), 5),
                         "kurz": s(a.get("kurz"), 200), "bio": s(a.get("bio"), 1500), "web": u(a.get("web")), "werke": werke})
     return {"aktualisiert": datetime.now(timezone.utc).isoformat(), "autoren": autoren}

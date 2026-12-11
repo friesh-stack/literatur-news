@@ -17,6 +17,10 @@ a{color:inherit}
 .nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,14px);max-width:1100px;margin:0 auto}
 .logo{font:700 21px "Playfair Display",serif;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
 .logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.wm{display:flex;flex-direction:column;line-height:1}.dm{font:700 22px/1 "Playfair Display",serif;color:#fff}.dm b{color:var(--accent)}.wm small{font:500 11px/1.2 Inter,sans-serif;color:#c9d6cf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.kibox{display:grid;gap:10px;padding:16px;border-radius:14px;border:1px dashed var(--accent);background:light-dark(#fdf6e7,#221c10);margin:14px 0}
+.kibox h3{margin:0;font-size:18px}.kibox textarea{min-height:90px}
+.plan{padding:16px;border-radius:14px;background:var(--brand-deep);color:#f3f1ea;display:grid;gap:6px;margin-bottom:16px}.plan b{color:var(--accent)}.plan a{color:#fff}
 .lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
 .safe{display:flex;gap:10px;align-items:center;max-width:1100px;margin:0 auto;padding:0 max(4vw,14px) 14px;font-size:14px;color:#d7e2dc}
 .safe svg{flex:none;width:22px;height:22px}
@@ -59,7 +63,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 <body>
 <header class="top">
   <nav class="nav">
-    <a class="logo" href="./"><i></i><span data-i18n="aa_title">Autoren-App</span></a>
+    <a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="aa_title">Autoren-App</span></small></span></a>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select>
   </nav>
   <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe">Alle Daten bleiben in diesem Browser auf Ihrem Gerät. Nichts wird an Lesezeichen oder andere gesendet – außer Sie veröffentlichen Ihr Profil selbst.</span></p>
@@ -83,6 +87,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <label class="f"><span data-i18n="aa_name">Name oder Pseudonym</span><input data-k="name" autocomplete="name"></label>
       <label class="f"><span data-i18n="aa_ort">Ort / Region</span><input data-k="ort"></label>
     </div>
+    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Mit unserer KI formulieren</span></h3><label class="f"><span data-i18n="aa_ki_p_lbl">Stichworte zu Ihnen (Herkunft, Beruf, Themen, bisherige Bücher)</span><textarea id="kiP" maxlength="1500"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiPBtn">✨ <span data-i18n="aa_ki_go">Texte vorschlagen</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Nur diese Stichworte werden an unsere KI geschickt. Die Vorschläge landen in den Feldern unten – prüfen und ändern Sie sie bitte.</span></p><p class="msg" id="kiPMsg" role="status"></p></div>
     <label class="f"><span data-i18n="aa_kurz">Ein Satz über Sie</span><input data-k="kurz" maxlength="200"></label>
     <label class="f"><span data-i18n="aa_bio">Kurzvorstellung</span><textarea data-k="bio" maxlength="1500"></textarea></label>
     <label class="f"><span data-i18n="aa_web">Website (optional)</span><input data-k="web" type="url" inputmode="url" placeholder="https://"></label>
@@ -113,7 +118,15 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <label class="f"><span data-i18n="aa_w_jahr">Erscheinungsjahr</span> <input data-w="jahr" inputmode="numeric"></label>
       <label class="f">ISBN <input data-w="isbn"></label>
     </div>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_w_unter">Untertitel</span> <input data-w="untertitel" maxlength="140"></label>
+      <label class="f"><span data-i18n="aa_w_status">Status (z. B. „erscheint 2027“)</span> <input data-w="status" maxlength="60"></label>
+      <label class="f"><span data-i18n="aa_w_seiten">Seitenzahl</span> <input data-w="seiten" inputmode="numeric"></label>
+      <label class="f"><span data-i18n="aa_w_cover">Link zum Coverbild (optional)</span> <input data-w="cover" type="url" placeholder="https://"></label>
+    </div>
+    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Mit unserer KI formulieren</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Stichworte zum Buch (Handlung, Figuren, Ort, Stimmung, Zielgruppe)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Texte vorschlagen</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Nur diese Stichworte werden an unsere KI geschickt. Die Vorschläge landen in den Feldern unten – prüfen und ändern Sie sie bitte.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
     <label class="f"><span data-i18n="aa_w_text">Kurzbeschreibung</span> <textarea data-w="text" maxlength="800"></textarea></label>
+    <label class="f"><span data-i18n="aa_w_besch">Ausführliche Beschreibung</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
     <label class="f"><span data-i18n="aa_w_satz">Lieblingssatz</span> <input data-w="satz" maxlength="240"></label>
     <label class="f"><span data-i18n="aa_w_probe">Leseprobe (max. 3000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="3000"></textarea></label>
     <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Bestell-Links</span></h3>
@@ -127,6 +140,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <div class="two">
       <label class="f"><span data-i18n="aa_w_preis">Preis</span> <input data-w="ebPreis" placeholder="4,99 €"></label>
       <label class="f"><span data-i18n="aa_w_eblink">Link zum Kauf</span> <input data-w="ebUrl" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_w_formate">Formate</span> <input data-w="ebFormate" placeholder="EPUB · PDF"></label>
     </div>
     <h3 style="margin-top:16px"><span class="priv" data-i18n="aa_private">privat</span></h3>
     <div class="two">
@@ -195,6 +209,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 
 <section class="panel" id="p-veroeff">
   <div class="box">
+    <div class="plan"><div><b><span data-i18n="of_badge">1. Monat kostenlos</span></b> · <span data-i18n="of_a_pr">danach 9,99 € / Monat</span></div><div class="small"><span data-i18n="aa_plan_p">Ihre Seite geht nach Prüfung online. Lieber alles abgeben? Schicken Sie uns Ihre Daten per E-Mail – wir erstellen die Seite gegen Gebühr.</span> <a href="./#angebot"><span data-i18n="ap_cta_go">Angebot ansehen</span></a></div></div>
     <h2><span data-i18n="aa_v_h">Autorenseite veröffentlichen</span></h2>
     <p class="small"><span data-i18n="aa_v_p">Hier sehen Sie genau, was veröffentlicht würde: nur Ihr Profil und die öffentlichen Angaben Ihrer Werke. Private Felder sind nicht enthalten. Nach Prüfung erscheint Ihre Seite auf Lesezeichen.</span></p>
     <pre id="vPre"></pre>
@@ -214,6 +229,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);const el=document.getElementById("dm");if(m&&el)el.innerHTML=`<b>${m[1]}</b>b2r<b>.${m[2]}</b>`}
 const KEY="lz_autorenapp_v1",REPO="friesh-stack/literatur-news",MAIL="friesh@gmx.de";
 const LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const CMS={de:["VG Wort","https://www.vgwort.de"],at:["Literar-Mechana","https://www.literar.at"],ch:["ProLitteris","https://www.prolitteris.ch"],en:["ALCS","https://www.alcs.co.uk"],it:["SIAE","https://www.siae.it"],fr:["SOFIA","https://www.la-sofia.org"],es:["CEDRO","https://www.cedro.org"],da:["Copydan Tekst & Node","https://www.tekstognode.dk"],sv:["ALIS","https://www.alis.se"],no:["Kopinor","https://www.kopinor.no"]};
@@ -282,7 +298,7 @@ $("#sImp").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)r
 $("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_s_wipe_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_s_wipe"))}</span>`},5000);return}D=blank();try{localStorage.removeItem(KEY)}catch(e){}renderAll();$("#sMsg").textContent=t("aa_s_wiped")});
 
 /* Veröffentlichen: nur öffentliche Felder */
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",werke:D.werke.map(w=>({titel:w.titel,art:w.art,jahr:w.jahr,isbn:w.isbn,text:w.text,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||""}}))}}
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
@@ -293,6 +309,24 @@ $("#vGh").addEventListener("click",async e=>{if(!okPub()){e.preventDefault();ret
 $("#vMail").addEventListener("click",e=>{if(!okPub())e.preventDefault();else $("#vMsg").textContent=t("aa_v_mailnote")});
 $("#vCopy").addEventListener("click",async()=>{if(!okPub())return;try{await navigator.clipboard.writeText(pubText());$("#vMsg").textContent=t("aa_copied")}catch(e){$("#vMsg").textContent=t("aa_err")}});
 
+const KI={url:"https://blue-lagune-proxy.friesh.workers.dev",model:"claude-sonnet-5-5",model2:"claude-sonnet-4-6"};
+const LNAME={de:"Deutsch",en:"English",it:"Italiano",fr:"Français",es:"Español",da:"Dansk",sv:"Svenska",no:"Norsk"};
+async function ki(prompt,alt){
+  const r=await fetch(KI.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||KI.model,max_tokens:1500,messages:[{role:"user",content:prompt}]})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||j.error){const m=(j.error&&(j.error.message||j.error))||("HTTP "+r.status);if(!alt&&/model/i.test(String(m)))return ki(prompt,KI.model2);throw new Error(m)}
+  const x=(j.content||[]).map(c=>c.text||"").join(""),a=x.indexOf("{"),e=x.lastIndexOf("}");if(a<0||e<a)throw new Error("?");return JSON.parse(x.slice(a,e+1))}
+const REGELN="Regeln: Verwende nur Fakten aus den Stichworten, erfinde keine Preise, Auszeichnungen, Verkaufszahlen, Zitate oder Rezensionen. Kein Werbe-Superlativ. Keine Spoiler zum Ende. Antworte nur mit JSON.";
+async function kiRun(btn,msg,job){const b=$(btn),m=$(msg);b.disabled=true;m.textContent=t("aa_ki_busy");try{await job();m.textContent=t("aa_ki_done")}catch(e){m.textContent=t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}b.disabled=false}
+$("#kiPBtn").addEventListener("click",()=>kiRun("#kiPBtn","#kiPMsg",async()=>{
+  const notes=$("#kiP").value.trim();if(!notes)throw new Error(t("aa_ki_empty"));
+  const r=await ki(`Du schreibst für die Autorenseite einer Literatur-Website. Sprache: ${LNAME[LANG]}. Name: ${D.p.name||"(ohne Namen)"}. Stichworte der Person über sich selbst:\n${notes}\n\nErzeuge JSON {"kurz":"ein Satz über die Person, max. 160 Zeichen","bio":"Kurzvorstellung in 3–5 Sätzen, dritte Person, warm und konkret"}. ${REGELN}`);
+  if(r.kurz){D.p.kurz=String(r.kurz).slice(0,200)}if(r.bio){D.p.bio=String(r.bio).slice(0,1500)}save();fillFields()}));
+$("#kiWBtn").addEventListener("click",()=>kiRun("#kiWBtn","#kiWMsg",async()=>{
+  const notes=$("#kiW").value.trim(),g=k=>($(`[data-w=${k}]`).value||"").trim();if(!notes)throw new Error(t("aa_ki_empty"));
+  const r=await ki(`Du schreibst Texte für die Buchvorstellung auf einer Autorenseite. Sprache: ${LNAME[LANG]}. Titel: ${g("titel")||"(noch offen)"}. Gattung: ${g("art")||"(offen)"}. Stichworte der Autorin bzw. des Autors:\n${notes}\n\nErzeuge JSON {"untertitel":"kurzer Untertitel oder leer","text":"Anreißer in 2 Sätzen, max. 300 Zeichen","beschreibung":"2–3 Absätze, getrennt durch \\n, zusammen max. 1200 Zeichen"}. ${REGELN}`);
+  const set=(k,v,n)=>{if(v&&(!g(k)||k!=="untertitel"))$(`[data-w=${k}]`).value=String(v).slice(0,n)};
+  set("untertitel",r.untertitel,140);set("text",r.text,800);set("beschreibung",r.beschreibung,3000)}));
 function renderAll(){fillFields();renderTips();renderWerke();renderGeld();renderNach();if($("#p-veroeff").classList.contains("on"))renderPub();if(!storeOk)$("#sMsg").textContent=t("aa_nostore")}
 (async()=>{
   try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}

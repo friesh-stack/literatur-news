@@ -41,12 +41,19 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .logo{flex:none}.logo i{flex:none}
 .nav{flex-wrap:wrap}@media(max-width:700px){.nav .scroll{flex:1 1 100%;margin:0 -8px}}
 .logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.wm{display:flex;flex-direction:column;line-height:1}.dm{font:700 27px/1 "Playfair Display",serif;color:#fff;letter-spacing:.01em}.dm b{color:var(--accent);font-weight:700}.wm small{font:500 11px/1.2 Inter,sans-serif;color:#c9d6cf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
 .nav .scroll{display:flex;gap:2px}
 .nav .scroll a{padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;color:#dfe8e3}
 .nav .scroll a:hover{background:#ffffff18}
 .lang{flex:none;min-height:40px;margin-left:6px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
 @media(min-width:900px){.top .nav{position:sticky;top:0}}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:end;padding:clamp(28px,5vw,64px) max(5vw,16px) 0;max-width:1240px;margin:0 auto}
+.hwrap{position:relative;isolation:isolate;overflow:hidden}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.hwrap::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0c2622d9 0%,#0c262294 36%,#0c262220 66%,transparent 100%),linear-gradient(0deg,#0c2622b3 0%,transparent 38%)}
+@media(max-width:700px){.hwrap::before{background:linear-gradient(0deg,#0c2622f2 0%,#0c2622b0 50%,#0c262226 100%)}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);align-items:end;min-height:clamp(440px,64vh,640px);padding:clamp(28px,5vw,64px) max(5vw,16px) clamp(8px,2vw,20px);max-width:1240px;margin:0 auto}
+.hero>div{max-width:620px}
+.hero h1{text-shadow:0 2px 18px #0008}
 .hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin-bottom:16px}
 .hero p{font-size:17px;max-width:34em;color:#d7e2dc;margin:0 0 20px}
 .stats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 28px}
@@ -55,16 +62,18 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .shelf{width:100%;height:auto;display:block}
 .ribbon{transform-origin:top;animation:sway 6s ease-in-out infinite}
 @keyframes sway{50%{transform:rotate(2.5deg)}}
-@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero .art{order:2}}
+
 </style>
 <header class="top">
   <nav class="nav">
-    <a class="logo" href="#heute"><i></i>Lesezeichen</a>
+    <a class="logo" href="#heute"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small>Lesezeichen · book to read</small></span></a>
     <div class="scroll">
       <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#autoren"><span data-i18n="n_autoren">Autoren</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
+  <div class="hwrap">
+  <img class="hbg" src="bilder/bibliothek.jpg" srcset="bilder/bibliothek-1000.jpg 1000w, bilder/bibliothek.jpg 1800w" sizes="100vw" alt="" fetchpriority="high">
   <div class="hero">
     <div>
       <h1><span data-i18n="h1">Literatur-News aus Ihrem Land und aus aller Welt</span></h1>
@@ -75,35 +84,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
         <div><b id="stDate">–</b><span><span data-i18n="st_date">zuletzt aktualisiert</span></span></div>
       </div>
     </div>
-    <div class="art" aria-hidden="true">
-      <svg class="shelf" viewBox="0 0 640 360">
-        <defs>
-          <linearGradient id="sp" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".22"/><stop offset=".25" stop-color="#fff" stop-opacity=".14"/><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".25"/></linearGradient>
-          <g id="band"><rect x="0" y="0" width="100%" height="6" fill="#e9a42a" opacity=".85"/></g>
-        </defs>
-        <rect x="0" y="330" width="640" height="30" fill="#0b2420"/><rect x="0" y="326" width="640" height="6" fill="#2f5a51"/>
-        <g>
-          <rect x="18" y="120" width="44" height="206" fill="#c9d8cf"/><rect x="18" y="120" width="44" height="206" fill="url(#sp)"/><rect x="18" y="150" width="44" height="5" fill="#17423b"/><rect x="18" y="290" width="44" height="5" fill="#17423b"/>
-          <rect x="64" y="86" width="56" height="240" fill="#e9a42a"/><rect x="64" y="86" width="56" height="240" fill="url(#sp)"/><rect x="74" y="120" width="36" height="60" rx="3" fill="none" stroke="#5a3d06" stroke-width="2"/>
-          <rect x="122" y="140" width="34" height="186" fill="#f3f1ea"/><rect x="122" y="140" width="34" height="186" fill="url(#sp)"/><rect x="122" y="170" width="34" height="3" fill="#b44a33"/>
-          <rect x="158" y="104" width="50" height="222" fill="#2f6b5e"/><rect x="158" y="104" width="50" height="222" fill="url(#sp)"/><rect x="158" y="128" width="50" height="4" fill="#e9a42a"/><rect x="158" y="296" width="50" height="4" fill="#e9a42a"/>
-          <rect x="210" y="70" width="62" height="256" fill="#b44a33"/><rect x="210" y="70" width="62" height="256" fill="url(#sp)"/><rect x="222" y="110" width="38" height="90" rx="4" fill="#f3f1ea" opacity=".9"/>
-          <rect x="274" y="132" width="40" height="194" fill="#d6c7a4"/><rect x="274" y="132" width="40" height="194" fill="url(#sp)"/>
-          <rect x="316" y="96" width="48" height="230" fill="#1f3d5c"/><rect x="316" y="96" width="48" height="230" fill="url(#sp)"/><rect x="316" y="120" width="48" height="4" fill="#d6c7a4"/>
-          <g transform="rotate(-14 420 326)"><rect x="372" y="118" width="46" height="208" fill="#f3f1ea"/><rect x="372" y="118" width="46" height="208" fill="url(#sp)"/><rect x="372" y="150" width="46" height="5" fill="#2f6b5e"/></g>
-          <rect x="452" y="150" width="190" height="34" fill="#2f6b5e"/><rect x="452" y="150" width="190" height="34" fill="url(#sp)"/>
-          <rect x="462" y="186" width="178" height="40" fill="#e9a42a"/><rect x="462" y="186" width="178" height="40" fill="url(#sp)"/>
-          <rect x="446" y="228" width="194" height="46" fill="#c9d8cf"/><rect x="446" y="228" width="194" height="46" fill="url(#sp)"/>
-          <rect x="456" y="276" width="184" height="50" fill="#b44a33"/><rect x="456" y="276" width="184" height="50" fill="url(#sp)"/>
-        </g>
-        <path class="ribbon" d="M236 70 L236 20 L250 20 L250 70 Z" fill="#e9a42a" transform="translate(0,0)"/>
-        <path class="ribbon" d="M234 326 L234 352 L241 346 L248 352 L248 326 Z" fill="#e9a42a"/>
-        <circle cx="560" cy="108" r="34" fill="#0b2420"/><circle cx="560" cy="108" r="30" fill="#2f6b5e"/>
-        <path d="M530 108h60M560 78v60M538 90q22 10 44 0M538 126q22-10 44 0" stroke="#c9d8cf" stroke-width="2" fill="none"/>
-        <ellipse cx="560" cy="108" rx="14" ry="30" stroke="#c9d8cf" stroke-width="2" fill="none"/>
-        <rect x="556" y="142" width="8" height="8" fill="#0b2420"/>
-      </svg>
-    </div>
+  </div>
   </div>
 </header>
 
@@ -234,7 +215,6 @@ dialog.bd::backdrop{background:#0b2420b3}
   <div class="wrap">
     <div class="head"><div><h2><span data-i18n="orte_h">Orte der Literatur</span></h2><p class="muted"><span data-i18n="orte_p">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</span></p></div>
       <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
-    <figure class="banner"><img src="bilder/bibliothek.jpg" alt="Barocker Bibliothekssaal mit Deckenfresken, Galerien, Globen und Lesetisch mit grünen Lampen" loading="lazy"><figcaption><span data-i18n="lib_cap">Wo Bücher ein Zuhause haben</span><small><span data-i18n="lib_small">Die schönsten Bibliotheken, Messen und Buchhandlungen</span></small></figcaption></figure>
     <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
   </div>
 </section>
@@ -294,6 +274,16 @@ dialog.bd::backdrop{background:#0b2420b3}
 .vg a{font-weight:600}
 .aulist{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 </style>
+<style>
+.offer{margin:28px 0 8px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--brand-deep);color:#f3f1ea;display:grid;gap:20px}
+.offer .muted{color:#c9d6cf}.offer h3{font-size:clamp(24px,3vw,32px)}.ohead{display:grid;gap:10px;justify-items:start}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.plan{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff2a}
+.plan.hl{background:#f3f1ea;color:#14201d;border-color:var(--accent)}
+.plan h4{margin:0;font:700 21px/1.2 "Playfair Display",serif}.plan .pr{margin:0;font-weight:600;color:var(--accent)}.plan.hl .pr{color:#8a5a06}
+.plan ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}.plan .btn{margin-top:auto;align-self:flex-start}
+.badge{position:absolute;top:-12px;right:16px;background:var(--accent);color:#1d1503;font:700 12px Inter,sans-serif;padding:5px 10px;border-radius:999px}
+</style>
 <section class="band au" id="autoren">
   <div class="wrap">
     <div class="head"><div><h2><span data-i18n="au_h">Für Autorinnen und Autoren</span></h2><p class="muted"><span data-i18n="au_p">Eine eigene Seite, eine App für Ihre Daten und ein Werkzeug, das nach unerlaubten Kopien sucht.</span></p></div></div>
@@ -302,6 +292,13 @@ dialog.bd::backdrop{background:#0b2420b3}
       <a class="tool" href="autor.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#17423b"/><circle cx="24" cy="18" r="7" fill="#f3f1ea"/><path d="M11 39q13-18 26 0z" fill="#e9a42a"/></svg><h3><span data-i18n="au_page_h">Eigene Autorenseite</span></h3><p><span data-i18n="au_page_p">Kurzvorstellung, Werke, Leseprobe, Bestell-Links zu Amazon und Buchhandel – und auf Wunsch ein E-Book zum direkten Kauf.</span></p><b class="go"><span data-i18n="au_go_page">Autorenseiten ansehen</span> ›</b></a>
       <a class="tool" href="autoren-app.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#e9a42a"/><rect x="13" y="9" width="22" height="30" rx="4" fill="#fff"/><rect x="17" y="24" width="14" height="10" rx="2" fill="#17423b"/><path d="M20 24v-3a4 4 0 018 0v3" fill="none" stroke="#17423b" stroke-width="2.5"/></svg><h3><span data-i18n="au_app_h">Autoren-App</span></h3><p><span data-i18n="au_app_p">Werke, Verträge, Einnahmen und Werknachweis verwalten. Alle Daten bleiben auf Ihrem Gerät – nichts wird hochgeladen.</span></p><b class="go"><span data-i18n="au_go_app">App öffnen</span> ›</b></a>
       <a class="tool" href="rechte-check.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#b44a33"/><circle cx="21" cy="21" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M28 28l9 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><h3><span data-i18n="au_chk_h">Rechte-Check</span></h3><p><span data-i18n="au_chk_p">Sucht Stellen aus Ihrem Buch in Google Books, im Netz und auf Marktplätzen und erstellt einen Bericht mit Musterschreiben.</span></p><b class="go"><span data-i18n="au_go_chk">Recherche starten</span> ›</b></a>
+    </div>
+    <div class="offer" id="angebot">
+      <div class="ohead"><h3><span data-i18n="of_h">Ihre eigene Autorenseite</span></h3><p class="muted"><span data-i18n="of_p">Stellen Sie Ihr Buch oder Projekt vor – mit Leseprobe, Link zum Kauf im Buchhandel und E-Book zum Download gegen Gebühr.</span></p><a class="btn" href="autor.html?id=beispiel-lena-duenberg"><span data-i18n="of_demo">Beispielseite ansehen</span>&nbsp;›</a></div>
+      <div class="plans">
+        <div class="plan hl"><span class="badge"><span data-i18n="of_badge">1. Monat kostenlos</span></span><h4><span data-i18n="of_a_h">Selbst gestalten mit unserer KI</span></h4><p class="pr"><span data-i18n="of_a_pr">danach 9,99 € / Monat</span></p><ul><li><span data-i18n="of_a1">Stichworte eingeben – die KI formuliert Vorstellung und Buchtexte</span></li><li><span data-i18n="of_a2">Cover, Leseprobe, Bestell-Links zu Amazon und Buchhandel</span></li><li><span data-i18n="of_a3">E-Book-Verkauf über Ihren eigenen Bezahllink</span></li><li><span data-i18n="of_a4">Sensible Daten bleiben auf Ihrem Gerät</span></li></ul><a class="btn gold" href="autoren-app.html"><span data-i18n="of_a_go">Kostenlos starten</span></a></div>
+        <div class="plan"><h4><span data-i18n="of_b_h">Wir erstellen Ihre Seite</span></h4><p class="pr"><span data-i18n="of_b_pr">gegen Gebühr – Preis auf Anfrage</span></p><ul><li><span data-i18n="of_b1">Schicken Sie uns Texte, Coverbild und Links per E-Mail</span></li><li><span data-i18n="of_b2">Wir tragen alles ein und gestalten die Seite</span></li><li><span data-i18n="of_b3">Sie prüfen die Seite, bevor sie online geht</span></li></ul><a class="btn" id="ofMail" href="mailto:friesh@gmx.de"><span data-i18n="of_b_go">Daten per E-Mail senden</span></a></div>
+      </div>
     </div>
     <div class="vg"><b><span data-i18n="au_vg_h">Gut zu wissen</span></b><p style="margin:6px 0 0"><span data-i18n="au_vg_p">Ihr Urheberrecht entsteht automatisch mit dem Schreiben – eine Anmeldung ist weder nötig noch möglich. Ratsam ist trotzdem: ein kostenloser Wahrnehmungsvertrag mit der <a href="https://www.vgwort.de" target="_blank" rel="noopener">VG Wort</a>, die Tantiemen etwa für Ausleihe und Kopien auszahlt, eine Mitgliedschaft im <a href="https://www.selfpublisher-verband.de" target="_blank" rel="noopener">Selfpublisher-Verband</a> für Beratung und Netzwerk und ein datierter Werknachweis Ihrer Manuskripte. Den erstellt die Autoren-App.</span></p></div>
   </div>
@@ -476,12 +473,12 @@ footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
     <nav aria-label="Schwester-Seiten">
       <a href="https://myburano.com"><span data-i18n="f_burano">Auch in Italien: Burano</span></a>
       <a href="https://friesh-stack.github.io/venezia">Venice Chronicle</a>
-      <a href="https://eu-b2r.com" id="lkEU">eu-b2r.com · Europa</a>
-      <a href="https://db2r.de" id="lkDE">db2r.de · Deutschland</a>
+      <span id="siteLinks" style="display:contents"></span>
       <a href="https://friesh-stack.github.io/"><span data-i18n="f_apps">Gemacht mit friesh-Apps</span></a>
     </nav>
   </div>
 </footer>
+<style>.dm.sm{font-size:16px}.dmL{text-decoration:none}</style>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
@@ -513,7 +510,12 @@ const ORTE=[
 let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
-const DE_SITE=/(^|\.)db2r\.de$/i.test(location.hostname);
+/* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
+const LAENDER_SEITEN=[["db2r.de","DE"]];
+const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
+  const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
+  if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
+  return{host:"eu-b2r.com",pre:"eu-",tld:".com",land:null,lang:null}})();
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 let DN=null;const landName=c=>{try{DN=DN||new Intl.DisplayNames([LOC[LANG]||"de-DE"],{type:"region"});return DN.of(c)}catch(e){return LANDS[c]||c}};
 const regName=k=>t("r_"+k);
@@ -626,20 +628,29 @@ $("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"
 $("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
 gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
 
-function renderAll(){renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
+function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
+function siteBrand(){
+  $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld);ofMail();
+  if(SITE.land)document.title=`${SITE.pre}b2r${SITE.tld} · Lesezeichen ${landName(SITE.land)} – Literatur-News`;
+  const links=[];if(SITE.land)links.push(["eu-b2r.com","eu-","com",t("dom_eu")]);
+  LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)$/);links.push([d,m[1],m[2],landName(c)])}});
+  $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
+}
+function renderAll(){siteBrand();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=saved||(DE_SITE?"de":(LOC[nav2]?nav2:(nav2==="de"?"de":"en")));
-  if(DE_SITE&&store.get("land",null)==null)land="DE";
+  LANG=saved||SITE.lang||(LOC[nav2]?nav2:(nav2==="de"?"de":"en"));
+  if(SITE.land&&store.get("land",null)==null)land=SITE.land;
   else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
-  if(DE_SITE){document.title="Lesezeichen Deutschland – Literatur-News";const l=document.getElementById("lkDE");if(l)l.remove()}else{const l=document.getElementById("lkEU");if(l)l.remove()}
+  siteBrand();
   $("#langSel").value=LANG;applyLang();renderBest();
   NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
   if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
   NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));
   renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();
 })();
+function ofMail(){const a=$("#ofMail");if(a)a.href=`mailto:${CFG.mail}?subject=${encodeURIComponent(t("of_mail_subj"))}&body=${encodeURIComponent(t("of_mail_body"))}`}
 $("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();renderAll();updLinks();mDraw();if(MAP)mLoad()});
 
 

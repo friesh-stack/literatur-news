@@ -7,35 +7,75 @@
    "ort": "Thiessow, Rügen",
    "sprache": "de",
    "kurz": "Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.",
-   "bio": "Lena Dünberg ist eine erfundene Beispiel-Autorin. So sieht eine Autorenseite auf Lesezeichen aus: kurze Vorstellung, die eigenen Werke mit Leseprobe, Bestell-Links zu Buchhandel und Online-Shops und – wenn gewünscht – ein E-Book zum direkten Kauf beim Autor.",
+   "bio": "Lena Dünberg ist eine erfundene Beispiel-Autorin. Sie lebt am Rand der Dünen in Thiessow, hat lange als Buchhändlerin gearbeitet und schreibt seit zehn Jahren Romane über Küstenorte, Familiengeheimnisse und Menschen, die nach langer Zeit zurückkehren.",
    "web": "",
    "werke": [
     {
      "titel": "Das Haus hinter den Dünen",
+     "untertitel": "Roman einer Rückkehr",
      "art": "Roman",
      "jahr": "2026",
+     "seiten": "312",
+     "verlag": "Selbstverlag (Beispiel)",
      "isbn": "",
-     "text": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
+     "text": "Nach dem Tod der Großmutter kehrt Marie mit ihren Geschwistern in das alte Ferienhaus auf Mönchgut zurück. Zwischen Sand, Salz und vergilbten Briefen stößt sie auf eine Geschichte, die ihre Familie jahrzehntelang verschwiegen hat.",
+     "beschreibung": "Das Haus hinter den Dünen hat drei Generationen kommen und gehen sehen. Als Marie es nach dem Tod der Großmutter ausräumen soll, findet sie im Dachboden einen Karton mit Briefen aus dem Winter 1962 – adressiert an einen Mann, den in der Familie niemand je erwähnt hat.\nWährend draußen die Herbststürme über die Halbinsel ziehen, folgt Marie den Spuren dieser Briefe zu den Nachbarn, in das Archiv der Kurverwaltung und schließlich zu einer Frage, die ihre eigene Herkunft berührt.\nEin leiser, atmosphärischer Roman über Familie, Erinnerung und die Kraft eines Ortes, der alles aufbewahrt.",
      "satz": "Der Wind kannte jedes Fenster im Haus beim Namen.",
-     "leseprobe": "Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.",
+     "leseprobe": "Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.\nJakob stellte die Taschen ab und sagte nichts. Er hatte das Haus immer gehasst, behauptete er, aber jetzt strich er mit der Hand über das Treppengeländer, so vorsichtig, als könnte es zerbrechen.\nIch ging nach oben. Die Dachluke klemmte wie früher, und als sie endlich nachgab, fiel mir ein Karton entgegen, verschnürt mit einer Paketschnur, die längst ihre Farbe verloren hatte. Auf dem Deckel stand in Großmutters schräger Schrift nur ein Wort: Später.",
      "shops": [
-      {"name": "Amazon", "url": "https://www.amazon.de/s?k=Das+Haus+hinter+den+D%C3%BCnen"},
-      {"name": "Buchhandel (genialokal)", "url": "https://www.genialokal.de/"}
+      {
+       "name": "Amazon",
+       "url": "https://www.amazon.de/s?k=Das+Haus+hinter+den+D%C3%BCnen"
+      },
+      {
+       "name": "Thalia",
+       "url": "https://www.thalia.de/suche?sq=Das+Haus+hinter+den+D%C3%BCnen"
+      },
+      {
+       "name": "Buchhandlung vor Ort (genialokal)",
+       "url": "https://www.genialokal.de/"
+      }
      ],
-     "ebook": {"preis": "4,99 €", "url": ""}
+     "ebook": {
+      "preis": "4,99 €",
+      "url": "",
+      "formate": "EPUB · PDF",
+      "demo": true
+     }
     },
     {
      "titel": "Inselgeschichten am Kamin",
      "art": "Erzählungen",
      "jahr": "2025",
-     "isbn": "",
+     "seiten": "148",
      "text": "Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.",
-     "satz": "",
      "leseprobe": "",
+     "shops": [
+      {
+       "name": "Amazon",
+       "url": "https://www.amazon.de/s?k=Inselgeschichten+am+Kamin"
+      }
+     ],
+     "ebook": {
+      "preis": "2,99 €",
+      "url": "",
+      "formate": "EPUB",
+      "demo": true
+     }
+    },
+    {
+     "titel": "Salz auf der Haut",
+     "art": "Projekt in Arbeit",
+     "status": "erscheint 2027",
+     "text": "Ein neuer Roman über eine Fischerfamilie in Thiessow, erzählt über drei Sommer. Wer möchte, kann sich vormerken lassen.",
      "shops": [],
-     "ebook": {"preis": "", "url": ""}
+     "ebook": {
+      "preis": "",
+      "url": ""
+     }
     }
-   ]
+   ],
+   "ki": true
   }
  ]
 }

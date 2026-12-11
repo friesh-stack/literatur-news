@@ -17,6 +17,7 @@ a{color:inherit}
 .nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(4vw,14px);max-width:1100px;margin:0 auto}
 .logo{font:700 21px "Playfair Display",serif;text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
 .logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.wm{display:flex;flex-direction:column;line-height:1}.dm{font:700 22px/1 "Playfair Display",serif;color:#fff}.dm b{color:var(--accent)}.wm small{font:500 11px/1.2 Inter,sans-serif;color:#c9d6cf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
 .lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
 .hero{max-width:1100px;margin:0 auto;padding:10px max(4vw,14px) 0}
 .hero h1{font-size:clamp(32px,5vw,48px)}.hero p{color:#d7e2dc;max-width:46em}
@@ -59,7 +60,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 </head>
 <body>
 <header class="top">
-  <nav class="nav"><a class="logo" href="./"><i></i>Lesezeichen</a>
+  <nav class="nav"><a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="au_chk_h">Rechte-Check</span></small></span></a>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select></nav>
   <div class="hero"><h1><span data-i18n="rc_h">Rechte-Check</span></h1><p><span data-i18n="rc_p">Finden Sie heraus, ob Ihr Buch oder Teile davon ohne Erlaubnis verbreitet werden. Die automatische Prüfung durchsucht Google Books und Open Library, dazu gibt es Suchlinks für Web, Marktplätze und Bilder. Ihre Eingaben bleiben auf Ihrem Gerät.</span></p></div>
 </header>
@@ -119,6 +120,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
   </div>
 </main>
 <script>
+{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);const el=document.getElementById("dm");if(m&&el)el.innerHTML=`<b>${m[1]}</b>b2r<b>.${m[2]}</b>`}
+
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
