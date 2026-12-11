@@ -262,7 +262,9 @@
 "rc_n_hint": "Platzhalter in eckigen Klammern ausfüllen. Viele Plattformen verlangen ihr eigenes Meldeformular.",
 "rc_copied": "Kopiert.",
 "rc_nocopy": "Kopieren nicht möglich – bitte Text markieren.",
-"rc_n_text": "Betreff: Meldung einer Urheberrechtsverletzung – „{titel}“\n\nSehr geehrte Damen und Herren,\n\nich bin Urheberin bzw. Urheber des Werkes „{titel}“ von {autor}{isbn}. Auf Ihrer Plattform wird das Werk oder Teile davon ohne meine Erlaubnis angeboten bzw. veröffentlicht:\n\n{urls}\n\nIch habe dieser Nutzung nicht zugestimmt. Ich bitte Sie, die genannten Inhalte unverzüglich zu entfernen bzw. zu sperren und mir dies kurz zu bestätigen.\n\nIch versichere, dass die Angaben in dieser Meldung zutreffen und dass ich Inhaberin bzw. Inhaber der Rechte an dem Werk bin.\n\nMit freundlichen Grüßen\n[Name]\n[Anschrift]\n[E-Mail]\n{datum}"
+"rc_n_text": "Betreff: Meldung einer Urheberrechtsverletzung – „{titel}“\n\nSehr geehrte Damen und Herren,\n\nich bin Urheberin bzw. Urheber des Werkes „{titel}“ von {autor}{isbn}. Auf Ihrer Plattform wird das Werk oder Teile davon ohne meine Erlaubnis angeboten bzw. veröffentlicht:\n\n{urls}\n\nIch habe dieser Nutzung nicht zugestimmt. Ich bitte Sie, die genannten Inhalte unverzüglich zu entfernen bzw. zu sperren und mir dies kurz zu bestätigen.\n\nIch versichere, dass die Angaben in dieser Meldung zutreffen und dass ich Inhaberin bzw. Inhaber der Rechte an dem Werk bin.\n\nMit freundlichen Grüßen\n[Name]\n[Anschrift]\n[E-Mail]\n{datum}",
+"bk_kurz": "Worum geht’s",
+"bk_seiten": "{n} Seiten"
 },
 "en": {
 "n_heute": "Today",
@@ -639,7 +641,9 @@
 "rc_n_hint": "Fill in the placeholders in square brackets. Many platforms require their own reporting form.",
 "rc_copied": "Copied.",
 "rc_nocopy": "Copying not possible – please select the text.",
-"rc_n_text": "Subject: Notice of copyright infringement – “{titel}”\n\nDear Sir or Madam,\n\nI am the author of the work “{titel}” by {autor}{isbn}. The work or parts of it are being offered or published on your platform without my permission:\n\n{urls}\n\nI have not authorised this use. Please remove or disable access to the content listed without delay and confirm this to me briefly.\n\nI declare that the information in this notice is accurate and that I am the owner of the rights in the work.\n\nYours faithfully\n[Name]\n[Address]\n[Email]\n{datum}"
+"rc_n_text": "Subject: Notice of copyright infringement – “{titel}”\n\nDear Sir or Madam,\n\nI am the author of the work “{titel}” by {autor}{isbn}. The work or parts of it are being offered or published on your platform without my permission:\n\n{urls}\n\nI have not authorised this use. Please remove or disable access to the content listed without delay and confirm this to me briefly.\n\nI declare that the information in this notice is accurate and that I am the owner of the rights in the work.\n\nYours faithfully\n[Name]\n[Address]\n[Email]\n{datum}",
+"bk_kurz": "What it’s about",
+"bk_seiten": "{n} pages"
 },
 "it": {
 "n_heute": "Oggi",
@@ -1016,7 +1020,9 @@
 "rc_n_hint": "Compila i segnaposto tra parentesi quadre. Molte piattaforme richiedono un proprio modulo.",
 "rc_copied": "Copiato.",
 "rc_nocopy": "Copia non possibile – seleziona il testo.",
-"rc_n_text": "Oggetto: Segnalazione di violazione del diritto d'autore – «{titel}»\n\nGentili Signore e Signori,\n\nsono l'autore dell'opera «{titel}» di {autor}{isbn}. Sulla vostra piattaforma l'opera o parti di essa vengono offerte o pubblicate senza il mio permesso:\n\n{urls}\n\nNon ho autorizzato tale utilizzo. Vi chiedo di rimuovere o bloccare senza indugio i contenuti indicati e di darmene breve conferma.\n\nDichiaro che le informazioni contenute in questa segnalazione sono corrette e di essere titolare dei diritti sull'opera.\n\nDistinti saluti\n[Nome]\n[Indirizzo]\n[E-mail]\n{datum}"
+"rc_n_text": "Oggetto: Segnalazione di violazione del diritto d'autore – «{titel}»\n\nGentili Signore e Signori,\n\nsono l'autore dell'opera «{titel}» di {autor}{isbn}. Sulla vostra piattaforma l'opera o parti di essa vengono offerte o pubblicate senza il mio permesso:\n\n{urls}\n\nNon ho autorizzato tale utilizzo. Vi chiedo di rimuovere o bloccare senza indugio i contenuti indicati e di darmene breve conferma.\n\nDichiaro che le informazioni contenute in questa segnalazione sono corrette e di essere titolare dei diritti sull'opera.\n\nDistinti saluti\n[Nome]\n[Indirizzo]\n[E-mail]\n{datum}",
+"bk_kurz": "Di cosa parla",
+"bk_seiten": "{n} pagine"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -1393,7 +1399,9 @@
 "rc_n_hint": "Complétez les champs entre crochets. Beaucoup de plateformes exigent leur propre formulaire.",
 "rc_copied": "Copié.",
 "rc_nocopy": "Copie impossible – sélectionnez le texte.",
-"rc_n_text": "Objet : Notification d’atteinte au droit d’auteur – « {titel} »\n\nMadame, Monsieur,\n\nJe suis l’auteur de l’œuvre « {titel} » de {autor}{isbn}. L’œuvre ou des parties de celle-ci sont proposées ou publiées sur votre plateforme sans mon autorisation :\n\n{urls}\n\nJe n’ai pas autorisé cette utilisation. Je vous prie de retirer ou de bloquer sans délai les contenus indiqués et de me le confirmer brièvement.\n\nJe certifie que les informations de cette notification sont exactes et que je suis titulaire des droits sur l’œuvre.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n[Nom]\n[Adresse]\n[E-mail]\n{datum}"
+"rc_n_text": "Objet : Notification d’atteinte au droit d’auteur – « {titel} »\n\nMadame, Monsieur,\n\nJe suis l’auteur de l’œuvre « {titel} » de {autor}{isbn}. L’œuvre ou des parties de celle-ci sont proposées ou publiées sur votre plateforme sans mon autorisation :\n\n{urls}\n\nJe n’ai pas autorisé cette utilisation. Je vous prie de retirer ou de bloquer sans délai les contenus indiqués et de me le confirmer brièvement.\n\nJe certifie que les informations de cette notification sont exactes et que je suis titulaire des droits sur l’œuvre.\n\nVeuillez agréer, Madame, Monsieur, mes salutations distinguées.\n[Nom]\n[Adresse]\n[E-mail]\n{datum}",
+"bk_kurz": "De quoi ça parle",
+"bk_seiten": "{n} pages"
 },
 "es": {
 "n_heute": "Hoy",
@@ -1770,7 +1778,9 @@
 "rc_n_hint": "Rellena los campos entre corchetes. Muchas plataformas exigen su propio formulario.",
 "rc_copied": "Copiado.",
 "rc_nocopy": "No se pudo copiar: selecciona el texto.",
-"rc_n_text": "Asunto: Notificación de infracción de derechos de autor – «{titel}»\n\nEstimados señores:\n\nSoy el autor de la obra «{titel}» de {autor}{isbn}. En su plataforma se ofrece o publica la obra o partes de ella sin mi autorización:\n\n{urls}\n\nNo he autorizado este uso. Les ruego que retiren o bloqueen sin demora los contenidos indicados y me lo confirmen brevemente.\n\nDeclaro que la información de esta notificación es exacta y que soy titular de los derechos sobre la obra.\n\nAtentamente,\n[Nombre]\n[Dirección]\n[Correo]\n{datum}"
+"rc_n_text": "Asunto: Notificación de infracción de derechos de autor – «{titel}»\n\nEstimados señores:\n\nSoy el autor de la obra «{titel}» de {autor}{isbn}. En su plataforma se ofrece o publica la obra o partes de ella sin mi autorización:\n\n{urls}\n\nNo he autorizado este uso. Les ruego que retiren o bloqueen sin demora los contenidos indicados y me lo confirmen brevemente.\n\nDeclaro que la información de esta notificación es exacta y que soy titular de los derechos sobre la obra.\n\nAtentamente,\n[Nombre]\n[Dirección]\n[Correo]\n{datum}",
+"bk_kurz": "De qué trata",
+"bk_seiten": "{n} páginas"
 },
 "da": {
 "n_heute": "I dag",
@@ -2147,7 +2157,9 @@
 "rc_n_hint": "Udfyld felterne i firkantede parenteser. Mange platforme kræver deres egen formular.",
 "rc_copied": "Kopieret.",
 "rc_nocopy": "Kopiering ikke mulig – markér teksten.",
-"rc_n_text": "Emne: Anmeldelse af krænkelse af ophavsret – »{titel}«\n\nTil rette vedkommende\n\nJeg er ophavsperson til værket »{titel}« af {autor}{isbn}. På jeres platform udbydes eller offentliggøres værket eller dele af det uden min tilladelse:\n\n{urls}\n\nJeg har ikke givet samtykke til denne brug. Jeg beder jer fjerne eller spærre det nævnte indhold straks og kort bekræfte det over for mig.\n\nJeg bekræfter, at oplysningerne i denne anmeldelse er korrekte, og at jeg har rettighederne til værket.\n\nMed venlig hilsen\n[Navn]\n[Adresse]\n[E-mail]\n{datum}"
+"rc_n_text": "Emne: Anmeldelse af krænkelse af ophavsret – »{titel}«\n\nTil rette vedkommende\n\nJeg er ophavsperson til værket »{titel}« af {autor}{isbn}. På jeres platform udbydes eller offentliggøres værket eller dele af det uden min tilladelse:\n\n{urls}\n\nJeg har ikke givet samtykke til denne brug. Jeg beder jer fjerne eller spærre det nævnte indhold straks og kort bekræfte det over for mig.\n\nJeg bekræfter, at oplysningerne i denne anmeldelse er korrekte, og at jeg har rettighederne til værket.\n\nMed venlig hilsen\n[Navn]\n[Adresse]\n[E-mail]\n{datum}",
+"bk_kurz": "Hvad handler den om",
+"bk_seiten": "{n} sider"
 },
 "sv": {
 "n_heute": "I dag",
@@ -2524,7 +2536,9 @@
 "rc_n_hint": "Fyll i platshållarna inom hakparentes. Många plattformar kräver sitt eget formulär.",
 "rc_copied": "Kopierat.",
 "rc_nocopy": "Kopiering inte möjlig – markera texten.",
-"rc_n_text": "Ämne: Anmälan om upphovsrättsintrång – ”{titel}”\n\nHej,\n\njag är upphovsperson till verket ”{titel}” av {autor}{isbn}. På er plattform erbjuds eller publiceras verket eller delar av det utan mitt tillstånd:\n\n{urls}\n\nJag har inte godkänt denna användning. Jag ber er att utan dröjsmål ta bort eller spärra innehållet ovan och kort bekräfta detta.\n\nJag intygar att uppgifterna i anmälan är riktiga och att jag innehar rättigheterna till verket.\n\nMed vänliga hälsningar\n[Namn]\n[Adress]\n[E-post]\n{datum}"
+"rc_n_text": "Ämne: Anmälan om upphovsrättsintrång – ”{titel}”\n\nHej,\n\njag är upphovsperson till verket ”{titel}” av {autor}{isbn}. På er plattform erbjuds eller publiceras verket eller delar av det utan mitt tillstånd:\n\n{urls}\n\nJag har inte godkänt denna användning. Jag ber er att utan dröjsmål ta bort eller spärra innehållet ovan och kort bekräfta detta.\n\nJag intygar att uppgifterna i anmälan är riktiga och att jag innehar rättigheterna till verket.\n\nMed vänliga hälsningar\n[Namn]\n[Adress]\n[E-post]\n{datum}",
+"bk_kurz": "Vad den handlar om",
+"bk_seiten": "{n} sidor"
 },
 "no": {
 "n_heute": "I dag",
@@ -2901,6 +2915,8 @@
 "rc_n_hint": "Fyll inn feltene i hakeparentes. Mange plattformer krever sitt eget skjema.",
 "rc_copied": "Kopiert.",
 "rc_nocopy": "Kopiering ikke mulig – marker teksten.",
-"rc_n_text": "Emne: Melding om krenkelse av opphavsrett – «{titel}»\n\nTil den det gjelder\n\nJeg er opphavsperson til verket «{titel}» av {autor}{isbn}. På plattformen deres tilbys eller publiseres verket eller deler av det uten min tillatelse:\n\n{urls}\n\nJeg har ikke samtykket til denne bruken. Jeg ber dere fjerne eller sperre innholdet ovenfor uten opphold og kort bekrefte dette.\n\nJeg bekrefter at opplysningene i meldingen er riktige, og at jeg innehar rettighetene til verket.\n\nMed vennlig hilsen\n[Navn]\n[Adresse]\n[E-post]\n{datum}"
+"rc_n_text": "Emne: Melding om krenkelse av opphavsrett – «{titel}»\n\nTil den det gjelder\n\nJeg er opphavsperson til verket «{titel}» av {autor}{isbn}. På plattformen deres tilbys eller publiseres verket eller deler av det uten min tillatelse:\n\n{urls}\n\nJeg har ikke samtykket til denne bruken. Jeg ber dere fjerne eller sperre innholdet ovenfor uten opphold og kort bekrefte dette.\n\nJeg bekrefter at opplysningene i meldingen er riktige, og at jeg innehar rettighetene til verket.\n\nMed vennlig hilsen\n[Navn]\n[Adresse]\n[E-post]\n{datum}",
+"bk_kurz": "Hva den handler om",
+"bk_seiten": "{n} sider"
 }
 }

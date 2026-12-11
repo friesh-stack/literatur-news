@@ -463,7 +463,8 @@ footer a{color:#f3f1ea}
 footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
 </style>
 <dialog class="bd" id="bDlg" aria-labelledby="bdT"><button class="x" id="bdX" aria-label="Schließen">×</button><div class="in">
-  <div class="top"><img class="cov" id="bdC" alt=""><div><p class="muted small" id="bdR"></p><h3 id="bdT"></h3><p class="muted" id="bdA"></p></div></div>
+  <div class="top"><img class="cov" id="bdC" alt=""><div><p class="muted small" id="bdR"></p><h3 id="bdT"></h3><p class="muted" id="bdA"></p><p class="muted small" id="bdM"></p></div></div>
+  <div><p class="muted small" id="bdKl"></p><p id="bdK" style="font-size:17px;margin:0;line-height:1.5"></p></div>
   <div><p class="muted small" id="bdBl"></p><div class="blurb" id="bdB"></div></div>
   <div class="acts" id="bdActs"></div>
   <div id="gbv"></div>
@@ -697,23 +698,28 @@ async function gbFind(b){
   return bCache[k]=best;
 }
 async function openBook(i){
-  const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg");
+  const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
   $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+b.info:"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
-  $("#bdC").removeAttribute("src");$("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=t("bk_loading");
+  $("#bdM").textContent=[g.verlag,g.jahr,g.seiten?t("bk_seiten",{n:g.seiten}):"",g.isbn?"ISBN "+g.isbn:""].filter(Boolean).join(" · ");
+  const k=b.kurz?(b.kurz[LANG]||b.kurz.de||""):"";$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
+  if(g.cover)$("#bdC").src=g.cover;else $("#bdC").removeAttribute("src");
+  $("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=g.id?"":t("bk_loading");
   try{dl.showModal()}catch(e){dl.setAttribute("open","")}
+  const acts=(id,can,link,buy)=>{const a=[];if(can)a.push(`<button class="btn gold" type="button" id="bdRead">${esc(t("bk_read"))}</button>`);
+    if(link)a.push(`<a class="btn" href="${esc(safeUrl(link.replace(/^http:/,"https:")))}" target="_blank" rel="noopener">${esc(t("bk_gb"))}</a>`);
+    if(buy)a.push(`<a class="btn" href="${esc(safeUrl(buy))}" target="_blank" rel="noopener">${esc(t("bk_buy"))}</a>`);
+    $("#bdActs").innerHTML=a.join("");$("#bdN").textContent=can?t("bk_toc"):(k?"":t("bk_none"));
+    const rb=$("#bdRead");if(rb)rb.addEventListener("click",async()=>{const box=$("#gbv");box.style.display="block";box.textContent=t("bk_loading");
+      try{await gbScript();box.textContent="";gbViewer=new google.books.DefaultViewer(box);gbViewer.load(id,()=>{box.textContent=t("bk_none")})}catch(e){box.textContent=t("bk_none")}})};
+  if(g.id)acts(g.id,g.leseprobe,g.link,"");
   let v=null;try{v=await gbFind(b)}catch(e){}
-  if(!dl.open)return;
-  if(!v){$("#bdN").textContent=t("bk_nores");return}
+  if(!dl.open||$("#bdT").textContent!==b.titel)return;
+  if(!v){if(!g.id)$("#bdN").textContent=k?"":t("bk_nores");return}
   const vi=v.volumeInfo||{},ai=v.accessInfo||{},si=v.saleInfo||{};
-  const img=vi.imageLinks&&(vi.imageLinks.thumbnail||vi.imageLinks.smallThumbnail);if(img)$("#bdC").src=img.replace(/^http:/,"https:");
-  const d=strip(vi.description);if(d){$("#bdBl").textContent=t("bk_blurb");$("#bdB").textContent=d.length>900?d.slice(0,900).replace(/\s+\S*$/,"")+" …":d}
-  const acts=[];const can=ai.embeddable&&ai.viewability&&ai.viewability!=="NO_PAGES";
-  if(can)acts.push(`<button class="btn gold" type="button" id="bdRead">${esc(t("bk_read"))}</button>`);
-  if(vi.previewLink||vi.infoLink)acts.push(`<a class="btn" href="${esc(safeUrl((vi.previewLink||vi.infoLink).replace(/^http:/,"https:")))}" target="_blank" rel="noopener">${esc(t("bk_gb"))}</a>`);
-  if(si.buyLink)acts.push(`<a class="btn" href="${esc(safeUrl(si.buyLink))}" target="_blank" rel="noopener">${esc(t("bk_buy"))}</a>`);
-  $("#bdActs").innerHTML=acts.join("");$("#bdN").textContent=can?t("bk_toc"):t("bk_none");
-  const rb=$("#bdRead");if(rb)rb.addEventListener("click",async()=>{const box=$("#gbv");box.style.display="block";box.textContent=t("bk_loading");
-    try{await gbScript();box.textContent="";gbViewer=new google.books.DefaultViewer(box);gbViewer.load(v.id,()=>{box.textContent=t("bk_none")})}catch(e){box.textContent=t("bk_none")}});
+  if(!g.cover){const img=vi.imageLinks&&(vi.imageLinks.thumbnail||vi.imageLinks.smallThumbnail);if(img)$("#bdC").src=img.replace(/^http:/,"https:")}
+  const d=strip(vi.description);if(d){$("#bdBl").textContent=t("bk_blurb");$("#bdB").textContent=d.length>700?d.slice(0,700).replace(/\s+\S*$/,"")+" …":d}
+  if(!g.id){const can=ai.embeddable&&ai.viewability&&ai.viewability!=="NO_PAGES";acts(v.id,can,vi.previewLink||vi.infoLink,si.buyLink)}
+  else if(si.buyLink&&!$("#bdActs").querySelector('[data-buy]'))$("#bdActs").insertAdjacentHTML("beforeend",`<a class="btn" data-buy href="${esc(safeUrl(si.buyLink))}" target="_blank" rel="noopener">${esc(t("bk_buy"))}</a>`);
 }
 $("#bOut").addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b)openBook(+b.dataset.bi)});
 $("#bdX").addEventListener("click",()=>$("#bDlg").close());

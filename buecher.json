@@ -19,7 +19,17 @@
    "autor": "Daniel Kehlmann",
    "titel": "Afrika",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Politsatire über die Berliner Kongokonferenz 1884/85: Ein österreichischer Legationsrat verhandelt über Afrika und muss zugleich einen privaten Betrug vertuschen.",
+    "en": "Political satire about the 1884/85 Berlin Congo Conference: an Austrian diplomat negotiates over Africa while trying to cover up a private fraud.",
+    "it": "Satira politica sulla Conferenza di Berlino sul Congo (1884/85): un diplomatico austriaco tratta sull'Africa mentre cerca di nascondere una truffa privata.",
+    "fr": "Satire politique sur la conférence de Berlin de 1884/85 : un diplomate autrichien négocie le partage de l’Afrique tout en cachant une escroquerie privée.",
+    "es": "Sátira política sobre la Conferencia de Berlín de 1884/85: un diplomático austriaco negocia sobre África mientras intenta ocultar un fraude privado.",
+    "da": "Politisk satire om Berlinkonferencen 1884/85: En østrigsk diplomat forhandler om Afrika og prøver samtidig at skjule et privat bedrageri.",
+    "sv": "Politisk satir om Berlinkonferensen 1884/85: En österrikisk diplomat förhandlar om Afrika och försöker samtidigt dölja ett privat bedrägeri.",
+    "no": "Politisk satire om Berlinkonferansen 1884/85: En østerriksk diplomat forhandler om Afrika og prøver samtidig å skjule et privat bedrageri."
+   }
   },
   {
    "liste": "belletristik",
@@ -27,7 +37,17 @@
    "autor": "Sebastian Fitzek",
    "titel": "Der Nachtzug",
    "kat": "krimi",
-   "info": "Psychothriller"
+   "info": "Psychothriller",
+   "kurz": {
+    "de": "Der neue Psychothriller von Sebastian Fitzek, vom Verlag als Jubiläumsband angekündigt.",
+    "en": "Sebastian Fitzek’s new psychological thriller, billed by the publisher as an anniversary book.",
+    "it": "Il nuovo thriller psicologico di Sebastian Fitzek, presentato dall'editore come volume celebrativo.",
+    "fr": "Le nouveau thriller psychologique de Sebastian Fitzek, annoncé par l’éditeur comme livre anniversaire.",
+    "es": "El nuevo thriller psicológico de Sebastian Fitzek, anunciado por la editorial como libro de aniversario.",
+    "da": "Sebastian Fitzeks nye psykologiske thriller, af forlaget præsenteret som jubilæumsbog.",
+    "sv": "Sebastian Fitzeks nya psykologiska thriller, av förlaget presenterad som jubileumsbok.",
+    "no": "Sebastian Fitzeks nye psykologiske thriller, av forlaget presentert som jubileumsbok."
+   }
   },
   {
    "liste": "belletristik",
@@ -35,7 +55,17 @@
    "autor": "Juli Zeh",
    "titel": "Pony Show",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Eine prominente Hamburger Verlegerin steht unter Mordverdacht. Erzählt aus Sicht ihres Verteidigers wird der Prozess zum Medienspektakel.",
+    "en": "A prominent Hamburg publisher stands accused of murder. Told by her defence lawyer, the trial turns into a media spectacle.",
+    "it": "Una nota editrice di Amburgo è accusata di omicidio. Raccontato dal suo avvocato, il processo diventa uno spettacolo mediatico.",
+    "fr": "Une éditrice hambourgeoise en vue est soupçonnée de meurtre. Raconté par son avocat, le procès devient un spectacle médiatique.",
+    "es": "Una conocida editora de Hamburgo es acusada de asesinato. Contado por su abogado defensor, el juicio se convierte en un espectáculo mediático.",
+    "da": "En kendt forlagsdirektør fra Hamborg er mistænkt for mord. Fortalt af hendes forsvarer bliver retssagen et mediecirkus.",
+    "sv": "En känd förläggare i Hamburg misstänks för mord. Berättat av hennes försvarare blir rättegången ett mediespektakel.",
+    "no": "En kjent forlagssjef i Hamburg er mistenkt for drap. Fortalt av forsvareren hennes blir rettssaken et mediesirkus."
+   }
   },
   {
    "liste": "belletristik",
@@ -43,7 +73,17 @@
    "autor": "Dörte Hansen",
    "titel": "Broder",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Zwillingsbrüder auf einem nordfriesischen Hof: Henning hat den Betrieb übernommen, Broder wurde Tierarzt. Ein Roman über Herkunft, Rivalität und unsere Verantwortung für die Natur.",
+    "en": "Twin brothers on a North Frisian farm: Henning took over the business, Broder became a vet. A novel about origins, rivalry and our responsibility for nature.",
+    "it": "Gemelli in una fattoria della Frisia settentrionale: Henning ha preso l'azienda, Broder è diventato veterinario. Un romanzo su origini, rivalità e responsabilità verso la natura.",
+    "fr": "Deux jumeaux dans une ferme de Frise du Nord : Henning a repris l’exploitation, Broder est devenu vétérinaire. Un roman sur les origines, la rivalité et notre responsabilité envers la nature.",
+    "es": "Dos gemelos en una granja del norte de Frisia: Henning se quedó con la explotación, Broder se hizo veterinario. Una novela sobre orígenes, rivalidad y responsabilidad con la naturaleza.",
+    "da": "Tvillingebrødre på en nordfrisisk gård: Henning overtog bedriften, Broder blev dyrlæge. En roman om ophav, rivalisering og vores ansvar for naturen.",
+    "sv": "Tvillingbröder på en gård i Nordfrisland: Henning tog över gården, Broder blev veterinär. En roman om ursprung, rivalitet och vårt ansvar för naturen.",
+    "no": "Tvillingbrødre på en gård i Nord-Frisland: Henning overtok gården, Broder ble dyrlege. En roman om opphav, rivalisering og vårt ansvar for naturen."
+   }
   },
   {
    "liste": "belletristik",
@@ -51,7 +91,17 @@
    "autor": "Shida Bazyar",
    "titel": "Die Lücken",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Ein erfundenes Dorf im Hunsrück und fast hundert Jahre deutscher Geschichte: Schweigen über die NS-Zeit, Neuanfänge und Familien, die eine Heimat suchen. Deutscher Buchpreis 2026.",
+    "en": "A fictional village in the Hunsrück and nearly a hundred years of German history: silence about the Nazi era, new beginnings and families searching for a home. German Book Prize 2026.",
+    "it": "Un paese immaginario nell'Hunsrück e quasi cent'anni di storia tedesca: il silenzio sul nazismo, nuovi inizi e famiglie in cerca di una patria. Premio tedesco del libro 2026.",
+    "fr": "Un village imaginaire du Hunsrück et près d’un siècle d’histoire allemande : le silence sur le nazisme, les recommencements et des familles en quête de foyer. Prix du livre allemand 2026.",
+    "es": "Un pueblo ficticio del Hunsrück y casi cien años de historia alemana: el silencio sobre el nazismo, nuevos comienzos y familias que buscan un hogar. Premio Alemán del Libro 2026.",
+    "da": "En opdigtet landsby i Hunsrück og næsten hundrede års tysk historie: tavshed om nazitiden, nye begyndelser og familier, der søger et hjem. Den Tyske Bogpris 2026.",
+    "sv": "En påhittad by i Hunsrück och nästan hundra år av tysk historia: tystnad om nazitiden, nystarter och familjer som söker ett hem. Tyska bokpriset 2026.",
+    "no": "En oppdiktet landsby i Hunsrück og nesten hundre år med tysk historie: taushet om nazitiden, nye begynnelser og familier som søker et hjem. Den tyske bokprisen 2026."
+   }
   },
   {
    "liste": "belletristik",
@@ -59,7 +109,17 @@
    "autor": "Martin Suter",
    "titel": "Ein und Alles",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Sascha kommt eines Abends nicht nach Hause, Mia sucht ihn. Liebesgeschichte und Krimi zugleich – mit der Frage, ob unser Bewusstsein den Tod überdauert.",
+    "en": "One evening Sascha does not come home and Mia searches for him. A love story and a crime novel at once – asking whether consciousness outlives death.",
+    "it": "Una sera Sascha non torna a casa e Mia lo cerca. Storia d'amore e giallo insieme, con la domanda se la coscienza sopravviva alla morte.",
+    "fr": "Un soir, Sascha ne rentre pas et Mia le cherche. Histoire d’amour et polar à la fois – avec la question de savoir si la conscience survit à la mort.",
+    "es": "Una noche Sascha no vuelve a casa y Mia lo busca. Historia de amor y novela policíaca a la vez, con la pregunta de si la conciencia sobrevive a la muerte.",
+    "da": "En aften kommer Sascha ikke hjem, og Mia leder efter ham. Kærlighedshistorie og krimi på én gang – med spørgsmålet om bevidstheden overlever døden.",
+    "sv": "En kväll kommer Sascha inte hem och Mia letar efter honom. Kärlekshistoria och deckare på samma gång – med frågan om medvetandet överlever döden.",
+    "no": "En kveld kommer ikke Sascha hjem, og Mia leter etter ham. Kjærlighetshistorie og krim på én gang – med spørsmålet om bevisstheten overlever døden."
+   }
   },
   {
    "liste": "belletristik",
@@ -67,7 +127,17 @@
    "autor": "Charlotte Link",
    "titel": "Kalte Tage",
    "kat": "krimi",
-   "info": "Kate-Linville-Reihe, Band 6"
+   "info": "Kate-Linville-Reihe, Band 6",
+   "kurz": {
+    "de": "Winter in Scarborough: Eine junge Frau trifft eine Internetbekanntschaft und kehrt nicht zurück. Detective Inspector Kate Linville jagt einen skrupellosen Täter.",
+    "en": "Winter in Scarborough: a young woman meets someone from a dating app and never returns. Detective Inspector Kate Linville hunts a ruthless killer.",
+    "it": "Inverno a Scarborough: una giovane donna incontra una conoscenza fatta online e non torna più. L'ispettrice Kate Linville dà la caccia a un assassino spietato.",
+    "fr": "L’hiver à Scarborough : une jeune femme rencontre un inconnu du web et ne revient pas. L’inspectrice Kate Linville traque un tueur sans scrupules.",
+    "es": "Invierno en Scarborough: una joven queda con alguien de una app de citas y no regresa. La inspectora Kate Linville persigue a un asesino sin escrúpulos.",
+    "da": "Vinter i Scarborough: En ung kvinde mødes med en internetbekendtskab og kommer ikke hjem. Kriminalinspektør Kate Linville jagter en hensynsløs gerningsmand.",
+    "sv": "Vinter i Scarborough: En ung kvinna träffar en nätbekantskap och kommer aldrig hem. Kriminalinspektör Kate Linville jagar en hänsynslös gärningsman.",
+    "no": "Vinter i Scarborough: En ung kvinne møter en nettbekjentskap og kommer aldri hjem. Førstebetjent Kate Linville jakter på en hensynsløs gjerningsmann."
+   }
   },
   {
    "liste": "belletristik",
@@ -75,7 +145,17 @@
    "autor": "Nele Neuhaus",
    "titel": "Alles wird Asche",
    "kat": "krimi",
-   "info": "Bodenstein-Kirchhoff-Krimi, Band 12"
+   "info": "Bodenstein-Kirchhoff-Krimi, Band 12",
+   "kurz": {
+    "de": "Eine Frau stirbt in ihrer brennenden Villa im Taunus, weitere Tote folgen. Pia Sander und Oliver von Bodenstein ermitteln zwischen KI, Gier und Rache.",
+    "en": "A woman dies in her burning villa in the Taunus hills, and more deaths follow. Pia Sander and Oliver von Bodenstein investigate amid AI, greed and revenge.",
+    "it": "Una donna muore nella sua villa in fiamme nel Taunus, seguono altre morti. Pia Sander e Oliver von Bodenstein indagano tra IA, avidità e vendetta.",
+    "fr": "Une femme meurt dans sa villa en flammes du Taunus, d’autres morts suivent. Pia Sander et Oliver von Bodenstein enquêtent entre IA, cupidité et vengeance.",
+    "es": "Una mujer muere en su villa en llamas del Taunus y le siguen otras muertes. Pia Sander y Oliver von Bodenstein investigan entre IA, codicia y venganza.",
+    "da": "En kvinde dør i sin brændende villa i Taunus, og flere dødsfald følger. Pia Sander og Oliver von Bodenstein efterforsker midt i AI, grådighed og hævn.",
+    "sv": "En kvinna dör i sin brinnande villa i Taunus och fler dödsfall följer. Pia Sander och Oliver von Bodenstein utreder mitt i AI, girighet och hämnd.",
+    "no": "En kvinne dør i sin brennende villa i Taunus, og flere dødsfall følger. Pia Sander og Oliver von Bodenstein etterforsker midt i KI, grådighet og hevn."
+   }
   },
   {
    "liste": "belletristik",
@@ -83,7 +163,17 @@
    "autor": "Bonnie Garmus",
    "titel": "Peck & Peck",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "New York in den 1980ern: Der junge Batter Gray landet bei einem renommierten Lyrikmagazin, dessen Zwillingsbesitzer sich bekriegen. Witzig erzählt von der Autorin von „Eine Frage der Chemie“.",
+    "en": "New York in the 1980s: young Batter Gray joins a renowned poetry magazine whose twin owners are at war. A witty novel from the author of Lessons in Chemistry.",
+    "it": "New York negli anni Ottanta: il giovane Batter Gray finisce in una prestigiosa rivista di poesia i cui proprietari, due gemelli, si fanno la guerra. Dall'autrice di «Lezioni di chimica».",
+    "fr": "New York, années 1980 : le jeune Batter Gray entre dans une revue de poésie réputée dont les propriétaires jumeaux se font la guerre. Par l’autrice de « Lessons in Chemistry ».",
+    "es": "Nueva York, años ochenta: el joven Batter Gray entra en una prestigiosa revista de poesía cuyos dueños, dos gemelos, están en guerra. De la autora de «Lecciones de química».",
+    "da": "New York i 1980’erne: Den unge Batter Gray havner på et anset lyriktidsskrift, hvis tvillingejere er i krig. Humoristisk fortalt af forfatteren til »Lessons in Chemistry«.",
+    "sv": "New York på 1980-talet: Den unge Batter Gray hamnar på en ansedd lyriktidskrift vars tvillingägare är i krig. Humoristiskt berättat av författaren till ”Lessons in Chemistry”.",
+    "no": "New York på 1980-tallet: Den unge Batter Gray havner i et anerkjent lyrikktidsskrift der tvillingeierne er i krig. Humoristisk fortalt av forfatteren av «Lessons in Chemistry»."
+   }
   },
   {
    "liste": "belletristik",
@@ -91,7 +181,17 @@
    "autor": "Clara Lösel",
    "titel": "Ich dachte, sowas fühl nur ich",
    "kat": "roman",
-   "info": "Belletristik"
+   "info": "Belletristik",
+   "kurz": {
+    "de": "101 kurze Texte über Gefühle, die man oft für ganz allein die eigenen hält – das neue Buch nach „Wehe du gibst auf“.",
+    "en": "101 short texts about feelings we often think only we have – the new book after “Wehe du gibst auf”.",
+    "it": "101 brevi testi su sentimenti che spesso crediamo solo nostri – il nuovo libro dopo «Wehe du gibst auf».",
+    "fr": "101 textes courts sur des sentiments qu’on croit souvent être seul à éprouver – le nouveau livre après « Wehe du gibst auf ».",
+    "es": "101 textos breves sobre sentimientos que a menudo creemos solo nuestros: el nuevo libro tras «Wehe du gibst auf».",
+    "da": "101 korte tekster om følelser, man tit tror kun er ens egne – den nye bog efter »Wehe du gibst auf«.",
+    "sv": "101 korta texter om känslor man ofta tror att man är ensam om – den nya boken efter ”Wehe du gibst auf”.",
+    "no": "101 korte tekster om følelser man ofte tror bare er ens egne – den nye boken etter «Wehe du gibst auf»."
+   }
   },
   {
    "liste": "belletristik",
@@ -99,7 +199,17 @@
    "autor": "Dana Vowinckel",
    "titel": "Anton und Alma",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Kennengelernt beim Schüleraustausch, wiedergetroffen in Berlin: Anton aus jüdischer Akademikerfamilie, Alma vom Stadtrand. Eine Liebe in einer zunehmend gespaltenen Welt.",
+    "en": "They met on a school exchange and meet again in Berlin: Anton from a Jewish academic family, Alma from the city’s outskirts. A love story in an increasingly divided world.",
+    "it": "Si conoscono in uno scambio scolastico e si ritrovano a Berlino: Anton, di famiglia ebrea colta, e Alma, della periferia. Un amore in un mondo sempre più diviso.",
+    "fr": "Rencontrés lors d’un échange scolaire, retrouvés à Berlin : Anton, issu d’une famille juive d’universitaires, et Alma, de la banlieue. Un amour dans un monde de plus en plus divisé.",
+    "es": "Se conocen en un intercambio escolar y se reencuentran en Berlín: Anton, de familia judía académica, y Alma, de la periferia. Un amor en un mundo cada vez más dividido.",
+    "da": "Mødt på udveksling, genforenet i Berlin: Anton fra en jødisk akademikerfamilie, Alma fra byens udkant. En kærlighed i en stadig mere splittet verden.",
+    "sv": "De träffades på ett skolutbyte och möts igen i Berlin: Anton från en judisk akademikerfamilj, Alma från stadens utkant. En kärlek i en allt mer splittrad värld.",
+    "no": "De møttes på skoleutveksling og treffes igjen i Berlin: Anton fra en jødisk akademikerfamilie, Alma fra byens utkant. En kjærlighet i en stadig mer splittet verden."
+   }
   },
   {
    "liste": "belletristik",
@@ -107,7 +217,17 @@
    "autor": "Hannah Häffner",
    "titel": "Die Riesinnen",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Drei Generationen eigenwilliger Frauen in einem Schwarzwalddorf, von den 1960er-Jahren bis heute – über Freiheit, Wurzeln und die Kraft der Natur.",
+    "en": "Three generations of headstrong women in a Black Forest village, from the 1960s to today – about freedom, roots and the power of nature.",
+    "it": "Tre generazioni di donne caparbie in un villaggio della Foresta Nera, dagli anni Sessanta a oggi: libertà, radici e la forza della natura.",
+    "fr": "Trois générations de femmes têtues dans un village de la Forêt-Noire, des années 1960 à aujourd’hui – sur la liberté, les racines et la force de la nature.",
+    "es": "Tres generaciones de mujeres tenaces en un pueblo de la Selva Negra, de los años sesenta a hoy: libertad, raíces y la fuerza de la naturaleza.",
+    "da": "Tre generationer af egenrådige kvinder i en landsby i Schwarzwald fra 1960’erne til i dag – om frihed, rødder og naturens kraft.",
+    "sv": "Tre generationer egensinniga kvinnor i en by i Schwarzwald, från 1960-talet till i dag – om frihet, rötter och naturens kraft.",
+    "no": "Tre generasjoner egenrådige kvinner i en landsby i Schwarzwald, fra 1960-tallet til i dag – om frihet, røtter og naturens kraft."
+   }
   },
   {
    "liste": "belletristik",
@@ -115,7 +235,17 @@
    "autor": "Vanessa Göcking",
    "titel": "Frau Elises Stand der kleinen Weihnachtswunder",
    "kat": "roman",
-   "info": "Weihnachtsroman"
+   "info": "Weihnachtsroman",
+   "kurz": {
+    "de": "Ein Weihnachtsroman über die kleinen Wunder der Adventszeit, gestaltet wie ein Adventskalender mit 24 Kapiteln.",
+    "en": "A Christmas novel about the small miracles of Advent, designed like an Advent calendar with 24 chapters.",
+    "it": "Un romanzo natalizio sui piccoli miracoli dell'Avvento, pensato come un calendario dell'Avvento in 24 capitoli.",
+    "fr": "Un roman de Noël sur les petits miracles de l’Avent, conçu comme un calendrier de l’Avent en 24 chapitres.",
+    "es": "Una novela navideña sobre los pequeños milagros del Adviento, concebida como un calendario de Adviento de 24 capítulos.",
+    "da": "En julefortælling om adventstidens små mirakler, bygget op som en julekalender med 24 kapitler.",
+    "sv": "En julroman om adventstidens små under, upplagd som en julkalender med 24 kapitel.",
+    "no": "En juleroman om adventstidens små mirakler, bygd opp som en julekalender med 24 kapitler."
+   }
   },
   {
    "liste": "belletristik",
@@ -123,7 +253,17 @@
    "autor": "Volker Klüpfel, Michael Kobr",
    "titel": "Blendwerk",
    "kat": "krimi",
-   "info": "Kluftinger, Band 14"
+   "info": "Kluftinger, Band 14",
+   "kurz": {
+    "de": "Ein Influencer stirbt in einer Allgäuer Schlucht: missglücktes Selfie oder Mord? Kommissar Kluftinger zwischen Instagram-Welt und Gemeinderat.",
+    "en": "An influencer dies in a gorge in the Allgäu: a selfie gone wrong or murder? Inspector Kluftinger between the world of Instagram and the local council.",
+    "it": "Un influencer muore in una gola dell'Allgäu: selfie finito male o omicidio? Il commissario Kluftinger tra Instagram e consiglio comunale.",
+    "fr": "Un influenceur meurt dans une gorge de l’Allgäu : selfie raté ou meurtre ? Le commissaire Kluftinger entre Instagram et conseil municipal.",
+    "es": "Un influencer muere en un desfiladero del Allgäu: ¿selfi fallido o asesinato? El comisario Kluftinger entre Instagram y el consejo municipal.",
+    "da": "En influencer dør i en kløft i Allgäu: mislykket selfie eller mord? Kriminalkommissær Kluftinger mellem Instagram og kommunalbestyrelsen.",
+    "sv": "En influencer dör i en ravin i Allgäu: misslyckad selfie eller mord? Kommissarie Kluftinger mellan Instagram och kommunfullmäktige.",
+    "no": "En influencer dør i en kløft i Allgäu: mislykket selfie eller drap? Førstebetjent Kluftinger mellom Instagram og kommunestyret."
+   }
   },
   {
    "liste": "belletristik",
@@ -131,7 +271,17 @@
    "autor": "Jo Nesbø",
    "titel": "Kill Shot",
    "kat": "krimi",
-   "info": "Harry-Hole-Krimi, Band 14"
+   "info": "Harry-Hole-Krimi, Band 14",
+   "kurz": {
+    "de": "Eine Mordserie erschüttert Oslo, die Opfer verbindet ein altes Filmprojekt. Harry Hole taucht in die Welt einer Filmcrew ein – Band 14 der Reihe.",
+    "en": "A series of murders shakes Oslo, and the victims are linked by an old film project. Harry Hole delves into the world of a film crew – book 14 of the series.",
+    "it": "Una serie di omicidi scuote Oslo; le vittime sono legate a un vecchio progetto cinematografico. Harry Hole si immerge nel mondo di una troupe – volume 14.",
+    "fr": "Une série de meurtres secoue Oslo ; les victimes sont liées à un ancien projet de film. Harry Hole plonge dans le monde d’une équipe de tournage – tome 14.",
+    "es": "Una serie de asesinatos sacude Oslo; las víctimas están ligadas a un antiguo proyecto de cine. Harry Hole se adentra en el mundo de un rodaje: volumen 14.",
+    "da": "En mordserie ryster Oslo, og ofrene forbindes af et gammelt filmprojekt. Harry Hole dykker ned i en filmholds verden – bind 14 i serien.",
+    "sv": "En mordserie skakar Oslo och offren förenas av ett gammalt filmprojekt. Harry Hole dyker ner i ett filmteams värld – del 14 i serien.",
+    "no": "En drapsserie ryster Oslo, og ofrene er knyttet til et gammelt filmprosjekt. Harry Hole dykker ned i et filmteams verden – bind 14 i serien."
+   }
   },
   {
    "liste": "belletristik",
@@ -139,7 +289,17 @@
    "autor": "Robert Harris",
    "titel": "Agrippa",
    "kat": "roman",
-   "info": "Historischer Roman"
+   "info": "Historischer Roman",
+   "kurz": {
+    "de": "Erfundene Lebenserinnerungen des Feldherrn Agrippa, engster Freund und rechte Hand von Kaiser Augustus – Roms Weg von der Republik zur Alleinherrschaft.",
+    "en": "The imagined memoir of the general Agrippa, closest friend and right-hand man of Emperor Augustus – Rome’s path from republic to one-man rule.",
+    "it": "Le memorie immaginarie del generale Agrippa, amico più stretto e braccio destro dell'imperatore Augusto: Roma dalla repubblica al potere di uno solo.",
+    "fr": "Les mémoires imaginaires du général Agrippa, ami le plus proche et bras droit d’Auguste – le passage de Rome de la république au pouvoir d’un seul.",
+    "es": "Las memorias imaginadas del general Agripa, amigo íntimo y mano derecha del emperador Augusto: el paso de Roma de la república al poder de uno solo.",
+    "da": "Hærføreren Agrippas opdigtede erindringer – kejser Augustus’ nærmeste ven og højre hånd – og Roms vej fra republik til enevælde.",
+    "sv": "Fältherren Agrippas påhittade memoarer – kejsar Augustus närmaste vän och högra hand – och Roms väg från republik till envälde.",
+    "no": "Hærføreren Agrippas oppdiktede memoarer – keiser Augustus’ nærmeste venn og høyre hånd – og Romas vei fra republikk til enevelde."
+   }
   },
   {
    "liste": "belletristik",
@@ -147,7 +307,17 @@
    "autor": "Caroline Wahl",
    "titel": "1999 Meter über dem Meer",
    "kat": "roman",
-   "info": "Roman"
+   "info": "Roman",
+   "kurz": {
+    "de": "Nach einem missglückten Bali-Trip gibt sich Samara in St. Moritz als Kunstfotografin aus und mischt die feine Gesellschaft auf.",
+    "en": "After a failed trip to Bali, Samara poses as an art photographer in St. Moritz and stirs up high society.",
+    "it": "Dopo un viaggio a Bali andato male, Samara si spaccia per fotografa d'arte a St. Moritz e mette in subbuglio l'alta società.",
+    "fr": "Après un voyage raté à Bali, Samara se fait passer pour une photographe d’art à Saint-Moritz et secoue la haute société.",
+    "es": "Tras un viaje fallido a Bali, Samara se hace pasar por fotógrafa de arte en St. Moritz y revoluciona la alta sociedad.",
+    "da": "Efter en mislykket tur til Bali udgiver Samara sig for kunstfotograf i St. Moritz og ryster det fine selskab.",
+    "sv": "Efter en misslyckad Balitur utger sig Samara för konstfotograf i S:t Moritz och rör om i societeten.",
+    "no": "Etter en mislykket tur til Bali utgir Samara seg for kunstfotograf i St. Moritz og rister opp i det gode selskap."
+   }
   },
   {
    "liste": "belletristik",
@@ -155,7 +325,17 @@
    "autor": "Sabine Ebert",
    "titel": "Marthe. Die Erinnerungen der Hebamme",
    "kat": "roman",
-   "info": "Historischer Roman, Hebammen-Saga Band 6"
+   "info": "Historischer Roman, Hebammen-Saga Band 6",
+   "kurz": {
+    "de": "Sechster und letzter Band der Hebammen-Saga: Marthe erinnert sich an ihr Leben im 12. Jahrhundert, von der Flucht zu Siedlern in der Mark Meißen bis zum Silberfund.",
+    "en": "Sixth and final book of the midwife saga: Marthe looks back on her life in the 12th century, from fleeing to settlers in the March of Meissen to the discovery of silver.",
+    "it": "Sesto e ultimo volume della saga della levatrice: Marthe ripercorre la sua vita nel XII secolo, dalla fuga presso i coloni della Marca di Meißen alla scoperta dell'argento.",
+    "fr": "Sixième et dernier tome de la saga de la sage-femme : Marthe se souvient de sa vie au XIIe siècle, de sa fuite vers les colons de la marche de Misnie à la découverte de l’argent.",
+    "es": "Sexto y último volumen de la saga de la comadrona: Marthe recuerda su vida en el siglo XII, desde su huida con colonos a la Marca de Meissen hasta el hallazgo de plata.",
+    "da": "Sjette og sidste bind i jordemoder-sagaen: Marthe ser tilbage på sit liv i 1100-tallet, fra flugten til nybyggere i Mark Meißen til sølvfundet.",
+    "sv": "Sjätte och sista delen i barnmorskesagan: Marthe minns sitt liv på 1100-talet, från flykten till nybyggare i Mark Meissen till silverfyndet.",
+    "no": "Sjette og siste bind i jordmorsagaen: Marthe ser tilbake på livet sitt på 1100-tallet, fra flukten til nybyggere i Mark Meißen til sølvfunnet."
+   }
   },
   {
    "liste": "belletristik",
@@ -163,7 +343,17 @@
    "autor": "Rebecca Yarros",
    "titel": "Flammengeküsst",
    "kat": "fantasy",
-   "info": "Romantasy, 13 Geschichten"
+   "info": "Romantasy, 13 Geschichten",
+   "kurz": {
+    "de": "13 Geschichten aus der Welt des Empyrean, bekannt aus „Fourth Wing“, mit farbigen Illustrationen.",
+    "en": "13 stories from the world of the Empyrean, known from Fourth Wing, with colour illustrations.",
+    "it": "13 racconti dal mondo dell'Empyrean, noto da «Fourth Wing», con illustrazioni a colori.",
+    "fr": "13 histoires de l’univers de l’Empyrée, connu grâce à « Fourth Wing », avec illustrations en couleur.",
+    "es": "13 relatos del mundo del Empíreo, conocido por «Alas de sangre», con ilustraciones a color.",
+    "da": "13 fortællinger fra Empyrean-verdenen kendt fra »Fourth Wing«, med farveillustrationer.",
+    "sv": "13 berättelser från Empyrean-världen känd från ”Fourth Wing”, med färgillustrationer.",
+    "no": "13 fortellinger fra Empyrean-verdenen kjent fra «Fourth Wing», med fargeillustrasjoner."
+   }
   },
   {
    "liste": "belletristik",
@@ -171,7 +361,17 @@
    "autor": "Suzanne Collins",
    "titel": "Die Tribute von Panem L. Der Tag bricht an",
    "kat": "fantasy",
-   "info": "Dystopie"
+   "info": "Dystopie",
+   "kurz": {
+    "de": "Vorgeschichte zu den „Tribute von Panem“: Der junge Haymitch Abernathy muss in den 50. Hungerspielen antreten.",
+    "en": "Prequel to The Hunger Games: young Haymitch Abernathy is forced to compete in the 50th Hunger Games.",
+    "it": "Prequel di «Hunger Games»: il giovane Haymitch Abernathy deve partecipare ai 50° Hunger Games.",
+    "fr": "Préquelle de « Hunger Games » : le jeune Haymitch Abernathy doit participer aux 50es Hunger Games.",
+    "es": "Precuela de «Los juegos del hambre»: el joven Haymitch Abernathy debe competir en los 50.º Juegos del Hambre.",
+    "da": "Forhistorie til »Dødsspillet«: Den unge Haymitch Abernathy må deltage i de 50. Hungerlege.",
+    "sv": "Förhistoria till ”Hungerspelen”: Den unge Haymitch Abernathy tvingas delta i de 50:e Hungerspelen.",
+    "no": "Forhistorie til «Dødslekene»: Den unge Haymitch Abernathy må delta i de 50. Dødslekene."
+   }
   },
   {
    "liste": "sachbuch",
@@ -179,7 +379,17 @@
    "autor": "Matthias Brandt",
    "titel": "Nein sagen",
    "kat": "sachbuch",
-   "info": "Erinnerungen"
+   "info": "Erinnerungen",
+   "kurz": {
+    "de": "Matthias Brandt über den Widerstand des 20. Juli 1944, über seine Eltern und die Frage, was Verantwortung heute bedeutet.",
+    "en": "Matthias Brandt on the 20 July 1944 plot against Hitler, his parents and what responsibility means today.",
+    "it": "Matthias Brandt sull'attentato a Hitler del 20 luglio 1944, sui suoi genitori e su cosa significhi oggi responsabilità.",
+    "fr": "Matthias Brandt sur l’attentat du 20 juillet 1944 contre Hitler, ses parents et ce que signifie la responsabilité aujourd’hui.",
+    "es": "Matthias Brandt sobre el atentado contra Hitler del 20 de julio de 1944, sus padres y lo que hoy significa la responsabilidad.",
+    "da": "Matthias Brandt om attentatet mod Hitler 20. juli 1944, om sine forældre og om, hvad ansvar betyder i dag.",
+    "sv": "Matthias Brandt om attentatet mot Hitler den 20 juli 1944, om sina föräldrar och vad ansvar betyder i dag.",
+    "no": "Matthias Brandt om attentatet mot Hitler 20. juli 1944, om foreldrene sine og hva ansvar betyr i dag."
+   }
   },
   {
    "liste": "sachbuch",
@@ -187,7 +397,17 @@
    "autor": "Joachim Sauer",
    "titel": "Mein richtiges Leben",
    "kat": "sachbuch",
-   "info": "Erinnerungen"
+   "info": "Erinnerungen",
+   "kurz": {
+    "de": "Der Quantenchemiker und Ehemann Angela Merkels erzählt von seinem Leben in der DDR, der Wiedervereinigung und der Bundesrepublik.",
+    "en": "The quantum chemist and husband of Angela Merkel talks about his life in East Germany, reunification and the Federal Republic.",
+    "it": "Il chimico quantistico e marito di Angela Merkel racconta la sua vita nella DDR, la riunificazione e la Repubblica federale.",
+    "fr": "Le chimiste quantique et mari d’Angela Merkel raconte sa vie en RDA, la réunification et la République fédérale.",
+    "es": "El químico cuántico y marido de Angela Merkel cuenta su vida en la RDA, la reunificación y la República Federal.",
+    "da": "Kvantekemikeren og Angela Merkels mand fortæller om sit liv i DDR, genforeningen og Forbundsrepublikken.",
+    "sv": "Kvantkemisten och Angela Merkels make berättar om sitt liv i DDR, återföreningen och Förbundsrepubliken.",
+    "no": "Kvantekjemikeren og Angela Merkels ektemann forteller om livet i DDR, gjenforeningen og Forbundsrepublikken."
+   }
   },
   {
    "liste": "sachbuch",
@@ -195,7 +415,17 @@
    "autor": "Andrea Wulf",
    "titel": "Der Reisende",
    "kat": "sachbuch",
-   "info": "Biografie Georg Forster"
+   "info": "Biografie Georg Forster",
+   "kurz": {
+    "de": "Die Biografie des Weltreisenden Georg Forster, der mit James Cook segelte, und seiner Entdeckung der Menschheit.",
+    "en": "A biography of the traveller Georg Forster, who sailed with James Cook, and his discovery of humanity.",
+    "it": "La biografia del viaggiatore Georg Forster, che navigò con James Cook, e della sua scoperta dell'umanità.",
+    "fr": "La biographie du voyageur Georg Forster, compagnon de James Cook, et de sa découverte de l’humanité.",
+    "es": "La biografía del viajero Georg Forster, que navegó con James Cook, y de su descubrimiento de la humanidad.",
+    "da": "Biografi om opdagelsesrejsende Georg Forster, der sejlede med James Cook, og hans opdagelse af menneskeheden.",
+    "sv": "Biografi över resenären Georg Forster, som seglade med James Cook, och hans upptäckt av mänskligheten.",
+    "no": "Biografi om oppdagelsesreisende Georg Forster, som seilte med James Cook, og hans oppdagelse av menneskeheten."
+   }
   },
   {
    "liste": "sachbuch",
@@ -203,7 +433,17 @@
    "autor": "Robert Habeck",
    "titel": "Arctic Meltdown",
    "kat": "sachbuch",
-   "info": "Reise & Geopolitik"
+   "info": "Reise & Geopolitik",
+   "kurz": {
+    "de": "Eine Reise in den Hohen Norden: Welche Rolle die Arktis in der Weltpolitik spielt und was das für den Frieden bedeutet.",
+    "en": "A journey to the far north: the Arctic’s role in world politics and what it means for peace.",
+    "it": "Un viaggio nel Grande Nord: il ruolo dell'Artico nella politica mondiale e cosa significa per la pace.",
+    "fr": "Un voyage dans le Grand Nord : le rôle de l’Arctique dans la politique mondiale et ce qu’il signifie pour la paix.",
+    "es": "Un viaje al Gran Norte: el papel del Ártico en la política mundial y lo que significa para la paz.",
+    "da": "En rejse mod det høje nord: Arktis’ rolle i verdenspolitikken og hvad det betyder for freden.",
+    "sv": "En resa till Höga Norden: Arktis roll i världspolitiken och vad det betyder för freden.",
+    "no": "En reise til Det høye nord: Arktis’ rolle i verdenspolitikken og hva det betyr for freden."
+   }
   },
   {
    "liste": "sachbuch",
@@ -211,7 +451,17 @@
    "autor": "Anne Fleck, Katharina Fleck",
    "titel": "HEALTHY!",
    "kat": "sachbuch",
-   "info": "Gesundheit"
+   "info": "Gesundheit",
+   "kurz": {
+    "de": "Ein Ratgeber für lebenslange Gesundheit, der unterschätzte Alltagsgewohnheiten für ein schmerzfreies Leben in den Mittelpunkt stellt.",
+    "en": "A guide to lifelong health that focuses on underrated everyday habits for a pain-free life.",
+    "it": "Una guida alla salute per tutta la vita, incentrata su abitudini quotidiane sottovalutate per vivere senza dolore.",
+    "fr": "Un guide de santé pour toute la vie, centré sur des habitudes quotidiennes sous-estimées pour vivre sans douleur.",
+    "es": "Una guía para la salud de por vida centrada en hábitos cotidianos infravalorados para vivir sin dolor.",
+    "da": "En guide til livslang sundhed med fokus på undervurderede hverdagsvaner for et smertefrit liv.",
+    "sv": "En guide till livslång hälsa med fokus på underskattade vardagsvanor för ett smärtfritt liv.",
+    "no": "En guide til livslang helse med vekt på undervurderte hverdagsvaner for et smertefritt liv."
+   }
   },
   {
    "liste": "sachbuch",
@@ -219,7 +469,17 @@
    "autor": "Annette Dittert",
    "titel": "Dear Britain",
    "kat": "sachbuch",
-   "info": "Reportage"
+   "info": "Reportage",
+   "kurz": {
+    "de": "Die langjährige London-Korrespondentin sucht nach der Seele Großbritanniens.",
+    "en": "The long-time London correspondent searches for the soul of Britain.",
+    "it": "La storica corrispondente da Londra va alla ricerca dell'anima della Gran Bretagna.",
+    "fr": "L’ancienne correspondante à Londres part à la recherche de l’âme de la Grande-Bretagne.",
+    "es": "La veterana corresponsal en Londres busca el alma de Gran Bretaña.",
+    "da": "Den mangeårige London-korrespondent leder efter Storbritanniens sjæl.",
+    "sv": "Den mångåriga Londonkorrespondenten letar efter Storbritanniens själ.",
+    "no": "Den mangeårige London-korrespondenten leter etter Storbritannias sjel."
+   }
   },
   {
    "liste": "sachbuch",
@@ -227,7 +487,17 @@
    "autor": "Ulf Poschardt",
    "titel": "Shitbürgertum – Der Untergang",
    "kat": "sachbuch",
-   "info": "Essay"
+   "info": "Essay",
+   "kurz": {
+    "de": "Polemischer Essay, in dem der Welt-Herausgeber seine Abrechnung mit einem aus seiner Sicht selbstgerechten Bürgertum fortsetzt.",
+    "en": "A polemical essay in which the editor of Die Welt continues his attack on what he sees as a self-righteous bourgeoisie.",
+    "it": "Saggio polemico in cui il direttore di Die Welt prosegue la sua critica a una borghesia che giudica ipocrita.",
+    "fr": "Essai polémique dans lequel l’éditeur de Die Welt poursuit sa charge contre une bourgeoisie qu’il juge bien-pensante.",
+    "es": "Ensayo polémico en el que el editor de Die Welt prosigue su ataque a una burguesía que considera santurrona.",
+    "da": "Polemisk essay, hvor Die Welt-udgiveren fortsætter sit opgør med et borgerskab, han anser for selvretfærdigt.",
+    "sv": "Polemisk essä där Die Welt-utgivaren fortsätter sin uppgörelse med ett borgerskap han anser självgott.",
+    "no": "Polemisk essay der Die Welt-utgiveren fortsetter oppgjøret med et borgerskap han mener er selvgodt."
+   }
   },
   {
    "liste": "sachbuch",
@@ -235,7 +505,17 @@
    "autor": "Richard David Precht",
    "titel": "Auserzählt?",
    "kat": "sachbuch",
-   "info": "Essay über KI und Kultur"
+   "info": "Essay über KI und Kultur",
+   "kurz": {
+    "de": "Was bleibt von Kultur und Erzählen, wenn eine KI schneller denkt und origineller schafft als der Mensch?",
+    "en": "What remains of culture and storytelling when AI thinks faster and creates more originally than humans?",
+    "it": "Che cosa resta della cultura e del raccontare se un'IA pensa più in fretta e crea in modo più originale dell'uomo?",
+    "fr": "Que reste-t-il de la culture et du récit si une IA pense plus vite et crée plus originalement que l’humain ?",
+    "es": "¿Qué queda de la cultura y del relato si una IA piensa más rápido y crea de forma más original que el ser humano?",
+    "da": "Hvad bliver der tilbage af kultur og fortælling, når en AI tænker hurtigere og skaber mere originalt end mennesket?",
+    "sv": "Vad blir kvar av kultur och berättande när en AI tänker snabbare och skapar mer originellt än människan?",
+    "no": "Hva blir igjen av kultur og fortelling når en KI tenker raskere og skaper mer originalt enn mennesket?"
+   }
   },
   {
    "liste": "sachbuch",
@@ -243,7 +523,17 @@
    "autor": "Manfred Lütz",
    "titel": "Churchills Augen",
    "kat": "sachbuch",
-   "info": "Psychologie"
+   "info": "Psychologie",
+   "kurz": {
+    "de": "Der Psychiater und Theologe gibt psychologische Einsichten für unruhige Zeiten.",
+    "en": "The psychiatrist and theologian offers psychological insights for turbulent times.",
+    "it": "Lo psichiatra e teologo offre spunti psicologici per tempi turbolenti.",
+    "fr": "Le psychiatre et théologien livre des éclairages psychologiques pour des temps agités.",
+    "es": "El psiquiatra y teólogo ofrece claves psicológicas para tiempos turbulentos.",
+    "da": "Psykiateren og teologen giver psykologisk indsigt til urolige tider.",
+    "sv": "Psykiatern och teologen ger psykologiska insikter för oroliga tider.",
+    "no": "Psykiateren og teologen gir psykologisk innsikt for urolige tider."
+   }
   },
   {
    "liste": "sachbuch",
@@ -251,7 +541,17 @@
    "autor": "Sandra Maischberger u. a.",
    "titel": "Was würde Helmut Schmidt dazu sagen?",
    "kat": "sachbuch",
-   "info": "Politik"
+   "info": "Politik",
+   "kurz": {
+    "de": "Die Journalistin, die Helmut Schmidt über Jahre oft interviewt hat, fragt nach seiner Sicht auf heutige Fragen.",
+    "en": "The journalist, who interviewed Helmut Schmidt many times over the years, asks how he would see today’s issues.",
+    "it": "La giornalista, che ha intervistato spesso Helmut Schmidt negli anni, si chiede come vedrebbe le questioni di oggi.",
+    "fr": "La journaliste, qui a souvent interviewé Helmut Schmidt, se demande comment il verrait les questions d’aujourd’hui.",
+    "es": "La periodista, que entrevistó muchas veces a Helmut Schmidt, se pregunta cómo vería los problemas actuales.",
+    "da": "Journalisten, der i årevis ofte interviewede Helmut Schmidt, spørger, hvordan han ville se dagens spørgsmål.",
+    "sv": "Journalisten, som under många år ofta intervjuade Helmut Schmidt, frågar hur han skulle se på dagens frågor.",
+    "no": "Journalisten, som i mange år ofte intervjuet Helmut Schmidt, spør hvordan han ville sett på dagens spørsmål."
+   }
   },
   {
    "liste": "sachbuch",
@@ -259,7 +559,17 @@
    "autor": "Freddie Mercury, Mary Austin",
    "titel": "Ein Leben in Songs",
    "kat": "sachbuch",
-   "info": "Musik"
+   "info": "Musik",
+   "kurz": {
+    "de": "Freddie Mercurys künstlerisches Vermächtnis in seinen Songs, mit bisher unveröffentlichten Einblicken von Mary Austin.",
+    "en": "Freddie Mercury’s artistic legacy through his songs, with previously unpublished insights from Mary Austin.",
+    "it": "L'eredità artistica di Freddie Mercury attraverso le sue canzoni, con ricordi inediti di Mary Austin.",
+    "fr": "L’héritage artistique de Freddie Mercury à travers ses chansons, avec des éclairages inédits de Mary Austin.",
+    "es": "El legado artístico de Freddie Mercury a través de sus canciones, con testimonios inéditos de Mary Austin.",
+    "da": "Freddie Mercurys kunstneriske arv gennem hans sange, med hidtil upublicerede indblik fra Mary Austin.",
+    "sv": "Freddie Mercurys konstnärliga arv genom hans sånger, med tidigare opublicerade inblickar från Mary Austin.",
+    "no": "Freddie Mercurys kunstneriske arv gjennom sangene hans, med tidligere upubliserte innblikk fra Mary Austin."
+   }
   },
   {
    "liste": "sachbuch",
@@ -267,7 +577,17 @@
    "autor": "Clara Lösel",
    "titel": "Wehe du gibst auf",
    "kat": "sachbuch",
-   "info": "Ratgeber"
+   "info": "Ratgeber",
+   "kurz": {
+    "de": "101 kurze, klare Denkanstöße, die die eigene Sicht auf das Leben verändern sollen.",
+    "en": "101 short, direct prompts meant to change how you see your own life.",
+    "it": "101 spunti brevi e diretti per cambiare il modo di vedere la propria vita.",
+    "fr": "101 pistes de réflexion courtes et directes pour changer son regard sur la vie.",
+    "es": "101 ideas breves y directas para cambiar la forma de ver la propia vida.",
+    "da": "101 korte, klare tankevækkere, der skal ændre ens syn på livet.",
+    "sv": "101 korta, raka tankeställare som ska förändra synen på det egna livet.",
+    "no": "101 korte, klare tankevekkere som skal endre synet på ditt eget liv."
+   }
   },
   {
    "liste": "sachbuch",
@@ -275,7 +595,17 @@
    "autor": "Konstantin Richter",
    "titel": "Dreihundert Männer",
    "kat": "sachbuch",
-   "info": "Wirtschaftsgeschichte"
+   "info": "Wirtschaftsgeschichte",
+   "kurz": {
+    "de": "Aufstieg und Fall der „Deutschland AG“ – deutsche Wirtschaftsgeschichte erzählt als Geschichte von dreihundert Männern.",
+    "en": "The rise and fall of “Deutschland AG” – German economic history told as the story of three hundred men.",
+    "it": "Ascesa e caduta della «Deutschland AG»: la storia economica tedesca raccontata come la storia di trecento uomini.",
+    "fr": "Grandeur et chute de la « Deutschland AG » – l’histoire économique allemande racontée à travers trois cents hommes.",
+    "es": "Auge y caída de la «Deutschland AG»: la historia económica alemana contada como la historia de trescientos hombres.",
+    "da": "»Deutschland AG«s opstigen og fald – tysk erhvervshistorie fortalt som historien om tre hundrede mænd.",
+    "sv": "”Deutschland AG”:s uppgång och fall – tysk ekonomisk historia berättad som historien om trehundra män.",
+    "no": "«Deutschland AG»s oppgang og fall – tysk økonomisk historie fortalt som historien om tre hundre menn."
+   }
   },
   {
    "liste": "sachbuch",
@@ -283,7 +613,17 @@
    "autor": "Nele Pollatschek",
    "titel": "Wie ich so glücklich wurde",
    "kat": "sachbuch",
-   "info": "Essay"
+   "info": "Essay",
+   "kurz": {
+    "de": "Wie man glücklich wird, auch ohne die Gene dafür: persönliche Lebensphilosophie trifft Glücksforschung.",
+    "en": "How to become happy even without the genes for it: personal philosophy of life meets happiness research.",
+    "it": "Come diventare felici anche senza averlo nei geni: filosofia di vita personale e ricerca sulla felicità.",
+    "fr": "Comment devenir heureux même sans les gènes pour cela : philosophie de vie personnelle et science du bonheur.",
+    "es": "Cómo ser feliz aun sin los genes para ello: filosofía de vida personal y ciencia de la felicidad.",
+    "da": "Hvordan man bliver lykkelig uden at have generne til det: personlig livsfilosofi møder lykkeforskning.",
+    "sv": "Hur man blir lycklig även utan generna för det: personlig livsfilosofi möter lyckoforskning.",
+    "no": "Hvordan man blir lykkelig selv uten genene for det: personlig livsfilosofi møter lykkeforskning."
+   }
   },
   {
    "liste": "sachbuch",
@@ -291,7 +631,17 @@
    "autor": "Sylvester Stallone",
    "titel": "The Steps",
    "kat": "sachbuch",
-   "info": "Autobiografie"
+   "info": "Autobiografie",
+   "kurz": {
+    "de": "Sylvester Stallone erzählt von seinem ungewöhnlichen Weg zum Erfolg.",
+    "en": "Sylvester Stallone describes his unconventional path to success.",
+    "it": "Sylvester Stallone racconta il suo percorso insolito verso il successo.",
+    "fr": "Sylvester Stallone raconte son chemin atypique vers le succès.",
+    "es": "Sylvester Stallone cuenta su camino poco convencional hacia el éxito.",
+    "da": "Sylvester Stallone fortæller om sin usædvanlige vej til succes.",
+    "sv": "Sylvester Stallone berättar om sin ovanliga väg till framgång.",
+    "no": "Sylvester Stallone forteller om sin uvanlige vei til suksess."
+   }
   },
   {
    "liste": "sachbuch",
@@ -299,7 +649,17 @@
    "autor": "Diane Messner, Reinhold Messner",
    "titel": "Lebenszeit",
    "kat": "sachbuch",
-   "info": "Erinnerungen"
+   "info": "Erinnerungen",
+   "kurz": {
+    "de": "Reinhold und Diane Messner denken über das Älterwerden, das Abenteuer und den Wert der Vergänglichkeit nach.",
+    "en": "Reinhold and Diane Messner reflect on growing older, adventure and the value of transience.",
+    "it": "Reinhold e Diane Messner riflettono sull'invecchiare, sull'avventura e sul valore della caducità.",
+    "fr": "Reinhold et Diane Messner réfléchissent au vieillissement, à l’aventure et à la valeur de l’éphémère.",
+    "es": "Reinhold y Diane Messner reflexionan sobre envejecer, la aventura y el valor de lo efímero.",
+    "da": "Reinhold og Diane Messner reflekterer over at blive ældre, eventyret og forgængelighedens værdi.",
+    "sv": "Reinhold och Diane Messner reflekterar över att åldras, äventyret och förgänglighetens värde.",
+    "no": "Reinhold og Diane Messner reflekterer over det å bli eldre, eventyret og forgjengelighetens verdi."
+   }
   },
   {
    "liste": "sachbuch",
@@ -307,7 +667,17 @@
    "autor": "John Strelecky",
    "titel": "Die 1-Minuten-Methode",
    "kat": "sachbuch",
-   "info": "Ratgeber"
+   "info": "Ratgeber",
+   "kurz": {
+    "de": "Ein einfacher Ansatz zur Selbstfürsorge: jeden Tag eine Minute für das Leben, das man sich wünscht.",
+    "en": "A simple approach to self-care: one minute a day for the life you want.",
+    "it": "Un approccio semplice alla cura di sé: un minuto al giorno per la vita che si desidera.",
+    "fr": "Une approche simple du soin de soi : une minute par jour pour la vie qu’on souhaite.",
+    "es": "Un enfoque sencillo del autocuidado: un minuto al día para la vida que se desea.",
+    "da": "En enkel tilgang til egenomsorg: ét minut om dagen for det liv, man ønsker sig.",
+    "sv": "Ett enkelt sätt att ta hand om sig själv: en minut om dagen för det liv man önskar.",
+    "no": "En enkel tilnærming til egenomsorg: ett minutt om dagen for livet du ønsker deg."
+   }
   },
   {
    "liste": "sachbuch",
@@ -315,7 +685,17 @@
    "autor": "Hubertus Meyer-Burckhardt",
    "titel": "Das Buch meines Lebens haben Klügere geschrieben",
    "kat": "sachbuch",
-   "info": "Zitate"
+   "info": "Zitate",
+   "kurz": {
+    "de": "90 Zitate, die den Autor immer wieder inspirieren – mit seinen Gedanken dazu.",
+    "en": "90 quotations that keep inspiring the author – with his thoughts on them.",
+    "it": "90 citazioni che ispirano l'autore da sempre, con le sue riflessioni.",
+    "fr": "90 citations qui inspirent l’auteur depuis toujours – avec ses réflexions.",
+    "es": "90 citas que inspiran una y otra vez al autor, con sus reflexiones.",
+    "da": "90 citater, der igen og igen inspirerer forfatteren – med hans tanker om dem.",
+    "sv": "90 citat som gång på gång inspirerar författaren – med hans tankar om dem.",
+    "no": "90 sitater som gang på gang inspirerer forfatteren – med hans tanker om dem."
+   }
   },
   {
    "liste": "sachbuch",
@@ -323,7 +703,17 @@
    "autor": "Constantin Schreiber",
    "titel": "Die Kraft des Islam",
    "kat": "sachbuch",
-   "info": "Gesellschaft"
+   "info": "Gesellschaft",
+   "kurz": {
+    "de": "Der Journalist vertritt die These, dass die Welt auf eine neue islamische Epoche zusteuert.",
+    "en": "The journalist argues that the world is heading toward a new Islamic era.",
+    "it": "Il giornalista sostiene che il mondo stia andando verso una nuova era islamica.",
+    "fr": "Le journaliste défend la thèse selon laquelle le monde se dirige vers une nouvelle ère islamique.",
+    "es": "El periodista sostiene que el mundo se dirige hacia una nueva era islámica.",
+    "da": "Journalisten argumenterer for, at verden bevæger sig mod en ny islamisk epoke.",
+    "sv": "Journalisten hävdar att världen går mot en ny islamisk epok.",
+    "no": "Journalisten hevder at verden beveger seg mot en ny islamsk epoke."
+   }
   },
   {
    "liste": "sachbuch",
@@ -331,7 +721,17 @@
    "autor": "Charles Spencer",
    "titel": "Swan Song",
    "kat": "sachbuch",
-   "info": "Familienerinnerungen"
+   "info": "Familienerinnerungen",
+   "kurz": {
+    "de": "Charles Spencer schreibt über seine Schwester Diana – die deutsche Ausgabe eines internationalen Bestsellers.",
+    "en": "Charles Spencer writes about his sister Diana – the German edition of an international bestseller.",
+    "it": "Charles Spencer scrive della sorella Diana: l'edizione tedesca di un bestseller internazionale.",
+    "fr": "Charles Spencer écrit sur sa sœur Diana – l’édition allemande d’un best-seller international.",
+    "es": "Charles Spencer escribe sobre su hermana Diana: la edición alemana de un éxito internacional.",
+    "da": "Charles Spencer skriver om sin søster Diana – den tyske udgave af en international bestseller.",
+    "sv": "Charles Spencer skriver om sin syster Diana – den tyska utgåvan av en internationell bästsäljare.",
+    "no": "Charles Spencer skriver om søsteren Diana – den tyske utgaven av en internasjonal bestselger."
+   }
   }
  ]
 }
