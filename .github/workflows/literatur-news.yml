@@ -28,6 +28,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/news_holen.py
       - name: Bestseller mit Google-Books-Daten ergänzen
+        env:
+          GOOGLE_BOOKS_KEY: ${{ secrets.GOOGLE_BOOKS_KEY }}
         run: python scripts/buecher_anreichern.py || true
       - name: Speichern, falls sich etwas geaendert hat
         run: |
