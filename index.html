@@ -68,7 +68,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
   <nav class="nav">
     <a class="logo" href="#heute"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small>Lesezeichen · book to read</small></span></a>
     <div class="scroll">
-      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#autoren"><span data-i18n="n_autoren">Autoren</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#wochenbrief"><span data-i18n="n_wb">Wochenbrief</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
+      <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#termine"><span data-i18n="n_term">Termine</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#autoren"><span data-i18n="n_autoren">Autoren</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#wochenbrief"><span data-i18n="n_wb">Wochenbrief</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
@@ -237,6 +237,7 @@ dialog.bd::backdrop{background:#0b2420b3}
       <button class="chip mchip" data-t="lib" aria-pressed="true"><i class="dot" style="background:#1f6fb2"></i><span data-i18n="m_lib">Bibliotheken</span><small id="cLib">0</small></button>
       <button class="chip mchip" data-t="shop" aria-pressed="true"><i class="dot" style="background:#17423b"></i><span data-i18n="m_shop">Buchhandlungen</span><small id="cShop">0</small></button>
       <button class="chip mchip" data-t="anti" aria-pressed="true"><i class="dot" style="background:#c27c0e"></i><span data-i18n="m_anti">Antiquariate</span><small id="cAnti">0</small></button>
+      <button class="chip mchip" data-t="term" aria-pressed="true"><i class="dot" style="background:#e9a42a;outline:2px solid #b44a33"></i><span data-i18n="te_onmap">Messen &amp; Festivals</span><small id="cTerm">0</small></button>
       <button class="btn" id="meBtn" type="button"><span data-i18n="m_me">Mein Standort</span></button>
     </div>
     <div class="mapwrap"><div id="map" role="region" aria-label="Karte"></div><div class="mstatus" id="mStatus" role="status"></div></div>
@@ -244,6 +245,31 @@ dialog.bd::backdrop{background:#0b2420b3}
     <p class="note"><span data-i18n="m_src">Kartendaten © OpenStreetMap-Mitwirkende (ODbL). Fehlt ein Laden? Jeder kann ihn auf openstreetmap.org eintragen – dann erscheint er hier automatisch.</span></p>
   </div>
 </section>
+<section class="band" id="termine" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="te_h">Termine: Buchmessen, Festivals und Lesefeste</span></h2><p class="muted"><span data-i18n="te_p">Die großen Treffpunkte der Literatur in Europa – mit Datum, Ort und Link. Bestätigte Termine lassen sich direkt in den eigenen Kalender übernehmen.</span></p></div></div>
+    <div class="scroll tbar" id="teLand" role="group" aria-label="Land"></div>
+    <div class="scroll tbar" id="teArt" role="group" aria-label="Art"></div>
+    <div id="teList" class="telist"></div>
+    <p class="note"><span data-i18n="te_note">„Voraussichtlich“ heißt: Die Veranstaltung findet jedes Jahr um diese Zeit statt, der genaue Termin ist aber noch nicht veröffentlicht. Die Liste wird wöchentlich geprüft. Alle Angaben ohne Gewähr – bitte vor der Reise auf der Website des Veranstalters nachsehen.</span></p>
+  </div>
+</section>
+<style>
+.tbar{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.telist{display:grid;gap:18px;margin-top:6px}
+.temon h3{font:700 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.tegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.te{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.te .cal{display:grid;place-items:center;align-content:center;border-radius:10px;background:var(--brand);color:#fff;text-align:center;min-height:66px;padding:6px 2px}
+.te .cal b{font:700 24px/1 "Playfair Display",serif}.te .cal span{font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.te.est .cal{background:var(--brand-2);color:var(--ink)}
+.te h4{margin:0 0 2px;font:700 18px/1.2 "Playfair Display",serif}
+.te .meta{font-size:13.5px;color:var(--muted)}
+.te .tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.te .tg{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--brand-2)}
+.te .tg.ok{background:#17423b;color:#fff}.te .tg.est{background:#e9a42a33}
+.te .ac{display:flex;flex-wrap:wrap;gap:8px}.te .ac a,.te .ac button{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+</style>
 
 <style>
 .werke{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
@@ -662,7 +688,7 @@ function siteBrand(){
   LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)$/);links.push([d,m[1],m[2],landName(c)])}});
   $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
 }
-function renderAll(){siteBrand();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
+function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTermine();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
@@ -684,7 +710,7 @@ $("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang"
 const MC={lib:"#1f6fb2",shop:"#17423b",anti:"#c27c0e"};
 const CITIES=[["Hamburg",53.551,9.993],["Oldenburg",53.143,8.214],["Rügen",54.37,13.5],["Berlin",52.52,13.405],["München",48.137,11.575],["Wien",48.208,16.373],["Zürich",47.377,8.54],["Venezia",45.438,12.335],["Roma",41.903,12.496],["Paris",48.857,2.352],["Madrid",40.417,-3.704],["København",55.676,12.568],["Stockholm",59.329,18.069],["Oslo",59.914,10.752],["London",51.507,-0.128]];
 const START={de:0,en:14,it:7,fr:9,es:10,da:11,sv:12,no:13};
-let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true},mData=[],mTimer=null,mReq=0;
+let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true,term:true},mData=[],mTimer=null,mReq=0;
 function mType(tg){if(tg.amenity==="library")return"lib";if(tg.second_hand==="only"||tg.second_hand==="yes"||/antiquar|antikvar|antiqua|second.?hand|bouquin|usato|brugt/i.test(tg.name||""))return"anti";return"shop"}
 function mStatus(x){const el=$("#mStatus");el.textContent=x;el.hidden=!x}
 function mDraw(){
@@ -695,6 +721,8 @@ function mDraw(){
     const html=`<b>${esc(tg.name||t("m_noname"))}</b><br><span style="color:${MC[p.t]}">${esc(t(p.t==="lib"?"m_lib1":p.t==="anti"?"m_anti1":"m_shop1"))}</span>${addr?`<br>${esc(addr)}`:""}${tg.opening_hours?`<br>${esc(t("m_open"))}: ${esc(tg.opening_hours)}`:""}${web&&/^https?:\/\//i.test(web)?`<br><a href="${esc(web)}" target="_blank" rel="noopener">${esc(t("m_web"))}</a>`:""}<br><a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lon}" target="_blank" rel="noopener">${esc(t("m_route"))}</a>`;
     L.circleMarker([p.lat,p.lon],{radius:7,color:"#fff",weight:2,fillColor:MC[p.t],fillOpacity:.92}).bindPopup(html).addTo(LAYER)}
   $("#cLib").textContent=c.lib;$("#cShop").textContent=c.shop;$("#cAnti").textContent=c.anti;
+  const tu=(typeof teUp==="function"?teUp():[]).filter(e=>e.lat!=null);$("#cTerm").textContent=tu.length;
+  if(mShow.term)for(const e of tu)L.circleMarker([e.lat,e.lon],{radius:11,color:"#b44a33",weight:3,fillColor:"#e9a42a",fillOpacity:.95}).bindPopup(`<b>${esc(e.name)}</b><br>${esc(e.stadt||"")} · ${esc(teDate(e))}${e.status==="bestaetigt"?"":" ("+esc(t("te_est"))+")"}${/^https:\/\//.test(e.link||"")?`<br><a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(t("te_web"))}</a>`:""}`).addTo(LAYER);
 }
 async function mLoad(){
   if(!MAP)return;
@@ -725,6 +753,36 @@ document.querySelectorAll(".mchip").forEach(b=>b.addEventListener("click",()=>{c
 $("#meBtn").addEventListener("click",()=>{if(!navigator.geolocation||!MAP){mStatus(t("m_nogeo"));return}navigator.geolocation.getCurrentPosition(p=>MAP.setView([p.coords.latitude,p.coords.longitude],14),()=>mStatus(t("m_nogeo")),{timeout:10000})});
 const mObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){initMap();mObs.disconnect()}},{rootMargin:"300px"});mObs.observe($("#karte"));
 
+
+/* Termine */
+let TERM={termine:[]},teLand=null,teArt="alle";
+const FLAG={DE:"🇩🇪",IT:"🇮🇹",FR:"🇫🇷",ES:"🇪🇸",DK:"🇩🇰",SE:"🇸🇪",NO:"🇳🇴",GB:"🇬🇧",AT:"🇦🇹",CH:"🇨🇭"};
+const teStart=e=>e.von||(e.monat+"-01");
+const teEnd=e=>{if(e.bis)return e.bis;if(e.von)return e.von;const[y,m]=e.monat.split("-").map(Number);return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10)};
+function teDate(e){const loc=LOC[LANG]||"de-DE";
+  if(!e.von){const d=new Date(e.monat+"-15");return d.toLocaleDateString(loc,{month:"long",year:"numeric"})}
+  const a=new Date(e.von+"T12:00"),b=new Date((e.bis||e.von)+"T12:00");
+  if(e.von===(e.bis||e.von))return a.toLocaleDateString(loc,{weekday:"short",day:"numeric",month:"long",year:"numeric"});
+  try{return new Intl.DateTimeFormat(loc,{day:"numeric",month:"long",year:"numeric"}).formatRange(a,b)}catch(err){return a.toLocaleDateString(loc)+" – "+b.toLocaleDateString(loc)}}
+function teUp(){const today=new Date().toISOString().slice(0,10);return(TERM.termine||[]).filter(e=>teEnd(e)>=today).sort((a,b)=>teStart(a).localeCompare(teStart(b)))}
+function renderTermine(){
+  const up=teUp();if(teLand===null)teLand=SITE.land&&up.some(e=>e.land===SITE.land)?SITE.land:"alle";
+  const lands=[...new Set(up.map(e=>e.land))];
+  $("#teLand").innerHTML=[["alle",t("te_all_l")],...lands.map(c=>[c,(FLAG[c]||"")+" "+landName(c)])].map(([k,n])=>`<button class="chip" data-tl="${k}" aria-pressed="${teLand===k}">${esc(n)}</button>`).join("");
+  $("#teArt").innerHTML=[["alle",t("te_all_a")],["messe",t("te_messe")],["festival",t("te_fest")],["aktionstag",t("te_tag")]].map(([k,n])=>`<button class="chip" data-ta="${k}" aria-pressed="${teArt===k}">${esc(n)}</button>`).join("");
+  const list=up.filter(e=>(teLand==="alle"||e.land===teLand)&&(teArt==="alle"||e.art===teArt));
+  const groups={};list.forEach(e=>{const k=teStart(e).slice(0,7);(groups[k]=groups[k]||[]).push(e)});
+  $("#teList").innerHTML=list.length?Object.entries(groups).map(([m,es])=>`<div class="temon"><h3>${esc(new Date(m+"-15").toLocaleDateString(LOC[LANG]||"de-DE",{month:"long",year:"numeric"}))}</h3><div class="tegrid">${es.map(e=>{const ok=e.status==="bestaetigt",d=e.von?new Date(e.von+"T12:00"):null;
+    return `<article class="te ${ok?"":"est"}"><div class="cal">${d?`<b>${d.getDate()}</b><span>${esc(d.toLocaleDateString(LOC[LANG]||"de-DE",{month:"short"}))}</span>`:`<span>${esc(new Date(e.monat+"-15").toLocaleDateString(LOC[LANG]||"de-DE",{month:"short"}))}</span><b style="font-size:16px">?</b>`}</div><div><h4>${esc(e.name)}</h4><div class="meta">${FLAG[e.land]||""} ${esc(e.stadt||t("te_national"))} · ${esc(teDate(e))}</div><div class="tags"><span class="tg">${esc(t(e.art==="messe"?"te_messe1":e.art==="festival"?"te_fest1":"te_tag1"))}</span><span class="tg ${ok?"ok":"est"}">${esc(t(ok?"te_ok":"te_est"))}</span></div><div class="ac">${/^https:\/\//.test(e.link||"")?`<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}${ok?`<button type="button" data-ics="${esc(e.id)}">${esc(t("te_ics"))}</button>`:""}${e.lat!=null?`<button type="button" data-tmap="${esc(e.id)}">${esc(t("te_map"))}</button>`:""}</div></div></article>`}).join("")}</div></div>`).join(""):`<p class="muted">${esc(t("te_none"))}</p>`;
+}
+function teIcs(e){const d=x=>x.replace(/-/g,""),end=new Date(Date.UTC(...(e.bis||e.von).split("-").map((v,i)=>i===1?v-1:+v))+864e5).toISOString().slice(0,10);
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Lesezeichen//Termine//DE","BEGIN:VEVENT","UID:"+e.id+"@eu-b2r.com","DTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z","DTSTART;VALUE=DATE:"+d(e.von),"DTEND;VALUE=DATE:"+d(end),"SUMMARY:"+e.name.replace(/[,;]/g,"\\$&"),"LOCATION:"+[e.stadt,landName(e.land)].filter(Boolean).join(", ").replace(/[,;]/g,"\\$&"),/^https:\/\//.test(e.link||"")?"URL:"+e.link:"","END:VEVENT","END:VCALENDAR"].filter(Boolean).join("\r\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download=e.id+".ics";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+$("#teLand").addEventListener("click",e=>{const b=e.target.closest("[data-tl]");if(!b)return;teLand=b.dataset.tl;renderTermine()});
+$("#teArt").addEventListener("click",e=>{const b=e.target.closest("[data-ta]");if(!b)return;teArt=b.dataset.ta;renderTermine()});
+$("#teList").addEventListener("click",e=>{const i=e.target.closest("[data-ics]");if(i){const ev=TERM.termine.find(x=>x.id===i.dataset.ics);if(ev)teIcs(ev);return}
+  const m=e.target.closest("[data-tmap]");if(m){const ev=TERM.termine.find(x=>x.id===m.dataset.tmap);if(!ev)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([ev.lat,ev.lon],12);mShow.term=true;mDraw()},400)}});
+loadJson("termine.json",TERM).then(d=>{TERM=d;renderTermine();mDraw()});
 
 /* Buchvorschau (Google Books) */
 let gbLoaded=null,gbViewer=null,bCache={};
