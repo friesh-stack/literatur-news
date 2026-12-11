@@ -43,13 +43,15 @@ def openlibrary(titel, autor):
            + urllib.parse.quote(haupt) + "&author=" + urllib.parse.quote(nach))
     with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
         docs = json.load(r).get("docs") or []
-    docs = [x for x in docs if norm(haupt) in norm(x.get("title"))]
+    docs = [x for x in docs if norm(haupt) in norm(x.get("title"))
+            and any(norm(nach) in norm(n) for n in (x.get("author_name") or []))
+            and ("ger" in (x.get("language") or []) or any(i.startswith("9783") for i in (x.get("isbn") or [])))]
     if not docs:
         return None
     docs.sort(key=lambda x: (("ger" in (x.get("language") or [])) * 2 + bool(x.get("cover_i"))
                              + ((x.get("first_publish_year") or 0) >= 2024)), reverse=True)
     x = docs[0]
-    isbn = next((i for i in (x.get("isbn") or []) if len(i) == 13 and i.startswith("978")), "")
+    isbn = next((i for i in (x.get("isbn") or []) if i.startswith("9783")), "") or next((i for i in (x.get("isbn") or []) if len(i) == 13), "")
     cover = (f"https://covers.openlibrary.org/b/id/{x['cover_i']}-M.jpg" if x.get("cover_i")
              else (f"https://covers.openlibrary.org/b/isbn/{isbn}-M.jpg?default=false" if isbn else ""))
     return {"id": "", "cover": cover, "verlag": (x.get("publisher") or [""])[0],
