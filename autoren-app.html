@@ -130,7 +130,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <a class="btn" id="kView" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_view">Seite ansehen</span></a>
       <a class="btn" id="kWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
       <button class="btn" type="button" id="kQr">QR-Code</button>
-      <a class="btn" id="kPay" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_pay">Abo bezahlen</span></a>
+      <a class="btn" id="kPay" href="#" target="_blank" rel="noopener"><span id="kPayT">Abo bezahlen</span></a>
+      <a class="btn" id="kPayY" href="#" target="_blank" rel="noopener" hidden></a>
     </div>
     <p class="msg" id="pubMsg" role="status"></p>
     <div id="qr" hidden></div>
@@ -510,9 +511,13 @@ function renderSeite(){
   const mon=new Date().toISOString().slice(0,7),tot=Object.values(AUFRUFE).reduce((a,b)=>a+b,0);
   $("#kStat").innerHTML=`<div><b>${AUFRUFE[mon]||0}</b><span>${esc(t("aa_ms_aufr_m"))}</span></div><div><b>${tot}</b><span>${esc(t("aa_ms_aufr_t"))}</span></div><div><b>${D.werke.length}</b><span>${esc(t("aa_t_werke"))}</span></div><div><b>${D.beitraege.length}</b><span>${esc(t("aa_b_h"))}</span></div>`;
   $("#autoPub").checked=!!D.auto;$("#kKey").textContent=D.konto.schluessel||"";
-  const pl=DIENST.zahlung&&DIENST.zahlung.link;
-  $("#kPay").href=pl?pl.replace("{slug}",encodeURIComponent(D.konto.slug)):`mailto:${DIENST.kontakt||MAIL}?subject=${encodeURIComponent("Lesezeichen Abo: "+D.konto.slug)}&body=${encodeURIComponent(t("aa_ms_paymail",{s:D.konto.slug,n:D.p.name||""}))}`;
-  $("#kPay").hidden=st==="aktiv"&&k.bezahlt_bis&&(new Date(k.bezahlt_bis)-Date.now())>20*864e5;
+  const zl=DIENST.zahlung||{},sl=encodeURIComponent(D.konto.slug),em=D.konto.email||D.p.mail||"";
+  const zLink=u=>u?(u.includes("{slug}")?u.replace("{slug}",sl):u+(u.includes("?")?"&":"?")+"client_reference_id="+sl+(em?"&prefilled_email="+encodeURIComponent(em):"")):"";
+  const lm=zLink(zl.link_monat||zl.link),lj=zLink(zl.link_jahr);
+  $("#kPay").href=lm||`mailto:${DIENST.kontakt||MAIL}?subject=${encodeURIComponent("Lesezeichen Abo: "+D.konto.slug)}&body=${encodeURIComponent(t("aa_ms_paymail",{s:D.konto.slug,n:D.p.name||""}))}`;
+  $("#kPayT").textContent=lj?t("aa_ms_paym",{p:zl.preis||"9,99 €"}):t("aa_ms_pay");
+  const payAus=st==="aktiv"&&k.bezahlt_bis&&(new Date(k.bezahlt_bis)-Date.now())>20*864e5;
+  $("#kPay").hidden=payAus;$("#kPayY").hidden=payAus||!lj;if(lj){$("#kPayY").href=lj;$("#kPayY").textContent=t("aa_ms_payj",{j:zl.jahr||"99 €"})}
   if(D.konto.letzte)$("#pubMsg").textContent=t("aa_ms_last",{d:new Date(D.konto.letzte).toLocaleString(LOCN[LANG])});
 }
 let slugT=null;

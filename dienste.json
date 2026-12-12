@@ -2,7 +2,12 @@
  "hinweis": "Adressen der Dienste für die Autoren-App. autoren_api = Cloudflare Worker autoren-api (worker/autoren-api.js). zahlung.link = Bezahllink für das Abo (z. B. PayPal, Stripe, Digistore24) – leer = Anfrage per E-Mail.",
  "autoren_api": "https://autoren-api.friesh.workers.dev",
  "ki": "https://blue-lagune-proxy.friesh.workers.dev",
- "zahlung": {"link": "", "preis": "9,99 €", "jahr": "99 €"},
+ "zahlung": {
+  "link_monat": "",
+  "link_jahr": "",
+  "preis": "9,99 €",
+  "jahr": "99 €"
+ },
  "kontakt": "friesh@gmx.de",
  "test_tage": 30
 }

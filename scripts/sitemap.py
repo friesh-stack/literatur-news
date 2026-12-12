@@ -18,7 +18,12 @@ def main():
         autoren = json.load(open(os.path.join(BASIS, "autoren.json"), encoding="utf-8")).get("autoren", [])
     except Exception:
         autoren = []
-    seiten = list(SEITEN) + [(f"autor.html?id={a['id']}", "weekly", "0.5") for a in autoren if a.get("id")]
+    try:
+        live = json.load(open(os.path.join(BASIS, "autor", "liste.json"), encoding="utf-8"))
+    except Exception:
+        live = []
+    seiten = list(SEITEN) + [(f"autor.html?id={a['id']}", "weekly", "0.5") for a in autoren if a.get("id") and a["id"] not in live] \
+        + [(f"autor/{s}/", "weekly", "0.7") for s in live] + [("rechtliches.html", "yearly", "0.2")]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for pfad, freq, prio in seiten:
@@ -27,7 +32,7 @@ def main():
         out.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{escape(EU + pfad)}"/>')
         for sp, basis in LAENDER:
             out.append(f'<xhtml:link rel="alternate" hreflang="{sp}" href="{escape(basis + pfad)}"/>')
-        if freq != "monthly":
+        if freq not in ("monthly", "yearly"):
             out.append(f"<lastmod>{heute}</lastmod>")
         out.append(f"<changefreq>{freq}</changefreq><priority>{prio}</priority>")
         out.append("</url>")

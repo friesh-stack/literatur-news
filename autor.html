@@ -64,6 +64,7 @@ a{color:inherit}.wrap{max-width:1040px;margin:0 auto}.band{padding:clamp(24px,4v
 .cta{border-radius:14px;padding:clamp(20px,3vw,30px);background:var(--brand-deep);color:#f3f1ea;display:grid;gap:12px;justify-items:start}
 .cta h2{font-size:clamp(24px,3vw,30px)}.cta p{margin:0;color:#d7e2dc;max-width:46em}
 .more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.vorab{padding:24px 0}.vorab h1{font-size:34px;margin-bottom:10px}.vorab h2{margin:22px 0 8px}
 dialog{border:none;border-radius:14px;padding:22px;max-width:440px;background:var(--bg);color:var(--ink);box-shadow:0 30px 60px -20px #000a}dialog::backdrop{background:#0008}
 .afoto{width:120px;height:120px;object-fit:cover;border-radius:50%;float:right;margin:0 0 10px 12px}
 .beis{display:grid;gap:14px}.bei .btxt{margin:0 0 .8em;font:17px/1.7 Georgia,serif}.bimg{width:100%;max-height:520px;object-fit:contain;border-radius:10px;background:var(--paper);margin-bottom:10px}
@@ -146,7 +147,7 @@ function bindExtras(x){const m=$("#beiMore");if(m)m.addEventListener("click",()=
   const ml=$("#meldenA");if(ml)ml.addEventListener("click",e=>{e.preventDefault();try{$("#meldDlg").showModal()}catch(err){$("#meldDlg").setAttribute("open","")}})}
 function meldenLink(x){return x.beispiel||!API?"":`<p class="small muted" style="margin-top:24px;text-align:center"><a href="#" id="meldenA">${esc(t("ap_melden"))}</a></p>`}
 function pausiert(name,gesperrt){$("#hero").innerHTML=`<h1>${esc(name||"")}</h1><p>${esc(t(gesperrt?"ap_gesperrt":"ap_pausiert"))}</p>`;$("#out").innerHTML=cta();document.title=(name||"")+" – Lesezeichen"}
-async function render(){await Partner.load();const q=new URLSearchParams(location.search),id=(q.get("id")||"").toLowerCase();
+async function render(){await Partner.load();const q=new URLSearchParams(location.search),id=(q.get("id")||window.AUTOR_ID||"").toLowerCase();
   if(id){const r=await apiGet("/seite/"+encodeURIComponent(id));
     if(r.status===200&&r.data&&r.data.name){r.data.live=true;CUR=r.data;one(r.data,+q.get("w")||0);return}
     if(r.status===410){pausiert(r.data&&r.data.name,r.data&&r.data.status==="gesperrt");return}

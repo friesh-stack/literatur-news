@@ -32,6 +32,11 @@ input,select{font:16px Inter,sans-serif;min-height:42px;padding:8px 10px;border-
     <p class="small muted">Das Passwort bleibt nur für diese Sitzung im Browser. Die Seite ist für Suchmaschinen gesperrt.</p>
     <p id="msg" class="small" role="status"></p>
   </div>
+  <div class="box" id="dienste" hidden>
+    <div id="dStat" class="small"></div>
+    <div class="row" style="margin-top:8px"><input id="tmAn" type="email" placeholder="E-Mail für Testnachricht" style="flex:1;min-width:200px"><button class="btn" id="tmGo" type="button">Testmail senden</button><button class="btn" id="laufGo" type="button">Erinnerungen &amp; Nachrichten jetzt senden</button></div>
+    <p id="dMsg" class="small" role="status"></p>
+  </div>
   <div class="sum" id="sum"></div>
   <div class="row"><input id="q" placeholder="Suchen (Name, Adresse, E-Mail)" style="flex:1"><select id="f"><option value="">Alle</option><option>test</option><option>aktiv</option><option>abgelaufen</option><option>gesperrt</option></select></div>
   <div id="list" style="display:grid;gap:10px"></div>
@@ -59,7 +64,11 @@ function render(){
   $("#meld").hidden=!DATA.meldungen.length;
   $("#mlist").innerHTML=DATA.meldungen.map(m=>`<div class="k"><div class="small">${esc((m.datum||"").slice(0,16).replace("T"," "))} · <a href="https://eu-b2r.com/autor.html?id=${encodeURIComponent(m.slug)}" target="_blank" rel="noopener">${esc(m.slug)}</a></div><div>${esc(m.grund)}</div><div class="row"><button class="btn" data-mdel="${esc(m.key)}">Erledigt</button></div></div>`).join("");
 }
-async function laden(){$("#msg").textContent="Lade …";try{try{sessionStorage.setItem("lz_admin",$("#ak").value)}catch(e){}DATA=await call("/admin/konten");$("#msg").textContent="Stand "+new Date().toLocaleTimeString("de-DE");render()}catch(e){$("#msg").textContent="Fehler: "+e.message}}
+async function dienste(){try{const j=await call("/admin/status");$("#dienste").hidden=false;const l=j.letzter_lauf;
+  $("#dStat").innerHTML="E-Mail (Brevo): <b>"+(j.brevo?"eingerichtet":"noch nicht eingerichtet")+"</b> · Stripe: <b>"+(j.stripe?"eingerichtet":"noch nicht eingerichtet")+"</b><br>Letzter täglicher Lauf: "+(l?new Date(l.zeit).toLocaleString("de-DE")+" – "+l.testende+" Erinnerungen, "+l.pausiert+" Pausiert-Hinweise, "+l.nachrichten+" Nachrichten-Mails":"noch keiner")}catch(e){}}
+$("#tmGo").addEventListener("click",async()=>{$("#dMsg").textContent="Sende …";try{const j=await call("/admin/testmail",{method:"POST",body:JSON.stringify({an:$("#tmAn").value})});$("#dMsg").textContent=j.ok?"Gesendet – bitte Postfach prüfen (auch Spam).":"Nicht gesendet: "+(j.grund||"Brevo hat abgelehnt – Absenderadresse bestätigt?")}catch(e){$("#dMsg").textContent="Fehler: "+e.message}});
+$("#laufGo").addEventListener("click",async()=>{$("#dMsg").textContent="Läuft …";try{const j=await call("/admin/lauf",{method:"POST"});const b=j.bericht;$("#dMsg").textContent="Fertig: "+b.testende+" Erinnerungen, "+b.pausiert+" Pausiert-Hinweise, "+b.nachrichten+" Nachrichten-Mails"+(b.mails?"":" (E-Mail noch nicht eingerichtet)");dienste()}catch(e){$("#dMsg").textContent="Fehler: "+e.message}});
+async function laden(){dienste();$("#msg").textContent="Lade …";try{try{sessionStorage.setItem("lz_admin",$("#ak").value)}catch(e){}DATA=await call("/admin/konten");$("#msg").textContent="Stand "+new Date().toLocaleTimeString("de-DE");render()}catch(e){$("#msg").textContent="Fehler: "+e.message}}
 $("#go").addEventListener("click",laden);$("#q").addEventListener("input",render);$("#f").addEventListener("change",render);
 $("#list").addEventListener("click",async e=>{const b=e.target.closest("button[data-a]");if(!b)return;const box=b.closest("[data-s]"),slug=box.dataset.s,k=DATA.konten.find(x=>x.slug===slug),out=box.querySelector("[data-out]"),a=b.dataset.a;
   let body={slug};

@@ -1,0 +1,35 @@
+name: Autorenseiten fuer Suchmaschinen
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"   # alle 2 Stunden
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autorenseiten
+  cancel-in-progress: false
+
+jobs:
+  erzeugen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Autorenseiten aus dem Dienst erzeugen
+        run: python scripts/autoren_seiten.py
+      - name: Sitemap aktualisieren
+        run: python scripts/sitemap.py || true
+      - name: Speichern, falls sich etwas geaendert hat
+        run: |
+          git config user.name "lesezeichen-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A autor sitemap.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "Autorenseiten $(date +%F' '%H:%M)"
+          git pull --rebase -q || true
+          git push

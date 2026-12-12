@@ -15,6 +15,16 @@
  *  3. Worker → Settings → Bindings → KV namespace: Variable name AUTOREN → Namespace AUTOREN.
  *  4. Worker → Settings → Variables and Secrets → Secret ADMIN_KEY (langes eigenes Passwort, nur für die Verwaltung).
  *  Optional: TEST_TAGE (Standard 30), ZAHLUNG_SECRET (für spätere automatische Zahlungsmeldungen).
+ *
+ * Automatische Zahlung (Stripe):
+ *  - Secret STRIPE_WEBHOOK_SECRET (beginnt mit whsec_…), Webhook-Ziel https://autoren-api.friesh.workers.dev/stripe
+ *    mit den Ereignissen checkout.session.completed und invoice.paid.
+ *  - Optional Variable JAHR_AB_CENT (Standard 5000): Einmalzahlungen ab diesem Betrag zählen als 1 Jahr, sonst 1 Monat.
+ *
+ * E-Mails (Brevo):
+ *  - Secret BREVO_KEY (API-Schlüssel von brevo.com), Variable MAIL_ABSENDER (bei Brevo bestätigte Absenderadresse).
+ *  - Trigger events → Cron: täglich, z. B. „0 6 * * *“ (07:00 Uhr Winterzeit) für Erinnerungen und Nachrichten.
+ *  Ohne BREVO_KEY wird keine Mail verschickt, alles andere läuft normal.
  */
 
 const TEST_TAGE_STD = 30;
@@ -104,6 +114,175 @@ async function aufrufe(env, slug) {
   return out;
 }
 
+/* ---------- bezahlt bis ---------- */
+function bisSetzen(k, datum) { if (datum && (!k.bezahlt_bis || datum > k.bezahlt_bis)) k.bezahlt_bis = datum; }
+function plusMonate(k, monate) {
+  const ab = [k.bezahlt_bis, tag()].filter(Boolean).sort().pop();
+  const d = new Date(ab + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + monate);
+  k.bezahlt_bis = d.toISOString().slice(0, 10);
+}
+const datumDe = d => d ? d.slice(8, 10) + "." + d.slice(5, 7) + "." + d.slice(0, 4) : "";
+
+/* ---------- E-Mail über Brevo ---------- */
+const esc = t => String(t ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+async function mail(env, an, name, betreff, absaetze, knopf) {
+  if (!env.BREVO_KEY || !env.MAIL_ABSENDER || !an) return false;
+  const text = absaetze.join("\n\n") + (knopf ? "\n\n" + knopf.text + ": " + knopf.url : "");
+  const html = '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.55;color:#14201d;max-width:560px">'
+    + '<div style="background:#17423b;color:#fff;padding:14px 18px;border-radius:12px 12px 0 0;font:700 18px Georgia,serif">Lesezeichen</div>'
+    + '<div style="border:1px solid #dfe5e1;border-top:0;border-radius:0 0 12px 12px;padding:18px">'
+    + absaetze.map(a => '<p style="margin:0 0 14px">' + esc(a).replace(/\n/g, "<br>") + "</p>").join("")
+    + (knopf ? '<p><a href="' + esc(knopf.url) + '" style="display:inline-block;background:#e9a42a;color:#14201d;font-weight:700;padding:10px 16px;border-radius:999px;text-decoration:none">' + esc(knopf.text) + "</a></p>" : "")
+    + '<p style="font-size:13px;color:#56645f;margin-top:22px">Lesezeichen · Hans Fries · Im Dünenwald 4a · 18586 Ostseebad Mönchgut</p></div></div>';
+  const r = await fetch("https://api.brevo.com/v3/smtp/email", {
+    method: "POST", headers: { "api-key": env.BREVO_KEY, "Content-Type": "application/json", "Accept": "application/json" },
+    body: JSON.stringify({ sender: { name: "Lesezeichen", email: env.MAIL_ABSENDER }, to: [{ email: an, name: name || an }], subject: betreff, textContent: text, htmlContent: html }),
+  }).catch(() => null);
+  return !!(r && r.ok);
+}
+const SEITE = k => "https://" + (k.host || "eu-b2r.com") + "/autor/" + k.slug;
+const APP = k => "https://" + (k.host || "eu-b2r.com") + "/autoren-app.html";
+const istDe = k => (k.sprache || "de") === "de";
+const T = (k, de, en) => istDe(k) ? de : en;
+
+async function mailWillkommen(env, k, schluessel) {
+  return mail(env, k.email, k.name, T(k, "Ihre Autorenseite ist online", "Your author page is online"), [
+    T(k, "Hallo " + k.name + ",", "Hello " + k.name + ","),
+    T(k, "Ihre Autorenseite ist eingerichtet: " + SEITE(k), "Your author page is set up: " + SEITE(k)),
+    T(k, "Sie können sie bis zum " + datumDe(k.test_bis) + " kostenlos testen. Die Testphase endet von selbst – es entstehen keine Kosten, wenn Sie nichts tun.",
+         "You can try it free until " + k.test_bis + ". The trial ends by itself – nothing is charged if you do nothing."),
+    T(k, "Ihr Zugangsschlüssel (für weitere Geräte, bitte gut aufbewahren):\n" + schluessel, "Your access key (for other devices, please keep it safe):\n" + schluessel),
+  ], { text: T(k, "Autoren-App öffnen", "Open the author app"), url: APP(k) });
+}
+async function mailBezahlt(env, k) {
+  return mail(env, k.email, k.name, T(k, "Zahlung erhalten – danke!", "Payment received – thank you!"), [
+    T(k, "Hallo " + k.name + ",", "Hello " + k.name + ","),
+    T(k, "vielen Dank, Ihre Zahlung ist eingegangen. Ihre Autorenseite ist bis zum " + datumDe(k.bezahlt_bis) + " freigeschaltet.", "thank you, your payment has arrived. Your author page is active until " + k.bezahlt_bis + "."),
+  ], { text: T(k, "Zur Seite", "View page"), url: SEITE(k) });
+}
+
+/* ---------- Stripe ---------- */
+async function hmacHex(schluessel, text) {
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(schluessel), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  return [...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(text)))].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+async function stripePruefen(env, kopf, roh) {
+  if (!env.STRIPE_WEBHOOK_SECRET || !kopf) return false;
+  const teile = Object.create(null), v1 = [];
+  for (const p of kopf.split(",")) { const [a, b] = p.split("="); if (a === "v1") v1.push(b); else teile[a] = b; }
+  const t = parseInt(teile.t || "0", 10);
+  if (!t || Math.abs(Date.now() / 1000 - t) > 300) return false;
+  const soll = await hmacHex(env.STRIPE_WEBHOOK_SECRET, t + "." + roh);
+  return v1.some(x => gleich(x, soll));
+}
+const tagAus = sek => new Date(sek * 1000).toISOString().slice(0, 10);
+async function stripeEreignis(env, ev) {
+  const o = (ev.data && ev.data.object) || {};
+  if (ev.type === "checkout.session.completed") {
+    const slug = S(o.client_reference_id, 40).toLowerCase();
+    const k = slug && await env.AUTOREN.get("konto:" + slug, "json");
+    if (!k) return "kein_konto";
+    if (o.customer) { k.stripe_kunde = o.customer; await env.AUTOREN.put("kunde:" + o.customer, slug); }
+    if (o.mode === "subscription") {
+      const offen = o.customer && await env.AUTOREN.get("offen:" + o.customer);
+      if (offen) { bisSetzen(k, offen); await env.AUTOREN.delete("offen:" + o.customer); }
+      else bisSetzen(k, plusTage(tag(), 3));   // vorläufig, bis invoice.paid das genaue Datum liefert
+    } else {
+      plusMonate(k, (o.amount_total || 0) >= parseInt(env.JAHR_AB_CENT || "5000", 10) ? 12 : 1);
+    }
+    if (k.status === "gesperrt" && k.sperrgrund === "zahlung") k.status = "ok";
+    await env.AUTOREN.put("konto:" + slug, JSON.stringify(k));
+    await mailBezahlt(env, k);
+    return "ok";
+  }
+  if (ev.type === "invoice.paid" || ev.type === "invoice.payment_succeeded") {
+    const zeile = o.lines && o.lines.data && o.lines.data[0];
+    const ende = zeile && zeile.period && zeile.period.end ? plusTage(tagAus(zeile.period.end), 2) : null;
+    if (!ende || !o.customer) return "ohne_zeitraum";
+    const slug = await env.AUTOREN.get("kunde:" + o.customer);
+    if (!slug) { await env.AUTOREN.put("offen:" + o.customer, ende, { expirationTtl: 60 * 60 * 24 * 3 }); return "vorgemerkt"; }
+    const k = await env.AUTOREN.get("konto:" + slug, "json");
+    if (!k) return "kein_konto";
+    const vorher = k.bezahlt_bis;
+    bisSetzen(k, ende);
+    await env.AUTOREN.put("konto:" + slug, JSON.stringify(k));
+    if (o.billing_reason === "subscription_cycle" && k.bezahlt_bis !== vorher) await mailBezahlt(env, k);
+    return "ok";
+  }
+  return "ignoriert";
+}
+
+/* ---------- Nachrichten-Zusammenfassung ---------- */
+async function abmeldeLink(env, k) { return (env.API_URL || "https://autoren-api.friesh.workers.dev") + "/abmelden?slug=" + k.slug + "&t=" + (await hmacHex(env.ADMIN_KEY || "x", "abmelden:" + k.slug)).slice(0, 32); }
+function nachrichtenFuer(k, NEWS, TERM) {
+  const n = k.nachrichten || {}, tage = n.haeufigkeit === "woechentlich" ? 7 : 1, ab = Date.now() - tage * 864e5 - 36e5;
+  const kw = (n.stichworte || []).map(x => x.toLowerCase()), seen = new Set();
+  const it = NEWS.filter(x => new Date(x.datum).getTime() >= ab && ((n.laender || []).includes(x.land) || (n.international && x.international)) && (!kw.length || kw.some(w => (x.titel || "").toLowerCase().includes(w))))
+    .sort((a, b) => new Date(b.datum) - new Date(a.datum))
+    .filter(x => { const s = (x.titel || "").toLowerCase().slice(0, 70); if (seen.has(s)) return false; seen.add(s); return true; }).slice(0, 25);
+  const heute = tag(), bis = plusTage(heute, 30);
+  const te = n.termine ? TERM.filter(e => (n.laender || []).includes(e.land) && (e.bis || e.von || "") >= heute && (e.von || "") <= bis).slice(0, 8) : [];
+  return { it, te };
+}
+async function mailNachrichten(env, k, it, te) {
+  const z = it.map(x => "• " + x.titel + " (" + (x.quelle || "") + ")\n  " + x.link);
+  const t = te.map(e => "• " + datumDe(e.von) + (e.bis && e.bis !== e.von ? "–" + datumDe(e.bis) : "") + "  " + e.name + (e.stadt ? ", " + e.stadt : ""));
+  const w = (k.nachrichten || {}).haeufigkeit === "woechentlich";
+  return mail(env, k.email, k.name, T(k, w ? "Ihre Literatur-Nachrichten der Woche" : "Ihre Literatur-Nachrichten von heute", w ? "Your literary news of the week" : "Your literary news today"), [
+    T(k, "Hallo " + k.name + ", hier sind die Meldungen zu Ihrer Auswahl:", "Hello " + k.name + ", here is the news for your selection:"),
+    z.join("\n\n"),
+    ...(t.length ? [T(k, "Demnächst:", "Coming up:") + "\n" + t.join("\n")] : []),
+    T(k, "Auswahl ändern: Autoren-App → Nachrichten. Keine E-Mails mehr: ", "Change your selection: author app → News. No more e-mails: ") + await abmeldeLink(env, k),
+  ], { text: T(k, "Alle Nachrichten in der App", "All news in the app"), url: APP(k) });
+}
+
+/* ---------- täglicher Lauf (Cron) ---------- */
+async function taeglich(env) {
+  const heute = tag(), montag = new Date().getUTCDay() === 1, bericht = { konten: 0, testende: 0, pausiert: 0, nachrichten: 0, mails: !!env.BREVO_KEY };
+  let NEWS = [], TERM = [];
+  const seite = env.SEITE_URL || "https://eu-b2r.com";
+  try { NEWS = ((await (await fetch(seite + "/news.json", { cf: { cacheTtl: 300 } })).json()).meldungen) || []; } catch (e) {}
+  try { TERM = ((await (await fetch(seite + "/termine.json")).json()).termine) || []; } catch (e) {}
+  let cursor;
+  do {
+    const l = await env.AUTOREN.list({ prefix: "konto:", cursor });
+    for (const key of l.keys) {
+      const k = await env.AUTOREN.get(key.name, "json"); if (!k) continue;
+      bericht.konten++;
+      let geaendert = false;
+      const st = status(k);
+      // Test endet in 5 Tagen (nur ohne Zahlung)
+      if (st === "test" && k.test_bis && k.test_bis <= plusTage(heute, 5) && k.mail_testende !== k.test_bis) {
+        const ok = await mail(env, k.email, k.name, T(k, "Ihre Testphase endet am " + datumDe(k.test_bis), "Your trial ends on " + k.test_bis), [
+          T(k, "Hallo " + k.name + ",", "Hello " + k.name + ","),
+          T(k, "Ihre kostenlose Testphase für " + SEITE(k) + " endet am " + datumDe(k.test_bis) + ". Danach wird die Seite pausiert – Ihre Daten bleiben erhalten.", "Your free trial for " + SEITE(k) + " ends on " + k.test_bis + ". After that the page is paused – your data is kept."),
+          T(k, "Wenn Ihre Seite online bleiben soll, schließen Sie in der Autoren-App unter „Meine Seite“ das Abo ab.", "To keep your page online, take out the subscription in the author app under “My page”."),
+        ], { text: T(k, "Abo abschließen", "Subscribe"), url: APP(k) });
+        if (ok) { k.mail_testende = k.test_bis; geaendert = true; bericht.testende++; }
+      }
+      // gerade abgelaufen
+      const ende = [k.test_bis, k.bezahlt_bis].filter(Boolean).sort().pop();
+      if (st === "abgelaufen" && ende && ende >= plusTage(heute, -3) && k.mail_pausiert !== ende) {
+        const ok = await mail(env, k.email, k.name, T(k, "Ihre Autorenseite ist pausiert", "Your author page is paused"), [
+          T(k, "Hallo " + k.name + ",", "Hello " + k.name + ","),
+          T(k, "Ihre Autorenseite ist seit dem " + datumDe(plusTage(ende, 1)) + " pausiert und für Leser nicht sichtbar. Ihre Daten bleiben erhalten – nach der Zahlung ist die Seite sofort wieder online.", "Your author page has been paused since " + plusTage(ende, 1) + " and is not visible to readers. Your data is kept – after payment it is back online immediately."),
+        ], { text: T(k, "Seite wieder freischalten", "Reactivate page"), url: APP(k) });
+        if (ok) { k.mail_pausiert = ende; geaendert = true; bericht.pausiert++; }
+      }
+      // Nachrichten
+      const n = k.nachrichten;
+      if (n && n.email && sichtbar(k) && (n.haeufigkeit !== "woechentlich" || montag) && k.mail_nachrichten !== heute && NEWS.length) {
+        const { it, te } = nachrichtenFuer(k, NEWS, TERM);
+        if (it.length && await mailNachrichten(env, k, it, te)) { k.mail_nachrichten = heute; geaendert = true; bericht.nachrichten++; }
+      }
+      if (geaendert) await env.AUTOREN.put(key.name, JSON.stringify(k));
+    }
+    cursor = l.list_complete ? null : l.cursor;
+  } while (cursor);
+  await env.AUTOREN.put("lauf:letzter", JSON.stringify({ zeit: new Date().toISOString(), ...bericht }));
+  return bericht;
+}
+
 export default {
   async fetch(req, env) {
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
@@ -132,9 +311,13 @@ export default {
         if (await env.AUTOREN.get("konto:" + slug)) return fehler(req, 409, "vergeben", "Adresse ist schon vergeben.");
         const { schluessel, hash } = await neuerSchluessel(slug);
         const testTage = parseInt(env.TEST_TAGE || TEST_TAGE_STD, 10);
-        const k = { slug, name, email, hash, erstellt: tag(), test_bis: plusTage(tag(), testTage), bezahlt_bis: null, status: "ok", bilder: 0 };
+        const herkunft = (req.headers.get("Origin") || "").replace(/^https?:\/\//, "").toLowerCase();
+        const host = /^([a-z0-9-]+\.)*([a-z-]*b2r\.[a-z]{2,3})$/.test(herkunft) ? herkunft.replace(/^www\./, "") : "eu-b2r.com";
+        const sprache = /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de";
+        const k = { slug, name, email, hash, erstellt: tag(), test_bis: plusTage(tag(), testTage), bezahlt_bis: null, status: "ok", bilder: 0, sprache, host };
         await env.AUTOREN.put("konto:" + slug, JSON.stringify(k));
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        await mailWillkommen(env, k, schluessel).catch(() => false);
         return json(req, { ok: true, schluessel, konto: kontoOeffentlich(k) }, 201);
       }
 
@@ -170,6 +353,26 @@ export default {
         const { value, metadata } = await env.AUTOREN.getWithMetadata("bild:" + m[1] + ":" + m[2], "arrayBuffer");
         if (!value) return new Response("nicht gefunden", { status: 404, headers: cors(req) });
         return new Response(value, { headers: { "Content-Type": (metadata && metadata.typ) || "image/jpeg", "Cache-Control": "public, max-age=31536000, immutable", ...cors(req) } });
+      }
+
+      if (req.method === "POST" && p === "/stripe") {
+        const roh = await req.text();
+        if (!(await stripePruefen(env, req.headers.get("Stripe-Signature"), roh))) return fehler(req, 400, "signatur", "Signatur ungültig.");
+        let ev; try { ev = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
+        if (ev.id && await env.AUTOREN.get("stripe:" + ev.id)) return json(req, { ok: true, doppelt: true });
+        const ergebnis = await stripeEreignis(env, ev);
+        if (ev.id) await env.AUTOREN.put("stripe:" + ev.id, ergebnis, { expirationTtl: 60 * 60 * 24 * 7 });
+        return json(req, { ok: true, ergebnis });
+      }
+
+      if (req.method === "GET" && p === "/abmelden") {
+        const slug = S(url.searchParams.get("slug"), 40), t = S(url.searchParams.get("t"), 64);
+        const k = slug && await env.AUTOREN.get("konto:" + slug, "json");
+        const seite = (titel, text) => new Response('<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + titel + '</title><body style="font:17px/1.6 system-ui,sans-serif;max-width:560px;margin:12vh auto;padding:0 20px"><h1 style="font-family:Georgia,serif">' + titel + "</h1><p>" + text + "</p></body>", { headers: { "Content-Type": "text/html; charset=utf-8" } });
+        if (!k || !gleich(t, (await hmacHex(env.ADMIN_KEY || "x", "abmelden:" + slug)).slice(0, 32))) return seite("Link ungültig", "Dieser Abmeldelink ist nicht gültig. / This link is not valid.");
+        k.nachrichten = { ...(k.nachrichten || {}), email: false };
+        await env.AUTOREN.put("konto:" + slug, JSON.stringify(k));
+        return seite("Abgemeldet / Unsubscribed", "Sie erhalten keine Nachrichten-E-Mails mehr. Wichtige Hinweise zu Ihrem Konto (z. B. Ende der Testphase) bekommen Sie weiterhin.<br><br>You will no longer receive news e-mails. Important account notices (e.g. end of trial) will still be sent.");
       }
 
       if (req.method === "POST" && p === "/melden") {
@@ -274,6 +477,14 @@ export default {
           await env.AUTOREN.delete("seite:" + slug); await env.AUTOREN.delete("konto:" + slug);
           return json(req, { ok: true });
         }
+        if (req.method === "POST" && p === "/admin/testmail") {
+          const b = await req.json().catch(() => ({}));
+          if (!env.BREVO_KEY || !env.MAIL_ABSENDER) return json(req, { ok: false, grund: "BREVO_KEY oder MAIL_ABSENDER fehlt" });
+          const ok = await mail(env, S(b.an, 160), "Test", "Test von Lesezeichen", ["Wenn Sie diese E-Mail lesen, funktioniert der Versand."]);
+          return json(req, { ok });
+        }
+        if (req.method === "POST" && p === "/admin/lauf") return json(req, { ok: true, bericht: await taeglich(env) });
+        if (req.method === "GET" && p === "/admin/status") return json(req, { brevo: !!(env.BREVO_KEY && env.MAIL_ABSENDER), stripe: !!env.STRIPE_WEBHOOK_SECRET, letzter_lauf: await env.AUTOREN.get("lauf:letzter", "json") });
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/meldung\/(.+)$/))) { await env.AUTOREN.delete(decodeURIComponent(m[1])); return json(req, { ok: true }); }
       }
 
@@ -283,10 +494,8 @@ export default {
         const b = await req.json().catch(() => ({}));
         const k = await env.AUTOREN.get("konto:" + S(b.slug, 40), "json");
         if (!k) return fehler(req, 404, "unbekannt", "Konto nicht gefunden.");
-        const monate = Math.min(24, Math.max(1, parseInt(b.monate || 1, 10)));
-        const ab = [k.bezahlt_bis, tag()].filter(Boolean).sort().pop();
-        const d = new Date(ab + "T00:00:00Z"); d.setUTCMonth(d.getUTCMonth() + monate);
-        k.bezahlt_bis = d.toISOString().slice(0, 10); if (k.status === "gesperrt" && b.entsperren) k.status = "ok";
+        plusMonate(k, Math.min(24, Math.max(1, parseInt(b.monate || 1, 10))));
+        if (k.status === "gesperrt" && b.entsperren) k.status = "ok";
         await env.AUTOREN.put("konto:" + k.slug, JSON.stringify(k));
         return json(req, { ok: true, konto: kontoOeffentlich(k) });
       }
@@ -295,5 +504,8 @@ export default {
     } catch (e) {
       return fehler(req, 500, "intern", String(e && e.message || e).slice(0, 200));
     }
+  },
+  async scheduled(event, env, ctx) {
+    if (env.AUTOREN) ctx.waitUntil(taeglich(env));
   },
 };
