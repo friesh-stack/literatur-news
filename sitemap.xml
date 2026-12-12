@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url>
+<loc>https://eu-b2r.com/</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/"/>
+<lastmod>2026-12-12</lastmod>
+<changefreq>daily</changefreq><priority>1.0</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/wochenbrief.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/wochenbrief.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/wochenbrief.html"/>
+<lastmod>2026-12-12</lastmod>
+<changefreq>weekly</changefreq><priority>0.8</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/autor.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/autor.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/autor.html"/>
+<lastmod>2026-12-12</lastmod>
+<changefreq>weekly</changefreq><priority>0.6</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/plagiat.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/plagiat.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/plagiat.html"/>
+<changefreq>monthly</changefreq><priority>0.6</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/rechte-check.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/rechte-check.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/rechte-check.html"/>
+<changefreq>monthly</changefreq><priority>0.5</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/autoren-app.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/autoren-app.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/autoren-app.html"/>
+<changefreq>monthly</changefreq><priority>0.5</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/autor.html?id=beispiel-lena-duenberg</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/autor.html?id=beispiel-lena-duenberg"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/autor.html?id=beispiel-lena-duenberg"/>
+<lastmod>2026-12-12</lastmod>
+<changefreq>weekly</changefreq><priority>0.5</priority>
+</url>
+</urlset>

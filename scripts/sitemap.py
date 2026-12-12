@@ -1,0 +1,41 @@
+#!/usr/bin/env python3
+"""Erzeugt sitemap.xml für eu-b2r.com (Europa) mit hreflang-Verweis auf die Länderseiten.
+Die Kopie für db2r.de stellt die <loc>-Adressen beim Spiegeln auf db2r.de um."""
+import json, os
+from datetime import date
+from xml.sax.saxutils import escape
+
+BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+EU = "https://eu-b2r.com/"
+LAENDER = [("de", "https://db2r.de/")]
+SEITEN = [("", "daily", "1.0"), ("wochenbrief.html", "weekly", "0.8"), ("autor.html", "weekly", "0.6"),
+          ("plagiat.html", "monthly", "0.6"), ("rechte-check.html", "monthly", "0.5"), ("autoren-app.html", "monthly", "0.5")]
+
+
+def main():
+    heute = date.today().isoformat()
+    try:
+        autoren = json.load(open(os.path.join(BASIS, "autoren.json"), encoding="utf-8")).get("autoren", [])
+    except Exception:
+        autoren = []
+    seiten = list(SEITEN) + [(f"autor.html?id={a['id']}", "weekly", "0.5") for a in autoren if a.get("id")]
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for pfad, freq, prio in seiten:
+        out.append("<url>")
+        out.append(f"<loc>{escape(EU + pfad)}</loc>")
+        out.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{escape(EU + pfad)}"/>')
+        for sp, basis in LAENDER:
+            out.append(f'<xhtml:link rel="alternate" hreflang="{sp}" href="{escape(basis + pfad)}"/>')
+        if freq != "monthly":
+            out.append(f"<lastmod>{heute}</lastmod>")
+        out.append(f"<changefreq>{freq}</changefreq><priority>{prio}</priority>")
+        out.append("</url>")
+    out.append("</urlset>")
+    with open(os.path.join(BASIS, "sitemap.xml"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(out) + "\n")
+    print(f"sitemap.xml: {len(seiten)} Seiten")
+
+
+if __name__ == "__main__":
+    main()
