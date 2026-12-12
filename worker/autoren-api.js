@@ -22,7 +22,7 @@ const MAX_SEITE = 300 * 1024;       // Seite als JSON
 const MAX_BILD = 800 * 1024;        // ein Bild
 const MAX_BILDER = 40;              // Bilder je Konto
 const RESERVIERT = new Set(["admin", "api", "app", "autor", "autoren", "neu", "test", "beispiel-lena-duenberg", "impressum", "datenschutz", "lesezeichen", "eu-b2r", "db2r", "hilfe", "login"]);
-const ERLAUBT = /^https:\/\/(([a-z0-9-]+\.)*(eu-b2r\.com|db2r\.de|[a-z]{1,4}b2r\.[a-z]{2,3})|friesh-stack\.github\.io)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
+const ERLAUBT = /^https?:\/\/(([a-z0-9-]+\.)*(eu-b2r\.com|db2r\.de|[a-z]{1,4}b2r\.[a-z]{2,3})|friesh-stack\.github\.io)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
 
 const tag = () => new Date().toISOString().slice(0, 10);
 const plusTage = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
