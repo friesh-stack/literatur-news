@@ -701,7 +701,7 @@ function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTerm
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=saved||SITE.lang||(LOC[nav2]?nav2:(nav2==="de"?"de":"en"));
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
   if(SITE.land&&store.get("land",null)==null)land=SITE.land;
   else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
   siteBrand();
@@ -712,7 +712,7 @@ function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTerm
   renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();
 })();
 function ofMail(){const a=$("#ofMail");if(a)a.href=`mailto:${CFG.mail}?subject=${encodeURIComponent(t("of_mail_subj"))}&body=${encodeURIComponent(t("of_mail_body"))}`}
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();renderAll();updLinks();mDraw();if(MAP)mLoad()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();renderAll();updLinks();mDraw();if(MAP)mLoad()});
 
 
 /* Karte (OpenStreetMap + Overpass) */

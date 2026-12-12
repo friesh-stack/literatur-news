@@ -360,12 +360,12 @@ $("#pdfBtn").addEventListener("click",report);
 function renderAll(){renderRes();renderText();webHint()}
 (async()=>{
   try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){I18N={}}
-  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
   const TL={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};
-  LANG=saved||(m0&&TL[m0[2]])||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();renderAll();
+  LANG=saved||SITELANG;$("#langSel").value=LANG;applyLang();renderAll();
 })();
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
 }
 </script>
 </body>

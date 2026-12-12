@@ -1,0 +1,25 @@
+{
+ "name": "Lesezeichen – Autores",
+ "short_name": "Autores",
+ "description": "Crea y llena tu página de autor, convierte manuscritos en texto, entradas, lecturas y noticias.",
+ "start_url": "autoren-app.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f1ea",
+ "theme_color": "#17423b",
+ "lang": "es",
+ "icons": [
+  {
+   "src": "bilder/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "bilder/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

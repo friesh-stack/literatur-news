@@ -1,0 +1,25 @@
+{
+ "name": "Lesezeichen – Forfattere",
+ "short_name": "Forfattere",
+ "description": "Opprett og fyll forfattersiden din, gjør håndskrift om til tekst, innlegg, opplesninger og nyheter.",
+ "start_url": "autoren-app.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f1ea",
+ "theme_color": "#17423b",
+ "lang": "no",
+ "icons": [
+  {
+   "src": "bilder/app-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "bilder/app-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}

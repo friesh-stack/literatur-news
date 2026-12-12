@@ -158,12 +158,12 @@ let CUR=null;
 (async()=>{
   I18N=await load("i18n.json",{});
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=store.get("lang",null)||SITE.lang||(LOC[n2]?n2:"en");$("#langSel").value=LANG;applyLang();
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;$("#langSel").value=LANG;applyLang();
   const dn=await load("dienste.json",{});API=dn.autoren_api||"";
   DATA=await load("autoren.json",{autoren:[]});render();
   $("#meldForm").addEventListener("submit",async e=>{e.preventDefault();const g=$("#meldText").value.trim();if(!g)return;try{await fetch(API.replace(/\/$/,"")+"/melden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({slug:CUR&&CUR.id,grund:g})});$("#meldMsg").textContent=t("ap_melden_ok")}catch(err){$("#meldMsg").textContent="–"}});
 })();
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();render()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();render()});
 }
 </script>
 </body>

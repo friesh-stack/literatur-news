@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autoren-App – Lesezeichen</title>
 <meta name="description" content="Autoren-App von Lesezeichen: eigene Autorenseite automatisch einrichten und füllen, Handschrift per Foto in Text verwandeln, Beiträge und Lesungen veröffentlichen, Nachrichten aus der eigenen Region.">
-<link rel="manifest" href="autoren-app.webmanifest">
+<script>(function(){var L=["de","en","it","fr","es","da","sv","no"],l=null;try{l=JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){}if(L.indexOf(l)<0){var m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};l=m&&T[m[2]]||"en"}document.write('<link rel="manifest" id="mf" href="autoren-app.'+l+'.webmanifest">')})()</script><noscript><link rel="manifest" href="autoren-app.webmanifest"></noscript>
 <meta name="theme-color" content="#17423b">
 <link rel="apple-touch-icon" href="bilder/app-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -473,14 +473,14 @@ $("#kiWBtn").addEventListener("click",()=>kiRun("#kiWBtn","#kiWMsg",async()=>{
 function renderAll(){fillFields();renderTips();renderWerke();renderGeld();renderNach();renderSeite();renderBeitr();renderLes();renderNewsCfg();renderHwZiel();renderNews(false);if(!storeOk)$("#sMsg").textContent=t("aa_nostore")}
 (async()=>{
   try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
-  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=saved||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();
+  LANG=saved||SITELANG;$("#langSel").value=LANG;applyLang();
   try{const r=await fetch("dienste.json",{cache:"no-cache"});if(r.ok){DIENST={...DIENST,...(await r.json())};if(DIENST.ki)KI.url=DIENST.ki}}catch(e){}
   load();renderAll();await kontoLaden();loadNewsData().then(()=>{renderNews(false);newsNotify()});
   let tab=null;try{tab=localStorage.getItem("lz_aa_tab")}catch(e){}if(tab&&$(`#tabs [data-p="${tab}"]`))$(`#tabs [data-p="${tab}"]`).click();
 })();
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{$("#mf").href="autoren-app."+LANG+".webmanifest"}catch(err){}try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
 
 /* ================= Meine Seite (Dienst autoren-api) ================= */
 const SITEHOST=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,"");return /^[a-z-]*b2r\.[a-z]{2,3}$/.test(h)?h:"eu-b2r.com"})();

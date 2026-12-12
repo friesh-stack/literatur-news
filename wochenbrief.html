@@ -134,13 +134,13 @@ $("#copyHtml").addEventListener("click",async()=>{const h=mailHtml();try{await n
 (async()=>{
   [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load("buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);
   NEWS.meldungen=NEWS.meldungen||[];
-  let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
-  LANG=saved||SITE.lang||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;
+  LANG=saved||SITELANG;$("#langSel").value=LANG;
   $("#admin").hidden=new URLSearchParams(location.search).get("versand")!=="1";
   applyLang();render();
 })();
-$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();render()});
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();render()});
 document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:"friesh@gmx.de"}));
 }
 </script>
