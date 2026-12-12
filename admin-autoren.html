@@ -37,6 +37,11 @@ input,select{font:16px Inter,sans-serif;min-height:42px;padding:8px 10px;border-
     <div class="row" style="margin-top:8px"><input id="tmAn" type="email" placeholder="E-Mail für Testnachricht" style="flex:1;min-width:200px"><button class="btn" id="tmGo" type="button">Testmail senden</button><button class="btn" id="laufGo" type="button">Erinnerungen &amp; Nachrichten jetzt senden</button></div>
     <p id="dMsg" class="small" role="status"></p>
   </div>
+  <div class="box" id="codes" hidden>
+    <h2 style="margin:0 0 8px;font:700 18px Georgia,serif">Aktivierungscodes</h2>
+    <div class="row"><input id="cAnz" type="number" min="1" max="50" value="1" style="width:80px" aria-label="Anzahl"><select id="cMon" aria-label="Laufzeit"><option value="1">1 Monat</option><option value="3">3 Monate</option><option value="6">6 Monate</option><option value="12" selected>12 Monate</option></select><select id="cPak" aria-label="Paket"><option value="plus">Plus</option><option value="basis">Basis</option></select><input id="cNot" placeholder="Notiz (z. B. Name, bezahlt per …)" style="flex:1;min-width:160px"><button class="btn gold" id="cGo" type="button">Codes erzeugen</button><button class="btn" id="cList" type="button">Alle Codes zeigen</button></div>
+    <div id="cOut" class="small"></div>
+  </div>
   <div class="sum" id="sum"></div>
   <div class="row"><input id="q" placeholder="Suchen (Name, Adresse, E-Mail)" style="flex:1"><select id="f"><option value="">Alle</option><option>test</option><option>aktiv</option><option>abgelaufen</option><option>gesperrt</option></select></div>
   <div id="list" style="display:grid;gap:10px"></div>
@@ -53,12 +58,12 @@ const plusMon=(d,n)=>{const x=new Date((d&&d>new Date().toISOString().slice(0,10
 function render(){
   if(!DATA)return;const q=$("#q").value.toLowerCase(),f=$("#f").value,mon=new Date().toISOString().slice(0,7);
   const c={test:0,aktiv:0,abgelaufen:0,gesperrt:0};DATA.konten.forEach(k=>c[k.status]=(c[k.status]||0)+1);
-  $("#sum").innerHTML=`<div><b>${DATA.konten.length}</b>Konten</div><div><b>${c.aktiv}</b>bezahlt</div><div><b>${c.test}</b>Testphase</div><div><b>${c.abgelaufen}</b>abgelaufen</div><div><b>${c.gesperrt}</b>gesperrt</div><div><b>${(c.aktiv*9.99).toFixed(2).replace(".",",")} €</b>Monatsumsatz (ca.)</div>`;
+  $("#sum").innerHTML=`<div><b>${DATA.konten.length}</b>Konten</div><div><b>${c.aktiv}</b>bezahlt</div><div><b>${c.test}</b>Testphase</div><div><b>${c.abgelaufen}</b>abgelaufen</div><div><b>${c.gesperrt}</b>gesperrt</div><div><b>${DATA.konten.filter(k=>k.plus&&k.status!=="test").length}</b>Plus</div><div><b>${(c.aktiv*9.99).toFixed(2).replace(".",",")} €</b>Monatsumsatz Basis (ca.)</div>`;
   const l=DATA.konten.filter(k=>(!f||k.status===f)&&(!q||[k.name,k.slug,k.email].join(" ").toLowerCase().includes(q))).sort((a,b)=>String(b.erstellt).localeCompare(String(a.erstellt)));
   $("#list").innerHTML=l.map(k=>`<div class="k" data-s="${esc(k.slug)}"><div class="row"><h3>${esc(k.name)}</h3><span class="st ${esc(k.status)}">${esc(k.status)}</span></div>
   <div class="small"><a href="https://eu-b2r.com/autor.html?id=${encodeURIComponent(k.slug)}" target="_blank" rel="noopener">eu-b2r.com/autor/${esc(k.slug)}</a> · ${esc(k.email)} · seit ${esc(k.erstellt)}</div>
-  <div class="small muted">Test bis ${esc(k.test_bis||"–")} · bezahlt bis ${esc(k.bezahlt_bis||"–")} · veröffentlicht ${esc(k.veroeffentlicht?k.veroeffentlicht.slice(0,16).replace("T"," "):"nie")} · Aufrufe diesen Monat ${k.aufrufe&&k.aufrufe[mon]||0} · Bilder ${k.bilder}</div>
-  <div class="row"><button class="btn gold" data-a="m1">+1 Monat bezahlt</button><button class="btn" data-a="j1">+1 Jahr bezahlt</button><input type="date" value="${esc(k.bezahlt_bis||"")}" data-a="bis" title="bezahlt bis"><button class="btn" data-a="setbis">Datum setzen</button>
+  <div class="small muted">Test bis ${esc(k.test_bis||"–")} · bezahlt bis ${esc(k.bezahlt_bis||"–")} · <b>${k.plus?(k.status==="test"?"Plus (Test)":"Plus bis "+esc(k.plus_bis)):"Basis"}</b> · veröffentlicht ${esc(k.veroeffentlicht?k.veroeffentlicht.slice(0,16).replace("T"," "):"nie")} · Aufrufe diesen Monat ${k.aufrufe&&k.aufrufe[mon]||0} · Bilder ${k.bilder}</div>
+  <div class="row"><button class="btn gold" data-a="m1">+1 Monat bezahlt</button><button class="btn" data-a="j1">+1 Jahr bezahlt</button><input type="date" value="${esc(k.bezahlt_bis||"")}" data-a="bis" title="bezahlt bis"><button class="btn" data-a="setbis">Datum setzen</button><button class="btn" data-a="p1">+1 Monat Plus</button><button class="btn" data-a="pj">+1 Jahr Plus</button>${k.plus_bis?`<button class="btn" data-a="p0">Plus entfernen</button>`:""}
   ${k.status==="gesperrt"?`<button class="btn" data-a="frei">Entsperren</button>`:`<button class="btn red" data-a="sperr">Sperren</button>`}<button class="btn" data-a="key">Neuer Zugangsschlüssel</button><button class="btn red" data-a="del">Löschen</button></div>
   <div class="row"><input data-a="notiz" value="${esc(k.notiz)}" placeholder="Notiz (z. B. Zahlungsweg)" style="flex:1"><button class="btn" data-a="savenotiz">Notiz speichern</button></div><div data-out></div></div>`).join("")||`<p class="muted">Keine Konten.</p>`;
   $("#meld").hidden=!DATA.meldungen.length;
@@ -68,11 +73,17 @@ async function dienste(){try{const j=await call("/admin/status");$("#dienste").h
   $("#dStat").innerHTML="E-Mail (Brevo): <b>"+(j.brevo?"eingerichtet":"noch nicht eingerichtet")+"</b> · Stripe: <b>"+(j.stripe?"eingerichtet":"noch nicht eingerichtet")+"</b><br>Letzter täglicher Lauf: "+(l?new Date(l.zeit).toLocaleString("de-DE")+" – "+l.testende+" Erinnerungen, "+l.pausiert+" Pausiert-Hinweise, "+l.nachrichten+" Nachrichten-Mails":"noch keiner")}catch(e){}}
 $("#tmGo").addEventListener("click",async()=>{$("#dMsg").textContent="Sende …";try{const j=await call("/admin/testmail",{method:"POST",body:JSON.stringify({an:$("#tmAn").value})});$("#dMsg").textContent=j.ok?"Gesendet – bitte Postfach prüfen (auch Spam).":"Nicht gesendet: "+(j.grund||"Brevo hat abgelehnt – Absenderadresse bestätigt?")}catch(e){$("#dMsg").textContent="Fehler: "+e.message}});
 $("#laufGo").addEventListener("click",async()=>{$("#dMsg").textContent="Läuft …";try{const j=await call("/admin/lauf",{method:"POST"});const b=j.bericht;$("#dMsg").textContent="Fertig: "+b.testende+" Erinnerungen, "+b.pausiert+" Pausiert-Hinweise, "+b.nachrichten+" Nachrichten-Mails"+(b.mails?"":" (E-Mail noch nicht eingerichtet)");dienste()}catch(e){$("#dMsg").textContent="Fehler: "+e.message}});
-async function laden(){dienste();$("#msg").textContent="Lade …";try{try{sessionStorage.setItem("lz_admin",$("#ak").value)}catch(e){}DATA=await call("/admin/konten");$("#msg").textContent="Stand "+new Date().toLocaleTimeString("de-DE");render()}catch(e){$("#msg").textContent="Fehler: "+e.message}}
+$("#cGo").addEventListener("click",async()=>{const o=$("#cOut");o.textContent="…";try{const j=await call("/admin/codes",{method:"POST",body:JSON.stringify({anzahl:+$("#cAnz").value||1,monate:+$("#cMon").value,paket:$("#cPak").value,notiz:$("#cNot").value})});
+  o.innerHTML=`<p>Neue Codes (${j.paket==="plus"?"Plus":"Basis"}, ${j.monate} Monat${j.monate>1?"e":""}) – an die Autorin bzw. den Autor weitergeben:</p>`+j.codes.map(c=>`<div class="key">${esc(c)}</div>`).join("")}catch(e){o.textContent="Fehler: "+e.message}});
+$("#cList").addEventListener("click",async()=>{const o=$("#cOut");o.textContent="…";try{const j=await call("/admin/codes");
+  o.innerHTML=j.codes.length?`<table style="width:100%;border-collapse:collapse">`+j.codes.map(c=>`<tr style="border-top:1px solid #ddd"><td style="padding:4px 6px;font-family:monospace">${esc(c.code)}</td><td>${c.paket==="basis"?"Basis":"Plus"} · ${c.monate} M.</td><td>${c.genutzt?"eingelöst von "+esc(c.genutzt):"frei"}</td><td>${esc(c.notiz||"")}</td></tr>`).join("")+"</table>":"Noch keine Codes."}catch(e){o.textContent="Fehler: "+e.message}});
+async function laden(){dienste();$("#codes").hidden=false;$("#msg").textContent="Lade …";try{try{sessionStorage.setItem("lz_admin",$("#ak").value)}catch(e){}DATA=await call("/admin/konten");$("#msg").textContent="Stand "+new Date().toLocaleTimeString("de-DE");render()}catch(e){$("#msg").textContent="Fehler: "+e.message}}
 $("#go").addEventListener("click",laden);$("#q").addEventListener("input",render);$("#f").addEventListener("change",render);
 $("#list").addEventListener("click",async e=>{const b=e.target.closest("button[data-a]");if(!b)return;const box=b.closest("[data-s]"),slug=box.dataset.s,k=DATA.konten.find(x=>x.slug===slug),out=box.querySelector("[data-out]"),a=b.dataset.a;
   let body={slug};
   if(a==="m1")body.bezahlt_bis=plusMon(k.bezahlt_bis,1);else if(a==="j1")body.bezahlt_bis=plusMon(k.bezahlt_bis,12);
+  else if(a==="p1"||a==="pj"){body.plus_bis=plusMon(k.plus_bis,a==="p1"?1:12);if(!k.bezahlt_bis||k.bezahlt_bis<body.plus_bis)body.bezahlt_bis=body.plus_bis}
+  else if(a==="p0")body.plus_bis=null;
   else if(a==="setbis")body.bezahlt_bis=box.querySelector("input[data-a=bis]").value||null;
   else if(a==="sperr"){if(!confirmTwice(b))return;body.status="gesperrt"}else if(a==="frei")body.status="ok";
   else if(a==="key"){if(!confirmTwice(b))return;body.neuer_schluessel=true}

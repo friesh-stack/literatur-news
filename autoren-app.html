@@ -75,6 +75,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 #qr{display:inline-block;padding:10px;background:#fff;border-radius:10px;margin-top:10px}
 .inst{display:flex;gap:10px;align-items:center;max-width:1100px;margin:0 auto;padding:0 max(4vw,14px) 12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.pk{margin:14px 0;padding:12px 14px;border-radius:14px;background:var(--paper,#f3f1ea)}.pk p{margin:0 0 6px}
 </style>
 </head>
 <body>
@@ -124,6 +125,12 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <p class="small"><a id="kLink" href="#" target="_blank" rel="noopener"></a></p>
     <div id="kWarn"></div>
     <div class="stat" id="kStat"></div>
+    <div class="pk" id="pkBox">
+      <p><b><span data-i18n="aa_pk_h">Ihr Paket</span>:</b> <span id="pkTxt"></span></p>
+      <p class="small muted"><span data-i18n="aa_pk_info">Plus enthält zusätzlich: Handschrift-Erkennung, KI-Textvorschläge und Nachrichten per E-Mail.</span></p>
+      <div class="row"><div class="f" style="flex:1;min-width:150px;margin:0"><input type="text" id="pkCode" placeholder="LZ-XXXX-XXXX" autocomplete="off" autocapitalize="characters" aria-label="Code"></div><button class="btn" type="button" id="pkGo"><span data-i18n="aa_pk_go">Code einlösen</span></button><a class="btn" id="pkReq" href="#"><span data-i18n="aa_pk_req">Code anfordern</span></a></div>
+      <p class="msg" id="pkMsg" role="status"></p>
+    </div>
     <label class="ck"><input type="checkbox" id="autoPub"><span><span data-i18n="aa_ms_auto">Änderungen automatisch veröffentlichen</span> <small class="muted" data-i18n="aa_ms_auto_s">(sonst nur mit dem Knopf)</small></span></label>
     <div class="acts">
       <button class="btn gold" type="button" id="pubNow"><span data-i18n="aa_ms_pub">Jetzt veröffentlichen</span></button>
@@ -235,7 +242,8 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 
 <section class="panel" id="p-hand">
   <div class="box">
-    <h2>✍️ <span data-i18n="aa_hw_h">Handschrift in Text verwandeln</span></h2>
+    <h2>✍️ <span data-i18n="aa_hw_h">Handschrift in Text verwandeln</span> <span class="badge b-test">Plus</span></h2>
+    <p class="warn plushint" hidden><span data-i18n="aa_plus_noetig">Diese Funktion gehört zum Plus-Paket. Den Aktivierungscode lösen Sie unter „Meine Seite“ ein.</span></p>
     <p class="small"><span data-i18n="aa_hw_p">Fotografieren Sie Ihre handschriftlichen Seiten – Notizbuch, Manuskript, Gedicht. Die KI liest die Schrift und macht daraus Text, den Sie prüfen, ändern und mit einem Fingertipp auf Ihre Seite stellen.</span></p>
     <div class="acts">
       <label class="btn gold"><input type="file" accept="image/*" capture="environment" id="hwCam" hidden>📷 <span data-i18n="aa_hw_cam">Seite fotografieren</span></label>
@@ -297,7 +305,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <div>
         <label class="ck"><input type="checkbox" id="nTerm"><span data-i18n="aa_n2_term">Buchmessen und Festivals einbeziehen</span></label>
         <label class="ck"><input type="checkbox" id="nPush"><span data-i18n="aa_n2_push">Benachrichtigung auf dem Gerät</span></label>
-        <label class="ck"><input type="checkbox" id="nMail"><span data-i18n="aa_n2_mail">Zusammenfassung auch per E-Mail</span></label>
+        <label class="ck"><input type="checkbox" id="nMail"><span><span data-i18n="aa_n2_mail">Zusammenfassung auch per E-Mail</span> <span class="badge b-test">Plus</span></span></label>
       </div>
     </div>
     <p class="msg" id="nMsg2" role="status"></p>
@@ -454,13 +462,16 @@ $("#vCopy").addEventListener("click",async()=>{if(!okPub())return;try{await navi
 const KI={url:"https://blue-lagune-proxy.friesh.workers.dev",model:"claude-sonnet-5-5",model2:"claude-sonnet-4-6"};
 let DIENST={autoren_api:"",zahlung:{},kontakt:MAIL,test_tage:30},API_OK=null;
 const LNAME={de:"Deutsch",en:"English",it:"Italiano",fr:"Français",es:"Español",da:"Dansk",sv:"Svenska",no:"Norsk"};
+async function kiPost(body){
+  if(!(D.konto&&D.konto.schluessel))throw Object.assign(new Error(t("aa_ms_needacc")),{nurText:true});
+  try{return{ok:true,j:await api("/ki",{method:"POST",body:JSON.stringify(body)})}}
+  catch(e){const nur=x=>Object.assign(new Error(x),{nurText:true});if(e.code==="plus"){if(KONTO)KONTO.plus=false;plusHinweis();throw nur(t("aa_plus_noetig"))}if(e.code==="ki_limit")throw nur(t("aa_pk_limit"));if(e.code==="offline")throw nur(t("aa_ms_offline"));return{ok:false,j:e.data||{error:e.message}}}}
 async function ki(prompt,alt){
-  const r=await fetch(KI.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||KI.model,max_tokens:1500,messages:[{role:"user",content:prompt}]})});
-  const j=await r.json().catch(()=>({}));
+  const{ok,j}=await kiPost({model:alt||KI.model,max_tokens:1500,messages:[{role:"user",content:prompt}]});const r={ok};
   if(!r.ok||j.error){const m=(j.error&&(j.error.message||j.error))||("HTTP "+r.status);if(!alt&&/model/i.test(String(m)))return ki(prompt,KI.model2);throw new Error(m)}
   const x=(j.content||[]).map(c=>c.text||"").join(""),a=x.indexOf("{"),e=x.lastIndexOf("}");if(a<0||e<a)throw new Error("?");return JSON.parse(x.slice(a,e+1))}
 const REGELN="Regeln: Verwende nur Fakten aus den Stichworten, erfinde keine Preise, Auszeichnungen, Verkaufszahlen, Zitate oder Rezensionen. Kein Werbe-Superlativ. Keine Spoiler zum Ende. Antworte nur mit JSON.";
-async function kiRun(btn,msg,job){const b=$(btn),m=$(msg);b.disabled=true;m.textContent=t("aa_ki_busy");try{await job();m.textContent=t("aa_ki_done")}catch(e){m.textContent=t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}b.disabled=false}
+async function kiRun(btn,msg,job){const b=$(btn),m=$(msg);b.disabled=true;m.textContent=t("aa_ki_busy");try{await job();m.textContent=t("aa_ki_done")}catch(e){m.textContent=e.nurText?e.message:t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}b.disabled=false}
 $("#kiPBtn").addEventListener("click",()=>kiRun("#kiPBtn","#kiPMsg",async()=>{
   const notes=$("#kiP").value.trim();if(!notes)throw new Error(t("aa_ki_empty"));
   const r=await ki(`Du schreibst für die Autorenseite einer Literatur-Website. Sprache: ${LNAME[LANG]}. Name: ${D.p.name||"(ohne Namen)"}. Stichworte der Person über sich selbst:\n${notes}\n\nErzeuge JSON {"kurz":"ein Satz über die Person, max. 160 Zeichen","bio":"Kurzvorstellung in 3–5 Sätzen, dritte Person, warm und konkret"}. ${REGELN}`);
@@ -495,6 +506,14 @@ const slugify=x=>String(x||"").toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"
 let KONTO=null,AUFRUFE={};
 async function kontoLaden(){if(!D.konto){try{await api("/",{auth:false})}catch(e){}renderSeite();return}try{const j=await api("/konto");KONTO=j.konto;AUFRUFE=j.aufrufe||{};if(j.nachrichten&&!D.news.sync){D.news={...D.news,...j.nachrichten,sync:true};save(true);renderNewsCfg()}}catch(e){if(e.status===401){D.konto=null;save(true)}}renderSeite()}
 const fmtD=d=>d?new Date(d+"T12:00").toLocaleDateString(LOCN[LANG],{day:"numeric",month:"long",year:"numeric"}):"";
+function plusHinweis(){const ohne=!!(D.konto&&KONTO&&KONTO.plus===false);document.querySelectorAll(".plushint").forEach(x=>x.hidden=!ohne)}
+function renderPaket(k,st){
+  const plus=!!k.plus;
+  $("#pkTxt").textContent=st==="test"?t("aa_pk_test"):plus?t("aa_pk_plus",{d:fmtD(k.plus_bis)}):t("aa_pk_basis");
+  const zl=DIENST.zahlung||{};
+  $("#pkReq").href=`mailto:${DIENST.kontakt||MAIL}?subject=${encodeURIComponent("Lesezeichen Plus: "+D.konto.slug)}&body=${encodeURIComponent(t("aa_pk_reqmail",{s:D.konto.slug,n:D.p.name||""}))}`;
+  $("#pkReq").hidden=plus&&st!=="test"&&k.plus_bis&&(new Date(k.plus_bis)-Date.now())>20*864e5;
+  plusHinweis()}
 function renderSeite(){
   const has=!!(D.konto&&D.konto.slug);
   $("#sSetup").hidden=has;$("#sKonto").hidden=!has;$("#sFallback").hidden=API_OK!==false;
@@ -517,6 +536,7 @@ function renderSeite(){
   $("#kPay").href=lm||`mailto:${DIENST.kontakt||MAIL}?subject=${encodeURIComponent("Lesezeichen Abo: "+D.konto.slug)}&body=${encodeURIComponent(t("aa_ms_paymail",{s:D.konto.slug,n:D.p.name||""}))}`;
   $("#kPayT").textContent=lj?t("aa_ms_paym",{p:zl.preis||"9,99 €"}):t("aa_ms_pay");
   const payAus=st==="aktiv"&&k.bezahlt_bis&&(new Date(k.bezahlt_bis)-Date.now())>20*864e5;
+  renderPaket(k,st);
   $("#kPay").hidden=payAus;$("#kPayY").hidden=payAus||!lj;if(lj){$("#kPayY").href=lj;$("#kPayY").textContent=t("aa_ms_payj",{j:zl.jahr||"99 €"})}
   if(D.konto.letzte)$("#pubMsg").textContent=t("aa_ms_last",{d:new Date(D.konto.letzte).toLocaleString(LOCN[LANG])});
 }
@@ -547,6 +567,10 @@ async function publish(manual){
   if(!D.konto)return false;const m=$("#pubMsg");if(manual)m.textContent=t("aa_ms_pubbusy");
   try{const j=await api("/seite",{method:"PUT",body:JSON.stringify(pub())});D.konto.letzte=j.aktualisiert;KONTO=j.konto||KONTO;save(true);m.textContent=t("aa_ms_pubok",{d:new Date(j.aktualisiert).toLocaleTimeString(LOCN[LANG])});renderSeite();return true}
   catch(e){if(e.code==="abgelaufen"||e.code==="gesperrt"){if(KONTO)KONTO.status=e.code;renderSeite()}m.textContent=e.code==="abgelaufen"?t("aa_ms_abgel"):e.code==="gesperrt"?t("aa_ms_gesperrt",{m:DIENST.kontakt||MAIL}):e.code==="offline"?t("aa_ms_offline"):t("aa_err")+" ("+e.message+")";return false}}
+$("#pkGo").addEventListener("click",async()=>{const m=$("#pkMsg"),c=$("#pkCode").value.trim();if(!c)return;m.textContent="…";
+  try{const j=await api("/konto/code",{method:"POST",body:JSON.stringify({code:c})});KONTO=j.konto;$("#pkCode").value="";renderSeite();
+    m.textContent=t("aa_pk_ok",{p:j.paket==="basis"?"Basis":"Plus",d:fmtD(j.paket==="basis"?j.konto.bezahlt_bis:j.konto.plus_bis)})}
+  catch(e){m.textContent=e.code==="code"?t("aa_pk_bad"):e.code==="zu_oft"?t("aa_pk_oft"):e.code==="offline"?t("aa_ms_offline"):t("aa_err")+" ("+e.message+")"}});
 $("#pubNow").addEventListener("click",()=>{if(!D.p.name){$("#pubMsg").textContent=t("aa_v_noname");return}publish(true)});
 $("#kQr").addEventListener("click",async()=>{const box=$("#qr");if(!box.hidden){box.hidden=true;return}box.hidden=false;box.textContent="…";
   try{if(!window.QRCode)await new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)});
@@ -571,8 +595,7 @@ $("#hwFiles").addEventListener("change",e=>{addHw(e.target.files);e.target.value
 $("#hwThumbs").addEventListener("click",e=>{const b=e.target.closest("[data-hwx]");if(!b)return;const i=+b.dataset.hwx;URL.revokeObjectURL(HW[i].url);HW.splice(i,1);renderHwThumbs()});
 $("#hwAuto").addEventListener("change",e=>{D.hwAuto=e.target.checked;save(true)});
 async function kiVision(b64,prompt,alt){
-  const r=await fetch(KI.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||KI.model,max_tokens:4000,messages:[{role:"user",content:[{type:"image",source:{type:"base64",media_type:"image/jpeg",data:b64}},{type:"text",text:prompt}]}]})});
-  const j=await r.json().catch(()=>({}));
+  const{ok,j}=await kiPost({model:alt||KI.model,max_tokens:4000,messages:[{role:"user",content:[{type:"image",source:{type:"base64",media_type:"image/jpeg",data:b64}},{type:"text",text:prompt}]}]});const r={ok};
   if(!r.ok||j.error){const m=(j.error&&(j.error.message||j.error))||("HTTP "+r.status);if(!alt&&/model/i.test(String(m)))return kiVision(b64,prompt,KI.model2);throw new Error(m)}
   return (j.content||[]).map(c=>c.text||"").join("").trim()}
 $("#hwGo").addEventListener("click",async()=>{
@@ -583,7 +606,7 @@ $("#hwGo").addEventListener("click",async()=>{
     const txt=teile.join("\n\n").trim(),cur=$("#hwText").value.trim();$("#hwText").value=cur?cur+"\n\n"+txt:txt;$("#hwMsg").textContent=t("aa_hw_done");
     if(!$("#hwTitel").value){const first=txt.split("\n").find(x=>x.trim());if(first&&first.length<70)$("#hwTitel").value=first.trim()}
     if(D.hwAuto)await hwTake(true);
-  }catch(e){$("#hwMsg").textContent=t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}
+  }catch(e){$("#hwMsg").textContent=e.nurText?e.message:t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}
   b.disabled=false});
 function renderHwZiel(){const sel=$("#hwZiel"),v=sel.value;sel.innerHTML=`<option value="beitrag">${esc(t("aa_hw_z_b"))}</option>`+D.werke.map((w,i)=>`<option value="probe:${i}">${esc(t("aa_hw_z_p",{t:w.titel||"–"}))}</option>`).join("")+`<option value="bio">${esc(t("aa_hw_z_bio"))}</option>`;if(v&&[...sel.options].some(o=>o.value===v))sel.value=v;$("#hwTitelL").hidden=sel.value!=="beitrag";$("#hwAuto").checked=!!D.hwAuto}
 $("#hwZiel").addEventListener("change",()=>{$("#hwTitelL").hidden=$("#hwZiel").value!=="beitrag"});
