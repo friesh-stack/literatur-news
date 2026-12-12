@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Verwaltung Autorenseiten – Lesezeichen</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+header{background:var(--brand);color:#fff;padding:14px max(4vw,14px)}header h1{margin:0;font:700 22px Georgia,serif}
+main{max-width:1100px;margin:0 auto;padding:18px max(4vw,14px) 60px;display:grid;gap:14px}
+.box{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:16px}
+input,select{font:16px Inter,sans-serif;min-height:42px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.btn{min-height:38px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}.btn.red{color:var(--warn)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.k{display:grid;gap:8px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.k h3{margin:0;font:700 18px Georgia,serif}.muted{color:var(--muted)}.small{font-size:13px}
+.st{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px}
+.st.test{background:#e9a42a33}.st.aktiv{background:#17423b;color:#fff}.st.abgelaufen,.st.gesperrt{background:#b44a33;color:#fff}
+.key{font:13px ui-monospace,monospace;padding:8px;border:1px dashed var(--accent);border-radius:8px;overflow-wrap:anywhere;user-select:all}
+.sum{display:flex;flex-wrap:wrap;gap:10px}.sum div{padding:10px 14px;border-radius:10px;background:var(--paper)}.sum b{font-size:20px;display:block}
+</style>
+</head>
+<body>
+<header><h1>Verwaltung der Autorenseiten</h1></header>
+<main>
+  <div class="box">
+    <div class="row"><input type="password" id="ak" placeholder="Verwaltungs-Passwort (ADMIN_KEY)" autocomplete="current-password" style="flex:1;min-width:220px"><button class="btn gold" id="go">Laden</button></div>
+    <p class="small muted">Das Passwort bleibt nur für diese Sitzung im Browser. Die Seite ist für Suchmaschinen gesperrt.</p>
+    <p id="msg" class="small" role="status"></p>
+  </div>
+  <div class="sum" id="sum"></div>
+  <div class="row"><input id="q" placeholder="Suchen (Name, Adresse, E-Mail)" style="flex:1"><select id="f"><option value="">Alle</option><option>test</option><option>aktiv</option><option>abgelaufen</option><option>gesperrt</option></select></div>
+  <div id="list" style="display:grid;gap:10px"></div>
+  <div class="box" id="meld" hidden><h2 style="margin:0 0 8px;font:700 18px Georgia,serif">Gemeldete Inhalte</h2><div id="mlist"></div></div>
+</main>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let API="",DATA=null;
+try{$("#ak").value=sessionStorage.getItem("lz_admin")||""}catch(e){}
+async function call(path,opt={}){const r=await fetch(API.replace(/\/$/,"")+path,{...opt,headers:{"X-Admin-Key":$("#ak").value,"Content-Type":"application/json",...(opt.headers||{})}});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.text||("HTTP "+r.status));return j}
+const plusMon=(d,n)=>{const x=new Date((d&&d>new Date().toISOString().slice(0,10)?d:new Date().toISOString().slice(0,10))+"T00:00:00Z");x.setUTCMonth(x.getUTCMonth()+n);return x.toISOString().slice(0,10)};
+function render(){
+  if(!DATA)return;const q=$("#q").value.toLowerCase(),f=$("#f").value,mon=new Date().toISOString().slice(0,7);
+  const c={test:0,aktiv:0,abgelaufen:0,gesperrt:0};DATA.konten.forEach(k=>c[k.status]=(c[k.status]||0)+1);
+  $("#sum").innerHTML=`<div><b>${DATA.konten.length}</b>Konten</div><div><b>${c.aktiv}</b>bezahlt</div><div><b>${c.test}</b>Testphase</div><div><b>${c.abgelaufen}</b>abgelaufen</div><div><b>${c.gesperrt}</b>gesperrt</div><div><b>${(c.aktiv*9.99).toFixed(2).replace(".",",")} €</b>Monatsumsatz (ca.)</div>`;
+  const l=DATA.konten.filter(k=>(!f||k.status===f)&&(!q||[k.name,k.slug,k.email].join(" ").toLowerCase().includes(q))).sort((a,b)=>String(b.erstellt).localeCompare(String(a.erstellt)));
+  $("#list").innerHTML=l.map(k=>`<div class="k" data-s="${esc(k.slug)}"><div class="row"><h3>${esc(k.name)}</h3><span class="st ${esc(k.status)}">${esc(k.status)}</span></div>
+  <div class="small"><a href="https://eu-b2r.com/autor.html?id=${encodeURIComponent(k.slug)}" target="_blank" rel="noopener">eu-b2r.com/autor/${esc(k.slug)}</a> · ${esc(k.email)} · seit ${esc(k.erstellt)}</div>
+  <div class="small muted">Test bis ${esc(k.test_bis||"–")} · bezahlt bis ${esc(k.bezahlt_bis||"–")} · veröffentlicht ${esc(k.veroeffentlicht?k.veroeffentlicht.slice(0,16).replace("T"," "):"nie")} · Aufrufe diesen Monat ${k.aufrufe&&k.aufrufe[mon]||0} · Bilder ${k.bilder}</div>
+  <div class="row"><button class="btn gold" data-a="m1">+1 Monat bezahlt</button><button class="btn" data-a="j1">+1 Jahr bezahlt</button><input type="date" value="${esc(k.bezahlt_bis||"")}" data-a="bis" title="bezahlt bis"><button class="btn" data-a="setbis">Datum setzen</button>
+  ${k.status==="gesperrt"?`<button class="btn" data-a="frei">Entsperren</button>`:`<button class="btn red" data-a="sperr">Sperren</button>`}<button class="btn" data-a="key">Neuer Zugangsschlüssel</button><button class="btn red" data-a="del">Löschen</button></div>
+  <div class="row"><input data-a="notiz" value="${esc(k.notiz)}" placeholder="Notiz (z. B. Zahlungsweg)" style="flex:1"><button class="btn" data-a="savenotiz">Notiz speichern</button></div><div data-out></div></div>`).join("")||`<p class="muted">Keine Konten.</p>`;
+  $("#meld").hidden=!DATA.meldungen.length;
+  $("#mlist").innerHTML=DATA.meldungen.map(m=>`<div class="k"><div class="small">${esc((m.datum||"").slice(0,16).replace("T"," "))} · <a href="https://eu-b2r.com/autor.html?id=${encodeURIComponent(m.slug)}" target="_blank" rel="noopener">${esc(m.slug)}</a></div><div>${esc(m.grund)}</div><div class="row"><button class="btn" data-mdel="${esc(m.key)}">Erledigt</button></div></div>`).join("");
+}
+async function laden(){$("#msg").textContent="Lade …";try{try{sessionStorage.setItem("lz_admin",$("#ak").value)}catch(e){}DATA=await call("/admin/konten");$("#msg").textContent="Stand "+new Date().toLocaleTimeString("de-DE");render()}catch(e){$("#msg").textContent="Fehler: "+e.message}}
+$("#go").addEventListener("click",laden);$("#q").addEventListener("input",render);$("#f").addEventListener("change",render);
+$("#list").addEventListener("click",async e=>{const b=e.target.closest("button[data-a]");if(!b)return;const box=b.closest("[data-s]"),slug=box.dataset.s,k=DATA.konten.find(x=>x.slug===slug),out=box.querySelector("[data-out]"),a=b.dataset.a;
+  let body={slug};
+  if(a==="m1")body.bezahlt_bis=plusMon(k.bezahlt_bis,1);else if(a==="j1")body.bezahlt_bis=plusMon(k.bezahlt_bis,12);
+  else if(a==="setbis")body.bezahlt_bis=box.querySelector("input[data-a=bis]").value||null;
+  else if(a==="sperr"){if(!confirmTwice(b))return;body.status="gesperrt"}else if(a==="frei")body.status="ok";
+  else if(a==="key"){if(!confirmTwice(b))return;body.neuer_schluessel=true}
+  else if(a==="savenotiz")body.notiz=box.querySelector("input[data-a=notiz]").value;
+  else if(a==="del"){if(!confirmTwice(b,"Wirklich endgültig löschen?"))return;try{await call("/admin/konto/"+encodeURIComponent(slug),{method:"DELETE"});await laden()}catch(err){out.textContent=err.message}return}
+  try{const j=await call("/admin/konto",{method:"POST",body:JSON.stringify(body)});await laden();if(j.schluessel){const o=document.querySelector(`[data-s="${CSS.escape(slug)}"] [data-out]`);o.innerHTML=`<p class="small">Neuer Schlüssel (nur jetzt sichtbar, an die Autorin bzw. den Autor weitergeben):</p><div class="key">${esc(j.schluessel)}</div>`}}catch(err){out.textContent=err.message}});
+function confirmTwice(b,txt){if(b.dataset.c==="1")return true;b.dataset.c="1";const old=b.textContent;b.textContent=txt||"Sicher? Nochmal tippen";setTimeout(()=>{b.dataset.c="";b.textContent=old},4000);return false}
+$("#mlist").addEventListener("click",async e=>{const b=e.target.closest("[data-mdel]");if(!b)return;try{await call("/admin/meldung/"+encodeURIComponent(b.dataset.mdel),{method:"DELETE"});await laden()}catch(err){}});
+fetch("dienste.json",{cache:"no-cache"}).then(r=>r.json()).then(d=>{API=d.autoren_api||"";if($("#ak").value)laden()}).catch(()=>{$("#msg").textContent="dienste.json fehlt"});
+}
+</script>
+</body>
+</html>

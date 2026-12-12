@@ -1,0 +1,15 @@
+{
+ "name": "Lesezeichen – Autoren-App",
+ "short_name": "Autoren-App",
+ "description": "Eigene Autorenseite einrichten und füllen, Handschrift in Text verwandeln, Beiträge, Lesungen und Nachrichten.",
+ "start_url": "autoren-app.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f3f1ea",
+ "theme_color": "#17423b",
+ "lang": "de",
+ "icons": [
+  {"src": "bilder/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+  {"src": "bilder/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+ ]
+}

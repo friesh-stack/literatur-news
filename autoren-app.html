@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autoren-App – Lesezeichen</title>
-<meta name="description" content="Autoren-App: Werke, Verträge, Einnahmen und Werknachweis verwalten. Alle Daten bleiben lokal auf Ihrem Gerät.">
+<meta name="description" content="Autoren-App von Lesezeichen: eigene Autorenseite automatisch einrichten und füllen, Handschrift per Foto in Text verwandeln, Beiträge und Lesungen veröffentlichen, Nachrichten aus der eigenen Region.">
+<link rel="manifest" href="autoren-app.webmanifest">
+<meta name="theme-color" content="#17423b">
+<link rel="apple-touch-icon" href="bilder/app-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -57,6 +60,21 @@ td.n,th.n{text-align:right;white-space:nowrap}
 .tip li{margin:6px 0}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-radius:10px;padding:12px;font-size:13px;max-height:260px;overflow:auto}
 @media(max-width:600px){table{font-size:13px}}
+.stat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:14px 0}
+.stat div{padding:12px;border-radius:12px;background:var(--paper);border:1px solid var(--line)}.stat b{display:block;font:700 22px "Playfair Display",serif}.stat span{font-size:13px;color:var(--muted)}
+.badge{display:inline-block;font-size:12.5px;font-weight:700;padding:3px 10px;border-radius:999px}
+.b-test{background:#e9a42a33}.b-aktiv{background:#17423b;color:#fff}.b-aus{background:#b44a33;color:#fff}
+.keybox{font:14px ui-monospace,Menlo,monospace;padding:12px;border-radius:10px;background:var(--paper);border:1px dashed var(--accent);overflow-wrap:anywhere;user-select:all}
+.warn{padding:12px 14px;border-radius:12px;background:#b44a3318;border:1px solid #b44a3355;margin:10px 0}
+.ok{padding:12px 14px;border-radius:12px;background:var(--brand-2);margin:10px 0}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.thumbs figure{margin:0;position:relative}.thumbs img{width:86px;height:110px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.thumbs button{position:absolute;top:2px;right:2px;width:26px;height:26px;border-radius:50%;border:0;background:#000a;color:#fff;cursor:pointer}
+.ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;align-items:start;font-weight:400;font-size:15px;margin-top:12px}.ck input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--brand)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.chips label{display:flex;gap:6px;align-items:center;padding:6px 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;cursor:pointer}.chips label:has(input:checked){background:var(--brand-2);border-color:var(--brand)}
+.nw{display:block;padding:12px 0;border-top:1px solid var(--line);text-decoration:none}.nw:first-child{border-top:none}.nw b{display:block;font-weight:600}.nw span{font-size:13px;color:var(--muted)}.nw.neu b::before{content:"● ";color:var(--accent)}
+.tabs .cnt{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--accent);color:#1d1503;font-size:12px}
+#qr{display:inline-block;padding:10px;background:#fff;border-radius:10px;margin-top:10px}
+.inst{display:flex;gap:10px;align-items:center;max-width:1100px;margin:0 auto;padding:0 max(4vw,14px) 12px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -66,20 +84,78 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="aa_title">Autoren-App</span></small></span></a>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select>
   </nav>
-  <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe">Alle Daten bleiben in diesem Browser auf Ihrem Gerät. Nichts wird an Lesezeichen oder andere gesendet – außer Sie veröffentlichen Ihr Profil selbst.</span></p>
+  <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe2">Private Angaben, Verträge und Einnahmen bleiben nur auf Ihrem Gerät. Auf Ihre Autorenseite kommt nur, was als öffentlich markiert ist.</span></p>
+  <div class="inst" id="instBar" hidden><button class="btn gold" type="button" id="instBtn">⬇ <span data-i18n="aa_install">App auf dem Handy installieren</span></button></div>
   <div class="tabs" role="tablist" id="tabs">
-    <button role="tab" data-p="profil" aria-selected="true"><span data-i18n="aa_t_profil">Profil</span></button>
+    <button role="tab" data-p="seite" aria-selected="true"><span data-i18n="aa_t_seite">Meine Seite</span></button>
+    <button role="tab" data-p="profil" aria-selected="false"><span data-i18n="aa_t_profil">Profil</span></button>
     <button role="tab" data-p="werke" aria-selected="false"><span data-i18n="aa_t_werke">Werke</span></button>
+    <button role="tab" data-p="hand" aria-selected="false">✍️ <span data-i18n="aa_t_hand">Handschrift</span></button>
+    <button role="tab" data-p="beitr" aria-selected="false"><span data-i18n="aa_t_beitr">Beiträge & Lesungen</span></button>
+    <button role="tab" data-p="news" aria-selected="false"><span data-i18n="aa_t_news">Nachrichten</span><span class="cnt" id="newsCnt" hidden></span></button>
     <button role="tab" data-p="privat" aria-selected="false"><span data-i18n="aa_t_privat">Privat & Verträge</span></button>
     <button role="tab" data-p="geld" aria-selected="false"><span data-i18n="aa_t_geld">Einnahmen</span></button>
     <button role="tab" data-p="nachweis" aria-selected="false"><span data-i18n="aa_t_nachweis">Werknachweis</span></button>
     <button role="tab" data-p="sichern" aria-selected="false"><span data-i18n="aa_t_sichern">Sichern</span></button>
-    <button role="tab" data-p="veroeff" aria-selected="false"><span data-i18n="aa_t_veroeff">Veröffentlichen</span></button>
   </div>
 </header>
 <main>
 
-<section class="panel on" id="p-profil">
+<section class="panel on" id="p-seite">
+  <div class="box" id="sSetup">
+    <h2><span data-i18n="aa_ms_h">Ihre eigene Autorenseite</span></h2>
+    <p class="small"><span data-i18n="aa_ms_p">In zwei Minuten eingerichtet: Die App legt Ihre Seite unter unserer Domain an und füllt sie automatisch mit Ihrem Profil, Ihren Büchern, Beiträgen und Lesungen.</span></p>
+    <div class="plan"><div><b id="msTestTxt"></b></div><div class="small" id="msPreisTxt"></div></div>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_name">Name oder Pseudonym</span><input id="rName" autocomplete="name"></label>
+      <label class="f"><span data-i18n="aa_mail">E-Mail</span><input id="rMail" type="email" autocomplete="email"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_ms_slug">Ihre Adresse</span><input id="rSlug" autocapitalize="off" spellcheck="false" maxlength="40"></label>
+    <p class="small muted" id="rSlugInfo"></p>
+    <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_ok">Ich bin Urheberin bzw. Urheber der Texte oder habe die Rechte daran. Ich weiß: Nach der kostenlosen Testphase bleibt die Seite nur mit bezahltem Abo sichtbar, sonst wird sie pausiert.</span></span></label>
+    <div class="acts"><button class="btn gold" type="button" id="rGo"><span data-i18n="aa_ms_go">Meine Seite jetzt einrichten</span></button></div>
+    <p class="msg" id="rMsg" role="status"></p>
+    <details style="margin-top:18px"><summary class="small"><span data-i18n="aa_ms_have">Ich habe schon einen Zugangsschlüssel (anderes Gerät)</span></summary>
+      <label class="f"><span data-i18n="aa_ms_key">Zugangsschlüssel</span><input id="kIn" autocapitalize="off" spellcheck="false"></label>
+      <div class="acts"><button class="btn" type="button" id="kGo"><span data-i18n="aa_ms_link">Verbinden</span></button></div>
+    </details>
+  </div>
+  <div class="box" id="sKonto" hidden>
+    <h2><span data-i18n="aa_ms_h">Ihre eigene Autorenseite</span> <span class="badge" id="kBadge"></span></h2>
+    <p class="small"><a id="kLink" href="#" target="_blank" rel="noopener"></a></p>
+    <div id="kWarn"></div>
+    <div class="stat" id="kStat"></div>
+    <label class="ck"><input type="checkbox" id="autoPub"><span><span data-i18n="aa_ms_auto">Änderungen automatisch veröffentlichen</span> <small class="muted" data-i18n="aa_ms_auto_s">(sonst nur mit dem Knopf)</small></span></label>
+    <div class="acts">
+      <button class="btn gold" type="button" id="pubNow"><span data-i18n="aa_ms_pub">Jetzt veröffentlichen</span></button>
+      <a class="btn" id="kView" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_view">Seite ansehen</span></a>
+      <a class="btn" id="kWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <button class="btn" type="button" id="kQr">QR-Code</button>
+      <a class="btn" id="kPay" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_pay">Abo bezahlen</span></a>
+    </div>
+    <p class="msg" id="pubMsg" role="status"></p>
+    <div id="qr" hidden></div>
+    <details style="margin-top:16px"><summary class="small"><span data-i18n="aa_ms_keyh">Zugangsschlüssel und Gerät</span></summary>
+      <p class="small"><span data-i18n="aa_ms_keyp">Mit diesem Schlüssel verbinden Sie weitere Geräte. Bewahren Sie ihn sicher auf – er steckt auch in Ihrer Sicherungsdatei.</span></p>
+      <div class="keybox" id="kKey"></div>
+      <div class="acts"><button class="btn" type="button" id="kCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button><button class="btn red" type="button" id="kOut"><span data-i18n="aa_ms_out">Dieses Gerät abmelden</span></button></div>
+    </details>
+  </div>
+  <div class="box" id="sFallback" hidden>
+    <h3><span data-i18n="aa_ms_off_h">Der Seiten-Dienst ist gerade nicht erreichbar</span></h3>
+    <p class="small"><span data-i18n="aa_ms_off_p">Sie können Ihre Angaben trotzdem einreichen – wir stellen die Seite dann für Sie ein.</span></p>
+    <pre id="vPre"></pre>
+    <label class="ck"><input id="vOk" type="checkbox"><span data-i18n="aa_v_ok">Ich bin die Urheberin bzw. der Urheber oder habe die Rechte an allen Texten und bin mit der Veröffentlichung einverstanden.</span></label>
+    <div class="acts">
+      <a class="btn gold" id="vMail" href="#"><span data-i18n="aa_v_mail">Per E-Mail senden</span></a>
+      <a class="btn" id="vGh" href="#" target="_blank" rel="noopener"><span data-i18n="aa_v_gh">Über GitHub einreichen</span></a>
+      <button class="btn" type="button" id="vCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button>
+    </div>
+    <p class="msg" id="vMsg" role="status"></p>
+  </div>
+</section>
+
+<section class="panel" id="p-profil">
   <div class="box">
     <h2><span data-i18n="aa_profil_h">Ihr öffentliches Profil</span></h2>
     <p class="muted small"><span class="pub" data-i18n="aa_public">öffentlich</span> <span data-i18n="aa_profil_p">Diese Angaben erscheinen auf Ihrer Autorenseite, sobald Sie sie veröffentlichen.</span></p>
@@ -91,6 +167,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <label class="f"><span data-i18n="aa_kurz">Ein Satz über Sie</span><input data-k="kurz" maxlength="200"></label>
     <label class="f"><span data-i18n="aa_bio">Kurzvorstellung</span><textarea data-k="bio" maxlength="1500"></textarea></label>
     <label class="f"><span data-i18n="aa_web">Website (optional)</span><input data-k="web" type="url" inputmode="url" placeholder="https://"></label>
+    <label class="f"><span data-i18n="aa_foto">Autorenfoto (optional)</span><input data-k="foto" type="url" placeholder="https://"></label>
+    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="foto" hidden>📷 <span data-i18n="aa_up">Bild hochladen</span></label></div>
+    <p class="msg" data-upmsg="foto" role="status"></p>
   </div>
   <div class="box tip">
     <h3><span data-i18n="aa_tip_h">Ihre Rechte schützen – unsere Empfehlung</span></h3>
@@ -124,11 +203,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <label class="f"><span data-i18n="aa_w_seiten">Seitenzahl</span> <input data-w="seiten" inputmode="numeric"></label>
       <label class="f"><span data-i18n="aa_w_cover">Link zum Coverbild (optional)</span> <input data-w="cover" type="url" placeholder="https://"></label>
     </div>
+    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Cover hochladen</span></label></div>
+    <p class="msg" data-upmsg="cover" role="status"></p>
     <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Mit unserer KI formulieren</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Stichworte zum Buch (Handlung, Figuren, Ort, Stimmung, Zielgruppe)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Texte vorschlagen</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Nur diese Stichworte werden an unsere KI geschickt. Die Vorschläge landen in den Feldern unten – prüfen und ändern Sie sie bitte.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
     <label class="f"><span data-i18n="aa_w_text">Kurzbeschreibung</span> <textarea data-w="text" maxlength="800"></textarea></label>
     <label class="f"><span data-i18n="aa_w_besch">Ausführliche Beschreibung</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
     <label class="f"><span data-i18n="aa_w_satz">Lieblingssatz</span> <input data-w="satz" maxlength="240"></label>
-    <label class="f"><span data-i18n="aa_w_probe">Leseprobe (max. 3000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="3000"></textarea></label>
+    <label class="f"><span data-i18n="aa_w_probe2">Leseprobe (max. 12 000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="12000"></textarea></label>
     <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Bestell-Links</span></h3>
     <div class="two">
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s1n" placeholder="Amazon"></label><label class="f">Link <input data-w="s1u" type="url" placeholder="https://"></label>
@@ -149,6 +230,82 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     </div>
     <label class="f"><span data-i18n="aa_w_notiz">Notizen</span> <textarea data-w="notiz"></textarea></label>
     <div class="acts"><button class="btn gold" type="button" id="wSave"><span data-i18n="aa_save">Speichern</span></button><button class="btn" type="button" id="wCancel"><span data-i18n="aa_cancel">Abbrechen</span></button><button class="btn red" type="button" id="wDel"><span data-i18n="aa_del">Löschen</span></button></div>
+  </div>
+</section>
+
+<section class="panel" id="p-hand">
+  <div class="box">
+    <h2>✍️ <span data-i18n="aa_hw_h">Handschrift in Text verwandeln</span></h2>
+    <p class="small"><span data-i18n="aa_hw_p">Fotografieren Sie Ihre handschriftlichen Seiten – Notizbuch, Manuskript, Gedicht. Die KI liest die Schrift und macht daraus Text, den Sie prüfen, ändern und mit einem Fingertipp auf Ihre Seite stellen.</span></p>
+    <div class="acts">
+      <label class="btn gold"><input type="file" accept="image/*" capture="environment" id="hwCam" hidden>📷 <span data-i18n="aa_hw_cam">Seite fotografieren</span></label>
+      <label class="btn"><input type="file" accept="image/*" multiple id="hwFiles" hidden>🖼 <span data-i18n="aa_hw_files">Bilder auswählen</span></label>
+    </div>
+    <div class="thumbs" id="hwThumbs"></div>
+    <label class="ck"><input type="checkbox" id="hwFix"><span data-i18n="aa_hw_fix">Offensichtliche Rechtschreibfehler behutsam korrigieren (Stil und Wortwahl bleiben)</span></label>
+    <label class="ck"><input type="checkbox" id="hwAuto"><span data-i18n="aa_hw_auto">Nach dem Erkennen automatisch übernehmen und veröffentlichen</span></label>
+    <div class="acts"><button class="btn gold" type="button" id="hwGo"><span data-i18n="aa_hw_go">Text erkennen</span></button></div>
+    <p class="msg" id="hwMsg" role="status"></p>
+    <label class="f"><span data-i18n="aa_hw_text">Erkannter Text (bitte prüfen)</span><textarea id="hwText" style="min-height:220px"></textarea></label>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_hw_ziel">Wohin damit?</span><select id="hwZiel"></select></label>
+      <label class="f" id="hwTitelL"><span data-i18n="aa_b_titel">Titel</span><input id="hwTitel"></label>
+    </div>
+    <label class="ck"><input type="checkbox" id="hwBild"><span data-i18n="aa_hw_bild">Foto der ersten Seite mit veröffentlichen (schön bei Gedichten und Notizen)</span></label>
+    <div class="acts"><button class="btn" type="button" id="hwTake"><span data-i18n="aa_hw_take">Übernehmen</span></button><button class="btn gold" type="button" id="hwTakePub"><span data-i18n="aa_hw_takepub">Übernehmen & veröffentlichen</span></button></div>
+    <p class="msg" id="hwMsg2" role="status"></p>
+  </div>
+</section>
+
+<section class="panel" id="p-beitr">
+  <div class="box">
+    <h2><span data-i18n="aa_b_h">Beiträge</span></h2>
+    <p class="muted small"><span data-i18n="aa_b_p">Neuigkeiten, Gedichte, Einblicke in die Schreibwerkstatt – erscheinen auf Ihrer Seite, das Neueste zuerst.</span></p>
+    <div class="list" id="bList"></div>
+    <div class="acts"><button class="btn gold" type="button" id="bNew"><span data-i18n="aa_b_new">Neuer Beitrag</span></button></div>
+  </div>
+  <div class="box" id="bEdit" hidden>
+    <div class="two"><label class="f"><span data-i18n="aa_b_titel">Titel</span><input id="bTitel"></label><label class="f"><span data-i18n="aa_g_datum">Datum</span><input id="bDatum" type="date"></label></div>
+    <label class="f"><span data-i18n="aa_b_text">Text</span><textarea id="bText" style="min-height:200px"></textarea></label>
+    <div class="acts"><button class="btn" type="button" id="bDict">🎤 <span data-i18n="aa_b_dict">Diktieren</span></button><label class="btn"><input type="file" accept="image/*" id="bImg" hidden>📷 <span data-i18n="aa_up">Bild hochladen</span></label></div>
+    <p class="small muted" id="bImgInfo"></p>
+    <div class="acts"><button class="btn gold" type="button" id="bSave"><span data-i18n="aa_save">Speichern</span></button><button class="btn" type="button" id="bCancel"><span data-i18n="aa_cancel">Abbrechen</span></button><button class="btn red" type="button" id="bDel"><span data-i18n="aa_del">Löschen</span></button></div>
+    <p class="msg" id="bMsg" role="status"></p>
+  </div>
+  <div class="box">
+    <h2><span data-i18n="aa_l_h">Lesungen & Termine</span></h2>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_l_datum">Datum und Uhrzeit</span><input id="lDatum" type="datetime-local"></label>
+      <label class="f"><span data-i18n="aa_l_ort">Ort (Buchhandlung, Stadt)</span><input id="lOrt"></label>
+      <label class="f"><span data-i18n="aa_b_titel">Titel</span><input id="lTitel"></label>
+      <label class="f"><span data-i18n="aa_l_link">Link zu Tickets / Infos (optional)</span><input id="lLink" type="url" placeholder="https://"></label>
+    </div>
+    <div class="acts"><button class="btn gold" type="button" id="lAdd"><span data-i18n="aa_g_add">Eintragen</span></button></div>
+    <div class="list" id="lList"></div>
+  </div>
+</section>
+
+<section class="panel" id="p-news">
+  <div class="box">
+    <h2><span data-i18n="aa_n2_h">Nachrichten für Sie</span></h2>
+    <p class="small muted"><span data-i18n="aa_n2_p">Wählen Sie Länder, Themen oder Orte – die App sammelt passende Literatur-Nachrichten und Termine und zeigt sie Ihnen täglich oder wöchentlich.</span></p>
+    <h3 style="font-size:16px;margin-top:12px"><span data-i18n="aa_n2_laender">Regionen</span></h3>
+    <div class="chips" id="nLaender"></div>
+    <label class="f"><span data-i18n="aa_n2_stich">Themen, Orte oder Namen (mit Komma trennen)</span><input id="nStich" placeholder="Hamburg, Krimi, Lyrik, Buchpreis"></label>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_n2_freq">Wie oft?</span><select id="nFreq"><option value="taeglich"></option><option value="woechentlich"></option></select></label>
+      <div>
+        <label class="ck"><input type="checkbox" id="nTerm"><span data-i18n="aa_n2_term">Buchmessen und Festivals einbeziehen</span></label>
+        <label class="ck"><input type="checkbox" id="nPush"><span data-i18n="aa_n2_push">Benachrichtigung auf dem Gerät</span></label>
+        <label class="ck"><input type="checkbox" id="nMail"><span data-i18n="aa_n2_mail">Zusammenfassung auch per E-Mail</span></label>
+      </div>
+    </div>
+    <p class="msg" id="nMsg2" role="status"></p>
+  </div>
+  <div class="box">
+    <h2 id="nFeedH"></h2>
+    <div id="nFeed"></div>
+    <div class="acts"><button class="btn" type="button" id="nRead"><span data-i18n="aa_n2_read">Alle als gelesen markieren</span></button></div>
   </div>
 </section>
 
@@ -207,22 +364,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
   </div>
 </section>
 
-<section class="panel" id="p-veroeff">
-  <div class="box">
-    <div class="plan"><div><b><span data-i18n="of_badge">1. Monat kostenlos</span></b> · <span data-i18n="of_a_pr">danach 9,99 € / Monat</span></div><div class="small"><span data-i18n="aa_plan_p">Ihre Seite geht nach Prüfung online. Lieber alles abgeben? Schicken Sie uns Ihre Daten per E-Mail – wir erstellen die Seite gegen Gebühr.</span> <a href="./#angebot"><span data-i18n="ap_cta_go">Angebot ansehen</span></a></div></div>
-    <h2><span data-i18n="aa_v_h">Autorenseite veröffentlichen</span></h2>
-    <p class="small"><span data-i18n="aa_v_p">Hier sehen Sie genau, was veröffentlicht würde: nur Ihr Profil und die öffentlichen Angaben Ihrer Werke. Private Felder sind nicht enthalten. Nach Prüfung erscheint Ihre Seite auf Lesezeichen.</span></p>
-    <pre id="vPre"></pre>
-    <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="vOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> <span data-i18n="aa_v_ok">Ich bin die Urheberin bzw. der Urheber oder habe die Rechte an allen Texten und bin mit der Veröffentlichung einverstanden.</span></label>
-    <div class="acts">
-      <a class="btn gold" id="vGh" href="#" target="_blank" rel="noopener"><span data-i18n="aa_v_gh">Über GitHub einreichen</span></a>
-      <a class="btn" id="vMail" href="#"><span data-i18n="aa_v_mail">Per E-Mail senden</span></a>
-      <button class="btn" type="button" id="vCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button>
-    </div>
-    <p class="msg" id="vMsg" role="status"></p>
-    <p class="muted small">E-Mail: friesh@gmx.de</p>
-  </div>
-</section>
+
 </main>
 
 <script>
@@ -236,14 +378,14 @@ const CMS={de:["VG Wort","https://www.vgwort.de"],at:["Literar-Mechana","https:/
 let I18N={},LANG="de";const ORIG={};
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
-const blank=()=>({v:1,p:{},werke:[],geld:[],nachweis:[]});
+const blank=()=>({v:2,p:{},werke:[],geld:[],nachweis:[],konto:null,beitraege:[],lesungen:[],auto:true,hwAuto:false,news:{laender:[],international:true,stichworte:[],termine:true,haeufigkeit:"taeglich",push:false,email:false,gelesen:0,gemeldet:0}});
 let D=blank(),storeOk=true;
-function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object")D={...blank(),...x}}catch(e){storeOk=false}}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){storeOk=false}}
+function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object"){const b=blank();D={...b,...x,news:{...b.news,...(x.news||{})}}}}catch(e){storeOk=false}}
+function save(noPub){try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){storeOk=false}if(!noPub&&D.auto&&D.konto)autoPublish()}
 const money=n=>new Intl.NumberFormat(LOCN[LANG]||"de-DE",{style:"currency",currency:"EUR"}).format(n||0);
 
 /* Tabs */
-$("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(!b)return;$$("#tabs [data-p]").forEach(x=>x.setAttribute("aria-selected",x===b));$$(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+b.dataset.p));if(b.dataset.p==="veroeff")renderPub();try{localStorage.setItem("lz_aa_tab",b.dataset.p)}catch(e){}});
+$("#tabs").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(!b)return;$$("#tabs [data-p]").forEach(x=>x.setAttribute("aria-selected",x===b));$$(".panel").forEach(p=>p.classList.toggle("on",p.id==="p-"+b.dataset.p));if(b.dataset.p==="seite")renderSeite();if(b.dataset.p==="news")renderNews(true);if(b.dataset.p==="hand")renderHwZiel();try{localStorage.setItem("lz_aa_tab",b.dataset.p)}catch(e){}});
 
 /* Profil & Privat: Felder data-k */
 function fillFields(){$$("[data-k]").forEach(el=>el.value=D.p[el.dataset.k]||"")}
@@ -298,7 +440,7 @@ $("#sImp").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)r
 $("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_s_wipe_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_s_wipe"))}</span>`},5000);return}D=blank();try{localStorage.removeItem(KEY)}catch(e){}renderAll();$("#sMsg").textContent=t("aa_s_wiped")});
 
 /* Veröffentlichen: nur öffentliche Felder */
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:p.foto||"",ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
@@ -310,6 +452,7 @@ $("#vMail").addEventListener("click",e=>{if(!okPub())e.preventDefault();else $("
 $("#vCopy").addEventListener("click",async()=>{if(!okPub())return;try{await navigator.clipboard.writeText(pubText());$("#vMsg").textContent=t("aa_copied")}catch(e){$("#vMsg").textContent=t("aa_err")}});
 
 const KI={url:"https://blue-lagune-proxy.friesh.workers.dev",model:"claude-sonnet-5-5",model2:"claude-sonnet-4-6"};
+let DIENST={autoren_api:"",zahlung:{},kontakt:MAIL,test_tage:30},API_OK=null;
 const LNAME={de:"Deutsch",en:"English",it:"Italiano",fr:"Français",es:"Español",da:"Dansk",sv:"Svenska",no:"Norsk"};
 async function ki(prompt,alt){
   const r=await fetch(KI.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||KI.model,max_tokens:1500,messages:[{role:"user",content:prompt}]})});
@@ -327,16 +470,195 @@ $("#kiWBtn").addEventListener("click",()=>kiRun("#kiWBtn","#kiWMsg",async()=>{
   const r=await ki(`Du schreibst Texte für die Buchvorstellung auf einer Autorenseite. Sprache: ${LNAME[LANG]}. Titel: ${g("titel")||"(noch offen)"}. Gattung: ${g("art")||"(offen)"}. Stichworte der Autorin bzw. des Autors:\n${notes}\n\nErzeuge JSON {"untertitel":"kurzer Untertitel oder leer","text":"Anreißer in 2 Sätzen, max. 300 Zeichen","beschreibung":"2–3 Absätze, getrennt durch \\n, zusammen max. 1200 Zeichen"}. ${REGELN}`);
   const set=(k,v,n)=>{if(v&&(!g(k)||k!=="untertitel"))$(`[data-w=${k}]`).value=String(v).slice(0,n)};
   set("untertitel",r.untertitel,140);set("text",r.text,800);set("beschreibung",r.beschreibung,3000)}));
-function renderAll(){fillFields();renderTips();renderWerke();renderGeld();renderNach();if($("#p-veroeff").classList.contains("on"))renderPub();if(!storeOk)$("#sMsg").textContent=t("aa_nostore")}
+function renderAll(){fillFields();renderTips();renderWerke();renderGeld();renderNach();renderSeite();renderBeitr();renderLes();renderNewsCfg();renderHwZiel();renderNews(false);if(!storeOk)$("#sMsg").textContent=t("aa_nostore")}
 (async()=>{
   try{const r=await fetch("i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
   let saved=null;try{saved=JSON.parse(localStorage.getItem("lz_lang")||"null")}catch(e){}
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
   LANG=saved||(LOCN[n2]?n2:"en");$("#langSel").value=LANG;applyLang();
-  load();renderAll();
+  try{const r=await fetch("dienste.json",{cache:"no-cache"});if(r.ok){DIENST={...DIENST,...(await r.json())};if(DIENST.ki)KI.url=DIENST.ki}}catch(e){}
+  load();renderAll();await kontoLaden();loadNewsData().then(()=>{renderNews(false);newsNotify()});
   let tab=null;try{tab=localStorage.getItem("lz_aa_tab")}catch(e){}if(tab&&$(`#tabs [data-p="${tab}"]`))$(`#tabs [data-p="${tab}"]`).click();
 })();
 $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_lang",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
+
+/* ================= Meine Seite (Dienst autoren-api) ================= */
+const SITEHOST=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,"");return /^[a-z-]*b2r\.[a-z]{2,3}$/.test(h)?h:"eu-b2r.com"})();
+const seitenUrl=slug=>`https://${SITEHOST}/autor/${slug}`;
+async function api(path,opt={}){
+  if(!DIENST.autoren_api)throw Object.assign(new Error("offline"),{code:"offline"});
+  const h={...(opt.headers||{})};if(D.konto&&D.konto.schluessel&&opt.auth!==false)h.Authorization="Bearer "+D.konto.schluessel;
+  if(opt.body&&typeof opt.body==="string")h["Content-Type"]="application/json";
+  let r;try{r=await fetch(DIENST.autoren_api.replace(/\/$/,"")+path,{...opt,headers:h})}catch(e){API_OK=false;throw Object.assign(new Error("offline"),{code:"offline"})}
+  API_OK=true;const j=await r.json().catch(()=>({}));if(!r.ok)throw Object.assign(new Error(j.text||("HTTP "+r.status)),{code:j.fehler||r.status,status:r.status,data:j});return j}
+const slugify=x=>String(x||"").toLowerCase().replace(/ä/g,"ae").replace(/ö/g,"oe").replace(/ü/g,"ue").replace(/ß/g,"ss").normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,40);
+let KONTO=null,AUFRUFE={};
+async function kontoLaden(){if(!D.konto){try{await api("/",{auth:false})}catch(e){}renderSeite();return}try{const j=await api("/konto");KONTO=j.konto;AUFRUFE=j.aufrufe||{};if(j.nachrichten&&!D.news.sync){D.news={...D.news,...j.nachrichten,sync:true};save(true);renderNewsCfg()}}catch(e){if(e.status===401){D.konto=null;save(true)}}renderSeite()}
+const fmtD=d=>d?new Date(d+"T12:00").toLocaleDateString(LOCN[LANG],{day:"numeric",month:"long",year:"numeric"}):"";
+function renderSeite(){
+  const has=!!(D.konto&&D.konto.slug);
+  $("#sSetup").hidden=has;$("#sKonto").hidden=!has;$("#sFallback").hidden=API_OK!==false;
+  if(API_OK===false)renderPub();
+  $("#msTestTxt").textContent=t("aa_ms_test",{n:DIENST.test_tage||30});
+  $("#msPreisTxt").textContent=t("aa_ms_preis",{p:(DIENST.zahlung&&DIENST.zahlung.preis)||"9,99 €",j:(DIENST.zahlung&&DIENST.zahlung.jahr)||"99 €"});
+  if(!has){if(!$("#rName").value)$("#rName").value=D.p.name||"";if(!$("#rMail").value)$("#rMail").value=D.p.mail||"";if(!$("#rSlug").value&&D.p.name)$("#rSlug").value=slugify(D.p.name);slugInfo();return}
+  const k=KONTO||{},st=k.status||"test",url=seitenUrl(D.konto.slug);
+  $("#kLink").textContent=url.replace("https://","");$("#kLink").href=url;$("#kView").href=url;
+  $("#kWa").href="https://wa.me/?text="+encodeURIComponent(t("aa_ms_share",{n:D.p.name||k.name||""})+" "+url);
+  $("#kBadge").className="badge "+(st==="aktiv"?"b-aktiv":st==="test"?"b-test":"b-aus");
+  $("#kBadge").textContent=t("aa_st_"+st);
+  $("#kWarn").innerHTML=st==="abgelaufen"?`<div class="warn">${esc(t("aa_ms_abgel"))}</div>`:st==="gesperrt"?`<div class="warn">${esc(t("aa_ms_gesperrt",{m:DIENST.kontakt||MAIL}))}</div>`:st==="test"?`<div class="ok">${esc(t("aa_ms_testbis",{d:fmtD(k.test_bis)}))}</div>`:`<div class="ok">${esc(t("aa_ms_aktivbis",{d:fmtD(k.bezahlt_bis)}))}</div>`;
+  const mon=new Date().toISOString().slice(0,7),tot=Object.values(AUFRUFE).reduce((a,b)=>a+b,0);
+  $("#kStat").innerHTML=`<div><b>${AUFRUFE[mon]||0}</b><span>${esc(t("aa_ms_aufr_m"))}</span></div><div><b>${tot}</b><span>${esc(t("aa_ms_aufr_t"))}</span></div><div><b>${D.werke.length}</b><span>${esc(t("aa_t_werke"))}</span></div><div><b>${D.beitraege.length}</b><span>${esc(t("aa_b_h"))}</span></div>`;
+  $("#autoPub").checked=!!D.auto;$("#kKey").textContent=D.konto.schluessel||"";
+  const pl=DIENST.zahlung&&DIENST.zahlung.link;
+  $("#kPay").href=pl?pl.replace("{slug}",encodeURIComponent(D.konto.slug)):`mailto:${DIENST.kontakt||MAIL}?subject=${encodeURIComponent("Lesezeichen Abo: "+D.konto.slug)}&body=${encodeURIComponent(t("aa_ms_paymail",{s:D.konto.slug,n:D.p.name||""}))}`;
+  $("#kPay").hidden=st==="aktiv"&&k.bezahlt_bis&&(new Date(k.bezahlt_bis)-Date.now())>20*864e5;
+  if(D.konto.letzte)$("#pubMsg").textContent=t("aa_ms_last",{d:new Date(D.konto.letzte).toLocaleString(LOCN[LANG])});
+}
+let slugT=null;
+function slugInfo(){const s=slugify($("#rSlug").value);if($("#rSlug").value!==s)$("#rSlug").value=s;
+  $("#rSlugInfo").textContent=s?seitenUrl(s).replace("https://",""):"";clearTimeout(slugT);
+  if(s.length>=3)slugT=setTimeout(async()=>{try{const j=await api("/frei?slug="+encodeURIComponent(s),{auth:false});if(slugify($("#rSlug").value)===s)$("#rSlugInfo").textContent=seitenUrl(s).replace("https://","")+" – "+t(j.frei?"aa_ms_frei":"aa_ms_belegt")}catch(e){}},400)}
+$("#rSlug").addEventListener("input",slugInfo);
+$("#rName").addEventListener("input",()=>{if(!$("#rSlug").dataset.touched){$("#rSlug").value=slugify($("#rName").value);slugInfo()}});
+$("#rSlug").addEventListener("keydown",()=>{$("#rSlug").dataset.touched="1"});
+$("#rGo").addEventListener("click",async()=>{
+  const name=$("#rName").value.trim(),email=$("#rMail").value.trim(),slug=slugify($("#rSlug").value),m=$("#rMsg");
+  if(!name){m.textContent=t("aa_v_noname");return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){m.textContent=t("nl_invalid");return}
+  if(slug.length<3){m.textContent=t("aa_ms_slugkurz");return}if(!$("#rOk").checked){m.textContent=t("aa_v_needok");return}
+  $("#rGo").disabled=true;m.textContent=t("aa_ms_busy");
+  try{const j=await api("/registrieren",{method:"POST",auth:false,body:JSON.stringify({slug,name,email,agb:true,sprache:LANG})});
+    D.konto={slug,schluessel:j.schluessel,email};D.p.name=D.p.name||name;D.p.mail=D.p.mail||email;KONTO=j.konto;save(true);
+    await publish(true);renderAll();m.textContent="";$("#pubMsg").textContent=t("aa_ms_fertig");
+  }catch(e){m.textContent=e.code==="vergeben"?t("aa_ms_belegt2"):e.code==="offline"?t("aa_ms_offline"):(t("aa_err")+" ("+e.message+")");if(e.code==="offline")renderSeite()}
+  $("#rGo").disabled=false});
+$("#kGo").addEventListener("click",async()=>{const k=$("#kIn").value.trim();const slug=k.split("_")[0];if(!/^[a-z0-9-]{3,40}_/.test(k)){$("#rMsg").textContent=t("aa_ms_keybad");return}
+  D.konto={slug,schluessel:k};try{const j=await api("/konto");KONTO=j.konto;AUFRUFE=j.aufrufe||{};save(true);renderSeite();$("#pubMsg").textContent=t("aa_ms_linked")}catch(e){D.konto=null;save(true);$("#rMsg").textContent=t("aa_ms_keybad")}});
+$("#kCopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(D.konto.schluessel);$("#pubMsg").textContent=t("aa_copied")}catch(e){}});
+$("#kOut").addEventListener("click",()=>{const b=$("#kOut");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_ms_out_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_ms_out"))}</span>`},5000);return}D.konto=null;KONTO=null;save(true);renderSeite()});
+$("#autoPub").addEventListener("change",e=>{D.auto=e.target.checked;save(true)});
+let pubT=null;function autoPublish(){clearTimeout(pubT);pubT=setTimeout(()=>publish(false),4000)}
+async function publish(manual){
+  if(!D.konto)return false;const m=$("#pubMsg");if(manual)m.textContent=t("aa_ms_pubbusy");
+  try{const j=await api("/seite",{method:"PUT",body:JSON.stringify(pub())});D.konto.letzte=j.aktualisiert;KONTO=j.konto||KONTO;save(true);m.textContent=t("aa_ms_pubok",{d:new Date(j.aktualisiert).toLocaleTimeString(LOCN[LANG])});renderSeite();return true}
+  catch(e){if(e.code==="abgelaufen"||e.code==="gesperrt"){if(KONTO)KONTO.status=e.code;renderSeite()}m.textContent=e.code==="abgelaufen"?t("aa_ms_abgel"):e.code==="gesperrt"?t("aa_ms_gesperrt",{m:DIENST.kontakt||MAIL}):e.code==="offline"?t("aa_ms_offline"):t("aa_err")+" ("+e.message+")";return false}}
+$("#pubNow").addEventListener("click",()=>{if(!D.p.name){$("#pubMsg").textContent=t("aa_v_noname");return}publish(true)});
+$("#kQr").addEventListener("click",async()=>{const box=$("#qr");if(!box.hidden){box.hidden=true;return}box.hidden=false;box.textContent="…";
+  try{if(!window.QRCode)await new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";sc.onload=ok;sc.onerror=no;document.head.appendChild(sc)});
+    box.textContent="";new QRCode(box,{text:seitenUrl(D.konto.slug),width:200,height:200});const c=document.createElement("p");c.className="small";c.style.cssText="color:#14201d;margin:6px 0 0";c.textContent=t("aa_ms_qr");box.appendChild(c)}catch(e){box.textContent=t("aa_err")}});
+
+/* Bilder verkleinern und hochladen */
+function shrink(file,maxW,q){return new Promise((ok,no)=>{const img=new Image(),u=URL.createObjectURL(file);img.onload=()=>{const sc=Math.min(1,maxW/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(b=>b?ok(b):no(new Error("bild")),"image/jpeg",q)};img.onerror=()=>no(new Error("bild"));img.src=u})}
+const blobB64=b=>new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(String(r.result).split(",")[1]);r.readAsDataURL(b)});
+async function upload(fileOrBlob,maxW){if(!D.konto)throw Object.assign(new Error(t("aa_ms_needacc")),{code:"konto"});
+  const blob=fileOrBlob.type==="image/jpeg"&&fileOrBlob.size<500*1024&&!(fileOrBlob instanceof File)?fileOrBlob:await shrink(fileOrBlob,maxW||1200,.82);
+  const r=await fetch(DIENST.autoren_api.replace(/\/$/,"")+"/bild",{method:"POST",headers:{Authorization:"Bearer "+D.konto.schluessel,"Content-Type":"image/jpeg"},body:blob});
+  const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.text||("HTTP "+r.status));return j.url}
+$$("[data-up]").forEach(inp=>inp.addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const k=inp.dataset.up,m=$(`[data-upmsg="${k}"]`);m.textContent=t("aa_up_busy");
+  try{const url=await upload(f,k==="cover"?900:800);if(k==="foto"){D.p.foto=url;$("[data-k=foto]").value=url;save()}else{$("[data-w=cover]").value=url}m.textContent=t(k==="cover"?"aa_up_okc":"aa_up_ok")}catch(err){m.textContent=err.code==="konto"?t("aa_ms_needacc"):t("aa_err")+" ("+err.message+")"}e.target.value=""}));
+
+/* ================= Handschrift ================= */
+let HW=[];
+function renderHwThumbs(){$("#hwThumbs").innerHTML=HW.map((h,i)=>`<figure><img src="${h.url}" alt="${esc(t("aa_hw_seite",{n:i+1}))}"><button type="button" data-hwx="${i}" aria-label="${esc(t("aa_del"))}">×</button></figure>`).join("")}
+function addHw(files){for(const f of files){if(!f.type.startsWith("image/"))continue;HW.push({file:f,url:URL.createObjectURL(f)})}renderHwThumbs();$("#hwMsg").textContent=HW.length?t("aa_hw_n",{n:HW.length}):""}
+$("#hwCam").addEventListener("change",e=>{addHw(e.target.files);e.target.value=""});
+$("#hwFiles").addEventListener("change",e=>{addHw(e.target.files);e.target.value=""});
+$("#hwThumbs").addEventListener("click",e=>{const b=e.target.closest("[data-hwx]");if(!b)return;const i=+b.dataset.hwx;URL.revokeObjectURL(HW[i].url);HW.splice(i,1);renderHwThumbs()});
+$("#hwAuto").addEventListener("change",e=>{D.hwAuto=e.target.checked;save(true)});
+async function kiVision(b64,prompt,alt){
+  const r=await fetch(KI.url,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({model:alt||KI.model,max_tokens:4000,messages:[{role:"user",content:[{type:"image",source:{type:"base64",media_type:"image/jpeg",data:b64}},{type:"text",text:prompt}]}]})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||j.error){const m=(j.error&&(j.error.message||j.error))||("HTTP "+r.status);if(!alt&&/model/i.test(String(m)))return kiVision(b64,prompt,KI.model2);throw new Error(m)}
+  return (j.content||[]).map(c=>c.text||"").join("").trim()}
+$("#hwGo").addEventListener("click",async()=>{
+  if(!HW.length){$("#hwMsg").textContent=t("aa_hw_none");return}
+  const b=$("#hwGo");b.disabled=true;const teile=[];
+  const prompt=`Auf dem Bild ist eine handschriftliche Seite (z. B. Notizbuch, Manuskript, Gedicht). Schreibe den Text genau ab, in der Sprache des Originals. Behalte Absätze, Zeilenumbrüche bei Gedichten und Satzzeichen bei. Durchgestrichenes weglassen, Einfügungen an der richtigen Stelle einsetzen. Unleserliche Wörter als [?] markieren. ${$("#hwFix").checked?"Korrigiere nur eindeutige Rechtschreibfehler, ändere keine Wörter, keinen Stil.":"Korrigiere nichts, schreibe genau ab, was dort steht."} Antworte nur mit dem abgeschriebenen Text, ohne Einleitung oder Kommentar. Wenn kein Text erkennbar ist, antworte mit [kein Text].`;
+  try{for(let i=0;i<HW.length;i++){$("#hwMsg").textContent=t("aa_hw_busy",{n:i+1,m:HW.length});const blob=await shrink(HW[i].file,1600,.85);HW[i].small=blob;teile.push(await kiVision(await blobB64(blob),prompt))}
+    const txt=teile.join("\n\n").trim(),cur=$("#hwText").value.trim();$("#hwText").value=cur?cur+"\n\n"+txt:txt;$("#hwMsg").textContent=t("aa_hw_done");
+    if(!$("#hwTitel").value){const first=txt.split("\n").find(x=>x.trim());if(first&&first.length<70)$("#hwTitel").value=first.trim()}
+    if(D.hwAuto)await hwTake(true);
+  }catch(e){$("#hwMsg").textContent=t("aa_ki_err")+" ("+String(e.message||e).slice(0,80)+")"}
+  b.disabled=false});
+function renderHwZiel(){const sel=$("#hwZiel"),v=sel.value;sel.innerHTML=`<option value="beitrag">${esc(t("aa_hw_z_b"))}</option>`+D.werke.map((w,i)=>`<option value="probe:${i}">${esc(t("aa_hw_z_p",{t:w.titel||"–"}))}</option>`).join("")+`<option value="bio">${esc(t("aa_hw_z_bio"))}</option>`;if(v&&[...sel.options].some(o=>o.value===v))sel.value=v;$("#hwTitelL").hidden=sel.value!=="beitrag";$("#hwAuto").checked=!!D.hwAuto}
+$("#hwZiel").addEventListener("change",()=>{$("#hwTitelL").hidden=$("#hwZiel").value!=="beitrag"});
+async function hwTake(pubNow){
+  const txt=$("#hwText").value.trim(),m=$("#hwMsg2");if(!txt){m.textContent=t("aa_hw_empty");return}
+  const z=$("#hwZiel").value;
+  if(z==="beitrag"){const b={id:Date.now().toString(36),datum:new Date().toISOString().slice(0,10),titel:$("#hwTitel").value.trim()||t("aa_hw_notiz"),text:txt};
+    if($("#hwBild").checked&&HW[0]&&D.konto){try{b.bild=await upload(HW[0].small||HW[0].file,1200)}catch(e){}}
+    D.beitraege.unshift(b)}
+  else if(z==="bio"){D.p.bio=txt.slice(0,2500);fillFields()}
+  else{const i=+z.split(":")[1],w=D.werke[i];if(w)w.leseprobe=((w.leseprobe?w.leseprobe+"\n\n":"")+txt).slice(0,12000)}
+  save(true);renderBeitr();renderWerke();
+  if(pubNow){if(!D.konto){m.textContent=t("aa_ms_needacc");return}const ok=await publish(true);m.textContent=ok?t("aa_hw_pubok"):$("#pubMsg").textContent}
+  else{m.textContent=t("aa_hw_taken");if(D.auto&&D.konto)autoPublish()}
+  $("#hwText").value="";$("#hwTitel").value="";HW.forEach(h=>URL.revokeObjectURL(h.url));HW=[];renderHwThumbs()}
+$("#hwTake").addEventListener("click",()=>hwTake(false));
+$("#hwTakePub").addEventListener("click",()=>hwTake(true));
+
+/* ================= Beiträge ================= */
+let bIdx=-1,bBild="";
+function renderBeitr(){$("#bList").innerHTML=D.beitraege.length?D.beitraege.map((b,i)=>`<div class="item"><div><b>${esc(b.titel||"–")}</b><div class="muted small">${esc(fmtD(b.datum))} · ${esc((b.text||"").slice(0,90))}${(b.text||"").length>90?"…":""}</div></div><button class="btn" type="button" data-bi="${i}">${esc(t("aa_edit"))}</button></div>`).join(""):`<p class="muted">${esc(t("aa_b_empty"))}</p>`}
+function editB(i){bIdx=i;const b=i>=0?D.beitraege[i]:{datum:new Date().toISOString().slice(0,10)};$("#bEdit").hidden=false;$("#bTitel").value=b.titel||"";$("#bDatum").value=b.datum||"";$("#bText").value=b.text||"";bBild=b.bild||"";$("#bImgInfo").textContent=bBild?t("aa_b_hasimg"):"";$("#bDel").hidden=i<0;$("#bEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+$("#bList").addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b)editB(+b.dataset.bi)});
+$("#bNew").addEventListener("click",()=>editB(-1));
+$("#bCancel").addEventListener("click",()=>{$("#bEdit").hidden=true;stopDict()});
+$("#bSave").addEventListener("click",()=>{const b={id:bIdx>=0?D.beitraege[bIdx].id:Date.now().toString(36),titel:$("#bTitel").value.trim(),datum:$("#bDatum").value,text:$("#bText").value.trim(),bild:bBild};if(!b.titel&&!b.text)return;if(bIdx>=0)D.beitraege[bIdx]=b;else D.beitraege.unshift(b);D.beitraege.sort((a,c)=>String(c.datum).localeCompare(String(a.datum)));stopDict();save();$("#bEdit").hidden=true;renderBeitr()});
+$("#bDel").addEventListener("click",()=>{if(bIdx<0)return;const b=$("#bDel");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_del_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_del"))}</span>`},4000);return}D.beitraege.splice(bIdx,1);save();$("#bEdit").hidden=true;renderBeitr()});
+$("#bImg").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;$("#bImgInfo").textContent=t("aa_up_busy");try{bBild=await upload(f,1200);$("#bImgInfo").textContent=t("aa_b_hasimg")}catch(err){$("#bImgInfo").textContent=err.code==="konto"?t("aa_ms_needacc"):t("aa_err")}e.target.value=""});
+let REC=null;
+function stopDict(){if(REC){try{REC.stop()}catch(e){}REC=null;$("#bDict").innerHTML=`🎤 <span>${esc(t("aa_b_dict"))}</span>`}}
+$("#bDict").addEventListener("click",()=>{if(REC){stopDict();return}const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){$("#bMsg").textContent=t("aa_b_nodict");return}
+  REC=new SR();REC.lang=LOCN[LANG];REC.continuous=true;REC.interimResults=false;
+  REC.onresult=ev=>{for(let i=ev.resultIndex;i<ev.results.length;i++)if(ev.results[i].isFinal){const ta=$("#bText");ta.value=(ta.value&&!/\s$/.test(ta.value)?ta.value+" ":ta.value)+ev.results[i][0].transcript.trim()}};
+  REC.onend=()=>{if(REC){try{REC.start()}catch(e){stopDict()}}};REC.onerror=()=>stopDict();
+  try{REC.start();$("#bDict").innerHTML=`⏹ <span>${esc(t("aa_b_dictstop"))}</span>`}catch(e){stopDict()}});
+
+/* ================= Lesungen ================= */
+function renderLes(){const now=new Date().toISOString().slice(0,16);const l=[...D.lesungen].map((x,i)=>({...x,i})).sort((a,b)=>String(a.datum).localeCompare(String(b.datum)));
+  $("#lList").innerHTML=l.length?l.map(x=>`<div class="item"><div><b>${esc(x.titel||x.ort)}</b><div class="muted small">${esc(new Date(x.datum).toLocaleString(LOCN[LANG],{dateStyle:"medium",timeStyle:x.datum.length>10?"short":undefined}))} · ${esc(x.ort)}${x.datum<now?" · "+esc(t("aa_l_vorbei")):""}</div></div><button class="btn" type="button" data-li="${x.i}" aria-label="${esc(t("aa_del"))}">×</button></div>`).join(""):`<p class="muted">${esc(t("aa_l_empty"))}</p>`}
+$("#lAdd").addEventListener("click",()=>{const d=$("#lDatum").value,o=$("#lOrt").value.trim();if(!d){$("#lDatum").focus();return}if(!o){$("#lOrt").focus();return}
+  D.lesungen.push({datum:d,ort:o,titel:$("#lTitel").value.trim(),link:/^https:\/\//.test($("#lLink").value.trim())?$("#lLink").value.trim():""});["#lDatum","#lOrt","#lTitel","#lLink"].forEach(x=>$(x).value="");save();renderLes()});
+$("#lList").addEventListener("click",e=>{const b=e.target.closest("[data-li]");if(!b)return;D.lesungen.splice(+b.dataset.li,1);save();renderLes()});
+
+/* ================= Nachrichten ================= */
+const NLAND=["DE","AT","CH","IT","FR","ES","DK","SE","NO","GB","US"];
+const FLAGS={DE:"🇩🇪",AT:"🇦🇹",CH:"🇨🇭",IT:"🇮🇹",FR:"🇫🇷",ES:"🇪🇸",DK:"🇩🇰",SE:"🇸🇪",NO:"🇳🇴",GB:"🇬🇧",US:"🇺🇸"};
+let NEWS=[],TERM=[];
+const lname=c=>{try{return new Intl.DisplayNames([LANG],{type:"region"}).of(c)}catch(e){return c}};
+function renderNewsCfg(){const n=D.news;if(!n.laender.length){const def={de:"DE",it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO",en:"GB"}[LANG]||"DE";n.laender=[def]}
+  $("#nLaender").innerHTML=NLAND.map(c=>`<label><input type="checkbox" value="${c}" ${n.laender.includes(c)?"checked":""} hidden>${FLAGS[c]} ${esc(lname(c))}</label>`).join("")+`<label><input type="checkbox" value="INT" ${n.international?"checked":""} hidden>🌍 ${esc(t("aa_n2_int"))}</label>`;
+  $("#nStich").value=(n.stichworte||[]).join(", ");$("#nFreq").options[0].textContent=t("aa_n2_t");$("#nFreq").options[1].textContent=t("aa_n2_w");$("#nFreq").value=n.haeufigkeit;
+  $("#nTerm").checked=!!n.termine;$("#nPush").checked=!!n.push;$("#nMail").checked=!!n.email}
+let nT=null;
+function newsCfgChanged(){const n=D.news;n.laender=[...$$("#nLaender input:checked")].map(x=>x.value).filter(x=>x!=="INT");n.international=!!$("#nLaender input[value=INT]:checked");
+  n.stichworte=$("#nStich").value.split(",").map(x=>x.trim()).filter(Boolean).slice(0,20);n.haeufigkeit=$("#nFreq").value;n.termine=$("#nTerm").checked;n.email=$("#nMail").checked;save(true);renderNews(false);
+  clearTimeout(nT);nT=setTimeout(async()=>{if(!D.konto)return;try{await api("/konto/einstellungen",{method:"PUT",body:JSON.stringify({nachrichten:n})});$("#nMsg2").textContent=t("aa_n2_saved")+(n.email?" "+t("aa_n2_mailnote"):"")}catch(e){}},800)}
+$("#nLaender").addEventListener("change",newsCfgChanged);["#nStich","#nFreq","#nTerm","#nMail"].forEach(x=>$(x).addEventListener("change",newsCfgChanged));
+$("#nPush").addEventListener("change",async e=>{if(e.target.checked&&"Notification" in window){const p=await Notification.requestPermission();if(p!=="granted"){e.target.checked=false;$("#nMsg2").textContent=t("aa_n2_nopush")}}D.news.push=e.target.checked;save(true)});
+async function loadNewsData(){try{const[a,b]=await Promise.all([fetch("news.json",{cache:"no-cache"}).then(r=>r.json()),fetch("termine.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({termine:[]}))]);NEWS=a.meldungen||[];TERM=b.termine||[]}catch(e){}}
+function newsFilter(){const n=D.news,tage=n.haeufigkeit==="woechentlich"?14:7,ab=Date.now()-tage*864e5,kw=(n.stichworte||[]).map(x=>x.toLowerCase());
+  const it=NEWS.filter(x=>new Date(x.datum).getTime()>=ab&&(n.laender.includes(x.land)||(n.international&&x.international))&&(!kw.length||kw.some(k=>(x.titel||"").toLowerCase().includes(k))));
+  it.sort((a,b)=>new Date(b.datum)-new Date(a.datum));const seen=new Set();return it.filter(x=>{const k=(x.titel||"").toLowerCase().slice(0,70);if(seen.has(k))return false;seen.add(k);return true}).slice(0,40)}
+function termFilter(){if(!D.news.termine)return[];const heute=new Date().toISOString().slice(0,10),bis=new Date(Date.now()+75*864e5).toISOString().slice(0,10);
+  return TERM.filter(e=>D.news.laender.includes(e.land)&&(e.bis||e.von||(e.monat+"-28"))>=heute&&(e.von||e.monat+"-01")<=bis).sort((a,b)=>(a.von||a.monat).localeCompare(b.von||b.monat))}
+function neueZahl(){return newsFilter().filter(x=>new Date(x.datum).getTime()>D.news.gelesen).length}
+function renderNews(open){const it=newsFilter(),te=termFilter(),g=D.news.gelesen,neu=it.filter(x=>new Date(x.datum).getTime()>g).length;
+  $("#nFeedH").textContent=t(D.news.haeufigkeit==="woechentlich"?"aa_n2_hw":"aa_n2_ht",{n:neu});
+  const due=D.news.haeufigkeit==="taeglich"||Date.now()-g>7*864e5;$("#newsCnt").hidden=!(neu&&due);$("#newsCnt").textContent=neu;
+  $("#nFeed").innerHTML=(te.length?`<h3 style="font-size:16px">${esc(t("aa_n2_bald"))}</h3>`+te.map(e=>`<a class="nw" href="${esc(/^https:/.test(e.link)?e.link:"#")}" target="_blank" rel="noopener"><b>📅 ${esc(e.name)}</b><span>${FLAGS[e.land]||""} ${esc(e.stadt||"")} · ${esc(e.von?new Date(e.von+"T12:00").toLocaleDateString(LOCN[LANG],{day:"numeric",month:"long"}):new Date(e.monat+"-15").toLocaleDateString(LOCN[LANG],{month:"long",year:"numeric"}))}</span></a>`).join("")+`<h3 style="font-size:16px;margin-top:14px">${esc(t("aa_n2_news"))}</h3>`:"")+
+    (it.length?it.map(x=>`<a class="nw ${new Date(x.datum).getTime()>g?"neu":""}" href="${esc(/^https?:/.test(x.link)?x.link:"#")}" target="_blank" rel="noopener"><b>${esc(x.titel)}</b><span>${FLAGS[x.land]||"🌍"} ${esc(x.quelle||"")} · ${esc(new Date(x.datum).toLocaleDateString(LOCN[LANG],{day:"numeric",month:"short"}))}</span></a>`).join(""):`<p class="muted">${esc(t("aa_n2_none"))}</p>`)}
+$("#nRead").addEventListener("click",()=>{D.news.gelesen=Date.now();save(true);renderNews(false)});
+function newsNotify(){const n=D.news;if(!n.push||!("Notification" in window)||Notification.permission!=="granted")return;const z=neueZahl();const faellig=Date.now()-(n.gemeldet||0)>(n.haeufigkeit==="woechentlich"?7:1)*864e5-36e5;
+  if(z&&faellig){try{new Notification("Lesezeichen",{body:t("aa_n2_notif",{n:z}),icon:"bilder/app-192.png"})}catch(e){}n.gemeldet=Date.now();save(true)}}
+
+/* ================= Installieren (PWA) ================= */
+let INST=null;window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();INST=e;$("#instBar").hidden=false});
+$("#instBtn").addEventListener("click",async()=>{if(!INST)return;INST.prompt();try{await INST.userChoice}catch(e){}INST=null;$("#instBar").hidden=true});
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+
 }
 </script>
 </body>

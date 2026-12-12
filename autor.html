@@ -66,6 +66,8 @@ a{color:inherit}.wrap{max-width:1040px;margin:0 auto}.band{padding:clamp(24px,4v
 .cta h2{font-size:clamp(24px,3vw,30px)}.cta p{margin:0;color:#d7e2dc;max-width:46em}
 .more{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
 dialog{border:none;border-radius:14px;padding:22px;max-width:440px;background:var(--bg);color:var(--ink);box-shadow:0 30px 60px -20px #000a}dialog::backdrop{background:#0008}
+.afoto{width:120px;height:120px;object-fit:cover;border-radius:50%;float:right;margin:0 0 10px 12px}
+.beis{display:grid;gap:14px}.bei .btxt{margin:0 0 .8em;font:17px/1.7 Georgia,serif}.bimg{width:100%;max-height:520px;object-fit:contain;border-radius:10px;background:var(--paper);margin-bottom:10px}
 footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:#f3f1ea}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -82,6 +84,7 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
   <div class="hero wrap" id="hero"><h1 id="hName"><span data-i18n="ap_h">Autorinnen und Autoren</span></h1><p id="hText"><span data-i18n="ap_p">Hier stellen Schreibende ihre Bücher selbst vor – mit Leseprobe und Bestell-Links.</span></p><p class="small" id="hMeta"></p></div>
 </header>
 <main class="band"><div class="wrap" id="out"></div></main>
+<dialog id="meldDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_melden">Inhalt melden</span></h3><form id="meldForm"><p class="small"><span data-i18n="ap_melden_p">Verstößt etwas auf dieser Seite gegen Rechte oder Gesetze? Beschreiben Sie kurz, was – wir prüfen es.</span></p><textarea id="meldText" style="width:100%;min-height:100px;font:15px Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid var(--line)" maxlength="1000"></textarea><p class="small" id="meldMsg" role="status"></p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn gold" type="submit"><span data-i18n="ap_melden_send">Absenden</span></button><button class="btn" type="button" onclick="this.closest('dialog').close()">OK</button></div></form></dialog>
 <dialog id="demoDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_demo_h">So funktioniert der E-Book-Kauf</span></h3><p><span data-i18n="ap_demo_t">Auf einer echten Autorenseite führt dieser Knopf zu Ihrem eigenen Bezahllink, z. B. bei Payhip, Gumroad, Digistore24 oder PayPal. Nach der Zahlung erhalten Leserinnen und Leser sofort den Download.</span></p><form method="dialog"><button class="btn gold">OK</button></form></dialog>
 <footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt</div></footer>
 <script src="partner.js"></script>
@@ -110,8 +113,8 @@ function list(){
 function cta(){return `<div class="cta" style="margin-top:36px"><h2>${esc(t("ap_cta_h"))}</h2><p>${esc(t("ap_cta_p"))}</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn gold" href="autoren-app.html">${esc(t("of_a_go"))}</a><a class="btn ghost" href="./#angebot">${esc(t("ap_cta_go"))}</a></div></div>`}
 function one(x,wi){
   const ws=x.werke||[],b=ws[wi]||ws[0];
-  $("#sample").hidden=!(DATA.beispiel||x.beispiel);$("#sample").textContent=t("ap_sample");
-  if(!b){document.title=x.name+" – Lesezeichen";$("#hName").textContent=x.name;$("#hText").textContent=x.kurz||"";$("#hMeta").textContent=x.ort||"";$("#out").innerHTML=`<section class="sec"><h2>${esc(t("ap_about"))}</h2><p>${esc(x.bio||"")}</p></section><div class="empty">${esc(t("ap_nobooks"))}</div>`+cta();return}
+  $("#sample").hidden=!(x.beispiel||(DATA.beispiel&&!x.live));$("#sample").textContent=t("ap_sample");
+  if(!b){document.title=x.name+" – Lesezeichen";$("#hName").textContent=x.name;$("#hText").textContent=x.kurz||"";$("#hMeta").textContent=x.ort||"";$("#out").innerHTML=`<section class="sec"><h2>${esc(t("ap_about"))}</h2>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p>${esc(x.bio||"")}</p></section>`+extras(x)+cta()+meldenLink(x);bindExtras(x);return}
   document.title=b.titel+" – "+x.name+" – Lesezeichen";
   let anyAff=false;
   const shops=(b.shops||[]).filter(s=>safeUrl(s.url)).map(s=>{const w=Partner.wrap(s.url);if(w.aff)anyAff=true;return `<a class="btn ghost" href="${esc(w.url)}" target="_blank" rel="${w.aff?"sponsored noopener":"noopener"}">${esc(s.name||"Shop")}${w.aff?" *":""}</a>`}).join("");
@@ -123,18 +126,42 @@ function one(x,wi){
   const others=ws.map((w,i)=>[w,i]).filter(([w,i])=>w!==b);
   $("#out").innerHTML=`<div class="cols"><div class="sec">${b.beschreibung||b.text?`<h2>${esc(t("ap_story"))}</h2>${String(b.beschreibung||b.text).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}`:""}${b.satz?`<blockquote class="quote">„${esc(b.satz)}“</blockquote>`:""}${probe?`<h2 style="margin-top:28px">${esc(t("ap_sample_read"))}</h2><div class="probe">${probe}</div>`:""}</div>
   <aside class="aside">${facts.length?`<div class="box"><h3>${esc(t("ap_f_h"))}</h3><dl class="facts">${facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>`:""}
-  <div class="box" id="ueber"><h3>${esc(t("ap_about"))}</h3><p style="margin:0 0 10px">${esc(x.bio||x.kurz||"")}</p>${safeUrl(x.web)?`<a href="${esc(x.web)}" target="_blank" rel="noopener">${esc(x.web.replace(/^https:\/\//,""))}</a>`:""}${x.ki?`<p class="ki">✨ ${esc(t("ap_ki"))}</p>`:""}</div></aside></div>
+  <div class="box" id="ueber"><h3>${esc(t("ap_about"))}</h3>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p style="margin:0 0 10px">${esc(x.bio||x.kurz||"")}</p>${safeUrl(x.web)?`<a href="${esc(x.web)}" target="_blank" rel="noopener">${esc(x.web.replace(/^https:\/\//,""))}</a>`:""}${x.ki?`<p class="ki">✨ ${esc(t("ap_ki"))}</p>`:""}</div></aside></div>
   ${others.length?`<section class="sec" style="margin-top:36px"><h2>${esc(t("ap_more"))}</h2><div class="more">${others.map(([w,i])=>`<a class="card" href="autor.html?id=${encodeURIComponent(x.id)}&w=${i}">${cover(w,x.name,true)}<div>${w.art?`<span class="tag">${esc(w.art)}</span>`:""}<h3>${esc(w.titel)}</h3><span class="small">${esc(w.status||w.jahr||"")}</span></div></a>`).join("")}</div></section>`:""}
-  ${cta()}`;
+  ${extras(x)}
+  ${cta()}${meldenLink(x)}`;
+  bindExtras(x);
   const d=$("#demoBtn");if(d)d.addEventListener("click",()=>{try{$("#demoDlg").showModal()}catch(e){$("#demoDlg").setAttribute("open","")}});
   window.scrollTo(0,0);
 }
-async function render(){await Partner.load();const q=new URLSearchParams(location.search),id=q.get("id");const x=id&&(DATA.autoren||[]).find(a=>a.id===id);if(x)one(x,+q.get("w")||0);else list()}
+let API="";
+async function apiGet(path){if(!API)return{status:0};try{const r=await fetch(API.replace(/\/$/,"")+path);return{status:r.status,data:await r.json().catch(()=>({}))}}catch(e){return{status:0}}}
+function fmtDT(d){const x=new Date(d.length>10?d:d+"T12:00");return x.toLocaleString(LOC[LANG]||"de-DE",d.length>10?{weekday:"short",day:"numeric",month:"long",year:"numeric",hour:"2-digit",minute:"2-digit"}:{day:"numeric",month:"long",year:"numeric"})}
+function extras(x){
+  const now=new Date().toISOString().slice(0,16);
+  const les=(x.lesungen||[]).filter(l=>l.datum>=now.slice(0,10)).sort((a,b)=>a.datum.localeCompare(b.datum));
+  const bei=(x.beitraege||[]);
+  return (les.length?`<section class="sec" style="margin-top:36px"><h2>${esc(t("ap_les_h"))}</h2><div class="more">${les.map(l=>`<div class="box"><b>${esc(l.titel||t("ap_les_1"))}</b><p class="small" style="margin:4px 0">📅 ${esc(fmtDT(l.datum))}<br>📍 ${esc(l.ort)}</p>${safeUrl(l.link)?`<a href="${esc(l.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}</div>`).join("")}</div></section>`:"")+
+    (bei.length?`<section class="sec" style="margin-top:36px"><h2>${esc(t("ap_bei_h"))}</h2><div class="beis">${bei.map((b,i)=>`<article class="box bei"${i>=5?" hidden":""}><p class="small muted" style="margin:0">${esc(b.datum?fmtDT(b.datum):"")}</p><h3 style="margin:4px 0 8px">${esc(b.titel||"")}</h3>${safeUrl(b.bild)?`<img class="bimg" src="${esc(b.bild)}" alt="" loading="lazy">`:""}${String(b.text||"").split(/\n{2,}/).map(p=>`<p class="btxt">${esc(p).replace(/\n/g,"<br>")}</p>`).join("")}</article>`).join("")}</div>${bei.length>5?`<button class="btn" type="button" id="beiMore">${esc(t("ap_bei_more"))}</button>`:""}</section>`:"")}
+function bindExtras(x){const m=$("#beiMore");if(m)m.addEventListener("click",()=>{document.querySelectorAll(".bei[hidden]").forEach(e=>e.hidden=false);m.remove()});
+  const ml=$("#meldenA");if(ml)ml.addEventListener("click",e=>{e.preventDefault();try{$("#meldDlg").showModal()}catch(err){$("#meldDlg").setAttribute("open","")}})}
+function meldenLink(x){return x.beispiel||!API?"":`<p class="small muted" style="margin-top:24px;text-align:center"><a href="#" id="meldenA">${esc(t("ap_melden"))}</a></p>`}
+function pausiert(name,gesperrt){$("#hero").innerHTML=`<h1>${esc(name||"")}</h1><p>${esc(t(gesperrt?"ap_gesperrt":"ap_pausiert"))}</p>`;$("#out").innerHTML=cta();document.title=(name||"")+" – Lesezeichen"}
+async function render(){await Partner.load();const q=new URLSearchParams(location.search),id=(q.get("id")||"").toLowerCase();
+  if(id){const r=await apiGet("/seite/"+encodeURIComponent(id));
+    if(r.status===200&&r.data&&r.data.name){r.data.live=true;CUR=r.data;one(r.data,+q.get("w")||0);return}
+    if(r.status===410){pausiert(r.data&&r.data.name,r.data&&r.data.status==="gesperrt");return}
+    const x=(DATA.autoren||[]).find(a=>a.id===id);if(x){CUR=x;one(x,+q.get("w")||0);return}}
+  const r=await apiGet("/liste");if(r.status===200&&r.data&&Array.isArray(r.data.autoren)){const ids=new Set(r.data.autoren.map(a=>a.id));DATA={...DATA,autoren:[...r.data.autoren,...(DATA.autoren||[]).filter(a=>!ids.has(a.id))]}}
+  list()}
+let CUR=null;
 (async()=>{
   I18N=await load("i18n.json",{});
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
   LANG=store.get("lang",null)||SITE.lang||(LOC[n2]?n2:"en");$("#langSel").value=LANG;applyLang();
+  const dn=await load("dienste.json",{});API=dn.autoren_api||"";
   DATA=await load("autoren.json",{autoren:[]});render();
+  $("#meldForm").addEventListener("submit",async e=>{e.preventDefault();const g=$("#meldText").value.trim();if(!g)return;try{await fetch(API.replace(/\/$/,"")+"/melden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({slug:CUR&&CUR.id,grund:g})});$("#meldMsg").textContent=t("ap_melden_ok")}catch(err){$("#meldMsg").textContent="–"}});
 })();
 $("#langSel").addEventListener("change",e=>{LANG=e.target.value;store.set("lang",LANG);applyLang();render()});
 }
