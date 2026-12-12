@@ -46,4 +46,17 @@
 <lastmod>2026-12-12</lastmod>
 <changefreq>weekly</changefreq><priority>0.5</priority>
 </url>
+<url>
+<loc>https://eu-b2r.com/autor/im-duenenwald-2-2/</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/autor/im-duenenwald-2-2/"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/autor/im-duenenwald-2-2/"/>
+<lastmod>2026-12-12</lastmod>
+<changefreq>weekly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/rechtliches.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/rechtliches.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/rechtliches.html"/>
+<changefreq>yearly</changefreq><priority>0.2</priority>
+</url>
 </urlset>
