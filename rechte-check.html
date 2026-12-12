@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rechte-Check – Lesezeichen</title>
 <meta name="description" content="Rechte-Check: sucht Stellen aus Ihrem Buch in Google Books, Open Library, im Netz und auf Marktplätzen und erstellt einen Bericht mit Musterschreiben.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834)}
 *{box-sizing:border-box;min-width:0}
@@ -215,5 +214,6 @@ function renderAll(){renderSent();renderLinks();renderHits();renderFunde()}
 $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();renderAll()});
 }
 </script>
+<p style="text-align:center;font-size:14px;opacity:.8;margin:24px 12px 32px"><a href="./">Lesezeichen</a> · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a></p>
 </body>
 </html>

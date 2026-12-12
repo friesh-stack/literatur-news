@@ -598,7 +598,11 @@
 "ap_melden_send": "Absenden",
 "ap_melden_ok": "Danke, wir prüfen das.",
 "ap_pausiert": "Diese Autorenseite ist derzeit pausiert.",
-"ap_gesperrt": "Diese Autorenseite ist nicht verfügbar."
+"ap_gesperrt": "Diese Autorenseite ist nicht verfügbar.",
+"leg_imp": "Impressum",
+"leg_ds": "Datenschutz",
+"leg_nb": "Nutzungsbedingungen",
+"aa_ms_agb": "Ich akzeptiere die Nutzungsbedingungen und habe die Datenschutzhinweise gelesen."
 },
 "en": {
 "n_heute": "Today",
@@ -1311,7 +1315,11 @@
 "ap_melden_send": "Send",
 "ap_melden_ok": "Thank you, we will check it.",
 "ap_pausiert": "This author page is currently paused.",
-"ap_gesperrt": "This author page is not available."
+"ap_gesperrt": "This author page is not available.",
+"leg_imp": "Legal notice",
+"leg_ds": "Privacy",
+"leg_nb": "Terms",
+"aa_ms_agb": "I accept the terms of use and have read the privacy notice."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2024,7 +2032,11 @@
 "ap_melden_send": "Invia",
 "ap_melden_ok": "Grazie, verificheremo.",
 "ap_pausiert": "Questa pagina d'autore è al momento sospesa.",
-"ap_gesperrt": "Questa pagina d'autore non è disponibile."
+"ap_gesperrt": "Questa pagina d'autore non è disponibile.",
+"leg_imp": "Note legali",
+"leg_ds": "Privacy",
+"leg_nb": "Condizioni d'uso",
+"aa_ms_agb": "Accetto le condizioni d'uso e ho letto l'informativa sulla privacy."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2737,7 +2749,11 @@
 "ap_melden_send": "Envoyer",
 "ap_melden_ok": "Merci, nous vérifions.",
 "ap_pausiert": "Cette page d’auteur est actuellement en pause.",
-"ap_gesperrt": "Cette page d’auteur n’est pas disponible."
+"ap_gesperrt": "Cette page d’auteur n’est pas disponible.",
+"leg_imp": "Mentions légales",
+"leg_ds": "Confidentialité",
+"leg_nb": "Conditions d’utilisation",
+"aa_ms_agb": "J’accepte les conditions d’utilisation et j’ai lu la politique de confidentialité."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3450,7 +3466,11 @@
 "ap_melden_send": "Enviar",
 "ap_melden_ok": "Gracias, lo revisaremos.",
 "ap_pausiert": "Esta página de autor está pausada.",
-"ap_gesperrt": "Esta página de autor no está disponible."
+"ap_gesperrt": "Esta página de autor no está disponible.",
+"leg_imp": "Aviso legal",
+"leg_ds": "Privacidad",
+"leg_nb": "Condiciones de uso",
+"aa_ms_agb": "Acepto las condiciones de uso y he leído el aviso de privacidad."
 },
 "da": {
 "n_heute": "I dag",
@@ -4163,7 +4183,11 @@
 "ap_melden_send": "Send",
 "ap_melden_ok": "Tak, vi tjekker det.",
 "ap_pausiert": "Denne forfatterside er sat på pause.",
-"ap_gesperrt": "Denne forfatterside er ikke tilgængelig."
+"ap_gesperrt": "Denne forfatterside er ikke tilgængelig.",
+"leg_imp": "Kolofon",
+"leg_ds": "Privatliv",
+"leg_nb": "Vilkår",
+"aa_ms_agb": "Jeg accepterer vilkårene og har læst privatlivspolitikken."
 },
 "sv": {
 "n_heute": "I dag",
@@ -4876,7 +4900,11 @@
 "ap_melden_send": "Skicka",
 "ap_melden_ok": "Tack, vi granskar det.",
 "ap_pausiert": "Den här författarsidan är pausad.",
-"ap_gesperrt": "Den här författarsidan är inte tillgänglig."
+"ap_gesperrt": "Den här författarsidan är inte tillgänglig.",
+"leg_imp": "Impressum",
+"leg_ds": "Integritet",
+"leg_nb": "Villkor",
+"aa_ms_agb": "Jag godkänner villkoren och har läst integritetspolicyn."
 },
 "no": {
 "n_heute": "I dag",
@@ -5589,6 +5617,10 @@
 "ap_melden_send": "Send",
 "ap_melden_ok": "Takk, vi sjekker det.",
 "ap_pausiert": "Denne forfattersiden er satt på pause.",
-"ap_gesperrt": "Denne forfattersiden er ikke tilgjengelig."
+"ap_gesperrt": "Denne forfattersiden er ikke tilgjengelig.",
+"leg_imp": "Kolofon",
+"leg_ds": "Personvern",
+"leg_nb": "Vilkår",
+"aa_ms_agb": "Jeg godtar vilkårene og har lest personvernerklæringen."
 }
 }

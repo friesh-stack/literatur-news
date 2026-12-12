@@ -8,8 +8,7 @@
 <script>(function(){var L=["de","en","it","fr","es","da","sv","no"],l=null;try{l=JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){}if(L.indexOf(l)<0){var m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};l=m&&T[m[2]]||"en"}document.write('<link rel="manifest" id="mf" href="autoren-app.'+l+'.webmanifest">')})()</script><noscript><link rel="manifest" href="autoren-app.webmanifest"></noscript>
 <meta name="theme-color" content="#17423b">
 <link rel="apple-touch-icon" href="bilder/app-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--warn:#b44a33;--line:light-dark(#dcdcd2,#2a3834)}
 *{box-sizing:border-box;min-width:0}
@@ -112,7 +111,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     </div>
     <label class="f"><span data-i18n="aa_ms_slug">Ihre Adresse</span><input id="rSlug" autocapitalize="off" spellcheck="false" maxlength="40"></label>
     <p class="small muted" id="rSlugInfo"></p>
-    <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_ok">Ich bin Urheberin bzw. Urheber der Texte oder habe die Rechte daran. Ich weiß: Nach der kostenlosen Testphase bleibt die Seite nur mit bezahltem Abo sichtbar, sonst wird sie pausiert.</span></span></label>
+    <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_agb">Ich akzeptiere die Nutzungsbedingungen und habe die Datenschutzhinweise gelesen.</span> (<a href="rechtliches.html#nutzung" target="_blank"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a>, <a href="rechtliches.html#datenschutz" target="_blank"><span data-i18n="leg_ds">Datenschutz</span></a>) <span data-i18n="aa_ms_ok">Ich bin Urheberin bzw. Urheber der Texte oder habe die Rechte daran. Ich weiß: Nach der kostenlosen Testphase bleibt die Seite nur mit bezahltem Abo sichtbar, sonst wird sie pausiert.</span></span></label>
     <div class="acts"><button class="btn gold" type="button" id="rGo"><span data-i18n="aa_ms_go">Meine Seite jetzt einrichten</span></button></div>
     <p class="msg" id="rMsg" role="status"></p>
     <details style="margin-top:18px"><summary class="small"><span data-i18n="aa_ms_have">Ich habe schon einen Zugangsschlüssel (anderes Gerät)</span></summary>
@@ -661,5 +660,6 @@ if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceW
 
 }
 </script>
+<p style="text-align:center;font-size:14px;opacity:.8;margin:24px 12px 32px"><a href="./">Lesezeichen</a> · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a></p>
 </body>
 </html>

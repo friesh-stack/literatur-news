@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autorinnen und Autoren – Lesezeichen</title>
 <meta name="description" content="Autorenseiten auf Lesezeichen: Kurzvorstellung, Werke, Leseproben und Bestell-Links.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--line:light-dark(#dcdcd2,#2a3834)}
 *{box-sizing:border-box;min-width:0}
@@ -86,7 +85,7 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 <main class="band"><div class="wrap" id="out"></div></main>
 <dialog id="meldDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_melden">Inhalt melden</span></h3><form id="meldForm"><p class="small"><span data-i18n="ap_melden_p">Verstößt etwas auf dieser Seite gegen Rechte oder Gesetze? Beschreiben Sie kurz, was – wir prüfen es.</span></p><textarea id="meldText" style="width:100%;min-height:100px;font:15px Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid var(--line)" maxlength="1000"></textarea><p class="small" id="meldMsg" role="status"></p><div style="display:flex;gap:8px;margin-top:8px"><button class="btn gold" type="submit"><span data-i18n="ap_melden_send">Absenden</span></button><button class="btn" type="button" onclick="this.closest('dialog').close()">OK</button></div></form></dialog>
 <dialog id="demoDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_demo_h">So funktioniert der E-Book-Kauf</span></h3><p><span data-i18n="ap_demo_t">Auf einer echten Autorenseite führt dieser Knopf zu Ihrem eigenen Bezahllink, z. B. bei Payhip, Gumroad, Digistore24 oder PayPal. Nach der Zahlung erhalten Leserinnen und Leser sofort den Download.</span></p><form method="dialog"><button class="btn gold">OK</button></form></dialog>
-<footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt</div></footer>
+<footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a></div></footer>
 <script src="partner.js"></script>
 <script>
 {
