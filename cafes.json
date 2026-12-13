@@ -2,55 +2,324 @@
  "stand": "2026-12-13",
  "hinweis": "Lesungen und Literaturrunden in Cafés. typ: lesung = Autorenlesungen, runde = Lesekreis, Buchclub oder Lesetreff. termine = feste Daten; regel = wiederkehrend (n = n-ter Wochentag im Monat, wd = Wochentag 0 So … 6 Sa); rhythmus = Text, wenn kein Datum bekannt ist. lat/lon füllt scripts/cafes_geo.py aus 'geo'.",
  "orte": [
-  {"id": "periplaneta-berlin", "name": "Literaturcafé Periplaneta", "stadt": "Berlin", "land": "DE", "adresse": "Bornholmer Straße 81A, 10439 Berlin", "geo": "Bornholmer Straße 81A, 10439 Berlin", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Monatliche Lesebühne „Vision & Wahn“ um 19:30 Uhr, dazu an Freitagen „TresenLesen“ mit Lesung und Gespräch.", "en": "Monthly reading stage “Vision & Wahn” at 7:30 pm, plus “TresenLesen” readings and talks on Fridays."},
-   "termine": [], "link": "https://www.berlin.periplaneta.com", "quelle": "visitberlin.de, tip-berlin.de"},
-  {"id": "romanisches-cafe-berlin", "name": "Romanisches Café (Ausstellungsraum im Europa-Center)", "stadt": "Berlin", "land": "DE", "adresse": "Tauentzienstraße 9–12, 10789 Berlin", "geo": "Europa-Center, Tauentzienstraße 9, 10789 Berlin", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Lesereihe „Berliner Literatur im Romanischen Café“ mit Lesung und Gespräch am Ort des legendären Künstlercafés; Eintritt frei, Anmeldung über die Website.", "en": "Reading series “Berlin Literature at the Romanisches Café” with readings and talks where the legendary artists’ café stood; free entry, register online."},
-   "termine": [], "link": "https://romanisches-cafe.berlin", "quelle": "berlin.de (Bezirksamt Charlottenburg-Wilmersdorf), visitberlin.de"},
-  {"id": "cafe-tasso-berlin", "name": "Café Tasso", "stadt": "Berlin", "land": "DE", "adresse": null, "geo": "Café Tasso, Frankfurter Allee, Berlin", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Antiquariat, Café und Veranstaltungsort an der Frankfurter Allee mit Lesungen.", "en": "Second-hand bookshop, café and venue on Frankfurter Allee with readings."},
-   "termine": [], "link": "https://www.berlin.de/tickets/literatur/tipps/lesecafes/", "quelle": "berlin.de (Lesecafés)"},
-  {"id": "literaturhauscafe-hamburg", "name": "Literaturhauscafé im Literaturhaus Hamburg", "stadt": "Hamburg", "land": "DE", "adresse": "Schwanenwik 38, 22087 Hamburg", "geo": "Schwanenwik 38, 22087 Hamburg", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Das Café ist immer wieder Gastgeber von Lesungen; das Literaturhaus veranstaltet rund 150 Lesungen und Gespräche im Jahr.", "en": "The café regularly hosts readings; the Literaturhaus holds about 150 readings and talks a year."},
-   "termine": [], "link": "https://www.literaturhaus-hamburg.de", "quelle": "hamburg-tourism.de, literaturhaus-hamburg.de"},
-  {"id": "literaturcafe-leipzig", "name": "Literaturcafé im Haus des Buches (Literaturhaus Leipzig)", "stadt": "Leipzig", "land": "DE", "adresse": "Gerichtsweg 28, 04103 Leipzig", "geo": "Gerichtsweg 28, 04103 Leipzig", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Autorenlesungen mehrmals im Monat, meist 19:30 Uhr, Eintritt 10 € / 7 €.", "en": "Author readings several times a month, usually 7:30 pm, admission €10 / €7."},
-   "termine": [], "link": "https://www.literaturhaus-leipzig.de", "quelle": "rausgegangen.de (Literaturhaus Leipzig e.V.)"},
-  {"id": "book-club-kaiserslautern", "name": "Book Club im Café Luma (42kaiserslautern)", "stadt": "Kaiserslautern", "land": "DE", "adresse": null, "geo": "42kaiserslautern, Kaiserslautern", "lat": null, "lon": null, "typ": "runde",
-   "rhythmus": {"de": "Buchclub jeden dritten Samstag im Monat, 15–17 Uhr, kostenlos und offen für alle (Anmeldung per E-Mail erbeten).", "en": "Book club every third Saturday of the month, 3–5 pm, free and open to all (please register by e-mail)."},
-   "regel": {"n": 3, "wd": 6, "zeit": "15:00"},
-   "termine": [{"datum": "2027-01-16", "zeit": "15:00", "titel": "Book Club"}, {"datum": "2027-02-20", "zeit": "15:00", "titel": "Book Club"}],
-   "link": "https://rptu.de/en/campuskultur/campuskreativ/book-club", "quelle": "rptu.de"},
-  {"id": "silent-book-club-wadersloh", "name": "Silent Book Club Wadersloh (bei Karger)", "stadt": "Wadersloh", "land": "DE", "adresse": "Überwasserstraße 1, 59329 Wadersloh", "geo": "Überwasserstraße 1, Wadersloh", "lat": null, "lon": null, "typ": "runde",
-   "rhythmus": {"de": "Einmal im Monat donnerstags 19–21 Uhr: ankommen, eine Stunde still lesen, danach Austausch. Eigenes Buch mitbringen.", "en": "Once a month on a Thursday, 7–9 pm: arrive, read quietly for an hour, then talk. Bring your own book."},
-   "termine": [], "link": "https://silentbook.club/blogs/events/tagged/germany", "quelle": "silentbook.club"},
-  {"id": "cafe-central-wien", "name": "Café Central – „Da Capo: Literatur im Café Central“", "stadt": "Wien", "land": "AT", "adresse": "Herrengasse 14, 1010 Wien", "geo": "Café Central, Herrengasse 14, 1010 Wien", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Lesereihe der Österreichischen Gesellschaft für Literatur, mehrmals im Jahr, meist montags 19 Uhr; während des Umbaus teils im Café Decentral.", "en": "Reading series of the Austrian Society for Literature, several times a year, usually Mondays at 7 pm; partly at Café Decentral during renovation."},
-   "termine": [], "link": "https://www.ogl.at", "quelle": "ogl.at (Programmhefte)"},
-  {"id": "cafe-daskardinal-wien", "name": "Café „daskardinal“ im Kardinal-König-Haus", "stadt": "Wien", "land": "AT", "adresse": "Kardinal-König-Platz 3, 1130 Wien", "geo": "Kardinal-König-Platz 3, Wien", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Lesungen im Café des Bildungshauses.", "en": "Readings in the education centre’s café."},
-   "termine": [{"datum": "2027-01-27", "zeit": "18:30", "titel": "Lesung mit Claudia Mönius"}],
-   "link": "https://www.penguin.de/events/95027-claudia-moenius-lesung-mit-claudia-moenius-im-grunde-gott-", "quelle": "penguin.de"},
-  {"id": "cafe-allerhand-wien", "name": "Café Allerhand", "stadt": "Wien", "land": "AT", "adresse": "Tivoligasse 30, 1120 Wien", "geo": "Tivoligasse 30, 1120 Wien", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Literarische Nachmittage mit Gedichten und Kurzprosa, Eintritt frei.", "en": "Literary afternoons with poems and short prose, free entry."},
-   "termine": [{"datum": "2026-12-15", "zeit": "15:00", "titel": "Literarischer Nachmittag – Franziska Bauer liest Gedichte"}],
-   "link": "https://www.wien.gv.at/veranstaltungen/literarischer-nachmittag", "quelle": "wien.gv.at"},
-  {"id": "le-murate-firenze", "name": "Caffè Letterario Le Murate", "stadt": "Firenze", "land": "IT", "adresse": "Piazza delle Murate, 50122 Firenze", "geo": "Piazza delle Murate, Firenze", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Literaturcafé im ehemaligen Gefängnis Le Murate: regelmäßig Buchvorstellungen, meist um 18 Uhr, Eintritt frei.", "en": "Literary café in the former Le Murate prison: regular book presentations, usually at 6 pm, free entry."},
-   "termine": [], "link": "https://ma.to/event/il-cavallo-e-l-isotta-presentation-31-jul-2026", "quelle": "gonews.it, ma.to, lanazione.it"},
-  {"id": "niccolini-firenze", "name": "Libreria-Caffè del Teatro Niccolini", "stadt": "Firenze", "land": "IT", "adresse": "Via Ricasoli 3, 50122 Firenze", "geo": "Via Ricasoli 3, Firenze", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Buchvorstellungen der Reihe „Niccolitudini“ – kurz und unterhaltsam.", "en": "Book presentations in the “Niccolitudini” series – short and entertaining."},
-   "termine": [], "link": "https://www.teatroniccolini.com", "quelle": "lanazione.it"},
-  {"id": "giubbe-rosse-firenze", "name": "Caffè Storico Letterario Giubbe Rosse", "stadt": "Firenze", "land": "IT", "adresse": "Piazza della Repubblica, 50123 Firenze", "geo": "Giubbe Rosse, Piazza della Repubblica, Firenze", "lat": null, "lon": null, "typ": "lesung",
-   "rhythmus": {"de": "Historisches Literaturcafé mit Lesereihen, etwa zur Noir-Literatur.", "en": "Historic literary café with reading series, for example on noir fiction."},
-   "termine": [], "link": null, "quelle": "lanazione.it"},
-  {"id": "mosaik-madrid", "name": "Mosaïk Café – Offline Reading Party", "stadt": "Madrid", "land": "ES", "adresse": "Calle de Apodaca 11, 28004 Madrid", "geo": "Calle de Apodaca 11, Madrid", "lat": null, "lon": null, "typ": "runde",
-   "rhythmus": {"de": "Lese-Treffen von The Offline Club: gemeinsam lesen ohne Handy, mit Getränk und Büchertausch; Termine und Tickets online.", "en": "The Offline Club reading party: read together without phones, with a drink and book swap; dates and tickets online."},
-   "termine": [], "link": "https://luma.com/45x42fdo", "quelle": "luma.com"},
-  {"id": "club-des-couronnes-paris", "name": "Café littéraire „Club des Couronnes“ (Bibliothèque Couronnes – Naguib Mahfouz)", "stadt": "Paris", "land": "FR", "adresse": null, "geo": "Bibliothèque Couronnes Naguib Mahfouz, Paris", "lat": null, "lon": null, "typ": "runde",
-   "rhythmus": {"de": "Literaturrunde in Café-Form einmal im Monat samstags, vom 16. Januar bis 12. Juni 2027 – Lieblingsbücher vorstellen bei Kaffee und Kuchen.", "en": "Café-style literary circle one Saturday a month, 16 January to 12 June 2027 – share favourite books over coffee and cake."},
-   "termine": [{"datum": "2027-01-16", "zeit": null, "titel": "Café littéraire – Club des Couronnes"}],
-   "link": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591", "quelle": "paris.fr"}
+  {
+   "id": "periplaneta-berlin",
+   "name": "Literaturcafé Periplaneta",
+   "stadt": "Berlin",
+   "land": "DE",
+   "adresse": "Bornholmer Straße 81A, 10439 Berlin",
+   "geo": "Bornholmer Straße 81A, 10439 Berlin",
+   "lat": 52.55381,
+   "lon": 13.40768,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Monatliche Lesebühne „Vision & Wahn“ um 19:30 Uhr, dazu an Freitagen „TresenLesen“ mit Lesung und Gespräch.",
+    "en": "Monthly reading stage “Vision & Wahn” at 7:30 pm, plus “TresenLesen” readings and talks on Fridays."
+   },
+   "termine": [],
+   "link": "https://www.berlin.periplaneta.com",
+   "quelle": "visitberlin.de, tip-berlin.de",
+   "osm": "Periplaneta, 81a, Bornholmer Straße, Nordisches Viertel, Prenzlauer Berg, Pankow, Berlin, 10439, Deutschland"
+  },
+  {
+   "id": "romanisches-cafe-berlin",
+   "name": "Romanisches Café (Ausstellungsraum im Europa-Center)",
+   "stadt": "Berlin",
+   "land": "DE",
+   "adresse": "Tauentzienstraße 9–12, 10789 Berlin",
+   "geo": "Europa-Center, Tauentzienstraße 9, 10789 Berlin",
+   "lat": 52.50437,
+   "lon": 13.33749,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Lesereihe „Berliner Literatur im Romanischen Café“ mit Lesung und Gespräch am Ort des legendären Künstlercafés; Eintritt frei, Anmeldung über die Website.",
+    "en": "Reading series “Berlin Literature at the Romanisches Café” with readings and talks where the legendary artists’ café stood; free entry, register online."
+   },
+   "termine": [],
+   "link": "https://romanisches-cafe.berlin",
+   "quelle": "berlin.de (Bezirksamt Charlottenburg-Wilmersdorf), visitberlin.de",
+   "osm": "Die Stachelschweine, 9-12, Tauentzienstraße, City West, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10789, Deutschland"
+  },
+  {
+   "id": "cafe-tasso-berlin",
+   "name": "Café Tasso",
+   "stadt": "Berlin",
+   "land": "DE",
+   "adresse": null,
+   "geo": "Café Tasso, Frankfurter Allee, Berlin",
+   "lat": 52.51603,
+   "lon": 13.45702,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Antiquariat, Café und Veranstaltungsort an der Frankfurter Allee mit Lesungen.",
+    "en": "Second-hand bookshop, café and venue on Frankfurter Allee with readings."
+   },
+   "termine": [],
+   "link": "https://www.berlin.de/tickets/literatur/tipps/lesecafes/",
+   "quelle": "berlin.de (Lesecafés)",
+   "osm": "Café Tasso, Liebigstraße, Boxhagener Kiez, Friedrichshain, Friedrichshain-Kreuzberg, Berlin, 10247, Deutschland"
+  },
+  {
+   "id": "literaturhauscafe-hamburg",
+   "name": "Literaturhauscafé im Literaturhaus Hamburg",
+   "stadt": "Hamburg",
+   "land": "DE",
+   "adresse": "Schwanenwik 38, 22087 Hamburg",
+   "geo": "Schwanenwik 38, 22087 Hamburg",
+   "lat": 53.56817,
+   "lon": 10.01678,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Das Café ist immer wieder Gastgeber von Lesungen; das Literaturhaus veranstaltet rund 150 Lesungen und Gespräche im Jahr.",
+    "en": "The café regularly hosts readings; the Literaturhaus holds about 150 readings and talks a year."
+   },
+   "termine": [],
+   "link": "https://www.literaturhaus-hamburg.de",
+   "quelle": "hamburg-tourism.de, literaturhaus-hamburg.de",
+   "osm": "38, Schwanenwik, Uhlenhorst, Hamburg-Nord, Hamburg, 22087, Deutschland"
+  },
+  {
+   "id": "literaturcafe-leipzig",
+   "name": "Literaturcafé im Haus des Buches (Literaturhaus Leipzig)",
+   "stadt": "Leipzig",
+   "land": "DE",
+   "adresse": "Gerichtsweg 28, 04103 Leipzig",
+   "geo": "Gerichtsweg 28, 04103 Leipzig",
+   "lat": 51.33465,
+   "lon": 12.39239,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Autorenlesungen mehrmals im Monat, meist 19:30 Uhr, Eintritt 10 € / 7 €.",
+    "en": "Author readings several times a month, usually 7:30 pm, admission €10 / €7."
+   },
+   "termine": [],
+   "link": "https://www.literaturhaus-leipzig.de",
+   "quelle": "rausgegangen.de (Literaturhaus Leipzig e.V.)",
+   "osm": "Haus des Buches, 28, Gerichtsweg, Zentrum-Südost, Mitte, Leipzig, Sachsen, 04103, Deutschland"
+  },
+  {
+   "id": "book-club-kaiserslautern",
+   "name": "Book Club im Café Luma (42kaiserslautern)",
+   "stadt": "Kaiserslautern",
+   "land": "DE",
+   "adresse": null,
+   "geo": "42kaiserslautern, Kaiserslautern",
+   "lat": 49.44035,
+   "lon": 7.77134,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Buchclub jeden dritten Samstag im Monat, 15–17 Uhr, kostenlos und offen für alle (Anmeldung per E-Mail erbeten).",
+    "en": "Book club every third Saturday of the month, 3–5 pm, free and open to all (please register by e-mail)."
+   },
+   "regel": {
+    "n": 3,
+    "wd": 6,
+    "zeit": "15:00"
+   },
+   "termine": [
+    {
+     "datum": "2027-01-16",
+     "zeit": "15:00",
+     "titel": "Book Club"
+    },
+    {
+     "datum": "2027-02-20",
+     "zeit": "15:00",
+     "titel": "Book Club"
+    }
+   ],
+   "link": "https://rptu.de/en/campuskultur/campuskreativ/book-club",
+   "quelle": "rptu.de",
+   "osm": "42kaiserslautern, 42, Eisenbahnstraße, Betzenberg, Kaiserslautern, Rheinland-Pfalz, 67655, Deutschland"
+  },
+  {
+   "id": "silent-book-club-wadersloh",
+   "name": "Silent Book Club Wadersloh (bei Karger)",
+   "stadt": "Wadersloh",
+   "land": "DE",
+   "adresse": "Überwasserstraße 1, 59329 Wadersloh",
+   "geo": "Überwasserstraße 1, Wadersloh",
+   "lat": 51.73668,
+   "lon": 8.24732,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Einmal im Monat donnerstags 19–21 Uhr: ankommen, eine Stunde still lesen, danach Austausch. Eigenes Buch mitbringen.",
+    "en": "Once a month on a Thursday, 7–9 pm: arrive, read quietly for an hour, then talk. Bring your own book."
+   },
+   "termine": [],
+   "link": "https://silentbook.club/blogs/events/tagged/germany",
+   "quelle": "silentbook.club",
+   "osm": "1, Überwasserstraße, Wadersloh, Kreis Warendorf, Nordrhein-Westfalen, 59329, Deutschland"
+  },
+  {
+   "id": "cafe-central-wien",
+   "name": "Café Central – „Da Capo: Literatur im Café Central“",
+   "stadt": "Wien",
+   "land": "AT",
+   "adresse": "Herrengasse 14, 1010 Wien",
+   "geo": "Café Central, Herrengasse 14, 1010 Wien",
+   "lat": 48.2109,
+   "lon": 16.36522,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Lesereihe der Österreichischen Gesellschaft für Literatur, mehrmals im Jahr, meist montags 19 Uhr; während des Umbaus teils im Café Decentral.",
+    "en": "Reading series of the Austrian Society for Literature, several times a year, usually Mondays at 7 pm; partly at Café Decentral during renovation."
+   },
+   "termine": [],
+   "link": "https://www.ogl.at",
+   "quelle": "ogl.at (Programmhefte)",
+   "osm": "Beaulieu, 14, Herrengasse, Schottenviertel, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, Österreich"
+  },
+  {
+   "id": "cafe-daskardinal-wien",
+   "name": "Café „daskardinal“ im Kardinal-König-Haus",
+   "stadt": "Wien",
+   "land": "AT",
+   "adresse": "Kardinal-König-Platz 3, 1130 Wien",
+   "geo": "Kardinal-König-Platz 3, Wien",
+   "lat": 48.17785,
+   "lon": 16.2832,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Lesungen im Café des Bildungshauses.",
+    "en": "Readings in the education centre’s café."
+   },
+   "termine": [
+    {
+     "datum": "2027-01-27",
+     "zeit": "18:30",
+     "titel": "Lesung mit Claudia Mönius"
+    }
+   ],
+   "link": "https://www.penguin.de/events/95027-claudia-moenius-lesung-mit-claudia-moenius-im-grunde-gott-",
+   "quelle": "penguin.de",
+   "osm": "Jesuitenkollegium, 3, Kardinal-König-Platz, Katastralgemeinde Lainz, Hietzing, Wien, 1130, Österreich"
+  },
+  {
+   "id": "cafe-allerhand-wien",
+   "name": "Café Allerhand",
+   "stadt": "Wien",
+   "land": "AT",
+   "adresse": "Tivoligasse 30, 1120 Wien",
+   "geo": "Tivoligasse 30, 1120 Wien",
+   "lat": 48.1805,
+   "lon": 16.32479,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Literarische Nachmittage mit Gedichten und Kurzprosa, Eintritt frei.",
+    "en": "Literary afternoons with poems and short prose, free entry."
+   },
+   "termine": [
+    {
+     "datum": "2026-12-15",
+     "zeit": "15:00",
+     "titel": "Literarischer Nachmittag – Franziska Bauer liest Gedichte"
+    }
+   ],
+   "link": "https://www.wien.gv.at/veranstaltungen/literarischer-nachmittag",
+   "quelle": "wien.gv.at",
+   "osm": "30, Tivoligasse, Obermeidling, Katastralgemeinde Meidling, Meidling, Wien, 1120, Österreich"
+  },
+  {
+   "id": "le-murate-firenze",
+   "name": "Caffè Letterario Le Murate",
+   "stadt": "Firenze",
+   "land": "IT",
+   "adresse": "Piazza delle Murate, 50122 Firenze",
+   "geo": "Piazza delle Murate, Firenze",
+   "lat": 43.76935,
+   "lon": 11.26792,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Literaturcafé im ehemaligen Gefängnis Le Murate: regelmäßig Buchvorstellungen, meist um 18 Uhr, Eintritt frei.",
+    "en": "Literary café in the former Le Murate prison: regular book presentations, usually at 6 pm, free entry."
+   },
+   "termine": [],
+   "link": "https://ma.to/event/il-cavallo-e-l-isotta-presentation-31-jul-2026",
+   "quelle": "gonews.it, ma.to, lanazione.it",
+   "osm": "Piazza delle Murate, Quartiere 1, Florenz, Florence, Toskana, Italien"
+  },
+  {
+   "id": "niccolini-firenze",
+   "name": "Libreria-Caffè del Teatro Niccolini",
+   "stadt": "Firenze",
+   "land": "IT",
+   "adresse": "Via Ricasoli 3, 50122 Firenze",
+   "geo": "Via Ricasoli 3, Firenze",
+   "lat": 43.77374,
+   "lon": 11.25614,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Buchvorstellungen der Reihe „Niccolitudini“ – kurz und unterhaltsam.",
+    "en": "Book presentations in the “Niccolitudini” series – short and entertaining."
+   },
+   "termine": [],
+   "link": "https://www.teatroniccolini.com",
+   "quelle": "lanazione.it",
+   "osm": "3, Via Ricasoli, Quartiere 1, Florenz, Florence, Toskana, 50112, Italien"
+  },
+  {
+   "id": "giubbe-rosse-firenze",
+   "name": "Caffè Storico Letterario Giubbe Rosse",
+   "stadt": "Firenze",
+   "land": "IT",
+   "adresse": "Piazza della Repubblica, 50123 Firenze",
+   "geo": "Giubbe Rosse, Piazza della Repubblica, Firenze",
+   "lat": 43.77107,
+   "lon": 11.25393,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Historisches Literaturcafé mit Lesereihen, etwa zur Noir-Literatur.",
+    "en": "Historic literary café with reading series, for example on noir fiction."
+   },
+   "termine": [],
+   "link": null,
+   "quelle": "lanazione.it",
+   "osm": "Bar San Michele;Giubbe Rosse, Piazza della Repubblica, Quartiere 1, Florenz, Florence, Toskana, 50123, Italien"
+  },
+  {
+   "id": "mosaik-madrid",
+   "name": "Mosaïk Café – Offline Reading Party",
+   "stadt": "Madrid",
+   "land": "ES",
+   "adresse": "Calle de Apodaca 11, 28004 Madrid",
+   "geo": "Calle de Apodaca 11, Madrid",
+   "lat": 40.42741,
+   "lon": -3.6999,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Lese-Treffen von The Offline Club: gemeinsam lesen ohne Handy, mit Getränk und Büchertausch; Termine und Tickets online.",
+    "en": "The Offline Club reading party: read together without phones, with a drink and book swap; dates and tickets online."
+   },
+   "termine": [],
+   "link": "https://luma.com/45x42fdo",
+   "quelle": "luma.com",
+   "osm": "11, Calle de Apodaca, Justicia, Centro, Madrid, Autonome Gemeinschaft Madrid, 28004, Spanien"
+  },
+  {
+   "id": "club-des-couronnes-paris",
+   "name": "Café littéraire „Club des Couronnes“ (Bibliothèque Couronnes – Naguib Mahfouz)",
+   "stadt": "Paris",
+   "land": "FR",
+   "adresse": null,
+   "geo": "Bibliothèque Couronnes Naguib Mahfouz, Paris",
+   "lat": 48.87005,
+   "lon": 2.38521,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Literaturrunde in Café-Form einmal im Monat samstags, vom 16. Januar bis 12. Juni 2027 – Lieblingsbücher vorstellen bei Kaffee und Kuchen.",
+    "en": "Café-style literary circle one Saturday a month, 16 January to 12 June 2027 – share favourite books over coffee and cake."
+   },
+   "termine": [
+    {
+     "datum": "2027-01-16",
+     "zeit": null,
+     "titel": "Café littéraire – Club des Couronnes"
+    }
+   ],
+   "link": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591",
+   "quelle": "paris.fr",
+   "osm": "Bibliothèque Naguib Mahfouz, Rue des Couronnes, Quartier de Belleville, 20th Arrondissement, Paris, Île-de-France, Metropolitanes Frankreich, 75020, Frankreich"
+  }
  ]
 }
