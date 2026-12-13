@@ -629,7 +629,13 @@
 "aa_pk_bad": "Dieser Code ist ungültig oder schon benutzt.",
 "aa_pk_oft": "Zu viele Versuche – bitte morgen noch einmal.",
 "aa_pk_limit": "Tageslimit für KI-Funktionen erreicht – morgen geht es weiter.",
-"aa_plus_noetig": "Diese Funktion gehört zum Plus-Paket. Den Aktivierungscode lösen Sie unter „Meine Seite“ ein."
+"aa_plus_noetig": "Diese Funktion gehört zum Plus-Paket. Den Aktivierungscode lösen Sie unter „Meine Seite“ ein.",
+"cf_chip": "Lesungen in Cafés",
+"cf_lesung1": "Lesung im Café",
+"cf_runde1": "Literaturrunde im Café",
+"cf_next": "Nächster Termin",
+"cf_list": "Cafés mit Lesungen und Literaturrunden",
+"cf_hint": "Ohne Gewähr – bitte Termine beim Veranstalter prüfen. Fehlt ein Café mit Lesungen oder Lesekreis? Schreiben Sie uns."
 },
 "en": {
 "n_heute": "Today",
@@ -1373,7 +1379,13 @@
 "aa_pk_bad": "This code is invalid or has already been used.",
 "aa_pk_oft": "Too many attempts – please try again tomorrow.",
 "aa_pk_limit": "Daily limit for AI features reached – back tomorrow.",
-"aa_plus_noetig": "This feature is part of the Plus plan. Redeem your activation code under “My page”."
+"aa_plus_noetig": "This feature is part of the Plus plan. Redeem your activation code under “My page”.",
+"cf_chip": "Readings in cafés",
+"cf_lesung1": "Reading in a café",
+"cf_runde1": "Book circle in a café",
+"cf_next": "Next date",
+"cf_list": "Cafés with readings and book circles",
+"cf_hint": "No guarantee – please check dates with the organiser. Know a café with readings or a book circle? Let us know."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2117,7 +2129,13 @@
 "aa_pk_bad": "Codice non valido o già usato.",
 "aa_pk_oft": "Troppi tentativi – riprova domani.",
 "aa_pk_limit": "Limite giornaliero delle funzioni IA raggiunto – si riprende domani.",
-"aa_plus_noetig": "Questa funzione fa parte del pacchetto Plus. Riscatta il codice in «La mia pagina»."
+"aa_plus_noetig": "Questa funzione fa parte del pacchetto Plus. Riscatta il codice in «La mia pagina».",
+"cf_chip": "Letture nei caffè",
+"cf_lesung1": "Lettura al caffè",
+"cf_runde1": "Circolo di lettura al caffè",
+"cf_next": "Prossima data",
+"cf_list": "Caffè con letture e circoli di lettura",
+"cf_hint": "Senza garanzia: verifica le date con l'organizzatore. Conosci un caffè con letture o circoli? Scrivici."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2861,7 +2879,13 @@
 "aa_pk_bad": "Ce code est invalide ou déjà utilisé.",
 "aa_pk_oft": "Trop d’essais – réessayez demain.",
 "aa_pk_limit": "Limite quotidienne des fonctions IA atteinte – reprise demain.",
-"aa_plus_noetig": "Cette fonction fait partie de la formule Plus. Utilisez votre code dans « Ma page »."
+"aa_plus_noetig": "Cette fonction fait partie de la formule Plus. Utilisez votre code dans « Ma page ».",
+"cf_chip": "Lectures dans les cafés",
+"cf_lesung1": "Lecture au café",
+"cf_runde1": "Cercle de lecture au café",
+"cf_next": "Prochaine date",
+"cf_list": "Cafés avec lectures et cercles de lecture",
+"cf_hint": "Sans garantie – vérifiez les dates auprès de l’organisateur. Vous connaissez un café avec lectures ou cercle de lecture ? Écrivez-nous."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3605,7 +3629,13 @@
 "aa_pk_bad": "Este código no es válido o ya se ha usado.",
 "aa_pk_oft": "Demasiados intentos: inténtalo mañana.",
 "aa_pk_limit": "Límite diario de funciones de IA alcanzado: mañana sigue.",
-"aa_plus_noetig": "Esta función forma parte del plan Plus. Canjea tu código en «Mi página»."
+"aa_plus_noetig": "Esta función forma parte del plan Plus. Canjea tu código en «Mi página».",
+"cf_chip": "Lecturas en cafés",
+"cf_lesung1": "Lectura en café",
+"cf_runde1": "Tertulia literaria en café",
+"cf_next": "Próxima fecha",
+"cf_list": "Cafés con lecturas y tertulias",
+"cf_hint": "Sin garantía: comprueba las fechas con el organizador. ¿Conoces un café con lecturas o tertulias? Escríbenos."
 },
 "da": {
 "n_heute": "I dag",
@@ -4349,7 +4379,13 @@
 "aa_pk_bad": "Koden er ugyldig eller allerede brugt.",
 "aa_pk_oft": "For mange forsøg – prøv igen i morgen.",
 "aa_pk_limit": "Dagens grænse for AI-funktioner er nået – i morgen igen.",
-"aa_plus_noetig": "Denne funktion hører til Plus-pakken. Indløs koden under »Min side«."
+"aa_plus_noetig": "Denne funktion hører til Plus-pakken. Indløs koden under »Min side«.",
+"cf_chip": "Oplæsninger på caféer",
+"cf_lesung1": "Oplæsning på café",
+"cf_runde1": "Læsekreds på café",
+"cf_next": "Næste dato",
+"cf_list": "Caféer med oplæsninger og læsekredse",
+"cf_hint": "Uden garanti – tjek datoerne hos arrangøren. Kender du en café med oplæsninger eller læsekreds? Skriv til os."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5093,7 +5129,13 @@
 "aa_pk_bad": "Koden är ogiltig eller redan använd.",
 "aa_pk_oft": "För många försök – försök igen i morgon.",
 "aa_pk_limit": "Dagens gräns för AI-funktioner är nådd – i morgon igen.",
-"aa_plus_noetig": "Funktionen ingår i Plus-paketet. Lös in koden under ”Min sida”."
+"aa_plus_noetig": "Funktionen ingår i Plus-paketet. Lös in koden under ”Min sida”.",
+"cf_chip": "Uppläsningar på kaféer",
+"cf_lesung1": "Uppläsning på kafé",
+"cf_runde1": "Läsecirkel på kafé",
+"cf_next": "Nästa datum",
+"cf_list": "Kaféer med uppläsningar och läsecirklar",
+"cf_hint": "Utan garanti – kontrollera datum hos arrangören. Känner du till ett kafé med uppläsningar eller läsecirkel? Hör av dig."
 },
 "no": {
 "n_heute": "I dag",
@@ -5837,6 +5879,12 @@
 "aa_pk_bad": "Koden er ugyldig eller allerede brukt.",
 "aa_pk_oft": "For mange forsøk – prøv igjen i morgen.",
 "aa_pk_limit": "Dagens grense for KI-funksjoner er nådd – i morgen igjen.",
-"aa_plus_noetig": "Denne funksjonen hører til Plus-pakken. Løs inn koden under «Min side»."
+"aa_plus_noetig": "Denne funksjonen hører til Plus-pakken. Løs inn koden under «Min side».",
+"cf_chip": "Opplesninger på kafeer",
+"cf_lesung1": "Opplesning på kafé",
+"cf_runde1": "Lesesirkel på kafé",
+"cf_next": "Neste dato",
+"cf_list": "Kafeer med opplesninger og lesesirkler",
+"cf_hint": "Uten garanti – sjekk datoene hos arrangøren. Kjenner du en kafé med opplesninger eller lesesirkel? Skriv til oss."
 }
 }
