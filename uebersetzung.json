@@ -1,0 +1,256 @@
+{
+"stand": "2026-12-14",
+"hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
+"t": {
+"Kate-Linville-Reihe, Band 6": {
+"de": "Kate-Linville-Reihe, Band 6",
+"en": "Kate Linville series, Volume 6",
+"it": "Serie di Kate Linville, volume 6",
+"fr": "Série Kate Linville, tome 6",
+"es": "Serie Kate Linville, volumen 6",
+"da": "Kate Linville-serien, bind 6",
+"sv": "Kate Linville-serien, del 6",
+"no": "Kate Linville-serien, bind 6"
+},
+"Bodenstein-Kirchhoff-Krimi, Band 12": {
+"de": "Bodenstein-Kirchhoff-Krimi, Band 12",
+"en": "Bodenstein and Kirchhoff crime novel, Volume 12",
+"it": "Giallo di Bodenstein e Kirchhoff, volume 12",
+"fr": "Polar Bodenstein et Kirchhoff, tome 12",
+"es": "Novela policíaca de Bodenstein y Kirchhoff, volumen 12",
+"da": "Bodenstein-Kirchhoff-krimi, bind 12",
+"sv": "Bodenstein-Kirchhoff-deckare, del 12",
+"no": "Bodenstein-Kirchhoff-krim, bind 12"
+},
+"Belletristik": {
+"de": "Belletristik",
+"en": "Fiction",
+"it": "Narrativa",
+"fr": "Fiction",
+"es": "Narrativa",
+"da": "Skønlitteratur",
+"sv": "Skönlitteratur",
+"no": "Skjønnlitteratur"
+},
+"Weihnachtsroman": {
+"de": "Weihnachtsroman",
+"en": "Christmas novel",
+"it": "Romanzo natalizio",
+"fr": "Roman de Noël",
+"es": "Novela navideña",
+"da": "Julroman",
+"sv": "Julroman",
+"no": "Julroman"
+},
+"Kluftinger, Band 14": {
+"de": "Kluftinger, Band 14",
+"en": "Kluftinger, Volume 14",
+"it": "Kluftinger, volume 14",
+"fr": "Kluftinger, tome 14",
+"es": "Kluftinger, volumen 14",
+"da": "Kluftinger, bind 14",
+"sv": "Kluftinger, del 14",
+"no": "Kluftinger, bind 14"
+},
+"Harry-Hole-Krimi, Band 14": {
+"de": "Harry-Hole-Krimi, Band 14",
+"en": "Harry Hole crime novel, Volume 14",
+"it": "Giallo di Harry Hole, volume 14",
+"fr": "Polar Harry Hole, tome 14",
+"es": "Novela policíaca de Harry Hole, volumen 14",
+"da": "Harry Hole-krimi, bind 14",
+"sv": "Harry Hole-deckare, del 14",
+"no": "Harry Hole-krim, bind 14"
+},
+"Historischer Roman": {
+"de": "Historischer Roman",
+"en": "Historical novel",
+"it": "Romanzo storico",
+"fr": "Roman historique",
+"es": "Novela histórica",
+"da": "Historisk roman",
+"sv": "Historisk roman",
+"no": "Historisk roman"
+},
+"Historischer Roman, Hebammen-Saga Band 6": {
+"de": "Historischer Roman, Hebammen-Saga Band 6",
+"en": "Historical novel, Midwife Saga, Volume 6",
+"it": "Romanzo storico, saga delle levatrici, volume 6",
+"fr": "Roman historique, saga des sages-femmes, tome 6",
+"es": "Novela histórica, saga de las parteras, volumen 6",
+"da": "Historisk roman, jordemodersaga bind 6",
+"sv": "Historisk roman, barnmorskesagan del 6",
+"no": "Historisk roman, jordmorsagaen bind 6"
+},
+"Romantasy, 13 Geschichten": {
+"de": "Romantasy, 13 Geschichten",
+"en": "Romantasy, 13 stories",
+"it": "Romantasy, 13 racconti",
+"fr": "Romantasy, 13 histoires",
+"es": "Romantasy, 13 historias",
+"da": "Romantasy, 13 historier",
+"sv": "Romantasy, 13 berättelser",
+"no": "Romantasy, 13 historier"
+},
+"Dystopie": {
+"de": "Dystopie",
+"en": "Dystopia",
+"it": "Distopia",
+"fr": "Dystopie",
+"es": "Distopía",
+"da": "Dystopi",
+"sv": "Dystopi",
+"no": "Dystopi"
+},
+"Erinnerungen": {
+"de": "Erinnerungen",
+"en": "Memoirs",
+"it": "Memorie",
+"fr": "Mémoires",
+"es": "Memorias",
+"da": "Erindringer",
+"sv": "Memoarer",
+"no": "Erindringer"
+},
+"Biografie Georg Forster": {
+"de": "Biografie Georg Forster",
+"en": "Biography of Georg Forster",
+"it": "Biografia di Georg Forster",
+"fr": "Biographie de Georg Forster",
+"es": "Biografía de Georg Forster",
+"da": "Biografi om Georg Forster",
+"sv": "Biografi över Georg Forster",
+"no": "Biografi om Georg Forster"
+},
+"Reise & Geopolitik": {
+"de": "Reise & Geopolitik",
+"en": "Travel & Geopolitics",
+"it": "Viaggi e geopolitica",
+"fr": "Voyage & géopolitique",
+"es": "Viajes y geopolítica",
+"da": "Rejser & geopolitik",
+"sv": "Resor & geopolitik",
+"no": "Reise og geopolitikk"
+},
+"Gesundheit": {
+"de": "Gesundheit",
+"en": "Health",
+"it": "Salute",
+"fr": "Santé",
+"es": "Salud",
+"da": "Sundhed",
+"sv": "Hälsa",
+"no": "Helse"
+},
+"Reportage": {
+"de": "Reportage",
+"en": "Reportage",
+"it": "Reportage",
+"fr": "Reportage",
+"es": "Reportaje",
+"da": "Reportage",
+"sv": "Reportage",
+"no": "Reportasje"
+},
+"Essay": {
+"de": "Essay",
+"en": "Essay",
+"it": "Saggio",
+"fr": "Essai",
+"es": "Ensayo",
+"da": "Essay",
+"sv": "Essä",
+"no": "Essay"
+},
+"Essay über KI und Kultur": {
+"de": "Essay über KI und Kultur",
+"en": "Essay on AI and culture",
+"it": "Saggio su IA e cultura",
+"fr": "Essai sur l'IA et la culture",
+"es": "Ensayo sobre la IA y la cultura",
+"da": "Essay om AI og kultur",
+"sv": "Essä om AI och kultur",
+"no": "Essay om KI og kultur"
+},
+"Psychologie": {
+"de": "Psychologie",
+"en": "Psychology",
+"it": "Psicologia",
+"fr": "Psychologie",
+"es": "Psicología",
+"da": "Psykologi",
+"sv": "Psykologi",
+"no": "Psykologi"
+},
+"Politik": {
+"de": "Politik",
+"en": "Politics",
+"it": "Politica",
+"fr": "Politique",
+"es": "Política",
+"da": "Politik",
+"sv": "Politik",
+"no": "Politikk"
+},
+"Musik": {
+"de": "Musik",
+"en": "Music",
+"it": "Musica",
+"fr": "Musique",
+"es": "Música",
+"da": "Musik",
+"sv": "Musik",
+"no": "Musikk"
+},
+"Ratgeber": {
+"de": "Ratgeber",
+"en": "Guide",
+"it": "Guida pratica",
+"fr": "Guide pratique",
+"es": "Guía práctica",
+"da": "Guide",
+"sv": "Handbok",
+"no": "Veiledning"
+},
+"Wirtschaftsgeschichte": {
+"de": "Wirtschaftsgeschichte",
+"en": "Economic history",
+"it": "Storia economica",
+"fr": "Histoire économique",
+"es": "Historia económica",
+"da": "Økonomisk historie",
+"sv": "Ekonomisk historia",
+"no": "Økonomisk historie"
+},
+"Autobiografie": {
+"de": "Autobiografie",
+"en": "Autobiography",
+"it": "Autobiografia",
+"fr": "Autobiographie",
+"es": "Autobiografía",
+"da": "Selvbiografi",
+"sv": "Självbiografi",
+"no": "Selvbiografi"
+},
+"Zitate": {
+"de": "Zitate",
+"en": "Quotes",
+"it": "Citazioni",
+"fr": "Citations",
+"es": "Citas",
+"da": "Citater",
+"sv": "Citat",
+"no": "Sitater"
+},
+"Gesellschaft": {
+"de": "Gesellschaft",
+"en": "Society",
+"it": "Società",
+"fr": "Société",
+"es": "Sociedad",
+"da": "Samfund",
+"sv": "Samhälle",
+"no": "Samfunn"
+}
+}
+}
