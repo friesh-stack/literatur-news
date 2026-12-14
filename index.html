@@ -90,6 +90,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
     <div>
       <h1><span data-i18n="h1">Literatur-News aus Ihrem Land und aus aller Welt</span></h1>
       <p><span data-i18n="hero_p">Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</span></p>
+      <p class="privacy"><b>🔒 <span data-i18n="pv_h">Keine Cookies, kein Tracking</span></b> <span data-i18n="pv_p">Beim Lesen speichern wir keine Daten über Sie; Ihre Einstellungen bleiben auf Ihrem Gerät. Daten speichern wir nur, wenn Autorinnen und Autoren ein Konto anlegen. Bestellungen laufen direkt beim jeweiligen Shop.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Datenschutz</span> ›</a></p>
       <div class="stats">
         <div><b id="stCount">–</b><span><span data-i18n="st_count">Meldungen heute</span></span></div>
         <div><b id="stLands">–</b><span><span data-i18n="st_lands">Länder</span></span></div>
@@ -242,6 +243,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 #map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
 .mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .mchip{display:inline-flex;align-items:center;gap:8px}
+.privacy{display:block;margin:14px 0 4px;padding:10px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy b{color:var(--accent)}.privacy a{color:inherit;white-space:nowrap}
 .eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
 .cfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
@@ -760,11 +762,12 @@ function mType(tg){if(tg.amenity==="library")return"lib";if(tg.second_hand==="on
 function mStatus(x){const el=$("#mStatus");el.textContent=x;el.hidden=!x}
 function mDraw(){
   if(!LAYER)return;LAYER.clearLayers();const c={lib:0,shop:0,anti:0};
+  const nSicht=mData.filter(p=>mShow[p.t]).length,rad=nSicht<=10?14:nSicht<=30?11:nSicht<=100?8:6,wt=nSicht<=30?3:2;
   for(const p of mData){c[p.t]++;if(!mShow[p.t])continue;
     const tg=p.tags,addr=[[tg["addr:street"],tg["addr:housenumber"]].filter(Boolean).join(" "),[tg["addr:postcode"],tg["addr:city"]].filter(Boolean).join(" ")].filter(Boolean).join(", ");
     const web=tg.website||tg["contact:website"];
     const html=`<b>${esc(tg.name||t("m_noname"))}</b><br><span style="color:${MC[p.t]}">${esc(t(p.t==="lib"?"m_lib1":p.t==="anti"?"m_anti1":"m_shop1"))}</span>${addr?`<br>${esc(addr)}`:""}${tg.opening_hours?`<br>${esc(t("m_open"))}: ${esc(tg.opening_hours)}`:""}${web&&/^https?:\/\//i.test(web)?`<br><a href="${esc(web)}" target="_blank" rel="noopener">${esc(t("m_web"))}</a>`:""}<br><a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lon}" target="_blank" rel="noopener">${esc(t("m_route"))}</a>`;
-    L.circleMarker([p.lat,p.lon],{radius:7,color:"#fff",weight:2,fillColor:MC[p.t],fillOpacity:.92}).bindPopup(html).addTo(LAYER)}
+    L.circleMarker([p.lat,p.lon],{radius:rad,color:"#fff",weight:wt,fillColor:MC[p.t],fillOpacity:.92}).bindPopup(html).addTo(LAYER)}
   $("#cLib").textContent=c.lib;$("#cShop").textContent=c.shop;$("#cAnti").textContent=c.anti;
   const tu=(typeof teUp==="function"?teUp():[]).filter(e=>e.lat!=null&&e.art!=="cafe");$("#cTerm").textContent=tu.length;
   const co=(CAFE.orte||[]).filter(o=>o.lat!=null);$("#cCafe").textContent=co.length;
