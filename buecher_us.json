@@ -1,0 +1,557 @@
+{
+ "stand": "2026-12-14",
+ "listen": {
+  "belletristik": {
+   "name": "Hardcover Fiction",
+   "quelle": "New York Times Best Sellers, list of December 20, 2026 (as shown by Memorial Hall Library)",
+   "link": "https://mhl.org/borrow/recommendations/new-york-times-best-seller-lists"
+  },
+  "sachbuch": {
+   "name": "Hardcover Nonfiction",
+   "quelle": "New York Times Best Sellers, list of December 20, 2026 (as shown by Memorial Hall Library)",
+   "link": "https://mhl.org/borrow/recommendations/new-york-times-best-seller-lists"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Andy Weir",
+   "titel": "Project Hail Mary",
+   "kat": "roman",
+   "info": "Science fiction, deluxe edition",
+   "kurz": {
+    "de": "Ein Lehrer und Astronaut erwacht ohne Erinnerung allein auf einem Raumschiff fern der Erde und muss ein wissenschaftliches Rätsel lösen, um das Leben auf der Erde zu retten.",
+    "en": "A teacher turned astronaut wakes up alone and without memory on a spaceship far from Earth and must solve a scientific puzzle to save life on Earth.",
+    "it": "Un insegnante diventato astronauta si risveglia solo e senza memoria su un’astronave lontana dalla Terra e deve risolvere un enigma scientifico per salvare la vita sul pianeta.",
+    "fr": "Un professeur devenu astronaute se réveille seul et sans mémoire dans un vaisseau loin de la Terre et doit résoudre une énigme scientifique pour sauver la vie sur Terre.",
+    "es": "Un profesor convertido en astronauta despierta solo y sin memoria en una nave lejos de la Tierra y debe resolver un enigma científico para salvar la vida en el planeta.",
+    "da": "En lærer, der er blevet astronaut, vågner alene og uden hukommelse på et rumskib langt fra Jorden og må løse en videnskabelig gåde for at redde livet på Jorden.",
+    "sv": "En lärare som blivit astronaut vaknar ensam och utan minne på ett rymdskepp långt från jorden och måste lösa en vetenskaplig gåta för att rädda livet på jorden.",
+    "no": "En lærer som er blitt astronaut, våkner alene og uten hukommelse på et romskip langt fra Jorden og må løse en vitenskapelig gåte for å redde livet på Jorden."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Kathryn Stockett",
+   "titel": "The Calamity Club",
+   "kat": "roman",
+   "info": "Historical novel",
+   "kurz": {
+    "de": "Mississippi 1933, mitten in der Weltwirtschaftskrise: Die Wege mehrerer Frauen kreuzen sich, darunter ein Waisenmädchen und eine junge Frau, deren Familie wegen Steuerschulden das Haus verlieren könnte.",
+    "en": "Mississippi, 1933, in the depths of the Depression: the paths of several women cross, among them an orphan girl and a young woman whose family may lose its home over back taxes.",
+    "it": "Mississippi, 1933, nel pieno della Grande Depressione: si incrociano le strade di diverse donne, tra cui un’orfana e una giovane la cui famiglia rischia di perdere la casa per debiti fiscali.",
+    "fr": "Mississippi, 1933, en pleine Grande Dépression : les chemins de plusieurs femmes se croisent, dont une orpheline et une jeune femme dont la famille risque de perdre sa maison pour arriérés d’impôts.",
+    "es": "Misisipi, 1933, en plena Gran Depresión: se cruzan los caminos de varias mujeres, entre ellas una huérfana y una joven cuya familia puede perder su casa por impuestos atrasados.",
+    "da": "Mississippi 1933 midt i den store depression: Flere kvinders veje krydses, blandt dem en forældreløs pige og en ung kvinde, hvis familie risikerer at miste huset på grund af skattegæld.",
+    "sv": "Mississippi 1933, mitt i den stora depressionen: Flera kvinnors vägar korsas, bland dem en föräldralös flicka och en ung kvinna vars familj kan förlora huset på grund av skatteskulder.",
+    "no": "Mississippi 1933, midt i den store depresjonen: Flere kvinners veier krysses, blant dem en foreldreløs jente og en ung kvinne hvis familie kan miste huset på grunn av skattegjeld."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Sarah J. Maas",
+   "titel": "A Court of Splintered Harmony",
+   "kat": "fantasy",
+   "info": "Romantasy, A Court of Thorns and Roses, book 6",
+   "kurz": {
+    "de": "Sechster Band der ACOTAR-Reihe: Das Feenreich Prythian erholt sich noch vom Krieg, als der Nachthof sich gegen die neue Bedrohung durch Koschei den Unsterblichen wappnen muss.",
+    "en": "Sixth ACOTAR book: the faerie realm of Prythian is still recovering from war when the Night Court must prepare for a new threat from Koschei the Deathless.",
+    "it": "Sesto volume della saga ACOTAR: il regno fatato di Prythian si sta ancora riprendendo dalla guerra quando la Corte della Notte deve prepararsi alla minaccia di Koschei l’Immortale.",
+    "fr": "Sixième tome d’ACOTAR : le royaume féerique de Prythian se remet à peine de la guerre lorsque la Cour de la Nuit doit faire face à la menace de Koschei l’Immortel.",
+    "es": "Sexto libro de ACOTAR: el reino feérico de Prythian aún se recupera de la guerra cuando la Corte Noche debe prepararse ante la amenaza de Koschei el Inmortal.",
+    "da": "Sjette bog i ACOTAR-serien: Fe-riget Prythian er stadig ved at komme sig efter krigen, da Natthoffet må ruste sig mod en ny trussel fra Kosjej den Udødelige.",
+    "sv": "Sjätte boken i ACOTAR-serien: Älvriket Prythian håller fortfarande på att återhämta sig efter kriget när Natthovet måste rusta sig mot ett nytt hot från Kosjtjej den odödlige.",
+    "no": "Sjette bok i ACOTAR-serien: Alveriket Prythian er fortsatt i ferd med å komme seg etter krigen når Natthoffet må ruste seg mot en ny trussel fra Kosjtsjej den udødelige."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Julie Soto",
+   "titel": "Vine of Hearts",
+   "kat": "fantasy",
+   "info": "Romantasy, Evermore trilogy, book 2",
+   "kurz": {
+    "de": "Zweiter Band der Evermore-Trilogie: Briony muss der Frau dienen, die ihre Familie verraten hat, teilt zum Schutz ihre Magie mit einem früheren Feind und spioniert heimlich für die Rebellion.",
+    "en": "Second Evermore book: Briony must serve the woman who betrayed her family, shares her magic with a former enemy for protection and secretly spies for the rebellion.",
+    "it": "Secondo volume della trilogia di Evermore: Briony deve servire la donna che ha tradito la sua famiglia, condivide la sua magia con un ex nemico e spia in segreto per la ribellione.",
+    "fr": "Deuxième tome de la trilogie Evermore : Briony doit servir la femme qui a trahi sa famille, partage sa magie avec un ancien ennemi pour se protéger et espionne en secret pour la rébellion.",
+    "es": "Segundo libro de la trilogía Evermore: Briony debe servir a la mujer que traicionó a su familia, comparte su magia con un antiguo enemigo y espía en secreto para la rebelión.",
+    "da": "Anden bog i Evermore-trilogien: Briony må tjene kvinden, der forrådte hendes familie, deler sin magi med en tidligere fjende og spionerer i hemmelighed for oprøret.",
+    "sv": "Andra boken i Evermore-trilogin: Briony måste tjäna kvinnan som förrådde hennes familj, delar sin magi med en före detta fiende och spionerar i hemlighet åt upproret.",
+    "no": "Andre bok i Evermore-trilogien: Briony må tjene kvinnen som forrådte familien hennes, deler magien sin med en tidligere fiende og spionerer i hemmelighet for opprøret."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Mary Beth Keane",
+   "titel": "Whale Harbor",
+   "kat": "roman",
+   "info": "Family saga",
+   "kurz": {
+    "de": "Familiensaga, die in den 1960ern in einem Fischerdorf in Connemara beginnt: Ein Bruder wandert nach Montana aus, und das spätere Verschwinden seines jüngeren Bruders prägt die Familie über Jahrzehnte.",
+    "en": "Family saga that begins in a Connemara fishing village in the 1960s: one brother emigrates to Montana, and his younger brother’s later disappearance shapes the family for decades.",
+    "it": "Saga familiare che inizia negli anni Sessanta in un villaggio di pescatori del Connemara: un fratello emigra in Montana e la successiva scomparsa del fratello minore segna la famiglia per decenni.",
+    "fr": "Saga familiale qui débute dans les années 1960 dans un village de pêcheurs du Connemara : un frère émigre dans le Montana, et la disparition ultérieure de son cadet marque la famille pendant des décennies.",
+    "es": "Saga familiar que comienza en los años sesenta en un pueblo pesquero de Connemara: un hermano emigra a Montana y la posterior desaparición de su hermano menor marca a la familia durante décadas.",
+    "da": "Familiesaga, der begynder i 1960’erne i en fiskerlandsby i Connemara: En bror udvandrer til Montana, og hans lillebrors senere forsvinden præger familien i årtier.",
+    "sv": "Familjesaga som börjar på 1960-talet i ett fiskeläge i Connemara: En bror emigrerar till Montana, och hans lillebrors senare försvinnande präglar familjen i årtionden.",
+    "no": "Familiesaga som begynner på 1960-tallet i et fiskevær i Connemara: En bror utvandrer til Montana, og lillebrorens senere forsvinning preger familien i tiår."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 6,
+   "autor": "John Grisham",
+   "titel": "The French Illusion",
+   "kat": "krimi",
+   "info": "Suspense thriller",
+   "kurz": {
+    "de": "Die Flitterwochen eines jungen Paares in Paris und Südfrankreich enden mit einer Entführung; die Suche führt durch mehrere Länder und ruft FBI, CIA und den französischen Geheimdienst auf den Plan.",
+    "en": "A young couple’s honeymoon in Paris and the French countryside ends in a kidnapping; the search spans several countries and draws in the FBI, the CIA and French intelligence.",
+    "it": "La luna di miele di una giovane coppia tra Parigi e la campagna francese finisce con un rapimento; le ricerche attraversano più paesi e coinvolgono FBI, CIA e servizi segreti francesi.",
+    "fr": "La lune de miel d’un jeune couple entre Paris et la campagne française tourne à l’enlèvement ; les recherches traversent plusieurs pays et mobilisent le FBI, la CIA et le renseignement français.",
+    "es": "La luna de miel de una joven pareja en París y la campiña francesa termina en un secuestro; la búsqueda cruza varios países e involucra al FBI, la CIA y los servicios secretos franceses.",
+    "da": "Et ungt pars hvedebrødsdage i Paris og på det franske landet ender med en kidnapning; eftersøgningen går gennem flere lande og involverer FBI, CIA og fransk efterretningstjeneste.",
+    "sv": "Ett ungt pars smekmånad i Paris och på franska landsbygden slutar med en kidnappning; sökandet går genom flera länder och drar in FBI, CIA och fransk underrättelsetjänst.",
+    "no": "Et ungt pars bryllupsreise i Paris og på den franske landsbygda ender med en kidnapping; letingen går gjennom flere land og involverer FBI, CIA og fransk etterretning."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Matt Dinniman",
+   "titel": "Dungeon Crawler Carl",
+   "kat": "fantasy",
+   "info": "LitRPG, Dungeon Crawler Carl, book 1",
+   "kurz": {
+    "de": "Auftakt der LitRPG-Reihe: Nach dem Verschwinden fast aller Menschen müssen Carl und die Katze seiner Ex-Freundin in einem Verlies überleben, das als außerirdische Spielshow übertragen wird.",
+    "en": "First book of the LitRPG series: after most of humanity vanishes, Carl and his ex-girlfriend’s cat must survive a dungeon broadcast as an alien game show.",
+    "it": "Primo libro della serie LitRPG: dopo la scomparsa di quasi tutta l’umanità, Carl e la gatta della sua ex devono sopravvivere in un dungeon trasmesso come un gioco televisivo alieno.",
+    "fr": "Premier tome de la série LitRPG : après la disparition de presque toute l’humanité, Carl et la chatte de son ex doivent survivre dans un donjon diffusé comme un jeu télévisé extraterrestre.",
+    "es": "Primer libro de la serie LitRPG: tras desaparecer casi toda la humanidad, Carl y la gata de su exnovia deben sobrevivir en una mazmorra retransmitida como un concurso alienígena.",
+    "da": "Første bog i LitRPG-serien: Efter at næsten hele menneskeheden er forsvundet, må Carl og hans ekskærestes kat overleve i et fangehul, der sendes som et rumvæsen-gameshow.",
+    "sv": "Första boken i LitRPG-serien: Sedan nästan hela mänskligheten försvunnit måste Carl och hans exflickväns katt överleva i en fängelsehåla som sänds som en utomjordisk tävlingsshow.",
+    "no": "Første bok i LitRPG-serien: Etter at nesten hele menneskeheten er forsvunnet, må Carl og eks-kjærestens katt overleve i et fangehull som sendes som et utenomjordisk gameshow."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 8,
+   "autor": "Sally Hepworth",
+   "titel": "Mad Mabel",
+   "kat": "krimi",
+   "info": "Domestic thriller",
+   "kurz": {
+    "de": "Eine 81-jährige Witwe in Melbourne verbirgt seit Jahrzehnten, dass sie einst als jüngste verurteilte Mörderin Australiens galt; als eine Nachbarin tot aufgefunden wird, holt sie die Vergangenheit ein.",
+    "en": "An 81-year-old Melbourne widow has hidden for decades that she was once Australia’s youngest convicted murderer; when a neighbour is found dead, her past catches up with her.",
+    "it": "Una vedova di 81 anni di Melbourne nasconde da decenni di essere stata la più giovane assassina condannata d’Australia; quando una vicina viene trovata morta, il passato torna a galla.",
+    "fr": "Une veuve de 81 ans à Melbourne cache depuis des décennies qu’elle fut la plus jeune meurtrière condamnée d’Australie ; quand une voisine est retrouvée morte, son passé la rattrape.",
+    "es": "Una viuda de 81 años de Melbourne oculta desde hace décadas que fue la asesina condenada más joven de Australia; cuando una vecina aparece muerta, el pasado la alcanza.",
+    "da": "En 81-årig enke i Melbourne har i årtier skjult, at hun engang var Australiens yngste dømte morder; da en nabo findes død, indhenter fortiden hende.",
+    "sv": "En 81-årig änka i Melbourne har i årtionden dolt att hon en gång var Australiens yngsta dömda mördare; när en granne hittas död hinner det förflutna ikapp henne.",
+    "no": "En 81 år gammel enke i Melbourne har i tiår skjult at hun en gang var Australias yngste dømte morder; da en nabo blir funnet død, innhenter fortiden henne."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 9,
+   "autor": "Rebecca Yarros",
+   "titel": "Peculiar Stars",
+   "kat": "roman",
+   "info": "Contemporary romance",
+   "kurz": {
+    "de": "Auf dem Weg zu ihrer Verlobungsfeier gerät eine junge Frau in einen Wirbelsturm und strandet 18 Monate auf einer Insel; der Roman wechselt zwischen Überleben und dem Medienrummel nach ihrer Rettung.",
+    "en": "On the way to her engagement party a young woman is caught in a cyclone and stranded on an island for 18 months; the novel alternates between survival and the media frenzy after her rescue.",
+    "it": "Diretta alla sua festa di fidanzamento, una giovane donna finisce in un ciclone e resta naufraga su un’isola per 18 mesi; il romanzo alterna la sopravvivenza al clamore mediatico dopo il salvataggio.",
+    "fr": "En route vers ses fiançailles, une jeune femme est prise dans un cyclone et reste échouée 18 mois sur une île ; le roman alterne survie et tempête médiatique après son sauvetage.",
+    "es": "De camino a su fiesta de compromiso, una joven queda atrapada en un ciclón y varada 18 meses en una isla; la novela alterna la supervivencia con el revuelo mediático tras su rescate.",
+    "da": "På vej til sin forlovelsesfest kommer en ung kvinde ud for en cyklon og strander i 18 måneder på en ø; romanen veksler mellem overlevelse og mediestormen efter redningen.",
+    "sv": "På väg till sin förlovningsfest drabbas en ung kvinna av en cyklon och strandar i 18 månader på en ö; romanen växlar mellan överlevnad och mediestormen efter räddningen.",
+    "no": "På vei til forlovelsesfesten havner en ung kvinne i en syklon og blir strandet i 18 måneder på en øy; romanen veksler mellom overlevelse og mediestormen etter redningen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 10,
+   "autor": "Casey McQuiston",
+   "titel": "Red, White & Royal Blue: The Private Correspondence",
+   "kat": "roman",
+   "info": "Romance, novella, sequel to Red, White & Royal Blue",
+   "kurz": {
+    "de": "Fortsetzung von „Red, White & Royal Blue“ in Briefform: Die Liebesgeschichte zwischen dem Sohn einer US-Präsidentin und einem britischen Prinzen geht in Notizen und Briefen weiter.",
+    "en": "Epistolary sequel to Red, White & Royal Blue: the romance between the son of a US president and a British prince continues through notes and letters.",
+    "it": "Seguito epistolare di Red, White & Royal Blue: la storia d’amore tra il figlio di una presidente degli Stati Uniti e un principe britannico prosegue attraverso biglietti e lettere.",
+    "fr": "Suite épistolaire de Red, White & Royal Blue : l’histoire d’amour entre le fils d’une présidente américaine et un prince britannique se poursuit au fil de mots et de lettres.",
+    "es": "Continuación epistolar de Red, White & Royal Blue: el romance entre el hijo de una presidenta de EE. UU. y un príncipe británico sigue a través de notas y cartas.",
+    "da": "Fortsættelse af Red, White & Royal Blue i brevform: Kærlighedshistorien mellem en amerikansk præsidents søn og en britisk prins fortsætter i beskeder og breve.",
+    "sv": "Fortsättning på Red, White & Royal Blue i brevform: Kärlekshistorien mellan en amerikansk presidents son och en brittisk prins fortsätter i lappar och brev.",
+    "no": "Fortsettelse av Red, White & Royal Blue i brevform: Kjærlighetshistorien mellom sønnen til en amerikansk president og en britisk prins fortsetter i lapper og brev."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 11,
+   "autor": "Ariel Lawhon",
+   "titel": "The Pirate Queen",
+   "kat": "roman",
+   "info": "Historical novel",
+   "kurz": {
+    "de": "Roman über die historische Grace O’Malley, die im Irland des 16. Jahrhunderts als Clanführerin eine Flotte befehligt und ihr Land gegen die vordringende englische Krone verteidigt.",
+    "en": "A novel about the historical Grace O’Malley, a 16th-century Irish clan leader who commands a fleet and defends her land against the advancing English crown.",
+    "it": "Romanzo sulla storica Grace O’Malley, capo clan irlandese del XVI secolo che comanda una flotta e difende la sua terra dall’avanzata della corona inglese.",
+    "fr": "Roman sur la véritable Grace O’Malley, cheffe de clan irlandaise du XVIe siècle qui commande une flotte et défend ses terres face à l’avancée de la couronne anglaise.",
+    "es": "Novela sobre la histórica Grace O’Malley, jefa de clan irlandesa del siglo XVI que comanda una flota y defiende su tierra frente al avance de la corona inglesa.",
+    "da": "Roman om den historiske Grace O’Malley, irsk klanleder i 1500-tallet, der kommanderer en flåde og forsvarer sit land mod den fremrykkende engelske krone.",
+    "sv": "Roman om den historiska Grace O’Malley, irländsk klanledare på 1500-talet som för befäl över en flotta och försvarar sitt land mot den framryckande engelska kronan.",
+    "no": "Roman om den historiske Grace O’Malley, irsk klanleder på 1500-tallet som kommanderer en flåte og forsvarer landet sitt mot den fremrykkende engelske kronen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 12,
+   "autor": "Caro Claire Burke",
+   "titel": "Yesteryear",
+   "kat": "roman",
+   "info": "Satirical novel, debut",
+   "kurz": {
+    "de": "Satire: Eine „Tradwife“-Influencerin, die ihren Followern ein idyllisches Pionierleben verkauft, wacht plötzlich im Jahr 1805 auf und muss die echten Härten jener Zeit ertragen.",
+    "en": "Satire: a tradwife influencer who sells her followers an idyllic pioneer lifestyle suddenly wakes up in 1805 and has to face the real hardships of the era.",
+    "it": "Satira: un’influencer «tradwife» che vende ai follower un idilliaco stile di vita da pionieri si risveglia all’improvviso nel 1805 e deve affrontare le vere durezze dell’epoca.",
+    "fr": "Satire : une influenceuse « tradwife » qui vend à ses abonnés une vie de pionnière idyllique se réveille soudain en 1805 et doit affronter les vraies rigueurs de l’époque.",
+    "es": "Sátira: una influencer «tradwife» que vende a sus seguidores una idílica vida de pioneros despierta de pronto en 1805 y debe afrontar las verdaderas penurias de la época.",
+    "da": "Satire: En “tradwife”-influencer, der sælger sine følgere et idyllisk pionerliv, vågner pludselig op i år 1805 og må tåle tidens virkelige strabadser.",
+    "sv": "Satir: En ”tradwife”-influencer som säljer ett idylliskt pionjärliv till sina följare vaknar plötsligt upp år 1805 och måste stå ut med tidens verkliga umbäranden.",
+    "no": "Satire: En «tradwife»-influencer som selger følgerne et idyllisk pionerliv, våkner plutselig opp i år 1805 og må tåle tidens virkelige strabaser."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 13,
+   "autor": "Matt Dinniman",
+   "titel": "The Dungeon Anarchist's Cookbook",
+   "kat": "fantasy",
+   "info": "LitRPG, Dungeon Crawler Carl, book 3",
+   "kurz": {
+    "de": "Dritter Band der LitRPG-Reihe „Dungeon Crawler Carl“: Carl und Katze Donut kämpfen sich weiter durch die Ebenen der außerirdischen Verlies-Spielshow.",
+    "en": "Third Dungeon Crawler Carl book: Carl and Princess Donut the cat keep fighting their way down the levels of the alien dungeon game show.",
+    "it": "Terzo volume della serie LitRPG Dungeon Crawler Carl: Carl e la gatta Donut continuano a farsi strada tra i livelli del dungeon-spettacolo alieno.",
+    "fr": "Troisième tome de la série LitRPG Dungeon Crawler Carl : Carl et la chatte Donut poursuivent leur descente à travers les niveaux du donjon-spectacle extraterrestre.",
+    "es": "Tercer libro de la serie LitRPG Dungeon Crawler Carl: Carl y la gata Donut siguen abriéndose paso por los niveles de la mazmorra-concurso alienígena.",
+    "da": "Tredje bog i LitRPG-serien Dungeon Crawler Carl: Carl og katten Donut kæmper sig videre ned gennem niveauerne i rumvæsnernes fangehuls-gameshow.",
+    "sv": "Tredje boken i LitRPG-serien Dungeon Crawler Carl: Carl och katten Donut kämpar sig vidare nedåt genom nivåerna i den utomjordiska fängelsehåleshowen.",
+    "no": "Tredje bok i LitRPG-serien Dungeon Crawler Carl: Carl og katten Donut kjemper seg videre nedover nivåene i det utenomjordiske fangehull-gameshowet."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 14,
+   "autor": "Freida McFadden",
+   "titel": "The Witch",
+   "kat": "krimi",
+   "info": "Psychological thriller",
+   "kurz": {
+    "de": "Psychothriller: Eine Frau ohne Job und Wohnung zieht auf das alte Familienanwesen in Massachusetts, wo Unheimliches geschieht; ein zweiter Erzählstrang führt zurück ins Hexenjahr 1692.",
+    "en": "Psychological thriller: a woman who has lost her job and flat moves to her family’s old estate in Massachusetts, where eerie things happen; a second strand goes back to the witch-trial year 1692.",
+    "it": "Thriller psicologico: una donna rimasta senza lavoro né casa si trasferisce nella vecchia tenuta di famiglia in Massachusetts, dove accadono cose inquietanti; un secondo filone risale ai processi alle streghe del 1692.",
+    "fr": "Thriller psychologique : une femme sans emploi ni logement s’installe dans l’ancien domaine familial du Massachusetts, où d’étranges choses se produisent ; un second récit remonte aux procès des sorcières de 1692.",
+    "es": "Thriller psicológico: una mujer sin trabajo ni casa se muda a la vieja finca familiar en Massachusetts, donde ocurren cosas inquietantes; una segunda trama se remonta a los juicios de brujas de 1692.",
+    "da": "Psykologisk thriller: En kvinde uden job og bolig flytter ind på familiens gamle gods i Massachusetts, hvor uhyggelige ting sker; et andet spor går tilbage til hekseprocessernes år 1692.",
+    "sv": "Psykologisk thriller: En kvinna utan jobb och bostad flyttar till familjens gamla gods i Massachusetts, där kusliga saker händer; ett andra spår går tillbaka till häxprocessernas år 1692.",
+    "no": "Psykologisk thriller: En kvinne uten jobb og bolig flytter til familiens gamle gods i Massachusetts, der uhyggelige ting skjer; et annet spor går tilbake til hekseprosessenes år 1692."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 15,
+   "autor": "Rebecca Yarros",
+   "titel": "Threshing Day",
+   "kat": "fantasy",
+   "info": "Romantasy, Empyrean companion, 13 stories",
+   "kurz": {
+    "de": "Begleitband zur Empyrean-Reihe mit 13 illustrierten Erzählungen: Verschiedene Kadetten erleben am Basgiath War College den Tag, an dem sie sich mit einem Drachen verbinden wollen.",
+    "en": "Empyrean companion with 13 illustrated stories: different cadets at Basgiath War College face the day on which they try to bond with a dragon.",
+    "it": "Volume complementare alla saga Empyrean con 13 racconti illustrati: diversi cadetti del Basgiath War College vivono il giorno in cui cercano di legarsi a un drago.",
+    "fr": "Volume compagnon de la saga Empyrée avec 13 récits illustrés : différents cadets du Basgiath War College vivent le jour où ils tentent de se lier à un dragon.",
+    "es": "Libro complementario de la saga Empíreo con 13 relatos ilustrados: varios cadetes del Basgiath War College viven el día en que intentan vincularse con un dragón.",
+    "da": "Ledsagerbog til Empyrean-serien med 13 illustrerede fortællinger: Forskellige kadetter på Basgiath War College oplever dagen, hvor de forsøger at knytte sig til en drage.",
+    "sv": "Följebok till Empyrean-serien med 13 illustrerade berättelser: Olika kadetter vid Basgiath War College upplever dagen då de försöker knyta band till en drake.",
+    "no": "Følgebok til Empyrean-serien med 13 illustrerte fortellinger: Ulike kadetter ved Basgiath War College opplever dagen da de prøver å knytte seg til en drage."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Sylvester Stallone",
+   "titel": "The Steps",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Sylvester Stallone erzählt von seinem ungewöhnlichen Weg zum Erfolg.",
+    "en": "Sylvester Stallone describes his unconventional path to success.",
+    "it": "Sylvester Stallone racconta il suo percorso insolito verso il successo.",
+    "fr": "Sylvester Stallone raconte son chemin atypique vers le succès.",
+    "es": "Sylvester Stallone cuenta su camino poco convencional hacia el éxito.",
+    "da": "Sylvester Stallone fortæller om sin usædvanlige vej til succes.",
+    "sv": "Sylvester Stallone berättar om sin ovanliga väg till framgång.",
+    "no": "Sylvester Stallone forteller om sin uvanlige vei til suksess."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Bob Woodward",
+   "titel": "Secrets",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Der Watergate-Reporter blickt auf seine Laufbahn zurück – von Jugend und Marinezeit über die Washington Post bis zu Jahrzehnten der Recherche über Präsidenten, Geheimdienste und Gerichte.",
+    "en": "The Watergate reporter looks back on his career – from his youth and Navy years to the Washington Post and decades of reporting on presidents, intelligence agencies and courts.",
+    "it": "Il reporter del Watergate ripercorre la sua carriera: dalla giovinezza e dalla Marina al Washington Post, fino a decenni di inchieste su presidenti, servizi segreti e tribunali.",
+    "fr": "Le journaliste du Watergate revient sur sa carrière : de sa jeunesse et de la Marine au Washington Post, puis des décennies d’enquêtes sur les présidents, le renseignement et la justice.",
+    "es": "El periodista del Watergate repasa su carrera: de su juventud y la Marina al Washington Post y décadas de investigación sobre presidentes, servicios de inteligencia y tribunales.",
+    "da": "Watergate-journalisten ser tilbage på sin karriere – fra ungdom og flådetjeneste til Washington Post og årtiers research om præsidenter, efterretningstjenester og domstole.",
+    "sv": "Watergate-reportern blickar tillbaka på sin karriär – från ungdom och flottan till Washington Post och årtionden av granskning av presidenter, underrättelsetjänster och domstolar.",
+    "no": "Watergate-journalisten ser tilbake på karrieren sin – fra ungdom og marinetjeneste til Washington Post og tiår med graving i presidenter, etterretning og domstoler."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Rachel Maddow",
+   "titel": "Department of Fate",
+   "kat": "sachbuch",
+   "info": "History",
+   "kurz": {
+    "de": "Geschichte des US-Justizministeriums über rund 150 Jahre: mal Schutzschild für Bürgerrechte und Demokratie, mal Werkzeug politischen Missbrauchs – vom Ku-Klux-Klan bis in die Gegenwart.",
+    "en": "A history of the US Justice Department over some 150 years: at times a shield for civil rights and democracy, at times a tool of political abuse – from the Ku Klux Klan to the present.",
+    "it": "Storia del Dipartimento di Giustizia USA in circa 150 anni: a volte scudo dei diritti civili e della democrazia, a volte strumento di abuso politico, dal Ku Klux Klan a oggi.",
+    "fr": "Histoire du ministère américain de la Justice sur quelque 150 ans : tantôt rempart des droits civiques et de la démocratie, tantôt instrument d’abus politiques, du Ku Klux Klan à nos jours.",
+    "es": "Historia del Departamento de Justicia de EE. UU. durante unos 150 años: a veces escudo de los derechos civiles y la democracia, a veces herramienta de abuso político, del Ku Klux Klan a hoy.",
+    "da": "Det amerikanske justitsministeriums historie gennem cirka 150 år: til tider et værn for borgerrettigheder og demokrati, til tider et redskab for politisk misbrug – fra Ku Klux Klan til i dag.",
+    "sv": "Det amerikanska justitiedepartementets historia under omkring 150 år: ibland ett skydd för medborgerliga rättigheter och demokrati, ibland ett verktyg för politiskt missbruk – från Ku Klux Klan till i dag.",
+    "no": "Det amerikanske justisdepartementets historie gjennom rundt 150 år: til tider et vern for borgerrettigheter og demokrati, til tider et redskap for politisk misbruk – fra Ku Klux Klan til i dag."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Collin Gosselin",
+   "titel": "In the Shadow of Eight",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Einer der Sechslinge aus der Reality-Serie „Jon & Kate Plus 8“ schildert, wie er seine Kindheit hinter der Fernsehfassade erlebt hat und wie er sich davon gelöst hat.",
+    "en": "One of the sextuplets from the reality show Jon & Kate Plus 8 describes his childhood behind the TV image and how he broke away from it.",
+    "it": "Uno dei sestuplici del reality «Jon & Kate Plus 8» racconta la sua infanzia dietro la facciata televisiva e come se ne è liberato.",
+    "fr": "L’un des sextuplés de l’émission de téléréalité « Jon & Kate Plus 8 » raconte son enfance derrière l’image télévisée et comment il s’en est affranchi.",
+    "es": "Uno de los sextillizos del reality «Jon & Kate Plus 8» relata su infancia tras la fachada televisiva y cómo logró liberarse de ella.",
+    "da": "En af seksdobbelterne fra realityserien “Jon & Kate Plus 8” fortæller om sin barndom bag tv-facaden, og hvordan han brød fri.",
+    "sv": "En av sexlingarna från realityserien ”Jon & Kate Plus 8” berättar om sin barndom bakom tv-fasaden och hur han tog sig loss.",
+    "no": "En av seksburingene fra realityserien «Jon & Kate Plus 8» forteller om barndommen bak tv-fasaden og hvordan han brøt løs."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Joe Biden",
+   "titel": "Promise Me, America",
+   "kat": "sachbuch",
+   "info": "Political memoir",
+   "kurz": {
+    "de": "Joe Biden blickt auf seine Präsidentschaft zurück: Pandemie und die Zeit nach dem 6. Januar, große Gesetzespakete, Außenpolitik zu NATO und Ukraine bis zum Rückzug aus dem Wahlkampf 2024.",
+    "en": "Joe Biden looks back on his presidency: the pandemic and the aftermath of January 6, major legislation, foreign policy on NATO and Ukraine, up to his withdrawal from the 2024 race.",
+    "it": "Joe Biden ripercorre la sua presidenza: pandemia e dopo 6 gennaio, grandi leggi, politica estera su NATO e Ucraina, fino al ritiro dalla corsa del 2024.",
+    "fr": "Joe Biden revient sur sa présidence : pandémie et lendemain du 6 janvier, grandes lois, politique étrangère sur l’OTAN et l’Ukraine, jusqu’à son retrait de la course de 2024.",
+    "es": "Joe Biden repasa su presidencia: la pandemia y lo que siguió al 6 de enero, grandes leyes, política exterior sobre la OTAN y Ucrania, hasta su retirada de la carrera de 2024.",
+    "da": "Joe Biden ser tilbage på sin præsidentperiode: pandemien og tiden efter 6. januar, store lovpakker, udenrigspolitik om NATO og Ukraine og tilbagetrækningen fra valgkampen i 2024.",
+    "sv": "Joe Biden blickar tillbaka på sin tid som president: pandemin och tiden efter 6 januari, stora lagpaket, utrikespolitik om Nato och Ukraina fram till att han drog sig ur valet 2024.",
+    "no": "Joe Biden ser tilbake på presidentperioden sin: pandemien og tiden etter 6. januar, store lovpakker, utenrikspolitikk om NATO og Ukraina, fram til han trakk seg fra valgkampen i 2024."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 6,
+   "autor": "Chris Wallace, Mitch Weiss",
+   "titel": "Countdown Battle of the Bulge",
+   "kat": "sachbuch",
+   "info": "Military history",
+   "kurz": {
+    "de": "Tag-für-Tag-Darstellung der Ardennenoffensive 1944/45 aus alliierter und deutscher Sicht – von Generälen wie Eisenhower und Patton bis zu einfachen Soldaten.",
+    "en": "A day-by-day account of the 1944–45 Ardennes offensive from Allied and German perspectives – from generals such as Eisenhower and Patton to ordinary soldiers.",
+    "it": "Racconto giorno per giorno dell’offensiva delle Ardenne del 1944-45 dal punto di vista alleato e tedesco, dai generali come Eisenhower e Patton ai soldati semplici.",
+    "fr": "Récit au jour le jour de l’offensive des Ardennes de 1944-45, côtés allié et allemand – des généraux comme Eisenhower et Patton aux simples soldats.",
+    "es": "Relato día a día de la ofensiva de las Ardenas de 1944-45 desde el lado aliado y el alemán, de generales como Eisenhower y Patton a soldados rasos.",
+    "da": "Dag-for-dag-skildring af Ardenneroffensiven 1944–45 fra allieret og tysk side – fra generaler som Eisenhower og Patton til menige soldater.",
+    "sv": "Dag-för-dag-skildring av Ardenneroffensiven 1944–45 ur allierat och tyskt perspektiv – från generaler som Eisenhower och Patton till vanliga soldater.",
+    "no": "Dag-for-dag-skildring av Ardenneroffensiven 1944–45 fra alliert og tysk side – fra generaler som Eisenhower og Patton til vanlige soldater."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 7,
+   "autor": "Craig Fehrman",
+   "titel": "This Vast Enterprise",
+   "kat": "sachbuch",
+   "info": "History",
+   "kurz": {
+    "de": "Neue Geschichte der Lewis-und-Clark-Expedition, erzählt aus vielen Blickwinkeln – darunter Sacagawea, York und indigene Anführer – auf Grundlage von Archiven und mündlicher Überlieferung.",
+    "en": "A new history of the Lewis and Clark expedition told from many perspectives – including Sacagawea, York and Native leaders – drawing on archives and oral histories.",
+    "it": "Nuova storia della spedizione di Lewis e Clark raccontata da molti punti di vista, tra cui Sacagawea, York e capi nativi, basata su archivi e tradizioni orali.",
+    "fr": "Nouvelle histoire de l’expédition Lewis et Clark racontée sous de multiples angles – dont Sacagawea, York et des chefs autochtones – à partir d’archives et de traditions orales.",
+    "es": "Nueva historia de la expedición de Lewis y Clark contada desde muchas perspectivas, entre ellas Sacagawea, York y líderes nativos, a partir de archivos y tradición oral.",
+    "da": "Ny historie om Lewis og Clark-ekspeditionen fortalt fra mange vinkler – blandt andre Sacagawea, York og oprindelige ledere – på grundlag af arkiver og mundtlig overlevering.",
+    "sv": "Ny historia om Lewis och Clark-expeditionen berättad ur många perspektiv – bland andra Sacagawea, York och urfolksledare – utifrån arkiv och muntlig tradition.",
+    "no": "Ny historie om Lewis og Clark-ekspedisjonen fortalt fra mange vinkler – blant andre Sacagawea, York og urfolksledere – basert på arkiver og muntlig overlevering."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 8,
+   "autor": "David Hume Kennerly",
+   "titel": "In the Room",
+   "kat": "sachbuch",
+   "info": "Photography",
+   "kurz": {
+    "de": "Bildband des Pulitzer-Preisträgers: Fotografien aus rund sechs Jahrzehnten Zeitgeschichte, vom Vietnamkrieg über das Weiße Haus unter Ford bis zum 11. September und jüngsten Wahlen.",
+    "en": "Photo book by the Pulitzer winner: pictures from some six decades of history, from the Vietnam War and the Ford White House to 9/11 and recent elections.",
+    "it": "Libro fotografico del premio Pulitzer: immagini di circa sei decenni di storia, dalla guerra del Vietnam alla Casa Bianca di Ford fino all’11 settembre e alle elezioni recenti.",
+    "fr": "Livre de photos du lauréat du Pulitzer : six décennies d’histoire, de la guerre du Vietnam à la Maison-Blanche de Ford, jusqu’au 11-Septembre et aux élections récentes.",
+    "es": "Libro de fotografía del ganador del Pulitzer: unas seis décadas de historia, de la guerra de Vietnam y la Casa Blanca de Ford al 11-S y elecciones recientes.",
+    "da": "Fotobog af Pulitzer-vinderen: billeder fra omkring seks årtiers historie, fra Vietnamkrigen og Det Hvide Hus under Ford til 11. september og nylige valg.",
+    "sv": "Fotobok av Pulitzerpristagaren: bilder från omkring sex decenniers historia, från Vietnamkriget och Vita huset under Ford till 11 september och de senaste valen.",
+    "no": "Fotobok av Pulitzer-vinneren: bilder fra rundt seks tiår med historie, fra Vietnamkrigen og Det hvite hus under Ford til 11. september og nylige valg."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 9,
+   "autor": "Adam Grant",
+   "titel": "Vibe",
+   "kat": "sachbuch",
+   "info": "Psychology",
+   "kurz": {
+    "de": "Der Organisationspsychologe ordnet Beziehungen in vier Typen und untersucht, wie Verbindungen zu einzelnen Menschen und in Gruppen entstehen und gestärkt werden können.",
+    "en": "The organizational psychologist sorts relationships into four types and explores how connections with individuals and within groups form and can be strengthened.",
+    "it": "Lo psicologo delle organizzazioni suddivide le relazioni in quattro tipi ed esamina come nascono e si rafforzano i legami con le singole persone e nei gruppi.",
+    "fr": "Le psychologue des organisations classe les relations en quatre types et examine comment naissent et se renforcent les liens avec les individus et au sein des groupes.",
+    "es": "El psicólogo organizacional clasifica las relaciones en cuatro tipos y analiza cómo surgen y se fortalecen los vínculos con personas concretas y en grupos.",
+    "da": "Organisationspsykologen inddeler relationer i fire typer og undersøger, hvordan forbindelser til enkeltpersoner og i grupper opstår og kan styrkes.",
+    "sv": "Organisationspsykologen delar in relationer i fyra typer och undersöker hur band till enskilda människor och i grupper uppstår och kan stärkas.",
+    "no": "Organisasjonspsykologen deler relasjoner inn i fire typer og undersøker hvordan bånd til enkeltpersoner og i grupper oppstår og kan styrkes."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 10,
+   "autor": "Patrick Radden Keefe",
+   "titel": "London Falling",
+   "kat": "sachbuch",
+   "info": "True crime",
+   "kurz": {
+    "de": "Recherche zum ungeklärten Tod eines 19-Jährigen in der Themse im Jahr 2019: die Suche seiner Eltern nach Antworten und ein Blick in Londons Welt aus Reichtum, Kriminalität und Verschwiegenheit.",
+    "en": "An investigation into the unexplained death of a 19-year-old in the Thames in 2019: his parents’ search for answers and a look at London’s world of wealth, crime and secrecy.",
+    "it": "Inchiesta sulla morte inspiegata di un diciannovenne nel Tamigi nel 2019: la ricerca di risposte dei genitori e uno sguardo sulla Londra di ricchezza, crimine e segretezza.",
+    "fr": "Enquête sur la mort inexpliquée d’un jeune de 19 ans dans la Tamise en 2019 : la quête de réponses de ses parents et un regard sur le Londres de l’argent, du crime et du secret.",
+    "es": "Investigación sobre la muerte sin aclarar de un joven de 19 años en el Támesis en 2019: la búsqueda de respuestas de sus padres y una mirada al Londres de riqueza, crimen y secreto.",
+    "da": "Undersøgelse af en 19-årigs uopklarede død i Themsen i 2019: forældrenes jagt på svar og et blik ind i Londons verden af rigdom, kriminalitet og hemmelighedskræmmeri.",
+    "sv": "Granskning av en 19-årings ouppklarade död i Themsen 2019: föräldrarnas sökande efter svar och en inblick i Londons värld av rikedom, brottslighet och hemlighetsmakeri.",
+    "no": "Granskning av en 19-årings uoppklarte død i Themsen i 2019: foreldrenes leting etter svar og et innblikk i Londons verden av rikdom, kriminalitet og hemmelighold."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 11,
+   "autor": "Martha MacCallum",
+   "titel": "The Book of Valor",
+   "kat": "sachbuch",
+   "info": "History",
+   "kurz": {
+    "de": "Chronologisch geordnete Geschichten amerikanischen Mutes von der Mayflower bis Afghanistan, oft aus Sicht der Beteiligten und nach Themen wie Opferbereitschaft und Tapferkeit gegliedert.",
+    "en": "Stories of American courage in chronological order, from the Mayflower to Afghanistan, often told through those who were there and grouped by themes such as sacrifice and gallantry.",
+    "it": "Storie di coraggio americano in ordine cronologico, dalla Mayflower all’Afghanistan, spesso raccontate da chi c’era e raggruppate per temi come sacrificio e valore.",
+    "fr": "Récits du courage américain dans l’ordre chronologique, du Mayflower à l’Afghanistan, souvent vus par les témoins et regroupés par thèmes comme le sacrifice et la bravoure.",
+    "es": "Historias de valentía estadounidense en orden cronológico, del Mayflower a Afganistán, a menudo contadas por sus protagonistas y agrupadas por temas como el sacrificio y el arrojo.",
+    "da": "Fortællinger om amerikansk mod i kronologisk rækkefølge, fra Mayflower til Afghanistan, ofte set gennem de involverede og ordnet efter temaer som offervilje og tapperhed.",
+    "sv": "Berättelser om amerikanskt mod i kronologisk ordning, från Mayflower till Afghanistan, ofta ur deltagarnas perspektiv och ordnade efter teman som uppoffring och tapperhet.",
+    "no": "Fortellinger om amerikansk mot i kronologisk rekkefølge, fra Mayflower til Afghanistan, ofte sett gjennom de involverte og ordnet etter temaer som offervilje og tapperhet."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 12,
+   "autor": "Jonathan Haidt",
+   "titel": "The Anxious Generation",
+   "kat": "sachbuch",
+   "info": "Social psychology",
+   "kurz": {
+    "de": "Der Sozialpsychologe untersucht, wie Smartphones und soziale Medien die Kindheit verändert haben, und bringt dies mit der Zunahme psychischer Probleme bei Jugendlichen in Verbindung.",
+    "en": "The social psychologist examines how smartphones and social media have reshaped childhood and links this to the rise in mental-health problems among young people.",
+    "it": "Lo psicologo sociale analizza come smartphone e social media abbiano trasformato l’infanzia e collega questo cambiamento all’aumento dei disturbi psichici tra i giovani.",
+    "fr": "Le psychologue social examine comment smartphones et réseaux sociaux ont transformé l’enfance et relie ce changement à la hausse des troubles psychiques chez les jeunes.",
+    "es": "El psicólogo social analiza cómo los smartphones y las redes sociales han transformado la infancia y lo relaciona con el aumento de los problemas de salud mental en los jóvenes.",
+    "da": "Socialpsykologen undersøger, hvordan smartphones og sociale medier har ændret barndommen, og forbinder det med stigningen i psykiske problemer blandt unge.",
+    "sv": "Socialpsykologen undersöker hur smartphones och sociala medier har förändrat barndomen och kopplar det till ökningen av psykisk ohälsa bland unga.",
+    "no": "Sosialpsykologen undersøker hvordan smarttelefoner og sosiale medier har endret barndommen, og knytter det til økningen i psykiske plager blant unge."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 13,
+   "autor": "Charles Spencer",
+   "titel": "Swan Song",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Charles Spencer schreibt über seine Schwester Diana.",
+    "en": "Charles Spencer writes about his sister Diana.",
+    "it": "Charles Spencer scrive di sua sorella Diana.",
+    "fr": "Charles Spencer écrit sur sa sœur Diana.",
+    "es": "Charles Spencer escribe sobre su hermana Diana.",
+    "da": "Charles Spencer skriver om sin søster Diana.",
+    "sv": "Charles Spencer skriver om sin syster Diana.",
+    "no": "Charles Spencer skriver om sin søster Diana."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 14,
+   "autor": "Samuel A. Alito Jr.",
+   "titel": "So Ordered",
+   "kat": "sachbuch",
+   "info": "Law and politics",
+   "kurz": {
+    "de": "Der Richter am Supreme Court erläutert seine originalistische Auslegung der Verfassung, plädiert für Meinungs- und Religionsfreiheit und denkt über Glauben, Recht und amerikanische Kultur nach.",
+    "en": "The Supreme Court justice explains his originalist reading of the Constitution, argues for free speech and religious liberty and reflects on faith, law and American culture.",
+    "it": "Il giudice della Corte Suprema illustra la sua lettura originalista della Costituzione, difende la libertà di parola e di religione e riflette su fede, diritto e cultura americana.",
+    "fr": "Le juge de la Cour suprême expose sa lecture originaliste de la Constitution, défend la liberté d’expression et de religion et réfléchit à la foi, au droit et à la culture américaine.",
+    "es": "El juez del Tribunal Supremo explica su lectura originalista de la Constitución, defiende la libertad de expresión y religiosa y reflexiona sobre fe, derecho y cultura estadounidense.",
+    "da": "Højesteretsdommeren forklarer sin originalistiske tolkning af forfatningen, argumenterer for ytrings- og religionsfrihed og reflekterer over tro, ret og amerikansk kultur.",
+    "sv": "Domaren i Högsta domstolen förklarar sin originalistiska tolkning av konstitutionen, argumenterar för yttrande- och religionsfrihet och reflekterar över tro, rätt och amerikansk kultur.",
+    "no": "Høyesterettsdommeren forklarer sin originalistiske tolkning av grunnloven, argumenterer for ytrings- og religionsfrihet og reflekterer over tro, rett og amerikansk kultur."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 15,
+   "autor": "Trisha Paytas",
+   "titel": "Crying on the Kitchen Floor",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Eine der ersten Internet-Influencerinnen erzählt von ihrem Weg aus Illinois nach Hollywood, von Reality-TV und schwierigen Lebensphasen – und von der Suche nach innerem Frieden statt Ruhm.",
+    "en": "One of the earliest internet influencers recounts her path from Illinois to Hollywood, reality TV and hard times – and her search for inner peace rather than fame.",
+    "it": "Una delle prime influencer di internet racconta il suo percorso dall’Illinois a Hollywood, i reality e i momenti difficili, e la ricerca di pace interiore anziché fama.",
+    "fr": "L’une des premières influenceuses d’Internet raconte son parcours de l’Illinois à Hollywood, la téléréalité et les passages difficiles – et sa quête de paix intérieure plutôt que de célébrité.",
+    "es": "Una de las primeras influencers de internet cuenta su camino de Illinois a Hollywood, los realities y las etapas difíciles, y su búsqueda de paz interior en lugar de fama.",
+    "da": "En af de første internet-influencere fortæller om sin vej fra Illinois til Hollywood, reality-tv og svære perioder – og om jagten på indre ro frem for berømmelse.",
+    "sv": "En av de första internetinfluencerna berättar om sin väg från Illinois till Hollywood, reality-tv och svåra perioder – och om sökandet efter inre frid snarare än berömmelse.",
+    "no": "En av de første internett-influencerne forteller om veien fra Illinois til Hollywood, reality-tv og vanskelige perioder – og om jakten på indre ro framfor berømmelse."
+   }
+  }
+ ]
+}

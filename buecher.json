@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-14",
  "listen": {
   "belletristik": {
    "name": "Belletristik",
    "quelle": "SPIEGEL-Bestsellerliste Hardcover, wie bei jpc.de angezeigt",
-   "link": "https://www.spiegel.de/kultur/literatur/bestseller-buecher-belletristik-sachbuch-auf-spiegel-liste-a-458623.html"
+   "link": "https://jpc.de/jpcng/books"
   },
   "sachbuch": {
    "name": "Sachbuch",
@@ -130,24 +130,6 @@
   {
    "liste": "belletristik",
    "platz": 6,
-   "autor": "Martin Suter",
-   "titel": "Ein und Alles",
-   "kat": "roman",
-   "info": "Roman",
-   "kurz": {
-    "de": "Sascha kommt eines Abends nicht nach Hause, Mia sucht ihn. Liebesgeschichte und Krimi zugleich – mit der Frage, ob unser Bewusstsein den Tod überdauert.",
-    "en": "One evening Sascha does not come home and Mia searches for him. A love story and a crime novel at once – asking whether consciousness outlives death.",
-    "it": "Una sera Sascha non torna a casa e Mia lo cerca. Storia d'amore e giallo insieme, con la domanda se la coscienza sopravviva alla morte.",
-    "fr": "Un soir, Sascha ne rentre pas et Mia le cherche. Histoire d’amour et polar à la fois – avec la question de savoir si la conscience survit à la mort.",
-    "es": "Una noche Sascha no vuelve a casa y Mia lo busca. Historia de amor y novela policíaca a la vez, con la pregunta de si la conciencia sobrevive a la muerte.",
-    "da": "En aften kommer Sascha ikke hjem, og Mia leder efter ham. Kærlighedshistorie og krimi på én gang – med spørgsmålet om bevidstheden overlever døden.",
-    "sv": "En kväll kommer Sascha inte hem och Mia letar efter honom. Kärlekshistoria och deckare på samma gång – med frågan om medvetandet överlever döden.",
-    "no": "En kveld kommer ikke Sascha hjem, og Mia leter etter ham. Kjærlighetshistorie og krim på én gang – med spørsmålet om bevisstheten overlever døden."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 7,
    "autor": "Charlotte Link",
    "titel": "Kalte Tage",
    "kat": "krimi",
@@ -161,6 +143,24 @@
     "da": "Vinter i Scarborough: En ung kvinde mødes med en internetbekendtskab og kommer ikke hjem. Kriminalinspektør Kate Linville jagter en hensynsløs gerningsmand.",
     "sv": "Vinter i Scarborough: En ung kvinna träffar en nätbekantskap och kommer aldrig hem. Kriminalinspektör Kate Linville jagar en hänsynslös gärningsman.",
     "no": "Vinter i Scarborough: En ung kvinne møter en nettbekjentskap og kommer aldri hjem. Førstebetjent Kate Linville jakter på en hensynsløs gjerningsmann."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Martin Suter",
+   "titel": "Ein und Alles",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Sascha kommt eines Abends nicht nach Hause, Mia sucht ihn. Liebesgeschichte und Krimi zugleich – mit der Frage, ob unser Bewusstsein den Tod überdauert.",
+    "en": "One evening Sascha does not come home and Mia searches for him. A love story and a crime novel at once – asking whether consciousness outlives death.",
+    "it": "Una sera Sascha non torna a casa e Mia lo cerca. Storia d'amore e giallo insieme, con la domanda se la coscienza sopravviva alla morte.",
+    "fr": "Un soir, Sascha ne rentre pas et Mia le cherche. Histoire d’amour et polar à la fois – avec la question de savoir si la conscience survit à la mort.",
+    "es": "Una noche Sascha no vuelve a casa y Mia lo busca. Historia de amor y novela policíaca a la vez, con la pregunta de si la conciencia sobrevive a la muerte.",
+    "da": "En aften kommer Sascha ikke hjem, og Mia leder efter ham. Kærlighedshistorie og krimi på én gang – med spørgsmålet om bevidstheden overlever døden.",
+    "sv": "En kväll kommer Sascha inte hem och Mia letar efter honom. Kärlekshistoria och deckare på samma gång – med frågan om medvetandet överlever döden.",
+    "no": "En kveld kommer ikke Sascha hjem, og Mia leter etter ham. Kjærlighetshistorie og krim på én gang – med spørsmålet om bevisstheten overlever døden."
    }
   },
   {
@@ -202,24 +202,6 @@
   {
    "liste": "belletristik",
    "platz": 10,
-   "autor": "Clara Lösel",
-   "titel": "Ich dachte, sowas fühl nur ich",
-   "kat": "roman",
-   "info": "Belletristik",
-   "kurz": {
-    "de": "101 kurze Texte über Gefühle, die man oft für ganz allein die eigenen hält – das neue Buch nach „Wehe du gibst auf“.",
-    "en": "101 short texts about feelings we often think only we have – the new book after “Wehe du gibst auf”.",
-    "it": "101 brevi testi su sentimenti che spesso crediamo solo nostri – il nuovo libro dopo «Wehe du gibst auf».",
-    "fr": "101 textes courts sur des sentiments qu’on croit souvent être seul à éprouver – le nouveau livre après « Wehe du gibst auf ».",
-    "es": "101 textos breves sobre sentimientos que a menudo creemos solo nuestros: el nuevo libro tras «Wehe du gibst auf».",
-    "da": "101 korte tekster om følelser, man tit tror kun er ens egne – den nye bog efter »Wehe du gibst auf«.",
-    "sv": "101 korta texter om känslor man ofta tror att man är ensam om – den nya boken efter ”Wehe du gibst auf”.",
-    "no": "101 korte tekster om følelser man ofte tror bare er ens egne – den nye boken etter «Wehe du gibst auf»."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 11,
    "autor": "Dana Vowinckel",
    "titel": "Anton und Alma",
    "kat": "roman",
@@ -249,6 +231,24 @@
   },
   {
    "liste": "belletristik",
+   "platz": 11,
+   "autor": "Clara Lösel",
+   "titel": "Ich dachte, sowas fühl nur ich",
+   "kat": "roman",
+   "info": "Belletristik",
+   "kurz": {
+    "de": "101 kurze Texte über Gefühle, die man oft für ganz allein die eigenen hält – das neue Buch nach „Wehe du gibst auf“.",
+    "en": "101 short texts about feelings we often think only we have – the new book after “Wehe du gibst auf”.",
+    "it": "101 brevi testi su sentimenti che spesso crediamo solo nostri – il nuovo libro dopo «Wehe du gibst auf».",
+    "fr": "101 textes courts sur des sentiments qu’on croit souvent être seul à éprouver – le nouveau livre après « Wehe du gibst auf ».",
+    "es": "101 textos breves sobre sentimientos que a menudo creemos solo nuestros: el nuevo libro tras «Wehe du gibst auf».",
+    "da": "101 korte tekster om følelser, man tit tror kun er ens egne – den nye bog efter »Wehe du gibst auf«.",
+    "sv": "101 korta texter om känslor man ofta tror att man är ensam om – den nya boken efter ”Wehe du gibst auf”.",
+    "no": "101 korte tekster om følelser man ofte tror bare er ens egne – den nye boken etter «Wehe du gibst auf»."
+   }
+  },
+  {
+   "liste": "belletristik",
    "platz": 12,
    "autor": "Hannah Häffner",
    "titel": "Die Riesinnen",
@@ -268,24 +268,6 @@
   {
    "liste": "belletristik",
    "platz": 13,
-   "autor": "Vanessa Göcking",
-   "titel": "Frau Elises Stand der kleinen Weihnachtswunder",
-   "kat": "roman",
-   "info": "Weihnachtsroman",
-   "kurz": {
-    "de": "Ein Weihnachtsroman über die kleinen Wunder der Adventszeit, gestaltet wie ein Adventskalender mit 24 Kapiteln.",
-    "en": "A Christmas novel about the small miracles of Advent, designed like an Advent calendar with 24 chapters.",
-    "it": "Un romanzo natalizio sui piccoli miracoli dell'Avvento, pensato come un calendario dell'Avvento in 24 capitoli.",
-    "fr": "Un roman de Noël sur les petits miracles de l’Avent, conçu comme un calendrier de l’Avent en 24 chapitres.",
-    "es": "Una novela navideña sobre los pequeños milagros del Adviento, concebida como un calendario de Adviento de 24 capítulos.",
-    "da": "En julefortælling om adventstidens små mirakler, bygget op som en julekalender med 24 kapitler.",
-    "sv": "En julroman om adventstidens små under, upplagd som en julkalender med 24 kapitel.",
-    "no": "En juleroman om adventstidens små mirakler, bygd opp som en julekalender med 24 kapitler."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 14,
    "autor": "Volker Klüpfel, Michael Kobr",
    "titel": "Blendwerk",
    "kat": "krimi",
@@ -303,7 +285,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 15,
+   "platz": 14,
    "autor": "Jo Nesbø",
    "titel": "Kill Shot",
    "kat": "krimi",
@@ -317,6 +299,24 @@
     "da": "En mordserie ryster Oslo, og ofrene forbindes af et gammelt filmprojekt. Harry Hole dykker ned i en filmholds verden – bind 14 i serien.",
     "sv": "En mordserie skakar Oslo och offren förenas av ett gammalt filmprojekt. Harry Hole dyker ner i ett filmteams värld – del 14 i serien.",
     "no": "En drapsserie ryster Oslo, og ofrene er knyttet til et gammelt filmprosjekt. Harry Hole dykker ned i et filmteams verden – bind 14 i serien."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 15,
+   "autor": "Lilly Lucas",
+   "titel": "New Horizons",
+   "kat": "roman",
+   "info": "Liebesroman, Green-Valley-Love-Reihe, Band 4",
+   "kurz": {
+    "de": "Nach einem Unfall kämpft sich eine Automechanikerin in einem Rocky-Mountains-Städtchen ins Leben zurück – und trifft auf einen untergetauchten Serienstar, der widerwillig das örtliche Theaterstück leitet.",
+    "en": "After an accident, a car mechanic in a Rocky Mountain town fights her way back to everyday life – and meets a TV star in hiding who reluctantly directs the local theatre play.",
+    "it": "Dopo un incidente, una meccanica di una cittadina delle Montagne Rocciose torna alla vita di tutti i giorni e incontra una star della TV in fuga, che dirige controvoglia la recita del paese.",
+    "fr": "Après un accident, une mécanicienne d’une petite ville des Rocheuses reprend pied dans la vie et croise une star de série en retrait, qui dirige à contrecœur la pièce de théâtre locale.",
+    "es": "Tras un accidente, una mecánica de un pueblo de las Montañas Rocosas vuelve a la vida cotidiana y conoce a una estrella de series escondida que dirige a regañadientes la obra de teatro local.",
+    "da": "Efter en ulykke kæmper en automekaniker i en lille by i Rocky Mountains sig tilbage til hverdagen – og møder en skjult tv-stjerne, der modvilligt instruerer byens teaterstykke.",
+    "sv": "Efter en olycka kämpar sig en bilmekaniker i en liten stad i Klippiga bergen tillbaka till vardagen – och möter en gömd tv-stjärna som motvilligt regisserar ortens teaterpjäs.",
+    "no": "Etter en ulykke kjemper en bilmekaniker i en liten by i Rocky Mountains seg tilbake til hverdagen – og møter en tv-stjerne i skjul som motvillig instruerer byens teaterstykke."
    }
   },
   {
@@ -340,24 +340,60 @@
   {
    "liste": "belletristik",
    "platz": 17,
-   "autor": "Caroline Wahl",
-   "titel": "1999 Meter über dem Meer",
-   "kat": "roman",
-   "info": "Roman",
+   "autor": "Douglas Preston, Lincoln Child",
+   "titel": "PENDERGAST - The Beginning",
+   "kat": "krimi",
+   "info": "Thriller, Pendergast-Vorgeschichte",
    "kurz": {
-    "de": "Nach einem missglückten Bali-Trip gibt sich Samara in St. Moritz als Kunstfotografin aus und mischt die feine Gesellschaft auf.",
-    "en": "After a failed trip to Bali, Samara poses as an art photographer in St. Moritz and stirs up high society.",
-    "it": "Dopo un viaggio a Bali andato male, Samara si spaccia per fotografa d'arte a St. Moritz e mette in subbuglio l'alta società.",
-    "fr": "Après un voyage raté à Bali, Samara se fait passer pour une photographe d’art à Saint-Moritz et secoue la haute société.",
-    "es": "Tras un viaje fallido a Bali, Samara se hace pasar por fotógrafa de arte en St. Moritz y revoluciona la alta sociedad.",
-    "da": "Efter en mislykket tur til Bali udgiver Samara sig for kunstfotograf i St. Moritz og ryster det fine selskab.",
-    "sv": "Efter en misslyckad Balitur utger sig Samara för konstfotograf i S:t Moritz och rör om i societeten.",
-    "no": "Etter en mislykket tur til Bali utgir Samara seg for kunstfotograf i St. Moritz og rister opp i det gode selskap."
+    "de": "Vorgeschichte zur Pendergast-Reihe: Der junge, exzentrische FBI-Agent Pendergast und ein trauernder Kollege aus New Orleans ermitteln nach ihrer Suspendierung in einem rätselhaften Mordfall in Mississippi.",
+    "en": "Prequel to the Pendergast series: the young, eccentric FBI agent Pendergast and a grieving New Orleans colleague investigate a strange murder in Mississippi after both are suspended.",
+    "it": "Prequel della serie di Pendergast: il giovane ed eccentrico agente dell’FBI Pendergast e un collega in lutto di New Orleans indagano, dopo essere stati sospesi, su uno strano omicidio in Mississippi.",
+    "fr": "Préquelle de la série Pendergast : le jeune et excentrique agent du FBI Pendergast et un collègue endeuillé de La Nouvelle-Orléans enquêtent, une fois suspendus, sur un étrange meurtre au Mississippi.",
+    "es": "Precuela de la serie Pendergast: el joven y excéntrico agente del FBI Pendergast y un compañero de Nueva Orleans en duelo investigan, tras ser suspendidos, un extraño asesinato en Misisipi.",
+    "da": "Forhistorie til Pendergast-serien: Den unge, excentriske FBI-agent Pendergast og en sørgende kollega fra New Orleans efterforsker efter deres suspendering et gådefuldt mord i Mississippi.",
+    "sv": "Förhistoria till Pendergast-serien: Den unge, excentriske FBI-agenten Pendergast och en sörjande kollega från New Orleans utreder efter sin avstängning ett gåtfullt mord i Mississippi.",
+    "no": "Forhistorie til Pendergast-serien: Den unge, eksentriske FBI-agenten Pendergast og en sørgende kollega fra New Orleans etterforsker etter suspensjonen et gåtefullt mord i Mississippi."
    }
   },
   {
    "liste": "belletristik",
    "platz": 18,
+   "autor": "Agatha Christie, Lucy Foley",
+   "titel": "Mord im Grand Alpine Hotel",
+   "kat": "krimi",
+   "info": "Miss-Marple-Krimi",
+   "kurz": {
+    "de": "Ein neuer Miss-Marple-Fall, geschrieben von Lucy Foley im Auftrag der Christie-Erben: Miss Marple ermittelt in einem eingeschneiten Luxushotel in den Schweizer Alpen.",
+    "en": "A new Miss Marple mystery written by Lucy Foley on behalf of the Christie estate: Miss Marple investigates at a snowbound luxury hotel in the Swiss Alps.",
+    "it": "Un nuovo caso di Miss Marple scritto da Lucy Foley per conto degli eredi di Christie: Miss Marple indaga in un hotel di lusso bloccato dalla neve nelle Alpi svizzere.",
+    "fr": "Une nouvelle enquête de Miss Marple écrite par Lucy Foley pour les héritiers d’Agatha Christie : Miss Marple mène l’enquête dans un hôtel de luxe enneigé des Alpes suisses.",
+    "es": "Un nuevo caso de Miss Marple escrito por Lucy Foley por encargo de los herederos de Christie: Miss Marple investiga en un hotel de lujo aislado por la nieve en los Alpes suizos.",
+    "da": "En ny Miss Marple-krimi, skrevet af Lucy Foley for Christies arvinger: Miss Marple efterforsker på et indesneet luksushotel i de schweiziske Alper.",
+    "sv": "En ny Miss Marple-deckare, skriven av Lucy Foley på uppdrag av Christies arvingar: Miss Marple utreder på ett insnöat lyxhotell i de schweiziska Alperna.",
+    "no": "En ny Miss Marple-krim, skrevet av Lucy Foley på vegne av Christies arvinger: Miss Marple etterforsker på et nedsnødd luksushotell i de sveitsiske Alpene."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 19,
+   "autor": "Vanessa Göcking",
+   "titel": "Frau Elises Stand der kleinen Weihnachtswunder",
+   "kat": "roman",
+   "info": "Weihnachtsroman",
+   "kurz": {
+    "de": "Ein Weihnachtsroman über die kleinen Wunder der Adventszeit, gestaltet wie ein Adventskalender mit 24 Kapiteln.",
+    "en": "A Christmas novel about the small miracles of Advent, designed like an Advent calendar with 24 chapters.",
+    "it": "Un romanzo natalizio sui piccoli miracoli dell'Avvento, pensato come un calendario dell'Avvento in 24 capitoli.",
+    "fr": "Un roman de Noël sur les petits miracles de l’Avent, conçu comme un calendrier de l’Avent en 24 chapitres.",
+    "es": "Una novela navideña sobre los pequeños milagros del Adviento, concebida como un calendario de Adviento de 24 capítulos.",
+    "da": "En julefortælling om adventstidens små mirakler, bygget op som en julekalender med 24 kapitler.",
+    "sv": "En julroman om adventstidens små under, upplagd som en julkalender med 24 kapitel.",
+    "no": "En juleroman om adventstidens små mirakler, bygd opp som en julekalender med 24 kapitler."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 20,
    "autor": "Sabine Ebert",
    "titel": "Marthe. Die Erinnerungen der Hebamme",
    "kat": "roman",
@@ -371,42 +407,6 @@
     "da": "Sjette og sidste bind i jordemoder-sagaen: Marthe ser tilbage på sit liv i 1100-tallet, fra flugten til nybyggere i Mark Meißen til sølvfundet.",
     "sv": "Sjätte och sista delen i barnmorskesagan: Marthe minns sitt liv på 1100-talet, från flykten till nybyggare i Mark Meissen till silverfyndet.",
     "no": "Sjette og siste bind i jordmorsagaen: Marthe ser tilbake på livet sitt på 1100-tallet, fra flukten til nybyggere i Mark Meißen til sølvfunnet."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 19,
-   "autor": "Rebecca Yarros",
-   "titel": "Flammengeküsst",
-   "kat": "fantasy",
-   "info": "Romantasy, 13 Geschichten",
-   "kurz": {
-    "de": "13 Geschichten aus der Welt des Empyrean, bekannt aus „Fourth Wing“, mit farbigen Illustrationen.",
-    "en": "13 stories from the world of the Empyrean, known from Fourth Wing, with colour illustrations.",
-    "it": "13 racconti dal mondo dell'Empyrean, noto da «Fourth Wing», con illustrazioni a colori.",
-    "fr": "13 histoires de l’univers de l’Empyrée, connu grâce à « Fourth Wing », avec illustrations en couleur.",
-    "es": "13 relatos del mundo del Empíreo, conocido por «Alas de sangre», con ilustraciones a color.",
-    "da": "13 fortællinger fra Empyrean-verdenen kendt fra »Fourth Wing«, med farveillustrationer.",
-    "sv": "13 berättelser från Empyrean-världen känd från ”Fourth Wing”, med färgillustrationer.",
-    "no": "13 fortellinger fra Empyrean-verdenen kjent fra «Fourth Wing», med fargeillustrasjoner."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 20,
-   "autor": "Suzanne Collins",
-   "titel": "Die Tribute von Panem L. Der Tag bricht an",
-   "kat": "fantasy",
-   "info": "Dystopie",
-   "kurz": {
-    "de": "Vorgeschichte zu den „Tribute von Panem“: Der junge Haymitch Abernathy muss in den 50. Hungerspielen antreten.",
-    "en": "Prequel to The Hunger Games: young Haymitch Abernathy is forced to compete in the 50th Hunger Games.",
-    "it": "Prequel di «Hunger Games»: il giovane Haymitch Abernathy deve partecipare ai 50° Hunger Games.",
-    "fr": "Préquelle de « Hunger Games » : le jeune Haymitch Abernathy doit participer aux 50es Hunger Games.",
-    "es": "Precuela de «Los juegos del hambre»: el joven Haymitch Abernathy debe competir en los 50.º Juegos del Hambre.",
-    "da": "Forhistorie til »Dødsspillet«: Den unge Haymitch Abernathy må deltage i de 50. Hungerlege.",
-    "sv": "Förhistoria till ”Hungerspelen”: Den unge Haymitch Abernathy tvingas delta i de 50:e Hungerspelen.",
-    "no": "Forhistorie til «Dødslekene»: Den unge Haymitch Abernathy må delta i de 50. Dødslekene."
    }
   },
   {
