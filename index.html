@@ -90,7 +90,10 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
     <div>
       <h1><span data-i18n="h1">Literatur-News aus Ihrem Land und aus aller Welt</span></h1>
       <p><span data-i18n="hero_p">Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</span></p>
-      <p class="privacy"><b>🔒 <span data-i18n="pv_h">Keine Cookies, kein Tracking</span></b> <span data-i18n="pv_p">Beim Lesen speichern wir keine Daten über Sie; Ihre Einstellungen bleiben auf Ihrem Gerät. Daten speichern wir nur, wenn Autorinnen und Autoren ein Konto anlegen. Bestellungen laufen direkt beim jeweiligen Shop.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Datenschutz</span> ›</a><br><b>💶 <span data-i18n="pv_aff_h">Ohne Aufschlag</span></b> <span data-i18n="pv_aff">Wir finanzieren uns über Provisionen: Kaufen Sie ein Buch über unsere Shop-Links, erhalten wir vom Shop einen kleinen Anteil. Sie zahlen keinen Cent mehr – es gilt der Originalpreis des Buchladens bzw. von Amazon.</span></p>
+      <details class="privacy"><summary><span class="pl">🔒 <b data-i18n="pv_h">Keine Cookies, kein Tracking</b></span><span class="pl">💶 <b data-i18n="pv_aff_h">Ohne Aufschlag</b> – <span data-i18n="pv_aff_s">Originalpreis</span></span></summary>
+        <p><span data-i18n="pv_p">Beim Lesen speichern wir keine Daten über Sie; Ihre Einstellungen bleiben auf Ihrem Gerät. Daten speichern wir nur, wenn Autorinnen und Autoren ein Konto anlegen. Bestellungen laufen direkt beim jeweiligen Shop.</span></p>
+        <p><span data-i18n="pv_aff">Wir finanzieren uns über Provisionen: Kaufen Sie ein Buch über unsere Shop-Links, erhalten wir vom Shop einen kleinen Anteil. Sie zahlen keinen Cent mehr – es gilt der Originalpreis des Buchladens bzw. von Amazon.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Datenschutz</span> ›</a></p>
+      </details>
       <div class="stats">
         <div><b id="stCount">–</b><span><span data-i18n="st_count">Meldungen heute</span></span></div>
         <div><b id="stLands">–</b><span><span data-i18n="st_lands">Länder</span></span></div>
@@ -246,7 +249,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 .mchip{display:inline-flex;align-items:center;gap:8px}
 .fl{font-size:.8em;margin-left:4px;vertical-align:.1em}
 .otherlists{margin:14px 0 0;font-size:14.5px;line-height:1.9}.otherlists a{display:inline-block;margin-right:12px;white-space:nowrap}
-.privacy{display:block;margin:14px 0 4px;padding:10px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy b{color:var(--accent)}.privacy a{color:inherit;white-space:nowrap}
+.privacy{display:block;margin:14px 0 4px;padding:8px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy summary{cursor:pointer;list-style:none;display:grid;gap:2px;padding-right:22px;position:relative}.privacy summary::-webkit-details-marker{display:none}.privacy summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--accent)}.privacy[open] summary::after{content:"▴"}.privacy b{color:var(--accent)}.privacy p{margin:8px 0 0}.privacy a{color:inherit;white-space:nowrap}
 .eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
 .cfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
