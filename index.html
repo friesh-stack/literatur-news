@@ -7,6 +7,7 @@
 <meta name="description" content="Tägliche Literatur-Nachrichten aus Deutschland und Europa, die Top-20-Bestseller mit Inhaltsangabe, Termine von Buchmessen und Literaturfestivals, Karte der Buchhandlungen sowie Autorenseiten und Plagiatsprüfung.">
 <link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/">
 <link rel="alternate" hreflang="de" href="https://db2r.de/">
+<link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
 <link rel="alternate" type="application/rss+xml" title="Lesezeichen" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lesezeichen">
@@ -591,10 +592,12 @@ let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
 /* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
-const LAENDER_SEITEN=[["db2r.de","DE"]];
+const LAENDER_SEITEN=[["db2r.de","DE"],["uk-b2r.com","GB"]];
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
   const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
   if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
+  const PRE={"uk-":["GB","en"],"us-":["US","en"],"ca-":["CA","en"],"au-":["AU","en"],"fi-":["FI","en"]};
+  if(m&&PRE[m[1]])return{host:h,pre:m[1],tld:"."+m[2],land:PRE[m[1]][0],lang:PRE[m[1]][1]};
   return{host:"eu-b2r.com",pre:"eu-",tld:".com",land:null,lang:null}})();
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 let DN=null;const landName=c=>{try{DN=DN||new Intl.DisplayNames([LOC[LANG]||"de-DE"],{type:"region"});return DN.of(c)}catch(e){return LANDS[c]||c}};
