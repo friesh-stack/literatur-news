@@ -660,7 +660,8 @@
 "b_noextra": "Kein Aufschlag:",
 "b_noextra_p": "Sie zahlen den Originalpreis, den der Buchladen oder Amazon vorgibt. Bei Partnerlinks (*) erhalten wir eine kleine Provision vom Shop.",
 "b_price": "Sie zahlen den Originalpreis des Shops.",
-"ol_h": "Schauen Sie sich auch die Top 10 und Top 20 aus anderen Ländern an:"
+"ol_h": "Schauen Sie sich auch die Top 10 und Top 20 aus anderen Ländern an:",
+"ol_more": "oder unten in unserer Domainliste"
 },
 "en": {
 "n_heute": "Today",
@@ -1435,7 +1436,8 @@
 "b_noextra": "No mark-up:",
 "b_noextra_p": "You pay the original price set by the bookshop or Amazon. For affiliate links (*) the shop pays us a small commission.",
 "b_price": "You pay the shop’s original price.",
-"ol_h": "See the top 10 and top 20 from other countries too:"
+"ol_h": "See the top 10 and top 20 from other countries too:",
+"ol_more": "or in our list of sites below"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2210,7 +2212,8 @@
 "b_noextra": "Nessun sovrapprezzo:",
 "b_noextra_p": "Paghi il prezzo originale stabilito dalla libreria o da Amazon. Per i link affiliati (*) il negozio ci riconosce una piccola commissione.",
 "b_price": "Paghi il prezzo originale del negozio.",
-"ol_h": "Guarda anche le top 10 e top 20 di altri paesi:"
+"ol_h": "Guarda anche le top 10 e top 20 di altri paesi:",
+"ol_more": "oppure nell’elenco dei nostri siti qui sotto"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2985,7 +2988,8 @@
 "b_noextra": "Sans supplément :",
 "b_noextra_p": "Vous payez le prix d’origine fixé par la librairie ou Amazon. Pour les liens partenaires (*), la boutique nous verse une petite commission.",
 "b_price": "Vous payez le prix d’origine de la boutique.",
-"ol_h": "Découvrez aussi les top 10 et top 20 d’autres pays :"
+"ol_h": "Découvrez aussi les top 10 et top 20 d’autres pays :",
+"ol_more": "ou dans la liste de nos sites ci-dessous"
 },
 "es": {
 "n_heute": "Hoy",
@@ -3760,7 +3764,8 @@
 "b_noextra": "Sin recargo:",
 "b_noextra_p": "Pagas el precio original que fija la librería o Amazon. En los enlaces de afiliado (*) la tienda nos paga una pequeña comisión.",
 "b_price": "Pagas el precio original de la tienda.",
-"ol_h": "Mira también los top 10 y top 20 de otros países:"
+"ol_h": "Mira también los top 10 y top 20 de otros países:",
+"ol_more": "o en nuestra lista de sitios abajo"
 },
 "da": {
 "n_heute": "I dag",
@@ -4535,7 +4540,8 @@
 "b_noextra": "Ingen merpris:",
 "b_noextra_p": "Du betaler den originale pris, som boghandlen eller Amazon fastsætter. Ved partnerlinks (*) får vi en lille provision fra butikken.",
 "b_price": "Du betaler butikkens originale pris.",
-"ol_h": "Se også top 10 og top 20 fra andre lande:"
+"ol_h": "Se også top 10 og top 20 fra andre lande:",
+"ol_more": "eller i vores liste over sider nedenfor"
 },
 "sv": {
 "n_heute": "I dag",
@@ -5310,7 +5316,8 @@
 "b_noextra": "Inget påslag:",
 "b_noextra_p": "Du betalar originalpriset som bokhandeln eller Amazon sätter. Vid partnerlänkar (*) får vi en liten provision av butiken.",
 "b_price": "Du betalar butikens ordinarie pris.",
-"ol_h": "Se även topp 10 och topp 20 från andra länder:"
+"ol_h": "Se även topp 10 och topp 20 från andra länder:",
+"ol_more": "eller i vår lista över sajter nedan"
 },
 "no": {
 "n_heute": "I dag",
@@ -6085,6 +6092,7 @@
 "b_noextra": "Ingen påslag:",
 "b_noextra_p": "Du betaler den opprinnelige prisen bokhandelen eller Amazon setter. Ved partnerlenker (*) får vi en liten provisjon fra butikken.",
 "b_price": "Du betaler butikkens opprinnelige pris.",
-"ol_h": "Se også topp 10 og topp 20 fra andre land:"
+"ol_h": "Se også topp 10 og topp 20 fra andre land:",
+"ol_more": "eller i listen over våre sider nedenfor"
 }
 }
