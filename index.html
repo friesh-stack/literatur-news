@@ -915,7 +915,7 @@ const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:
 const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
 function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
   const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
-  $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc(kurzTxt(b))}</span>`:""}</li>`).join("");box.hidden=false}
+  $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc((kurzTxt(b).match(/^.+?[.!?](?=\s|$)/)||[kurzTxt(b)])[0])}</span>`:""}</li>`).join("");box.hidden=false}
 function renderBest(){
   $("#bestP").textContent=t(BFILES[SITE.land]?"best_p_"+SITE.land.toLowerCase():"best_p");
   $("#bestNote").textContent=t(BFILES[SITE.land]?"best_note_int":"best_note");
