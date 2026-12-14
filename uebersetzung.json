@@ -2,236 +2,6 @@
 "stand": "2026-12-14",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
-"Kate-Linville-Reihe, Band 6": {
-"de": "Kate-Linville-Reihe, Band 6",
-"en": "Kate Linville series, Volume 6",
-"it": "Serie di Kate Linville, volume 6",
-"fr": "Série Kate Linville, tome 6",
-"es": "Serie Kate Linville, volumen 6",
-"da": "Kate Linville-serien, bind 6",
-"sv": "Kate Linville-serien, del 6",
-"no": "Kate Linville-serien, bind 6"
-},
-"Bodenstein-Kirchhoff-Krimi, Band 12": {
-"de": "Bodenstein-Kirchhoff-Krimi, Band 12",
-"en": "Bodenstein and Kirchhoff crime novel, Volume 12",
-"it": "Giallo di Bodenstein e Kirchhoff, volume 12",
-"fr": "Polar Bodenstein et Kirchhoff, tome 12",
-"es": "Novela policíaca de Bodenstein y Kirchhoff, volumen 12",
-"da": "Bodenstein-Kirchhoff-krimi, bind 12",
-"sv": "Bodenstein-Kirchhoff-deckare, del 12",
-"no": "Bodenstein-Kirchhoff-krim, bind 12"
-},
-"Belletristik": {
-"de": "Belletristik",
-"en": "Fiction",
-"it": "Narrativa",
-"fr": "Fiction",
-"es": "Narrativa",
-"da": "Skønlitteratur",
-"sv": "Skönlitteratur",
-"no": "Skjønnlitteratur"
-},
-"Kluftinger, Band 14": {
-"de": "Kluftinger, Band 14",
-"en": "Kluftinger, Volume 14",
-"it": "Kluftinger, volume 14",
-"fr": "Kluftinger, tome 14",
-"es": "Kluftinger, volumen 14",
-"da": "Kluftinger, bind 14",
-"sv": "Kluftinger, del 14",
-"no": "Kluftinger, bind 14"
-},
-"Harry-Hole-Krimi, Band 14": {
-"de": "Harry-Hole-Krimi, Band 14",
-"en": "Harry Hole crime novel, Volume 14",
-"it": "Giallo di Harry Hole, volume 14",
-"fr": "Polar Harry Hole, tome 14",
-"es": "Novela policíaca de Harry Hole, volumen 14",
-"da": "Harry Hole-krimi, bind 14",
-"sv": "Harry Hole-deckare, del 14",
-"no": "Harry Hole-krim, bind 14"
-},
-"Historischer Roman": {
-"de": "Historischer Roman",
-"en": "Historical novel",
-"it": "Romanzo storico",
-"fr": "Roman historique",
-"es": "Novela histórica",
-"da": "Historisk roman",
-"sv": "Historisk roman",
-"no": "Historisk roman"
-},
-"Weihnachtsroman": {
-"de": "Weihnachtsroman",
-"en": "Christmas novel",
-"it": "Romanzo natalizio",
-"fr": "Roman de Noël",
-"es": "Novela navideña",
-"da": "Julroman",
-"sv": "Julroman",
-"no": "Julroman"
-},
-"Historischer Roman, Hebammen-Saga Band 6": {
-"de": "Historischer Roman, Hebammen-Saga Band 6",
-"en": "Historical novel, Midwife Saga, Volume 6",
-"it": "Romanzo storico, saga delle levatrici, volume 6",
-"fr": "Roman historique, saga des sages-femmes, tome 6",
-"es": "Novela histórica, saga de las parteras, volumen 6",
-"da": "Historisk roman, jordemodersaga bind 6",
-"sv": "Historisk roman, barnmorskesagan del 6",
-"no": "Historisk roman, jordmorsagaen bind 6"
-},
-"Erinnerungen": {
-"de": "Erinnerungen",
-"en": "Memoirs",
-"it": "Memorie",
-"fr": "Mémoires",
-"es": "Memorias",
-"da": "Erindringer",
-"sv": "Memoarer",
-"no": "Erindringer"
-},
-"Biografie Georg Forster": {
-"de": "Biografie Georg Forster",
-"en": "Biography of Georg Forster",
-"it": "Biografia di Georg Forster",
-"fr": "Biographie de Georg Forster",
-"es": "Biografía de Georg Forster",
-"da": "Biografi om Georg Forster",
-"sv": "Biografi över Georg Forster",
-"no": "Biografi om Georg Forster"
-},
-"Reise & Geopolitik": {
-"de": "Reise & Geopolitik",
-"en": "Travel & Geopolitics",
-"it": "Viaggi e geopolitica",
-"fr": "Voyage & géopolitique",
-"es": "Viajes y geopolítica",
-"da": "Rejser & geopolitik",
-"sv": "Resor & geopolitik",
-"no": "Reise og geopolitikk"
-},
-"Gesundheit": {
-"de": "Gesundheit",
-"en": "Health",
-"it": "Salute",
-"fr": "Santé",
-"es": "Salud",
-"da": "Sundhed",
-"sv": "Hälsa",
-"no": "Helse"
-},
-"Reportage": {
-"de": "Reportage",
-"en": "Reportage",
-"it": "Reportage",
-"fr": "Reportage",
-"es": "Reportaje",
-"da": "Reportage",
-"sv": "Reportage",
-"no": "Reportasje"
-},
-"Essay": {
-"de": "Essay",
-"en": "Essay",
-"it": "Saggio",
-"fr": "Essai",
-"es": "Ensayo",
-"da": "Essay",
-"sv": "Essä",
-"no": "Essay"
-},
-"Essay über KI und Kultur": {
-"de": "Essay über KI und Kultur",
-"en": "Essay on AI and culture",
-"it": "Saggio su IA e cultura",
-"fr": "Essai sur l'IA et la culture",
-"es": "Ensayo sobre la IA y la cultura",
-"da": "Essay om AI og kultur",
-"sv": "Essä om AI och kultur",
-"no": "Essay om KI og kultur"
-},
-"Psychologie": {
-"de": "Psychologie",
-"en": "Psychology",
-"it": "Psicologia",
-"fr": "Psychologie",
-"es": "Psicología",
-"da": "Psykologi",
-"sv": "Psykologi",
-"no": "Psykologi"
-},
-"Politik": {
-"de": "Politik",
-"en": "Politics",
-"it": "Politica",
-"fr": "Politique",
-"es": "Política",
-"da": "Politik",
-"sv": "Politik",
-"no": "Politikk"
-},
-"Musik": {
-"de": "Musik",
-"en": "Music",
-"it": "Musica",
-"fr": "Musique",
-"es": "Música",
-"da": "Musik",
-"sv": "Musik",
-"no": "Musikk"
-},
-"Ratgeber": {
-"de": "Ratgeber",
-"en": "Guide",
-"it": "Guida pratica",
-"fr": "Guide pratique",
-"es": "Guía práctica",
-"da": "Guide",
-"sv": "Handbok",
-"no": "Veiledning"
-},
-"Wirtschaftsgeschichte": {
-"de": "Wirtschaftsgeschichte",
-"en": "Economic history",
-"it": "Storia economica",
-"fr": "Histoire économique",
-"es": "Historia económica",
-"da": "Økonomisk historie",
-"sv": "Ekonomisk historia",
-"no": "Økonomisk historie"
-},
-"Autobiografie": {
-"de": "Autobiografie",
-"en": "Autobiography",
-"it": "Autobiografia",
-"fr": "Autobiographie",
-"es": "Autobiografía",
-"da": "Selvbiografi",
-"sv": "Självbiografi",
-"no": "Selvbiografi"
-},
-"Zitate": {
-"de": "Zitate",
-"en": "Quotes",
-"it": "Citazioni",
-"fr": "Citations",
-"es": "Citas",
-"da": "Citater",
-"sv": "Citat",
-"no": "Sitater"
-},
-"Gesellschaft": {
-"de": "Gesellschaft",
-"en": "Society",
-"it": "Società",
-"fr": "Société",
-"es": "Sociedad",
-"da": "Samfund",
-"sv": "Samhälle",
-"no": "Samfunn"
-},
 "Kann der junge Kollege den Fall lösen? So geht der Krimi im neunten Kapitel weiter": {
 "de": "Kann der junge Kollege den Fall lösen? So geht der Krimi im neunten Kapitel weiter",
 "en": "Can the young colleague solve the case? Here's how the crime story continues in chapter nine",
@@ -301,16 +71,6 @@
 "da": "Forfatteren Marie-Thérèse Kerschbaumer er død, 90 år gammel",
 "sv": "Författaren Marie-Thérèse Kerschbaumer har avlidit, 90 år gammal",
 "no": "Forfatteren Marie-Thérèse Kerschbaumer er død, 90 år gammel"
-},
-"Workshop: israelbezogener Antisemitismus in der Literatur": {
-"de": "Workshop: israelbezogener Antisemitismus in der Literatur",
-"en": "Workshop: Israel-related antisemitism in literature",
-"it": "Workshop: l'antisemitismo legato a Israele nella letteratura",
-"fr": "Atelier : l'antisémitisme lié à Israël dans la littérature",
-"es": "Taller: el antisemitismo relacionado con Israel en la literatura",
-"da": "Workshop: Israelrelateret antisemitisme i litteraturen",
-"sv": "Workshop: Israelrelaterad antisemitism i litteraturen",
-"no": "Workshop: Israelrelatert antisemittisme i litteraturen"
 },
 "What’s Up Piccolo Festival di Letteratura 2026 a Ostia: al via quattro giorni di letteratura, cinema, teatro e musica": {
 "de": "What’s Up Piccolo Festival di Letteratura 2026 in Ostia: Vier Tage voller Literatur, Kino, Theater und Musik beginnen",
@@ -382,16 +142,6 @@
 "sv": "Musik, litteratur och underhållning: många evenemang till jul i stadsdel VI – Napoli Village –",
 "no": "Musikk, litteratur og underholdning: mange arrangementer til jul i 6. bydel – Napoli Village –"
 },
-"Fabio Volo a Reggio Emilia presenta il nuovo romanzo “Vieni, torniamo a casa”": {
-"de": "Fabio Volo stellt in Reggio Emilia seinen neuen Roman „Vieni, torniamo a casa“ vor",
-"en": "Fabio Volo presents his new novel “Vieni, torniamo a casa” in Reggio Emilia",
-"it": "Fabio Volo a Reggio Emilia presenta il nuovo romanzo “Vieni, torniamo a casa”",
-"fr": "Fabio Volo présente à Reggio Emilia son nouveau roman « Vieni, torniamo a casa »",
-"es": "Fabio Volo presenta en Reggio Emilia su nueva novela «Vieni, torniamo a casa»",
-"da": "Fabio Volo præsenterer sin nye roman “Vieni, torniamo a casa” i Reggio Emilia",
-"sv": "Fabio Volo presenterar sin nya roman ”Vieni, torniamo a casa” i Reggio Emilia",
-"no": "Fabio Volo presenterer sin nye roman «Vieni, torniamo a casa» i Reggio Emilia"
-},
 "Avec «Palerme. Une autobiographie dans la lumière», l’écrivain Giorgio Vasta et le photographe Ramak Fazel signent une plongée vertigineuse dans la ville, la mémoire et le temps": {
 "de": "Mit „Palerme. Une autobiographie dans la lumière“ legen der Schriftsteller Giorgio Vasta und der Fotograf Ramak Fazel einen schwindelerregenden Streifzug durch die Stadt, die Erinnerung und die Zeit vor",
 "en": "With “Palerme. Une autobiographie dans la lumière”, writer Giorgio Vasta and photographer Ramak Fazel deliver a dizzying plunge into the city, memory and time",
@@ -421,16 +171,6 @@
 "da": "Litteratur: Peter Handkes sublime ballade",
 "sv": "Litteratur: Peter Handkes sublima ballad",
 "no": "Litteratur: Peter Handkes sublime ballade"
-},
-"Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)": {
-"de": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"en": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"it": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"fr": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"es": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"da": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"sv": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
-"no": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)"
 },
 "Bourses Erasmus Mundus 2027 : santé publique, biodiversité, études européennes et littérature jeunesse (janvier)": {
 "de": "Erasmus-Mundus-Stipendien 2027: Öffentliche Gesundheit, Biodiversität, Europastudien und Kinder- und Jugendliteratur (Januar)",
@@ -471,16 +211,6 @@
 "da": "Tegneserie | Næste Asterix udkommer i oktober 2027",
 "sv": "Serier | Nästa Asterix kommer ut i oktober 2027",
 "no": "Tegneserie | Neste Asterix utkommer i oktober 2027"
-},
-"Orihuela, evento cultural: Presentación del libro 'Oleza en la memoria', del escritor Mariano Pedrera Andrés": {
-"de": "Orihuela, Kulturveranstaltung: Vorstellung des Buches 'Oleza en la memoria' des Schriftstellers Mariano Pedrera Andrés",
-"en": "Orihuela, cultural event: Presentation of the book 'Oleza en la memoria' by the writer Mariano Pedrera Andrés",
-"it": "Orihuela, evento culturale: presentazione del libro 'Oleza en la memoria' dello scrittore Mariano Pedrera Andrés",
-"fr": "Orihuela, événement culturel : présentation du livre 'Oleza en la memoria' de l'écrivain Mariano Pedrera Andrés",
-"es": "Orihuela, evento cultural: Presentación del libro 'Oleza en la memoria', del escritor Mariano Pedrera Andrés",
-"da": "Orihuela, kulturelt arrangement: Præsentation af bogen 'Oleza en la memoria' af forfatteren Mariano Pedrera Andrés",
-"sv": "Orihuela, kulturevenemang: Presentation av boken 'Oleza en la memoria' av författaren Mariano Pedrera Andrés",
-"no": "Orihuela, kulturarrangement: Presentasjon av boken 'Oleza en la memoria' av forfatteren Mariano Pedrera Andrés"
 },
 "Belenes, literatura y música para celebrar la Navidad en el Museo de San Isidro": {
 "de": "Krippen, Literatur und Musik zur Feier der Weihnachtszeit im Museo de San Isidro",
@@ -742,16 +472,6 @@
 "sv": "Atta Galatta BLF Book Prize 2026: Rahul Bhattacharya och Anuradha Roy bland vinnarna",
 "no": "Atta Galatta BLF Book Prize 2026: Rahul Bhattacharya og Anuradha Roy blant vinnerne"
 },
-"After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing": {
-"de": "Nach dem falschen Übersetzer: KI-Illustrationen ohne Wissen des Autors hinzugefügt ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
-"en": "After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing",
-"it": "Dopo il falso traduttore, illustrazioni IA aggiunte all'insaputa dell'autore... Una serie di \"controversie sull'IA\" nell'editoria",
-"fr": "Après le faux traducteur, des illustrations IA ajoutées à l'insu de l'auteur... Une série de « polémiques sur l'IA » dans l'édition",
-"es": "Tras el falso traductor, ilustraciones de IA añadidas sin el conocimiento del autor... Una serie de \"polémicas sobre la IA\" en el mundo editorial",
-"da": "Efter den falske oversætter: AI-illustrationer tilføjet uden forfatterens vidende... En række \"AI-stridigheder\" i forlagsbranchen",
-"sv": "Efter den falska översättaren: AI-illustrationer tillagda utan författarens vetskap... En rad \"AI-tvister\" inom förlagsbranschen",
-"no": "Etter den falske oversetteren: AI-illustrasjoner lagt til uten forfatterens viten... En rekke «AI-stridigheter» i forlagsbransjen"
-},
 "From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing": {
 "de": "Vom falschen Übersetzer bis zu KI-Illustrationen, die ohne Wissen der Autoren hinzugefügt wurden ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
 "en": "From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing",
@@ -761,6 +481,16 @@
 "da": "Fra falsk oversætter til AI-illustrationer tilføjet uden forfatternes vidende... En stribe af «AI-stridigheder» i forlagsbranchen",
 "sv": "Från falsk översättare till AI-illustrationer tillagda utan författarnas vetskap... En rad «AI-tvister» inom förlagsbranschen",
 "no": "Fra falsk oversetter til AI-illustrasjoner lagt til uten forfatternes viten... En rekke «AI-stridigheter» i forlagsbransjen"
+},
+"After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing": {
+"de": "Nach dem falschen Übersetzer: KI-Illustrationen ohne Wissen des Autors hinzugefügt ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
+"en": "After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing",
+"it": "Dopo il falso traduttore, illustrazioni IA aggiunte all'insaputa dell'autore... Una serie di \"controversie sull'IA\" nell'editoria",
+"fr": "Après le faux traducteur, des illustrations IA ajoutées à l'insu de l'auteur... Une série de « polémiques sur l'IA » dans l'édition",
+"es": "Tras el falso traductor, ilustraciones de IA añadidas sin el conocimiento del autor... Una serie de \"polémicas sobre la IA\" en el mundo editorial",
+"da": "Efter den falske oversætter: AI-illustrationer tilføjet uden forfatterens vidende... En række \"AI-stridigheder\" i forlagsbranchen",
+"sv": "Efter den falska översättaren: AI-illustrationer tillagda utan författarens vetskap... En rad \"AI-tvister\" inom förlagsbranschen",
+"no": "Etter den falske oversetteren: AI-illustrasjoner lagt til uten forfatterens viten... En rekke «AI-stridigheter» i forlagsbransjen"
 },
 "Novelist - SCENES (Album) | MP3 Download": {
 "de": "Novelist - SCENES (Album) | MP3-Download",
@@ -782,16 +512,6 @@
 "sv": "Anuel AA - Real Hasta La Muerte II (Album) | MP3-nedladdning",
 "no": "Anuel AA - Real Hasta La Muerte II (Album) | MP3-nedlasting"
 },
-"Morravey - Little Miss Sunshine (EP) Album | MP3 Download": {
-"de": "Morravey - Little Miss Sunshine (EP) Album | MP3-Download",
-"en": "Morravey - Little Miss Sunshine (EP) Album | MP3 Download",
-"it": "Morravey - Little Miss Sunshine (EP) Album | Download MP3",
-"fr": "Morravey - Little Miss Sunshine (EP) Album | Téléchargement MP3",
-"es": "Morravey - Little Miss Sunshine (EP) Álbum | Descarga de MP3",
-"da": "Morravey - Little Miss Sunshine (EP) Album | MP3-download",
-"sv": "Morravey - Little Miss Sunshine (EP) Album | MP3-nedladdning",
-"no": "Morravey - Little Miss Sunshine (EP) Album | MP3-nedlasting"
-},
 "At the Second Edition of the Iranian Architecture and Urban Planning Book Award": {
 "de": "Bei der zweiten Ausgabe des Iranischen Buchpreises für Architektur und Stadtplanung",
 "en": "At the Second Edition of the Iranian Architecture and Urban Planning Book Award",
@@ -801,16 +521,6 @@
 "da": "Ved den anden udgave af den iranske bogpris for arkitektur og byplanlægning",
 "sv": "Vid den andra upplagan av det iranska bokpriset för arkitektur och stadsplanering",
 "no": "Ved den andre utgaven av den iranske bokprisen for arkitektur og byplanlegging"
-},
-"Ibraah - 1B (EP) Album | MP3 Download": {
-"de": "Ibraah - 1B (EP) Album | MP3-Download",
-"en": "Ibraah - 1B (EP) Album | MP3 Download",
-"it": "Album Ibraah - 1B (EP) | Download MP3",
-"fr": "Album Ibraah - 1B (EP) | Téléchargement MP3",
-"es": "Álbum Ibraah - 1B (EP) | Descarga MP3",
-"da": "Ibraah - 1B (EP) Album | MP3-download",
-"sv": "Ibraah - 1B (EP) album | MP3-nedladdning",
-"no": "Ibraah - 1B (EP) album | MP3-nedlasting"
 },
 "The Comets by Eoin McNamee review – powerful tales from Northern Ireland": {
 "de": "Eoin McNamees „The Comets“ – kraftvolle Erzählungen aus Nordirland (Rezension)",
@@ -1022,15 +732,55 @@
 "sv": "Kommunens plan: att betala poeter för att delta i begravningar för människor som dör ensamma",
 "no": "Kommunes plan om å betale dikterere for å delta i begravelser for mennesker som dør alene"
 },
-"Sigbjørn Skåden adds the Blixprisen after the Nordic Council Literature Prize": {
-"de": "Sigbjørn Skåden gewinnt nach dem Literaturpreis des Nordischen Rates auch den Blixprisen",
-"en": "Sigbjørn Skåden adds the Blixprisen after the Nordic Council Literature Prize",
-"it": "Sigbjørn Skåden aggiunge il Blixprisen dopo il Premio di letteratura del Consiglio nordico",
-"fr": "Sigbjørn Skåden ajoute le Blixprisen au Prix de littérature du Conseil nordique",
-"es": "Sigbjørn Skåden suma el Blixprisen tras el Premio de Literatura del Consejo Nórdico",
-"da": "Sigbjørn Skåden føjer Blixprisen til Nordisk Råds Litteraturpris",
-"sv": "Sigbjørn Skåden lägger Blixprisen till Nordiska rådets litteraturpris",
-"no": "Sigbjørn Skåden legger Blixprisen til Nordisk råds litteraturpris"
+"Elke Heidenreich flucht nun doch über das Altern": {
+"de": "Elke Heidenreich flucht nun doch über das Altern",
+"en": "Elke Heidenreich Complains About Getting Old After All",
+"it": "Elke Heidenreich, alla fine, impreca contro la vecchiaia",
+"fr": "Elke Heidenreich peste finalement contre le vieillissement",
+"es": "Elke Heidenreich maldice por fin la vejez",
+"da": "Elke Heidenreich bander alligevel over alderdommen",
+"sv": "Elke Heidenreich svär nu trots allt över åldrandet",
+"no": "Elke Heidenreich banner likevel over aldring"
+},
+"Literaturfestival: Sieben Lesungen bei Speyer.Lit": {
+"de": "Literaturfestival: Sieben Lesungen bei Speyer.Lit",
+"en": "Literature festival: Seven readings at Speyer.Lit",
+"it": "Festival letterario: sette letture a Speyer.Lit",
+"fr": "Festival de littérature : sept lectures à Speyer.Lit",
+"es": "Festival de literatura: siete lecturas en Speyer.Lit",
+"da": "Litteraturfestival: Syv oplæsninger ved Speyer.Lit",
+"sv": "Litteraturfestival: Sju uppläsningar på Speyer.Lit",
+"no": "Litteraturfestival: Sju opplesninger på Speyer.Lit"
+},
+"Adventliche Lesung im Rathaus Berg gut besucht": {
+"de": "Adventliche Lesung im Rathaus Berg gut besucht",
+"en": "Well-attended Advent reading at Berg Town Hall",
+"it": "Lettura d'Avvento molto partecipata al municipio di Berg",
+"fr": "Lecture de l'Avent très fréquentée à la mairie de Berg",
+"es": "Gran afluencia en la lectura de Adviento en el ayuntamiento de Berg",
+"da": "Godt besøgt adventsoplæsning på rådhuset i Berg",
+"sv": "Välbesökt adventsuppläsning i rådhuset i Berg",
+"no": "Godt besøkt adventsopplesning i rådhuset i Berg"
+},
+"Literaturhaus Hamburg 2027: Brosda & Moritz (Folge 10) in Hamburg am 15.02.2027": {
+"de": "Literaturhaus Hamburg 2027: Brosda & Moritz (Folge 10) in Hamburg am 15.02.2027",
+"en": "Literaturhaus Hamburg 2027: Brosda & Moritz (Episode 10) in Hamburg on 15.02.2027",
+"it": "Literaturhaus Hamburg 2027: Brosda & Moritz (puntata 10) ad Amburgo il 15.02.2027",
+"fr": "Literaturhaus Hamburg 2027 : Brosda & Moritz (épisode 10) à Hambourg le 15.02.2027",
+"es": "Literaturhaus Hamburg 2027: Brosda & Moritz (episodio 10) en Hamburgo el 15.02.2027",
+"da": "Literaturhaus Hamburg 2027: Brosda & Moritz (afsnit 10) i Hamborg den 15.02.2027",
+"sv": "Literaturhaus Hamburg 2027: Brosda & Moritz (avsnitt 10) i Hamburg den 15.02.2027",
+"no": "Literaturhaus Hamburg 2027: Brosda & Moritz (episode 10) i Hamburg 15.02.2027"
+},
+"Anna Funk »Zwei«": {
+"de": "Anna Funk »Zwei«",
+"en": "Anna Funk »Zwei«",
+"it": "Anna Funk »Zwei«",
+"fr": "Anna Funk »Zwei«",
+"es": "Anna Funk »Zwei«",
+"da": "Anna Funk »Zwei«",
+"sv": "Anna Funk »Zwei«",
+"no": "Anna Funk »Zwei«"
 },
 "Tony Tulathimutte: „Ich habe mittelschwere Depressionen. Ich gehe nicht viel aus dem Haus“": {
 "de": "Tony Tulathimutte: „Ich habe mittelschwere Depressionen. Ich gehe nicht viel aus dem Haus“",
@@ -1072,26 +822,6 @@
 "sv": "Märchen im Michel: Julmagi och ett budskap om hopp i Hamburg",
 "no": "Märchen im Michel: Julemagi og et budskap om håp i Hamburg"
 },
-"Literaturhaus Hamburg 2027: Brosda & Moritz (Folge 10) in Hamburg am 15.02.2027": {
-"de": "Literaturhaus Hamburg 2027: Brosda & Moritz (Folge 10) in Hamburg am 15.02.2027",
-"en": "Literaturhaus Hamburg 2027: Brosda & Moritz (Episode 10) in Hamburg on 15.02.2027",
-"it": "Literaturhaus Hamburg 2027: Brosda & Moritz (puntata 10) ad Amburgo il 15.02.2027",
-"fr": "Literaturhaus Hamburg 2027 : Brosda & Moritz (épisode 10) à Hambourg le 15.02.2027",
-"es": "Literaturhaus Hamburg 2027: Brosda & Moritz (episodio 10) en Hamburgo el 15.02.2027",
-"da": "Literaturhaus Hamburg 2027: Brosda & Moritz (afsnit 10) i Hamborg den 15.02.2027",
-"sv": "Literaturhaus Hamburg 2027: Brosda & Moritz (avsnitt 10) i Hamburg den 15.02.2027",
-"no": "Literaturhaus Hamburg 2027: Brosda & Moritz (episode 10) i Hamburg 15.02.2027"
-},
-"Anna Funk »Zwei«": {
-"de": "Anna Funk »Zwei«",
-"en": "Anna Funk »Zwei«",
-"it": "Anna Funk »Zwei«",
-"fr": "Anna Funk »Zwei«",
-"es": "Anna Funk »Zwei«",
-"da": "Anna Funk »Zwei«",
-"sv": "Anna Funk »Zwei«",
-"no": "Anna Funk »Zwei«"
-},
 "Stefan Harder »Juni«": {
 "de": "Stefan Harder »Juni«",
 "en": "Stefan Harder »Juni«",
@@ -1101,36 +831,6 @@
 "da": "Stefan Harder »Juni«",
 "sv": "Stefan Harder »Juni«",
 "no": "Stefan Harder »Juni«"
-},
-"Elke Heidenreich flucht nun doch über das Altern": {
-"de": "Elke Heidenreich flucht nun doch über das Altern",
-"en": "Elke Heidenreich Complains About Getting Old After All",
-"it": "Elke Heidenreich, alla fine, impreca contro la vecchiaia",
-"fr": "Elke Heidenreich peste finalement contre le vieillissement",
-"es": "Elke Heidenreich maldice por fin la vejez",
-"da": "Elke Heidenreich bander alligevel over alderdommen",
-"sv": "Elke Heidenreich svär nu trots allt över åldrandet",
-"no": "Elke Heidenreich banner likevel over aldring"
-},
-"Literaturfestival: Sieben Lesungen bei Speyer.Lit": {
-"de": "Literaturfestival: Sieben Lesungen bei Speyer.Lit",
-"en": "Literature festival: Seven readings at Speyer.Lit",
-"it": "Festival letterario: sette letture a Speyer.Lit",
-"fr": "Festival de littérature : sept lectures à Speyer.Lit",
-"es": "Festival de literatura: siete lecturas en Speyer.Lit",
-"da": "Litteraturfestival: Syv oplæsninger ved Speyer.Lit",
-"sv": "Litteraturfestival: Sju uppläsningar på Speyer.Lit",
-"no": "Litteraturfestival: Sju opplesninger på Speyer.Lit"
-},
-"Adventliche Lesung im Rathaus Berg gut besucht": {
-"de": "Adventliche Lesung im Rathaus Berg gut besucht",
-"en": "Well-attended Advent reading at Berg Town Hall",
-"it": "Lettura d'Avvento molto partecipata al municipio di Berg",
-"fr": "Lecture de l'Avent très fréquentée à la mairie de Berg",
-"es": "Gran afluencia en la lectura de Adviento en el ayuntamiento de Berg",
-"da": "Godt besøgt adventsoplæsning på rådhuset i Berg",
-"sv": "Välbesökt adventsuppläsning i rådhuset i Berg",
-"no": "Godt besøkt adventsopplesning i rådhuset i Berg"
 },
 "ALLA BIBLIOTECA COMUNALE DI MONFALCONE LA PRESENTAZIONE DEL LIBRO “COMPASSIONI E DISPERAZIONI. PENSIERO GNOSTICO ED ERMENEUTICA IN GUIDO CERONETTI” DI MICHELE FELICE | NordestNews": {
 "de": "IN DER STADTBIBLIOTHEK VON MONFALCONE: BUCHVORSTELLUNG „COMPASSIONI E DISPERAZIONI. PENSIERO GNOSTICO ED ERMENEUTICA IN GUIDO CERONETTI“ VON MICHELE FELICE | NordestNews",
@@ -1202,6 +902,56 @@
 "sv": "Psykologisk thriller",
 "no": "Psykologisk thriller"
 },
+"Kate-Linville-Reihe, Band 6": {
+"de": "Kate-Linville-Reihe, Band 6",
+"en": "Kate Linville series, Volume 6",
+"it": "Serie di Kate Linville, volume 6",
+"fr": "Série Kate Linville, tome 6",
+"es": "Serie Kate Linville, volumen 6",
+"da": "Kate Linville-serien, bind 6",
+"sv": "Kate Linville-serien, del 6",
+"no": "Kate Linville-serien, bind 6"
+},
+"Bodenstein-Kirchhoff-Krimi, Band 12": {
+"de": "Bodenstein-Kirchhoff-Krimi, Band 12",
+"en": "Bodenstein and Kirchhoff crime novel, Volume 12",
+"it": "Giallo di Bodenstein e Kirchhoff, volume 12",
+"fr": "Polar Bodenstein et Kirchhoff, tome 12",
+"es": "Novela policíaca de Bodenstein y Kirchhoff, volumen 12",
+"da": "Bodenstein-Kirchhoff-krimi, bind 12",
+"sv": "Bodenstein-Kirchhoff-deckare, del 12",
+"no": "Bodenstein-Kirchhoff-krim, bind 12"
+},
+"Belletristik": {
+"de": "Belletristik",
+"en": "Fiction",
+"it": "Narrativa",
+"fr": "Fiction",
+"es": "Narrativa",
+"da": "Skønlitteratur",
+"sv": "Skönlitteratur",
+"no": "Skjønnlitteratur"
+},
+"Kluftinger, Band 14": {
+"de": "Kluftinger, Band 14",
+"en": "Kluftinger, Volume 14",
+"it": "Kluftinger, volume 14",
+"fr": "Kluftinger, tome 14",
+"es": "Kluftinger, volumen 14",
+"da": "Kluftinger, bind 14",
+"sv": "Kluftinger, del 14",
+"no": "Kluftinger, bind 14"
+},
+"Harry-Hole-Krimi, Band 14": {
+"de": "Harry-Hole-Krimi, Band 14",
+"en": "Harry Hole crime novel, Volume 14",
+"it": "Giallo di Harry Hole, volume 14",
+"fr": "Polar Harry Hole, tome 14",
+"es": "Novela policíaca de Harry Hole, volumen 14",
+"da": "Harry Hole-krimi, bind 14",
+"sv": "Harry Hole-deckare, del 14",
+"no": "Harry Hole-krim, bind 14"
+},
 "Liebesroman, Green-Valley-Love-Reihe, Band 4": {
 "de": "Liebesroman, Green-Valley-Love-Reihe, Band 4",
 "en": "Romance novel, Green Valley Love series, Book 4",
@@ -1211,6 +961,16 @@
 "da": "Kærlighedsroman, Green Valley Love-serien, bind 4",
 "sv": "Kärleksroman, Green Valley Love-serien, del 4",
 "no": "Kjærlighetsroman, Green Valley Love-serien, bind 4"
+},
+"Historischer Roman": {
+"de": "Historischer Roman",
+"en": "Historical novel",
+"it": "Romanzo storico",
+"fr": "Roman historique",
+"es": "Novela histórica",
+"da": "Historisk roman",
+"sv": "Historisk roman",
+"no": "Historisk roman"
 },
 "Thriller, Pendergast-Vorgeschichte": {
 "de": "Thriller, Pendergast-Vorgeschichte",
@@ -1231,6 +991,176 @@
 "da": "Miss Marple-krimi",
 "sv": "Miss Marple-deckare",
 "no": "Miss Marple-krim"
+},
+"Weihnachtsroman": {
+"de": "Weihnachtsroman",
+"en": "Christmas novel",
+"it": "Romanzo natalizio",
+"fr": "Roman de Noël",
+"es": "Novela navideña",
+"da": "Julroman",
+"sv": "Julroman",
+"no": "Julroman"
+},
+"Historischer Roman, Hebammen-Saga Band 6": {
+"de": "Historischer Roman, Hebammen-Saga Band 6",
+"en": "Historical novel, Midwife Saga, Volume 6",
+"it": "Romanzo storico, saga delle levatrici, volume 6",
+"fr": "Roman historique, saga des sages-femmes, tome 6",
+"es": "Novela histórica, saga de las parteras, volumen 6",
+"da": "Historisk roman, jordemodersaga bind 6",
+"sv": "Historisk roman, barnmorskesagan del 6",
+"no": "Historisk roman, jordmorsagaen bind 6"
+},
+"Erinnerungen": {
+"de": "Erinnerungen",
+"en": "Memoirs",
+"it": "Memorie",
+"fr": "Mémoires",
+"es": "Memorias",
+"da": "Erindringer",
+"sv": "Memoarer",
+"no": "Erindringer"
+},
+"Biografie Georg Forster": {
+"de": "Biografie Georg Forster",
+"en": "Biography of Georg Forster",
+"it": "Biografia di Georg Forster",
+"fr": "Biographie de Georg Forster",
+"es": "Biografía de Georg Forster",
+"da": "Biografi om Georg Forster",
+"sv": "Biografi över Georg Forster",
+"no": "Biografi om Georg Forster"
+},
+"Reise & Geopolitik": {
+"de": "Reise & Geopolitik",
+"en": "Travel & Geopolitics",
+"it": "Viaggi e geopolitica",
+"fr": "Voyage & géopolitique",
+"es": "Viajes y geopolítica",
+"da": "Rejser & geopolitik",
+"sv": "Resor & geopolitik",
+"no": "Reise og geopolitikk"
+},
+"Gesundheit": {
+"de": "Gesundheit",
+"en": "Health",
+"it": "Salute",
+"fr": "Santé",
+"es": "Salud",
+"da": "Sundhed",
+"sv": "Hälsa",
+"no": "Helse"
+},
+"Reportage": {
+"de": "Reportage",
+"en": "Reportage",
+"it": "Reportage",
+"fr": "Reportage",
+"es": "Reportaje",
+"da": "Reportage",
+"sv": "Reportage",
+"no": "Reportasje"
+},
+"Essay": {
+"de": "Essay",
+"en": "Essay",
+"it": "Saggio",
+"fr": "Essai",
+"es": "Ensayo",
+"da": "Essay",
+"sv": "Essä",
+"no": "Essay"
+},
+"Essay über KI und Kultur": {
+"de": "Essay über KI und Kultur",
+"en": "Essay on AI and culture",
+"it": "Saggio su IA e cultura",
+"fr": "Essai sur l'IA et la culture",
+"es": "Ensayo sobre la IA y la cultura",
+"da": "Essay om AI og kultur",
+"sv": "Essä om AI och kultur",
+"no": "Essay om KI og kultur"
+},
+"Psychologie": {
+"de": "Psychologie",
+"en": "Psychology",
+"it": "Psicologia",
+"fr": "Psychologie",
+"es": "Psicología",
+"da": "Psykologi",
+"sv": "Psykologi",
+"no": "Psykologi"
+},
+"Politik": {
+"de": "Politik",
+"en": "Politics",
+"it": "Politica",
+"fr": "Politique",
+"es": "Política",
+"da": "Politik",
+"sv": "Politik",
+"no": "Politikk"
+},
+"Musik": {
+"de": "Musik",
+"en": "Music",
+"it": "Musica",
+"fr": "Musique",
+"es": "Música",
+"da": "Musik",
+"sv": "Musik",
+"no": "Musikk"
+},
+"Ratgeber": {
+"de": "Ratgeber",
+"en": "Guide",
+"it": "Guida pratica",
+"fr": "Guide pratique",
+"es": "Guía práctica",
+"da": "Guide",
+"sv": "Handbok",
+"no": "Veiledning"
+},
+"Wirtschaftsgeschichte": {
+"de": "Wirtschaftsgeschichte",
+"en": "Economic history",
+"it": "Storia economica",
+"fr": "Histoire économique",
+"es": "Historia económica",
+"da": "Økonomisk historie",
+"sv": "Ekonomisk historia",
+"no": "Økonomisk historie"
+},
+"Autobiografie": {
+"de": "Autobiografie",
+"en": "Autobiography",
+"it": "Autobiografia",
+"fr": "Autobiographie",
+"es": "Autobiografía",
+"da": "Selvbiografi",
+"sv": "Självbiografi",
+"no": "Selvbiografi"
+},
+"Zitate": {
+"de": "Zitate",
+"en": "Quotes",
+"it": "Citazioni",
+"fr": "Citations",
+"es": "Citas",
+"da": "Citater",
+"sv": "Citat",
+"no": "Sitater"
+},
+"Gesellschaft": {
+"de": "Gesellschaft",
+"en": "Society",
+"it": "Società",
+"fr": "Société",
+"es": "Sociedad",
+"da": "Samfund",
+"sv": "Samhälle",
+"no": "Samfunn"
 },
 "Familienerinnerungen": {
 "de": "Familienerinnerungen",
@@ -1451,6 +1381,386 @@
 "da": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den, der har lyst, kan lade sig skrive op.",
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
+},
+"Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind": {
+"de": "Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind",
+"en": "Everyone is reading \"Yesteryear\": How Tradwives Have Arrived in Literature",
+"it": "Tutti leggono \"Yesteryear\": come le tradwife sono approdate nella letteratura",
+"fr": "Tout le monde lit « Yesteryear » : comment les tradwives ont fait leur entrée en littérature",
+"es": "Todos leen «Yesteryear»: cómo las tradwives han llegado a la literatura",
+"da": "Alle læser \"Yesteryear\": Sådan er tradwives landet i litteraturen",
+"sv": "Alla läser \"Yesteryear\": Så har tradwives tagit sig in i litteraturen",
+"no": "Alle leser «Yesteryear»: Slik har tradwives havnet i litteraturen"
+},
+"Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca": {
+"de": "Polignano: Vorstellung von ''La ragazza greca'' von Marina D'Alessio zwischen Literatur, Kunst und Forschung",
+"en": "Polignano: presentation of ''La ragazza greca'' by Marina D'Alessio, bridging literature, art and research",
+"it": "Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca",
+"fr": "Polignano : présentation de ''La ragazza greca'' de Marina D'Alessio entre littérature, art et recherche",
+"es": "Polignano: presentación de ''La ragazza greca'' de Marina D'Alessio entre literatura, arte e investigación",
+"da": "Polignano: Præsentation af ''La ragazza greca'' af Marina D'Alessio mellem litteratur, kunst og forskning",
+"sv": "Polignano: presentation av ''La ragazza greca'' av Marina D'Alessio mellan litteratur, konst och forskning",
+"no": "Polignano: presentasjon av ''La ragazza greca'' av Marina D'Alessio mellom litteratur, kunst og forskning"
+},
+"À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma": {
+"de": "In Bastia bringt „Cinemusa“ Literatur und Film miteinander ins Gespräch",
+"en": "In Bastia, \"Cinemusa\" sets literature and cinema in dialogue",
+"it": "A Bastia, \"Cinemusa\" fa dialogare letteratura e cinema",
+"fr": "À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma",
+"es": "En Bastia, «Cinemusa» pone en diálogo la literatura y el cine",
+"da": "I Bastia får \"Cinemusa\" litteratur og film til at tale sammen",
+"sv": "I Bastia låter \"Cinemusa\" litteratur och film föra en dialog",
+"no": "I Bastia får «Cinemusa» litteratur og film i dialog"
+},
+"Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'": {
+"de": "Orihuela, Kulturveranstaltung: Vorstellung der Schriftstellerin, Verlegerin, Illustratorin, Malerin und Fotografin Irene Zapata Belchí mit „Historias que inspiran, libros que acompañan“",
+"en": "Orihuela, cultural event: Presentation by the writer, publisher, illustrator, painter and photographer Irene Zapata Belchí of 'Historias que inspiran, libros que acompañan'",
+"it": "Orihuela, evento culturale: presentazione della scrittrice, editrice, illustratrice, pittrice e fotografa Irene Zapata Belchí con 'Historias que inspiran, libros que acompañan'",
+"fr": "Orihuela, événement culturel : présentation de l'écrivaine, éditrice, illustratrice, peintre et photographe Irene Zapata Belchí avec 'Historias que inspiran, libros que acompañan'",
+"es": "Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'",
+"da": "Orihuela, kulturarrangement: Præsentation af forfatteren, forlæggeren, illustratoren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
+"sv": "Orihuela, kulturevenemang: Presentation av författaren, förläggaren, illustratören, målaren och fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
+"no": "Orihuela, kulturarrangement: Presentasjon av forfatteren, forleggeren, illustratøren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'"
+},
+"Young Multi – Lost Media (Album)": {
+"de": "Young Multi – Lost Media (Album)",
+"en": "Young Multi – Lost Media (Album)",
+"it": "Young Multi – Lost Media (Album)",
+"fr": "Young Multi – Lost Media (Album)",
+"es": "Young Multi – Lost Media (Álbum)",
+"da": "Young Multi – Lost Media (Album)",
+"sv": "Young Multi – Lost Media (Album)",
+"no": "Young Multi – Lost Media (Album)"
+},
+"The Prison That Became A Public Square: 15 Years Of The Bangalore Literature Festival": {
+"de": "Das Gefängnis, das zum öffentlichen Platz wurde: 15 Jahre Bangalore Literature Festival",
+"en": "The Prison That Became A Public Square: 15 Years Of The Bangalore Literature Festival",
+"it": "La prigione diventata piazza pubblica: 15 anni del Bangalore Literature Festival",
+"fr": "La prison devenue place publique : 15 ans du Bangalore Literature Festival",
+"es": "La prisión que se convirtió en plaza pública: 15 años del Bangalore Literature Festival",
+"da": "Fængslet, der blev til et offentligt torv: 15 år med Bangalore Literature Festival",
+"sv": "Fängelset som blev ett offentligt torg: 15 år med Bangalore Literature Festival",
+"no": "Fengselet som ble et offentlig torg: 15 år med Bangalore Literature Festival"
+},
+"Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum": {
+"de": "Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum",
+"en": "First reading from \"Kaltes Kotelett\" delights audience in Altlußheim",
+"it": "La prima lettura da \"Kaltes Kotelett\" entusiasma il pubblico di Altlußheim",
+"fr": "La première lecture de « Kaltes Kotelett » enthousiasme le public d'Altlußheim",
+"es": "La primera lectura de «Kaltes Kotelett» entusiasma al público de Altlußheim",
+"da": "Første oplæsning fra \"Kaltes Kotelett\" begejstrer publikum i Altlußheim",
+"sv": "Första uppläsningen ur \"Kaltes Kotelett\" hänförde publiken i Altlußheim",
+"no": "Første opplesning fra «Kaltes Kotelett» begeistret publikum i Altlußheim"
+},
+"Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst": {
+"de": "Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst",
+"en": "Music, Rilke and standing ovations: Advent afternoon in Borghorst",
+"it": "Musica, Rilke e standing ovation: pomeriggio d'Avvento a Borghorst",
+"fr": "Musique, Rilke et standing ovations : après-midi de l'Avent à Borghorst",
+"es": "Música, Rilke y ovaciones en pie: tarde de Adviento en Borghorst",
+"da": "Musik, Rilke og stående ovationer: Adventseftermiddag i Borghorst",
+"sv": "Musik, Rilke och stående ovationer: adventseftermiddag i Borghorst",
+"no": "Musikk, Rilke og stående applaus: adventsettermiddag i Borghorst"
+},
+"Science fiction, deluxe edition": {
+"de": "Science-Fiction, Deluxe-Ausgabe",
+"en": "Science fiction, deluxe edition",
+"it": "Fantascienza, edizione deluxe",
+"fr": "Science-fiction, édition de luxe",
+"es": "Ciencia ficción, edición de lujo",
+"da": "Science fiction, deluxeudgave",
+"sv": "Science fiction, deluxeutgåva",
+"no": "Science fiction, deluxeutgave"
+},
+"Historical novel": {
+"de": "Historischer Roman",
+"en": "Historical novel",
+"it": "Romanzo storico",
+"fr": "Roman historique",
+"es": "Novela histórica",
+"da": "Historisk roman",
+"sv": "Historisk roman",
+"no": "Historisk roman"
+},
+"Romantasy, A Court of Thorns and Roses, book 6": {
+"de": "Romantasy, Das Reich der sieben Höfe, Band 6",
+"en": "Romantasy, A Court of Thorns and Roses, book 6",
+"it": "Romantasy, Una corte di rose e spine, libro 6",
+"fr": "Romantasy, Un palais d'épines et de roses, tome 6",
+"es": "Romantasy, Una corte de rosas y espinas, libro 6",
+"da": "Romantasy, A Court of Thorns and Roses, bog 6",
+"sv": "Romantasy, A Court of Thorns and Roses, bok 6",
+"no": "Romantasy, A Court of Thorns and Roses, bok 6"
+},
+"Romantasy, Evermore trilogy, book 2": {
+"de": "Romantasy, Evermore-Trilogie, Band 2",
+"en": "Romantasy, Evermore trilogy, book 2",
+"it": "Romantasy, trilogia Evermore, libro 2",
+"fr": "Romantasy, trilogie Evermore, tome 2",
+"es": "Romantasy, trilogía Evermore, libro 2",
+"da": "Romantasy, Evermore-trilogien, bog 2",
+"sv": "Romantasy, Evermore-trilogin, bok 2",
+"no": "Romantasy, Evermore-trilogien, bok 2"
+},
+"Family saga": {
+"de": "Familiensaga",
+"en": "Family saga",
+"it": "Saga familiare",
+"fr": "Saga familiale",
+"es": "Saga familiar",
+"da": "Familiesaga",
+"sv": "Familjesaga",
+"no": "Familiesaga"
+},
+"Suspense thriller": {
+"de": "Spannungsthriller",
+"en": "Suspense thriller",
+"it": "Thriller della suspense",
+"fr": "Thriller à suspense",
+"es": "Thriller de suspense",
+"da": "Spændingsthriller",
+"sv": "Spänningsthriller",
+"no": "Spenningsthriller"
+},
+"LitRPG, Dungeon Crawler Carl, book 1": {
+"de": "LitRPG, Dungeon Crawler Carl, Band 1",
+"en": "LitRPG, Dungeon Crawler Carl, book 1",
+"it": "LitRPG, Dungeon Crawler Carl, libro 1",
+"fr": "LitRPG, Dungeon Crawler Carl, tome 1",
+"es": "LitRPG, Dungeon Crawler Carl, libro 1",
+"da": "LitRPG, Dungeon Crawler Carl, bog 1",
+"sv": "LitRPG, Dungeon Crawler Carl, bok 1",
+"no": "LitRPG, Dungeon Crawler Carl, bok 1"
+},
+"Domestic thriller": {
+"de": "Domestic Thriller",
+"en": "Domestic thriller",
+"it": "Thriller domestico",
+"fr": "Thriller domestique",
+"es": "Thriller doméstico",
+"da": "Domestic thriller",
+"sv": "Domestic thriller",
+"no": "Domestic thriller"
+},
+"Contemporary romance": {
+"de": "Zeitgenössische Liebesromane",
+"en": "Contemporary romance",
+"it": "Romance contemporaneo",
+"fr": "Romance contemporaine",
+"es": "Romance contemporáneo",
+"da": "Moderne romantik",
+"sv": "Samtida romantik",
+"no": "Moderne romantikk"
+},
+"Romance, novella, sequel to Red, White & Royal Blue": {
+"de": "Liebesroman, Novelle, Fortsetzung von Red, White & Royal Blue",
+"en": "Romance, novella, sequel to Red, White & Royal Blue",
+"it": "Romance, novella, seguito di Red, White & Royal Blue",
+"fr": "Romance, novella, suite de Red, White & Royal Blue",
+"es": "Romance, novela corta, secuela de Red, White & Royal Blue",
+"da": "Romance, novelle, efterfølger til Red, White & Royal Blue",
+"sv": "Romance, novell, uppföljare till Red, White & Royal Blue",
+"no": "Romanse, novelle, oppfølger til Red, White & Royal Blue"
+},
+"Satirical novel, debut": {
+"de": "Satirischer Roman, Debüt",
+"en": "Satirical novel, debut",
+"it": "Romanzo satirico, esordio",
+"fr": "Roman satirique, premier roman",
+"es": "Novela satírica, debut",
+"da": "Satirisk roman, debut",
+"sv": "Satirisk roman, debut",
+"no": "Satirisk roman, debut"
+},
+"LitRPG, Dungeon Crawler Carl, book 3": {
+"de": "LitRPG, Dungeon Crawler Carl, Band 3",
+"en": "LitRPG, Dungeon Crawler Carl, book 3",
+"it": "LitRPG, Dungeon Crawler Carl, libro 3",
+"fr": "LitRPG, Dungeon Crawler Carl, tome 3",
+"es": "LitRPG, Dungeon Crawler Carl, libro 3",
+"da": "LitRPG, Dungeon Crawler Carl, bog 3",
+"sv": "LitRPG, Dungeon Crawler Carl, bok 3",
+"no": "LitRPG, Dungeon Crawler Carl, bok 3"
+},
+"Psychological thriller": {
+"de": "Psychothriller",
+"en": "Psychological thriller",
+"it": "Thriller psicologico",
+"fr": "Thriller psychologique",
+"es": "Thriller psicológico",
+"da": "Psykologisk thriller",
+"sv": "Psykologisk thriller",
+"no": "Psykologisk thriller"
+},
+"Romantasy, Empyrean companion, 13 stories": {
+"de": "Romantasy, Begleitband zu Empyrean, 13 Geschichten",
+"en": "Romantasy, Empyrean companion, 13 stories",
+"it": "Romantasy, companion di Empyrean, 13 racconti",
+"fr": "Romantasy, compagnon de la saga Empyrean, 13 histoires",
+"es": "Romantasy, complemento de Empyrean, 13 relatos",
+"da": "Romantasy, ledsagebog til Empyrean, 13 historier",
+"sv": "Romantasy, följeslagare till Empyrean, 13 berättelser",
+"no": "Romantasy, tilleggsbok til Empyrean, 13 historier"
+},
+"Memoir": {
+"de": "Memoiren",
+"en": "Memoir",
+"it": "Memoir",
+"fr": "Mémoires",
+"es": "Memorias",
+"da": "Erindringer",
+"sv": "Memoarer",
+"no": "Memoarer"
+},
+"History": {
+"de": "Geschichte",
+"en": "History",
+"it": "Storia",
+"fr": "Histoire",
+"es": "Historia",
+"da": "Historie",
+"sv": "Historia",
+"no": "Historie"
+},
+"Political memoir": {
+"de": "Politische Memoiren",
+"en": "Political memoir",
+"it": "Memorie politiche",
+"fr": "Mémoires politiques",
+"es": "Memorias políticas",
+"da": "Politiske erindringer",
+"sv": "Politiska memoarer",
+"no": "Politiske memoarer"
+},
+"Military history": {
+"de": "Militärgeschichte",
+"en": "Military history",
+"it": "Storia militare",
+"fr": "Histoire militaire",
+"es": "Historia militar",
+"da": "Militærhistorie",
+"sv": "Militärhistoria",
+"no": "Militærhistorie"
+},
+"Photography": {
+"de": "Fotografie",
+"en": "Photography",
+"it": "Fotografia",
+"fr": "Photographie",
+"es": "Fotografía",
+"da": "Fotografi",
+"sv": "Fotografi",
+"no": "Fotografi"
+},
+"Psychology": {
+"de": "Psychologie",
+"en": "Psychology",
+"it": "Psicologia",
+"fr": "Psychologie",
+"es": "Psicología",
+"da": "Psykologi",
+"sv": "Psykologi",
+"no": "Psykologi"
+},
+"True crime": {
+"de": "True Crime",
+"en": "True crime",
+"it": "True crime",
+"fr": "True crime",
+"es": "True crime",
+"da": "True crime",
+"sv": "True crime",
+"no": "True crime"
+},
+"Social psychology": {
+"de": "Sozialpsychologie",
+"en": "Social psychology",
+"it": "Psicologia sociale",
+"fr": "Psychologie sociale",
+"es": "Psicología social",
+"da": "Socialpsykologi",
+"sv": "Socialpsykologi",
+"no": "Sosialpsykologi"
+},
+"Law and politics": {
+"de": "Recht und Politik",
+"en": "Law and politics",
+"it": "Diritto e politica",
+"fr": "Droit et politique",
+"es": "Derecho y política",
+"da": "Jura og politik",
+"sv": "Juridik och politik",
+"no": "Jus og politikk"
+},
+"Book Club": {
+"de": "Book Club",
+"en": "Book Club",
+"it": "Club del libro",
+"fr": "Club de lecture",
+"es": "Club de lectura",
+"da": "Læseklub",
+"sv": "Bokklubb",
+"no": "Bokklubb"
+},
+"Lesung mit Claudia Mönius": {
+"de": "Lesung mit Claudia Mönius",
+"en": "Reading with Claudia Mönius",
+"it": "Lettura con Claudia Mönius",
+"fr": "Lecture avec Claudia Mönius",
+"es": "Lectura con Claudia Mönius",
+"da": "Oplæsning med Claudia Mönius",
+"sv": "Uppläsning med Claudia Mönius",
+"no": "Opplesning med Claudia Mönius"
+},
+"Literarischer Nachmittag – Franziska Bauer liest Gedichte": {
+"de": "Literarischer Nachmittag – Franziska Bauer liest Gedichte",
+"en": "Literary Afternoon – Franziska Bauer Reads Poetry",
+"it": "Pomeriggio letterario – Franziska Bauer legge poesie",
+"fr": "Après-midi littéraire – Franziska Bauer lit des poèmes",
+"es": "Tarde literaria – Franziska Bauer lee poemas",
+"da": "Litterær eftermiddag – Franziska Bauer læser digte op",
+"sv": "Litterär eftermiddag – Franziska Bauer läser dikter",
+"no": "Litterær ettermiddag – Franziska Bauer leser dikt"
+},
+"Café littéraire – Club des Couronnes": {
+"de": "Literaturcafé – Club des Couronnes",
+"en": "Literary Café – Club des Couronnes",
+"it": "Caffè letterario – Club des Couronnes",
+"fr": "Café littéraire – Club des Couronnes",
+"es": "Café literario – Club des Couronnes",
+"da": "Litterært café – Club des Couronnes",
+"sv": "Litterärt kafé – Club des Couronnes",
+"no": "Litterært kafé – Club des Couronnes"
+},
+"Beispiel-Autorin": {
+"de": "Beispiel-Autorin",
+"en": "Sample Author",
+"it": "Autrice di esempio",
+"fr": "Autrice exemple",
+"es": "Autora de ejemplo",
+"da": "Eksempelforfatter",
+"sv": "Exempelförfattare",
+"no": "Eksempelforfatter"
+},
+"Beispiel-Autor": {
+"de": "Beispiel-Autor",
+"en": "Sample Author",
+"it": "Autore di esempio",
+"fr": "Auteur exemple",
+"es": "Autor de ejemplo",
+"da": "Eksempelforfatter",
+"sv": "Exempelförfattare",
+"no": "Eksempelforfatter"
+},
+"Beispiel-Lesekreis": {
+"de": "Beispiel-Lesekreis",
+"en": "Sample Book Club",
+"it": "Gruppo di lettura di esempio",
+"fr": "Cercle de lecture exemple",
+"es": "Club de lectura de ejemplo",
+"da": "Eksempel-læsekreds",
+"sv": "Exempelläscirkel",
+"no": "Eksempel-leseklubb"
 }
 }
 }
