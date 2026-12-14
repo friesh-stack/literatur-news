@@ -104,16 +104,21 @@ def main():
     # Pakete: viele kurze zusammen, lange einzeln
     pakete, akt, laenge = [], [], 0
     for s, sp in offen:
-        if akt and (laenge + len(s) > 2500 or len(akt) >= 25):
+        if akt and (laenge + len(s) > 900 or len(akt) >= 8):
             pakete.append(akt); akt, laenge = [], 0
         akt.append((s, sp)); laenge += len(s)
     if akt:
         pakete.append(akt)
     erledigt = 0
-    for p in pakete[:40]:
-        for (s, sp), r in zip(p, uebersetze(p)):
+    for p in pakete[:60]:
+        ergebnis = uebersetze(p)
+        if not any(ergebnis) and len(p) > 1:   # bei Fehlern einzeln versuchen
+            ergebnis = [uebersetze([x])[0] for x in p]
+        for (s, sp), r in zip(p, ergebnis):
             if r:
                 neu[s] = r; erledigt += 1
+            else:
+                print("nicht übersetzt:", s[:60])
         time.sleep(1)
     if neu == t_alt:
         print("keine Änderung"); return 0
