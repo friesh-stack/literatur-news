@@ -7,7 +7,7 @@ from xml.sax.saxutils import escape
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EU = "https://eu-b2r.com/"
-LAENDER = [("de", "https://db2r.de/"), ("en-GB", "https://uk-b2r.com/")]
+LAENDER = [("de", "https://db2r.de/"), ("en-GB", "https://uk-b2r.com/"), ("en-US", "https://us-b2r.com/")]
 SEITEN = [("", "daily", "1.0"), ("wochenbrief.html", "weekly", "0.8"), ("autor.html", "weekly", "0.6"),
           ("plagiat.html", "monthly", "0.6"), ("rechte-check.html", "monthly", "0.5"), ("autoren-app.html", "monthly", "0.5")]
 
