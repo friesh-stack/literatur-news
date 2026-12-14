@@ -635,7 +635,8 @@
 "cf_runde1": "Literaturrunde im Café",
 "cf_next": "Nächster Termin",
 "cf_list": "Cafés mit Lesungen und Literaturrunden",
-"cf_hint": "Ohne Gewähr – bitte Termine beim Veranstalter prüfen. Fehlt ein Café mit Lesungen oder Lesekreis? Schreiben Sie uns."
+"cf_hint": "Ohne Gewähr – bitte Termine beim Veranstalter prüfen. Fehlt ein Café mit Lesungen oder Lesekreis? Schreiben Sie uns.",
+"w_werk": "Werk"
 },
 "en": {
 "n_heute": "Today",
@@ -1385,7 +1386,8 @@
 "cf_runde1": "Book circle in a café",
 "cf_next": "Next date",
 "cf_list": "Cafés with readings and book circles",
-"cf_hint": "No guarantee – please check dates with the organiser. Know a café with readings or a book circle? Let us know."
+"cf_hint": "No guarantee – please check dates with the organiser. Know a café with readings or a book circle? Let us know.",
+"w_werk": "Work"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2135,7 +2137,8 @@
 "cf_runde1": "Circolo di lettura al caffè",
 "cf_next": "Prossima data",
 "cf_list": "Caffè con letture e circoli di lettura",
-"cf_hint": "Senza garanzia: verifica le date con l'organizzatore. Conosci un caffè con letture o circoli? Scrivici."
+"cf_hint": "Senza garanzia: verifica le date con l'organizzatore. Conosci un caffè con letture o circoli? Scrivici.",
+"w_werk": "Opera"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2885,7 +2888,8 @@
 "cf_runde1": "Cercle de lecture au café",
 "cf_next": "Prochaine date",
 "cf_list": "Cafés avec lectures et cercles de lecture",
-"cf_hint": "Sans garantie – vérifiez les dates auprès de l’organisateur. Vous connaissez un café avec lectures ou cercle de lecture ? Écrivez-nous."
+"cf_hint": "Sans garantie – vérifiez les dates auprès de l’organisateur. Vous connaissez un café avec lectures ou cercle de lecture ? Écrivez-nous.",
+"w_werk": "Œuvre"
 },
 "es": {
 "n_heute": "Hoy",
@@ -3635,7 +3639,8 @@
 "cf_runde1": "Tertulia literaria en café",
 "cf_next": "Próxima fecha",
 "cf_list": "Cafés con lecturas y tertulias",
-"cf_hint": "Sin garantía: comprueba las fechas con el organizador. ¿Conoces un café con lecturas o tertulias? Escríbenos."
+"cf_hint": "Sin garantía: comprueba las fechas con el organizador. ¿Conoces un café con lecturas o tertulias? Escríbenos.",
+"w_werk": "Obra"
 },
 "da": {
 "n_heute": "I dag",
@@ -4385,7 +4390,8 @@
 "cf_runde1": "Læsekreds på café",
 "cf_next": "Næste dato",
 "cf_list": "Caféer med oplæsninger og læsekredse",
-"cf_hint": "Uden garanti – tjek datoerne hos arrangøren. Kender du en café med oplæsninger eller læsekreds? Skriv til os."
+"cf_hint": "Uden garanti – tjek datoerne hos arrangøren. Kender du en café med oplæsninger eller læsekreds? Skriv til os.",
+"w_werk": "Værk"
 },
 "sv": {
 "n_heute": "I dag",
@@ -5135,7 +5141,8 @@
 "cf_runde1": "Läsecirkel på kafé",
 "cf_next": "Nästa datum",
 "cf_list": "Kaféer med uppläsningar och läsecirklar",
-"cf_hint": "Utan garanti – kontrollera datum hos arrangören. Känner du till ett kafé med uppläsningar eller läsecirkel? Hör av dig."
+"cf_hint": "Utan garanti – kontrollera datum hos arrangören. Känner du till ett kafé med uppläsningar eller läsecirkel? Hör av dig.",
+"w_werk": "Verk"
 },
 "no": {
 "n_heute": "I dag",
@@ -5885,6 +5892,7 @@
 "cf_runde1": "Lesesirkel på kafé",
 "cf_next": "Neste dato",
 "cf_list": "Kafeer med opplesninger og lesesirkler",
-"cf_hint": "Uten garanti – sjekk datoene hos arrangøren. Kjenner du en kafé med opplesninger eller lesesirkel? Skriv til oss."
+"cf_hint": "Uten garanti – sjekk datoene hos arrangøren. Kjenner du en kafé med opplesninger eller lesesirkel? Skriv til oss.",
+"w_werk": "Verk"
 }
 }

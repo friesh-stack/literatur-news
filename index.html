@@ -617,13 +617,14 @@ const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d
 const fmt=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"})};
 let NEWS=FALLBACK,land=store.get("land","alle"),region=store.get("region","ruegen"),shown=12;
 
+let UE={t:{}};const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
 async function loadJson(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
 
 function card(m,showLand=true){
   return `<a class="card" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">
     <div class="meta">${showLand&&m.land?`<span class="tag">${esc(landName(m.land))}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
-    <h3>${esc(m.titel)}</h3>
-    ${m.anriss?`<div class="muted small">${esc(m.anriss)}</div>`:""}
+    <h3>${esc(tx(m.titel))}</h3>
+    ${m.anriss?`<div class="muted small">${esc(tx(m.anriss))}</div>`:""}
     <div class="src">${esc(m.quelle||t("d_src"))} ›</div></a>`;
 }
 function landBar(){
@@ -672,9 +673,9 @@ async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
   const w=d.werke||[];
   $("#werkGrid").innerHTML=w.length?w.map(x=>`<article class="werk">
-    <div class="meta"><span class="tag">${esc(x.art||"Werk")}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
-    <h3>${esc(x.titel)}</h3>${x.satz?`<blockquote>„${esc(x.satz)}“</blockquote>`:""}
-    <div class="muted small">${esc(x.text)}</div>
+    <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
+    <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
+    <div class="muted small">${esc(tx(x.text))}</div>
     <div class="by">${esc(t("w_by"))} ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
   $("#werkNote").textContent=d.beispiel?t("w_sample"):"";
 }
@@ -828,6 +829,7 @@ $("#teArt").addEventListener("click",e=>{const b=e.target.closest("[data-ta]");i
 $("#teList").addEventListener("click",e=>{const i=e.target.closest("[data-ics]");if(i){const ev=TERM.termine.find(x=>x.id===i.dataset.ics);if(ev)teIcs(ev);return}
   const m=e.target.closest("[data-tmap]");if(m){const ev=teUp().find(x=>x.id===m.dataset.tmap);if(!ev)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([ev.lat,ev.lon],12);mShow.term=true;mDraw()},400)}});
 loadJson("termine.json",TERM).then(d=>{TERM=d;renderTermine();mDraw()});
+loadJson("uebersetzung.json",UE).then(d=>{UE=d||{t:{}};renderAll()});
 loadJson("cafes.json",CAFE).then(d=>{CAFE=d;renderCafes();renderTermine();mDraw()});
 $("#cfList").addEventListener("click",e=>{const b=e.target.closest("[data-cfmap]");if(!b)return;const o=(CAFE.orte||[]).find(x=>x.id===b.dataset.cfmap);if(!o||o.lat==null)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([o.lat,o.lon],15);mShow.cafe=true;mDraw()},400)});
 
@@ -853,7 +855,7 @@ function shopRow(b,g){
 }
 async function openBook(i){
   const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
-  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+b.info:"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
+  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+tx(b.info):"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
   $("#bdM").textContent=[g.verlag,g.jahr,g.seiten?t("bk_seiten",{n:g.seiten}):"",g.isbn?"ISBN "+g.isbn:""].filter(Boolean).join(" · ");
   const k=b.kurz?(b.kurz[LANG]||b.kurz.de||""):"";$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
   if(g.cover)$("#bdC").src=g.cover;else $("#bdC").removeAttribute("src");
@@ -892,7 +894,7 @@ function renderBest(){
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
   const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
   const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[id,L,list.filter(x=>x.liste===id)]).filter(g=>g[2].length);
-  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(x.info)}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
+  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(tx(x.info))}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
   const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
   $("#bStand").textContent=d&&!isNaN(d)?t("b_stand")+" "+d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
 }

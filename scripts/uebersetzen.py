@@ -1,0 +1,127 @@
+#!/usr/bin/env python3
+"""Übersetzt die Texte der Seite in alle 8 Sprachen und speichert sie in uebersetzung.json.
+
+Quelle → Zielsprachen: Nachrichten-Überschriften (Sprache nach Land), Gattungsangaben der Bestseller,
+vorgestellte Werke (werke.json) und Beispiel-Autoren (autoren.json). Schon übersetzte Texte bleiben,
+nicht mehr gebrauchte werden entfernt. Die Seiten zeigen die Übersetzung passend zur gewählten Sprache.
+Die KI läuft über den eigenen Proxy (blue-lagune-proxy); fällt er aus, bleibt alles beim Alten.
+"""
+import json, os, re, sys, time, urllib.request
+
+BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ZIEL = os.path.join(BASIS, "uebersetzung.json")
+PROXY = "https://blue-lagune-proxy.friesh.workers.dev"
+MODELLE = ["claude-sonnet-5-5", "claude-sonnet-4-6"]
+SPR = ["de", "en", "it", "fr", "es", "da", "sv", "no"]
+NAMEN = {"de": "German", "en": "English", "it": "Italian", "fr": "French", "es": "Spanish", "da": "Danish", "sv": "Swedish", "no": "Norwegian (Bokmål)"}
+LAND_SPR = {"DE": "de", "AT": "de", "CH": "de", "IT": "it", "FR": "fr", "ES": "es", "DK": "da", "SE": "sv", "NO": "no", "GB": "en", "US": "en", "IE": "en"}
+FELDER = ["kurz", "bio", "titel", "untertitel", "art", "text", "beschreibung", "satz", "leseprobe"]
+
+
+def laden(name, leer):
+    try:
+        return json.load(open(os.path.join(BASIS, name), encoding="utf-8"))
+    except Exception:
+        return leer
+
+
+def sammeln():
+    """Liefert {text: quellsprache}."""
+    q = {}
+    def add(s, sp):
+        if isinstance(s, str) and s.strip() and not re.fullmatch(r"[\d\s.,:/–-]*", s):
+            q.setdefault(s, sp)
+    for m in laden("news.json", {}).get("meldungen", []):
+        sp = LAND_SPR.get(m.get("land") or "", "auto")
+        add(m.get("titel"), sp)
+        add(m.get("anriss"), sp)
+    for b in laden("buecher.json", {}).get("buecher", []):
+        add(b.get("info"), "de")
+    for w in laden("werke.json", {}).get("werke", []):
+        for f in ("art", "titel", "satz", "text"):
+            add(w.get(f), "de")
+    for a in laden("autoren.json", {}).get("autoren", []):
+        sp = a.get("sprache") or "de"
+        for f in ("kurz", "bio"):
+            add(a.get(f), sp)
+        for w in a.get("werke", []) or []:
+            for f in FELDER:
+                add(w.get(f), sp)
+        for l in a.get("lesungen", []) or []:
+            add(l.get("titel"), sp)
+        for b in a.get("beitraege", []) or []:
+            add(b.get("titel"), sp); add(b.get("text"), sp)
+    return q
+
+
+def ki(prompt):
+    for modell in MODELLE:
+        body = json.dumps({"model": modell, "max_tokens": 8000, "messages": [{"role": "user", "content": prompt}]}).encode()
+        req = urllib.request.Request(PROXY, data=body, headers={"Content-Type": "application/json", "Origin": "https://eu-b2r.com", "User-Agent": "lesezeichen-bot/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=180) as r:
+                j = json.load(r)
+            t = "".join(c.get("text", "") for c in j.get("content", []) if c.get("type") == "text")
+            if t:
+                return t
+        except Exception as ex:
+            print("KI-Fehler", modell, ex)
+    return ""
+
+
+def uebersetze(paket):
+    """paket: liste von (text, quellsprache). Rückgabe: liste von dicts {sprache: text}."""
+    eingabe = [{"i": i, "quelle": sp, "text": s} for i, (s, sp) in enumerate(paket)]
+    prompt = ("Translate each item into ALL of these languages: " + ", ".join(f"{k} ({v})" for k, v in NAMEN.items()) + ".\n"
+              "The field 'quelle' is the source language ('auto' = detect it). For the source language itself, repeat the original text unchanged.\n"
+              "Rules: natural, idiomatic wording for readers of a literature website; keep names of people, places, publishers and real book titles unchanged "
+              "(book titles invented for the example author may be translated); keep line breaks; do not add anything.\n"
+              "Answer ONLY with a JSON array: [{\"i\":0,\"de\":\"…\",\"en\":\"…\",\"it\":\"…\",\"fr\":\"…\",\"es\":\"…\",\"da\":\"…\",\"sv\":\"…\",\"no\":\"…\"}, …]\n\n"
+              + json.dumps(eingabe, ensure_ascii=False))
+    t = ki(prompt)
+    m = re.search(r"\[.*\]", t, re.S)
+    if not m:
+        return [None] * len(paket)
+    try:
+        arr = json.loads(m.group(0))
+    except Exception:
+        return [None] * len(paket)
+    out = [None] * len(paket)
+    for x in arr:
+        i = x.get("i")
+        if isinstance(i, int) and 0 <= i < len(paket) and all(isinstance(x.get(s), str) and x.get(s).strip() for s in SPR):
+            out[i] = {s: x[s].strip() for s in SPR}
+    return out
+
+
+def main():
+    alt = laden("uebersetzung.json", {"t": {}})
+    t_alt = alt.get("t", {})
+    quellen = sammeln()
+    neu = {s: t_alt[s] for s in quellen if s in t_alt}
+    offen = [(s, sp) for s, sp in quellen.items() if s not in neu]
+    print(f"Texte: {len(quellen)}, schon übersetzt: {len(neu)}, offen: {len(offen)}")
+    # Pakete: viele kurze zusammen, lange einzeln
+    pakete, akt, laenge = [], [], 0
+    for s, sp in offen:
+        if akt and (laenge + len(s) > 2500 or len(akt) >= 25):
+            pakete.append(akt); akt, laenge = [], 0
+        akt.append((s, sp)); laenge += len(s)
+    if akt:
+        pakete.append(akt)
+    erledigt = 0
+    for p in pakete[:40]:
+        for (s, sp), r in zip(p, uebersetze(p)):
+            if r:
+                neu[s] = r; erledigt += 1
+        time.sleep(1)
+    if neu == t_alt:
+        print("keine Änderung"); return 0
+    json.dump({"stand": time.strftime("%Y-%m-%d"), "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.", "t": neu},
+              open(ZIEL, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(f"neu übersetzt: {erledigt}, gesamt: {len(neu)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
