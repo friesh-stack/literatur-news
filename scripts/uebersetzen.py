@@ -37,8 +37,15 @@ def sammeln():
         add(m.get("anriss"), sp)
     for b in laden("buecher.json", {}).get("buecher", []):
         add(b.get("info"), "de")
+    for datei in ("buecher_gb.json", "buecher_us.json"):
+        for b in laden(datei, {}).get("buecher", []):
+            add(b.get("info"), "en")
+    for o in laden("cafes.json", {}).get("orte", []):
+        sp = LAND_SPR.get(o.get("land") or "", "auto")
+        for x in o.get("termine", []) or []:
+            add(x.get("titel"), sp)
     for w in laden("werke.json", {}).get("werke", []):
-        for f in ("art", "titel", "satz", "text"):
+        for f in ("art", "titel", "satz", "text", "autor"):
             add(w.get(f), "de")
     for a in laden("autoren.json", {}).get("autoren", []):
         sp = a.get("sprache") or "de"

@@ -89,6 +89,7 @@ if(m0)$("#dm").innerHTML=`<b>${esc(m0[1])}</b>b2r<b>.${esc(m0[2])}</b>`;
 let I18N={},LANG="de",BUCH={buecher:[]},NEWS={meldungen:[]},AUT={autoren:[]};const ORIG={};
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+let UE={t:{}};const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
 const load=async(f,fb)=>{try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}};
 function kw(d){const x=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=x.getUTCDay()||7;x.setUTCDate(x.getUTCDate()+4-day);const y=new Date(Date.UTC(x.getUTCFullYear(),0,1));return Math.ceil(((x-y)/864e5+1)/7)}
 const land=()=>SITE.land||LAND_OF[LANG]||null;
@@ -104,11 +105,11 @@ function q(b){const g=b.gb||{};return g.isbn||(b.titel.split(/[.:]/)[0]+" "+b.au
 function render(){
   const d=new Date();$("#kw").textContent=t("wb_kw",{kw:kw(d),d:d.toLocaleDateString(LOCN[LANG],{day:"numeric",month:"long",year:"numeric"})});
   const {best,news,au}=data();let aff=false;
-  $("#best").innerHTML=best.map(([l,arr])=>`<h3 style="font-size:16px;font-family:Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:10px 0 0">${esc(t("l_"+l))}</h3>${arr.map(b=>{const sh=Partner.shops(q(b),LANG,land());if(sh.some(x=>x.aff))aff=true;const k=b.kurz?(b.kurz[LANG]||b.kurz.de):"";
-    return `<div class="bk"><span class="rk">${b.platz}</span><div><h3>${esc(b.titel)}</h3><p class="au">${esc(b.autor)}${b.info?" · "+esc(b.info):""}</p>${k?`<p>${esc(k)}</p>`:""}<div class="shops">${sh.map(x=>`<a class="btn" href="${esc(x.url)}" target="_blank" rel="${x.aff?"sponsored noopener":"noopener"}">${esc(x.name)}${x.aff?" *":""}</a>`).join("")}</div></div></div>`}).join("")}`).join("")+`<p class="small"><a href="./#bestseller">${esc(t("wb_more_best"))} ›</a></p>`;
+  $("#best").innerHTML=best.map(([l,arr])=>`<h3 style="font-size:16px;font-family:Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:10px 0 0">${esc(t("l_"+l))}</h3>${arr.map(b=>{const sh=Partner.shops(q(b),LANG,land());if(sh.some(x=>x.aff))aff=true;const k=b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de):"";
+    return `<div class="bk"><span class="rk">${b.platz}</span><div><h3>${esc(b.titel)}</h3><p class="au">${esc(b.autor)}${b.info?" · "+esc(tx(b.info)):""}</p>${k?`<p>${esc(k)}</p>`:""}<div class="shops">${sh.map(x=>`<a class="btn" href="${esc(x.url)}" target="_blank" rel="${x.aff?"sponsored noopener":"noopener"}">${esc(x.name)}${x.aff?" *":""}</a>`).join("")}</div></div></div>`}).join("")}`).join("")+`<p class="small"><a href="./#bestseller">${esc(t("wb_more_best"))} ›</a></p>`;
   $("#affN").hidden=!aff;$("#affN").textContent=aff?"* "+t("aff_note"):"";
-  $("#news").innerHTML=news.length?news.map(n=>`<a class="nw" href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener"><b>${esc(n.titel)}</b><span>${esc(n.quelle||"")} · ${esc(new Date(n.datum).toLocaleDateString(LOCN[LANG]))}</span></a>`).join(""):`<p class="muted">${esc(t("wb_nonews"))}</p>`;
-  $("#author").innerHTML=au?`<div class="au2"><h3>${esc(au.name)}</h3>${au.beispiel?`<p class="note">${esc(t("ap_sample"))}</p>`:""}<p style="margin:0">${esc(au.kurz||"")}</p><p style="margin:0"><a class="btn" href="autor.html?id=${encodeURIComponent(au.id)}">${esc(t("wb_to_author"))} ›</a></p><p class="small muted" style="margin:6px 0 0">${esc(t("ap_cta_h"))} <a href="./#angebot">${esc(t("ap_cta_go"))}</a></p></div>`:"";
+  $("#news").innerHTML=news.length?news.map(n=>`<a class="nw" href="${esc(safeUrl(n.link))}" target="_blank" rel="noopener"><b>${esc(tx(n.titel))}</b><span>${esc(n.quelle||"")} · ${esc(new Date(n.datum).toLocaleDateString(LOCN[LANG]))}</span></a>`).join(""):`<p class="muted">${esc(t("wb_nonews"))}</p>`;
+  $("#author").innerHTML=au?`<div class="au2"><h3>${esc(au.name)}</h3>${au.beispiel?`<p class="note">${esc(t("ap_sample"))}</p>`:""}<p style="margin:0">${esc(tx(au.kurz||""))}</p><p style="margin:0"><a class="btn" href="autor.html?id=${encodeURIComponent(au.id)}">${esc(t("wb_to_author"))} ›</a></p><p class="small muted" style="margin:6px 0 0">${esc(t("ap_cta_h"))} <a href="./#angebot">${esc(t("ap_cta_go"))}</a></p></div>`:"";
 }
 /* E-Mail-HTML (inline-Styles, für Brevo/MailerLite/Mailchimp) */
 function mailHtml(){
@@ -120,18 +121,18 @@ function mailHtml(){
 <h2 style="font:bold 20px Georgia,serif;margin:0 0 8px">${esc(t("wb_best"))}</h2>`;
   let aff=false;
   for(const[l,arr]of best){h+=`<p style="font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#56645f;margin:14px 0 4px">${esc(t("l_"+l))}</p>`;
-    for(const b of arr){const sh=Partner.shops(q(b),LANG,land());if(sh.some(x=>x.aff))aff=true;const k=b.kurz?(b.kurz[LANG]||b.kurz.de):"";
+    for(const b of arr){const sh=Partner.shops(q(b),LANG,land());if(sh.some(x=>x.aff))aff=true;const k=b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de):"";
       h+=`<p style="margin:0 0 12px"><b style="color:#e9a42a">${b.platz}.</b> <b>${esc(b.titel)}</b> – ${esc(b.autor)}<br>${esc(k)}<br><span style="font-size:13px">${sh.map(x=>A(x.url,esc(x.name)+(x.aff?" *":""))).join(" · ")}</span></p>`}}
   h+=`<h2 style="font:bold 20px Georgia,serif;margin:22px 0 8px">${esc(t("wb_news"))}</h2>`;
-  for(const n of news)h+=`<p style="margin:0 0 10px">${A(safeUrl(n.link),"<b>"+esc(n.titel)+"</b>","color:#14201d;text-decoration:none")}<br><span style="font-size:12px;color:#56645f">${esc(n.quelle||"")}</span></p>`;
-  if(au)h+=`<h2 style="font:bold 20px Georgia,serif;margin:22px 0 8px">${esc(t("wb_author"))}</h2><p style="margin:0 0 8px"><b>${esc(au.name)}</b> – ${esc(au.kurz||"")}<br>${A(base+"autor.html?id="+encodeURIComponent(au.id),esc(t("wb_to_author"))+" ›")}</p>`;
+  for(const n of news)h+=`<p style="margin:0 0 10px">${A(safeUrl(n.link),"<b>"+esc(tx(n.titel))+"</b>","color:#14201d;text-decoration:none")}<br><span style="font-size:12px;color:#56645f">${esc(n.quelle||"")}</span></p>`;
+  if(au)h+=`<h2 style="font:bold 20px Georgia,serif;margin:22px 0 8px">${esc(t("wb_author"))}</h2><p style="margin:0 0 8px"><b>${esc(au.name)}</b> – ${esc(tx(au.kurz||""))}<br>${A(base+"autor.html?id="+encodeURIComponent(au.id),esc(t("wb_to_author"))+" ›")}</p>`;
   h+=`<p style="margin:22px 0 0">${A(base,esc(t("wb_more_best"))+" ›","display:inline-block;background:#e9a42a;color:#1d1503;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:bold")}</p>`;
   if(aff)h+=`<p style="font-size:11px;color:#56645f;margin-top:16px">* ${esc(t("aff_note"))}</p>`;
   h+=`</div><p style="font-size:11px;color:#56645f;padding:12px 24px">Lesezeichen · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut · friesh@gmx.de<br>${esc(t("wb_unsub"))}</p></div>`;
   return h}
 $("#copyHtml").addEventListener("click",async()=>{const h=mailHtml();try{await navigator.clipboard.writeText(h);$("#copyMsg").textContent=t("wb_copied")}catch(e){const ta=document.createElement("textarea");ta.value=h;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("#copyMsg").textContent=t("wb_copied")}catch(err){}ta.remove()}});
 (async()=>{
-  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load("buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);
+  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(m0&&m0[1]==="uk-"?"buecher_gb.json":m0&&m0[1]==="us-"?"buecher_us.json":"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
   NEWS.meldungen=NEWS.meldungen||[];
   const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;

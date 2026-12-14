@@ -106,7 +106,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
 .chip small{opacity:.7;margin-left:4px}
 </style>
-<div class="lands"><div class="row scroll" id="landBar" role="toolbar" aria-label="Land wählen"></div></div>
+<div class="lands"><div class="row scroll" id="landBar" role="toolbar" aria-label="Land wählen" data-i18n-ar="ar_land"></div></div>
 
 <style>
 .head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
@@ -186,7 +186,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 <section class="band best" id="bestseller">
   <div class="wrap">
     <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p" id="bestP">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
-    <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen"></div>
+    <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen" data-i18n-ar="ar_kat"></div>
     <div id="bOut"></div>
     <div class="eubox" id="euBox" hidden>
       <h3><span data-i18n="eu_h">Europe reads – and writes</span></h3>
@@ -230,7 +230,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 <section class="band" id="orte">
   <div class="wrap">
     <div class="head"><div><h2><span data-i18n="orte_h">Orte der Literatur</span></h2><p class="muted"><span data-i18n="orte_p">Bibliotheken, Messen und Buchhandlungen, die Literaturgeschichte geschrieben haben. Bilder und Texte: Wikipedia / Wikimedia Commons.</span></p></div>
-      <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück">‹</button><button class="btn" id="galNext" aria-label="Weiter">›</button></div></div>
+      <div class="galnav"><button class="btn" id="galPrev" aria-label="Zurück" data-i18n-ar="ar_prev">‹</button><button class="btn" id="galNext" aria-label="Weiter" data-i18n-ar="ar_next">›</button></div></div>
     <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
   </div>
 </section>
@@ -545,7 +545,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
 footer a{color:#f3f1ea}
 footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
 </style>
-<dialog class="bd" id="bDlg" aria-labelledby="bdT"><button class="x" id="bdX" aria-label="Schließen">×</button><div class="in">
+<dialog class="bd" id="bDlg" aria-labelledby="bdT"><button class="x" id="bdX" aria-label="Schließen" data-i18n-ar="ar_close">×</button><div class="in">
   <div class="top"><img class="cov" id="bdC" alt=""><div><p class="muted small" id="bdR"></p><h3 id="bdT"></h3><p class="muted" id="bdA"></p><p class="muted small" id="bdM"></p></div></div>
   <div><p class="muted small" id="bdKl"></p><p id="bdK" style="font-size:17px;margin:0;line-height:1.5"></p></div>
   <div><p class="muted small" id="bdBl"></p><div class="blurb" id="bdB"></div></div>
@@ -614,6 +614,7 @@ const ORIG={};
 function applyLang(){
   document.documentElement.lang=LANG;
   document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]});
+  document.querySelectorAll("[data-i18n-ar]").forEach(el=>{const k="ar:"+el.dataset.i18nAr;if(!(k in ORIG))ORIG[k]=el.getAttribute("aria-label");el.setAttribute("aria-label",LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][el.dataset.i18nAr])??ORIG[k])});
   document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k="ph:"+el.dataset.i18nPh;if(!(k in ORIG))ORIG[k]=el.placeholder;el.placeholder=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][el.dataset.i18nPh])??ORIG[k]});
   DN=null;
 }
@@ -684,7 +685,7 @@ async function renderWerke(){
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
     <div class="muted small">${esc(tx(x.text))}</div>
-    <div class="by">${esc(t("w_by"))} ${esc(x.autor)}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
+    <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
   $("#werkNote").textContent=d.beispiel?t("w_sample"):"";
 }
 
@@ -763,7 +764,7 @@ function mDraw(){
   $("#cLib").textContent=c.lib;$("#cShop").textContent=c.shop;$("#cAnti").textContent=c.anti;
   const tu=(typeof teUp==="function"?teUp():[]).filter(e=>e.lat!=null&&e.art!=="cafe");$("#cTerm").textContent=tu.length;
   const co=(CAFE.orte||[]).filter(o=>o.lat!=null);$("#cCafe").textContent=co.length;
-  if(mShow.cafe)for(const o of co){const nx=cfDates(o,1)[0];L.circleMarker([o.lat,o.lon],{radius:9,color:"#fff",weight:2,fillColor:"#7a4a2a",fillOpacity:.95}).bindPopup(`<b>${esc(o.name)}</b><br><span style="color:#7a4a2a">${esc(cfTyp(o))}</span>${o.adresse?`<br>${esc(o.adresse)}`:""}<br>${nx?`<b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(nx.titel):""}`:esc(cfTxt(o))}${/^https:\/\//.test(o.link||"")?`<br><a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}`).addTo(LAYER)}
+  if(mShow.cafe)for(const o of co){const nx=cfDates(o,1)[0];L.circleMarker([o.lat,o.lon],{radius:9,color:"#fff",weight:2,fillColor:"#7a4a2a",fillOpacity:.95}).bindPopup(`<b>${esc(o.name)}</b><br><span style="color:#7a4a2a">${esc(cfTyp(o))}</span>${o.adresse?`<br>${esc(o.adresse)}`:""}<br>${nx?`<b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(tx(nx.titel)):""}`:esc(cfTxt(o))}${/^https:\/\//.test(o.link||"")?`<br><a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}`).addTo(LAYER)}
   if(mShow.term)for(const e of tu)L.circleMarker([e.lat,e.lon],{radius:11,color:"#b44a33",weight:3,fillColor:"#e9a42a",fillOpacity:.95}).bindPopup(`<b>${esc(e.name)}</b><br>${esc(e.stadt||"")} · ${esc(teDate(e))}${e.status==="bestaetigt"?"":" ("+esc(t("te_est"))+")"}${/^https:\/\//.test(e.link||"")?`<br><a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(t("te_web"))}</a>`:""}`).addTo(LAYER);
 }
 async function mLoad(){
@@ -807,7 +808,7 @@ const cfDay=x=>new Date(x.datum+"T12:00").toLocaleDateString(LOC[LANG]||"de-DE",
 const cfTyp=o=>t(o.typ==="runde"?"cf_runde1":"cf_lesung1");
 function renderCafes(){const l=(CAFE.orte||[]).slice().sort((a,b)=>(a.land===SITE.land?0:1)-(b.land===SITE.land?0:1)||a.land.localeCompare(b.land)||a.stadt.localeCompare(b.stadt));
   $("#cfN").textContent=l.length;
-  $("#cfList").innerHTML=l.map(o=>{const nx=cfDates(o,1)[0];return `<article class="cf"><h4>${esc(o.name)}</h4><div class="meta">${FLAG[o.land]||""} ${esc(o.stadt)} · ${esc(cfTyp(o))}</div>${nx?`<p><b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(nx.titel):""}</p>`:""}<p>${esc(cfTxt(o))}</p><div class="ac">${/^https:\/\//.test(o.link||"")?`<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}${o.lat!=null?`<button type="button" data-cfmap="${esc(o.id)}">${esc(t("te_map"))}</button>`:""}</div></article>`}).join("")}
+  $("#cfList").innerHTML=l.map(o=>{const nx=cfDates(o,1)[0];return `<article class="cf"><h4>${esc(o.name)}</h4><div class="meta">${FLAG[o.land]||""} ${esc(o.stadt)} · ${esc(cfTyp(o))}</div>${nx?`<p><b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(tx(nx.titel)):""}</p>`:""}<p>${esc(cfTxt(o))}</p><div class="ac">${/^https:\/\//.test(o.link||"")?`<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}${o.lat!=null?`<button type="button" data-cfmap="${esc(o.id)}">${esc(t("te_map"))}</button>`:""}</div></article>`}).join("")}
 const FLAG={DE:"🇩🇪",IT:"🇮🇹",FR:"🇫🇷",ES:"🇪🇸",DK:"🇩🇰",SE:"🇸🇪",NO:"🇳🇴",GB:"🇬🇧",AT:"🇦🇹",CH:"🇨🇭"};
 const teStart=e=>e.von||(e.monat+"-01");
 const teEnd=e=>{if(e.bis)return e.bis;if(e.von)return e.von;const[y,m]=e.monat.split("-").map(Number);return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10)};
@@ -817,7 +818,7 @@ function teDate(e){const loc=LOC[LANG]||"de-DE";
   if(e.von===(e.bis||e.von))return a.toLocaleDateString(loc,{weekday:"short",day:"numeric",month:"long",year:"numeric"});
   try{return new Intl.DateTimeFormat(loc,{day:"numeric",month:"long",year:"numeric"}).formatRange(a,b)}catch(err){return a.toLocaleDateString(loc)+" – "+b.toLocaleDateString(loc)}}
 function teUp(){const today=new Date().toISOString().slice(0,10);
-  const cf=(CAFE.orte||[]).flatMap(o=>cfDates(o,2).map(x=>({id:"cafe-"+o.id+"-"+x.datum,name:x.titel&&x.titel!==o.name?x.titel+" – "+o.name:o.name,stadt:o.stadt,land:o.land,lat:o.lat,lon:o.lon,art:"cafe",typ:o.typ,von:x.datum,bis:x.datum,status:"bestaetigt",link:o.link})));
+  const cf=(CAFE.orte||[]).flatMap(o=>cfDates(o,2).map(x=>({id:"cafe-"+o.id+"-"+x.datum,name:x.titel&&x.titel!==o.name?tx(x.titel)+" – "+o.name:o.name,stadt:o.stadt,land:o.land,lat:o.lat,lon:o.lon,art:"cafe",typ:o.typ,von:x.datum,bis:x.datum,status:"bestaetigt",link:o.link})));
   return[...(TERM.termine||[]),...cf].filter(e=>teEnd(e)>=today).sort((a,b)=>teStart(a).localeCompare(teStart(b)))}
 function renderTermine(){
   const up=teUp();if(teLand===null)teLand=SITE.land&&up.some(e=>e.land===SITE.land)?SITE.land:"alle";

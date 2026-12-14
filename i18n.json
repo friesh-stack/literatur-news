@@ -642,7 +642,13 @@
 "best_note_int": "Platzierungen aus den genannten Listen, wöchentlich aktualisiert.",
 "eu_h": "Europa liest – und schreibt",
 "eu_p": "Die Literatur hat tiefe europäische Wurzeln – von Homer, Dante und Cervantes bis zu Tolstoi und Kafka –, und viele Leserinnen und Leser in Amerika und Großbritannien haben familiäre Bindungen nach Europa. Das liest Deutschland gerade:",
-"eu_more": "Europas Literatur entdecken auf eu-b2r.com"
+"eu_more": "Europas Literatur entdecken auf eu-b2r.com",
+"ar_land": "Land wählen",
+"ar_kat": "Gattung wählen",
+"ar_prev": "Zurück",
+"ar_next": "Weiter",
+"ar_close": "Schließen",
+"ap_list_title": "Autorinnen und Autoren – Lesezeichen"
 },
 "en": {
 "n_heute": "Today",
@@ -1399,7 +1405,13 @@
 "best_note_int": "Rankings from the lists named, updated weekly.",
 "eu_h": "Europe reads – and writes",
 "eu_p": "Literature has deep European roots – from Homer, Dante and Cervantes to Tolstoy and Kafka – and many readers in America and Britain have family ties across Europe. This is what Germany is reading right now:",
-"eu_more": "Discover Europe’s literature on eu-b2r.com"
+"eu_more": "Discover Europe’s literature on eu-b2r.com",
+"ar_land": "Choose country",
+"ar_kat": "Choose genre",
+"ar_prev": "Previous",
+"ar_next": "Next",
+"ar_close": "Close",
+"ap_list_title": "Authors – Lesezeichen"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2156,7 +2168,13 @@
 "best_note_int": "Classifiche dalle liste indicate, aggiornate ogni settimana.",
 "eu_h": "L’Europa legge – e scrive",
 "eu_p": "La letteratura ha profonde radici europee – da Omero, Dante e Cervantes a Tolstoj e Kafka – e molti lettori in America e in Gran Bretagna hanno legami familiari con l’Europa. Ecco cosa si legge ora in Germania:",
-"eu_more": "Scopri la letteratura europea su eu-b2r.com"
+"eu_more": "Scopri la letteratura europea su eu-b2r.com",
+"ar_land": "Scegli paese",
+"ar_kat": "Scegli genere",
+"ar_prev": "Indietro",
+"ar_next": "Avanti",
+"ar_close": "Chiudi",
+"ap_list_title": "Autrici e autori – Lesezeichen"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2913,7 +2931,13 @@
 "best_note_int": "Classements issus des listes citées, mis à jour chaque semaine.",
 "eu_h": "L’Europe lit – et écrit",
 "eu_p": "La littérature a de profondes racines européennes – d’Homère, Dante et Cervantès à Tolstoï et Kafka – et beaucoup de lecteurs en Amérique et au Royaume-Uni ont des liens familiaux avec l’Europe. Voici ce que lit l’Allemagne en ce moment :",
-"eu_more": "Découvrez la littérature européenne sur eu-b2r.com"
+"eu_more": "Découvrez la littérature européenne sur eu-b2r.com",
+"ar_land": "Choisir le pays",
+"ar_kat": "Choisir le genre",
+"ar_prev": "Précédent",
+"ar_next": "Suivant",
+"ar_close": "Fermer",
+"ap_list_title": "Autrices et auteurs – Lesezeichen"
 },
 "es": {
 "n_heute": "Hoy",
@@ -3670,7 +3694,13 @@
 "best_note_int": "Clasificaciones de las listas indicadas, actualizadas cada semana.",
 "eu_h": "Europa lee – y escribe",
 "eu_p": "La literatura tiene profundas raíces europeas – de Homero, Dante y Cervantes a Tolstói y Kafka – y muchos lectores de Estados Unidos y Reino Unido tienen lazos familiares con Europa. Esto es lo que se lee ahora en Alemania:",
-"eu_more": "Descubre la literatura europea en eu-b2r.com"
+"eu_more": "Descubre la literatura europea en eu-b2r.com",
+"ar_land": "Elegir país",
+"ar_kat": "Elegir género",
+"ar_prev": "Anterior",
+"ar_next": "Siguiente",
+"ar_close": "Cerrar",
+"ap_list_title": "Autoras y autores – Lesezeichen"
 },
 "da": {
 "n_heute": "I dag",
@@ -4427,7 +4457,13 @@
 "best_note_int": "Placeringer fra de nævnte lister, opdateres ugentligt.",
 "eu_h": "Europa læser – og skriver",
 "eu_p": "Litteraturen har dybe europæiske rødder – fra Homer, Dante og Cervantes til Tolstoj og Kafka – og mange læsere i USA og Storbritannien har familiebånd til Europa. Det læser Tyskland lige nu:",
-"eu_more": "Opdag Europas litteratur på eu-b2r.com"
+"eu_more": "Opdag Europas litteratur på eu-b2r.com",
+"ar_land": "Vælg land",
+"ar_kat": "Vælg genre",
+"ar_prev": "Forrige",
+"ar_next": "Næste",
+"ar_close": "Luk",
+"ap_list_title": "Forfattere – Lesezeichen"
 },
 "sv": {
 "n_heute": "I dag",
@@ -5184,7 +5220,13 @@
 "best_note_int": "Placeringar från de nämnda listorna, uppdateras varje vecka.",
 "eu_h": "Europa läser – och skriver",
 "eu_p": "Litteraturen har djupa europeiska rötter – från Homeros, Dante och Cervantes till Tolstoj och Kafka – och många läsare i USA och Storbritannien har familjeband till Europa. Det här läser Tyskland just nu:",
-"eu_more": "Upptäck Europas litteratur på eu-b2r.com"
+"eu_more": "Upptäck Europas litteratur på eu-b2r.com",
+"ar_land": "Välj land",
+"ar_kat": "Välj genre",
+"ar_prev": "Föregående",
+"ar_next": "Nästa",
+"ar_close": "Stäng",
+"ap_list_title": "Författare – Lesezeichen"
 },
 "no": {
 "n_heute": "I dag",
@@ -5941,6 +5983,12 @@
 "best_note_int": "Plasseringer fra de nevnte listene, oppdateres ukentlig.",
 "eu_h": "Europa leser – og skriver",
 "eu_p": "Litteraturen har dype europeiske røtter – fra Homer, Dante og Cervantes til Tolstoj og Kafka – og mange lesere i USA og Storbritannia har familiebånd til Europa. Dette leser Tyskland akkurat nå:",
-"eu_more": "Oppdag Europas litteratur på eu-b2r.com"
+"eu_more": "Oppdag Europas litteratur på eu-b2r.com",
+"ar_land": "Velg land",
+"ar_kat": "Velg sjanger",
+"ar_prev": "Forrige",
+"ar_next": "Neste",
+"ar_close": "Lukk",
+"ap_list_title": "Forfattere – Lesezeichen"
 }
 }
