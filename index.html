@@ -184,10 +184,16 @@ dialog.bd::backdrop{background:#0b2420b3}
 </style>
 <section class="band best" id="bestseller">
   <div class="wrap">
-    <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
+    <div class="head"><div><h2><span data-i18n="best_h">Die Top 20: Was gerade gelesen wird</span></h2><p class="muted"><span data-i18n="best_p" id="bestP">Die meistverkauften Hardcover in Deutschland – Romane und Sachbücher, nach Gattung sortierbar.</span></p></div><p class="muted small" id="bStand"></p></div>
     <div class="kats scroll" id="katBar" role="toolbar" aria-label="Gattung wählen"></div>
     <div id="bOut"></div>
-    <p class="note"><span data-i18n="best_note">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
+    <div class="eubox" id="euBox" hidden>
+      <h3><span data-i18n="eu_h">Europe reads – and writes</span></h3>
+      <p><span data-i18n="eu_p">Literature has deep European roots – from Homer, Dante and Cervantes to Tolstoy and Kafka – and many readers in America and Britain have family ties across Europe. This is what Germany is reading right now:</span></p>
+      <ol class="eulist" id="euList"></ol>
+      <p class="small"><a href="https://eu-b2r.com/"><span data-i18n="eu_more">Discover Europe’s literature on eu-b2r.com</span> ›</a></p>
+    </div>
+    <p class="note"><span data-i18n="best_note" id="bestNote">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
   </div>
 </section>
 
@@ -233,6 +239,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 #map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
 .mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .mchip{display:inline-flex;align-items:center;gap:8px}
+.eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
 .cfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
 .cf{background:var(--bg);border-radius:12px;padding:12px 14px;border-left:4px solid #7a4a2a}.cf h4{margin:0 0 4px;font:600 16px Inter,sans-serif}.cf .meta{font-size:13px;color:var(--muted)}.cf p{margin:6px 0;font-size:14px}.cf .ac{display:flex;gap:12px;font-size:14px}.cf .ac button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
@@ -857,7 +864,7 @@ async function openBook(i){
   const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
   $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+tx(b.info):"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
   $("#bdM").textContent=[g.verlag,g.jahr,g.seiten?t("bk_seiten",{n:g.seiten}):"",g.isbn?"ISBN "+g.isbn:""].filter(Boolean).join(" · ");
-  const k=b.kurz?(b.kurz[LANG]||b.kurz.de||""):"";$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
+  const k=kurzTxt(b);$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
   if(g.cover)$("#bdC").src=g.cover;else $("#bdC").removeAttribute("src");
   shopRow(b,g);
   $("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=g.id?"":t("bk_loading");
@@ -887,8 +894,16 @@ loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList"
 
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
-let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true};
+let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
+const BFILE=SITE.land==="GB"?"buecher_gb.json":SITE.land==="US"?"buecher_us.json":"buecher.json";
+const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
+function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
+  const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
+  $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc(kurzTxt(b))}</span>`:""}</li>`).join("");box.hidden=false}
 function renderBest(){
+  $("#bestP").textContent=t(SITE.land==="GB"?"best_p_gb":SITE.land==="US"?"best_p_us":"best_p");
+  $("#bestNote").textContent=t(SITE.land==="GB"||SITE.land==="US"?"best_note_int":"best_note");
+  renderEU();
   if(!$("#katBar"))return;
   const b=BUCH.buecher||[];
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
@@ -901,7 +916,7 @@ function renderBest(){
 $("#katBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;kat=b.dataset.k;store.set("kat",kat);renderBest()});
 Partner.load();
 document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:CFG.mail}));
-loadJson("buecher.json",BUCH).then(d=>{BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
+loadJson(BFILE,null).then(async d=>{if(!d||!(d.buecher||[]).length)d=BFILE==="buecher.json"?BUCH:{listen:{},buecher:[]};if(BFILE!=="buecher.json")BUCH_DE=await loadJson("buecher.json",null);BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
 }
 </script>
 </body>

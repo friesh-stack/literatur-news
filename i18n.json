@@ -636,7 +636,13 @@
 "cf_next": "Nächster Termin",
 "cf_list": "Cafés mit Lesungen und Literaturrunden",
 "cf_hint": "Ohne Gewähr – bitte Termine beim Veranstalter prüfen. Fehlt ein Café mit Lesungen oder Lesekreis? Schreiben Sie uns.",
-"w_werk": "Werk"
+"w_werk": "Werk",
+"best_p_gb": "Die meistverkauften Bücher in Großbritannien – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_us": "Die meistverkauften Bücher in den USA – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_note_int": "Platzierungen aus den genannten Listen, wöchentlich aktualisiert.",
+"eu_h": "Europa liest – und schreibt",
+"eu_p": "Die Literatur hat tiefe europäische Wurzeln – von Homer, Dante und Cervantes bis zu Tolstoi und Kafka –, und viele Leserinnen und Leser in Amerika und Großbritannien haben familiäre Bindungen nach Europa. Das liest Deutschland gerade:",
+"eu_more": "Europas Literatur entdecken auf eu-b2r.com"
 },
 "en": {
 "n_heute": "Today",
@@ -1387,7 +1393,13 @@
 "cf_next": "Next date",
 "cf_list": "Cafés with readings and book circles",
 "cf_hint": "No guarantee – please check dates with the organiser. Know a café with readings or a book circle? Let us know.",
-"w_werk": "Work"
+"w_werk": "Work",
+"best_p_gb": "The UK’s best-selling books – fiction and non-fiction, sortable by genre.",
+"best_p_us": "America’s best-selling books – fiction and non-fiction, sortable by genre.",
+"best_note_int": "Rankings from the lists named, updated weekly.",
+"eu_h": "Europe reads – and writes",
+"eu_p": "Literature has deep European roots – from Homer, Dante and Cervantes to Tolstoy and Kafka – and many readers in America and Britain have family ties across Europe. This is what Germany is reading right now:",
+"eu_more": "Discover Europe’s literature on eu-b2r.com"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2138,7 +2150,13 @@
 "cf_next": "Prossima data",
 "cf_list": "Caffè con letture e circoli di lettura",
 "cf_hint": "Senza garanzia: verifica le date con l'organizzatore. Conosci un caffè con letture o circoli? Scrivici.",
-"w_werk": "Opera"
+"w_werk": "Opera",
+"best_p_gb": "I libri più venduti nel Regno Unito – narrativa e saggistica, ordinabili per genere.",
+"best_p_us": "I libri più venduti negli Stati Uniti – narrativa e saggistica, ordinabili per genere.",
+"best_note_int": "Classifiche dalle liste indicate, aggiornate ogni settimana.",
+"eu_h": "L’Europa legge – e scrive",
+"eu_p": "La letteratura ha profonde radici europee – da Omero, Dante e Cervantes a Tolstoj e Kafka – e molti lettori in America e in Gran Bretagna hanno legami familiari con l’Europa. Ecco cosa si legge ora in Germania:",
+"eu_more": "Scopri la letteratura europea su eu-b2r.com"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2889,7 +2907,13 @@
 "cf_next": "Prochaine date",
 "cf_list": "Cafés avec lectures et cercles de lecture",
 "cf_hint": "Sans garantie – vérifiez les dates auprès de l’organisateur. Vous connaissez un café avec lectures ou cercle de lecture ? Écrivez-nous.",
-"w_werk": "Œuvre"
+"w_werk": "Œuvre",
+"best_p_gb": "Les meilleures ventes au Royaume-Uni – romans et essais, triables par genre.",
+"best_p_us": "Les meilleures ventes aux États-Unis – romans et essais, triables par genre.",
+"best_note_int": "Classements issus des listes citées, mis à jour chaque semaine.",
+"eu_h": "L’Europe lit – et écrit",
+"eu_p": "La littérature a de profondes racines européennes – d’Homère, Dante et Cervantès à Tolstoï et Kafka – et beaucoup de lecteurs en Amérique et au Royaume-Uni ont des liens familiaux avec l’Europe. Voici ce que lit l’Allemagne en ce moment :",
+"eu_more": "Découvrez la littérature européenne sur eu-b2r.com"
 },
 "es": {
 "n_heute": "Hoy",
@@ -3640,7 +3664,13 @@
 "cf_next": "Próxima fecha",
 "cf_list": "Cafés con lecturas y tertulias",
 "cf_hint": "Sin garantía: comprueba las fechas con el organizador. ¿Conoces un café con lecturas o tertulias? Escríbenos.",
-"w_werk": "Obra"
+"w_werk": "Obra",
+"best_p_gb": "Los libros más vendidos en el Reino Unido – ficción y no ficción, ordenables por género.",
+"best_p_us": "Los libros más vendidos en Estados Unidos – ficción y no ficción, ordenables por género.",
+"best_note_int": "Clasificaciones de las listas indicadas, actualizadas cada semana.",
+"eu_h": "Europa lee – y escribe",
+"eu_p": "La literatura tiene profundas raíces europeas – de Homero, Dante y Cervantes a Tolstói y Kafka – y muchos lectores de Estados Unidos y Reino Unido tienen lazos familiares con Europa. Esto es lo que se lee ahora en Alemania:",
+"eu_more": "Descubre la literatura europea en eu-b2r.com"
 },
 "da": {
 "n_heute": "I dag",
@@ -4391,7 +4421,13 @@
 "cf_next": "Næste dato",
 "cf_list": "Caféer med oplæsninger og læsekredse",
 "cf_hint": "Uden garanti – tjek datoerne hos arrangøren. Kender du en café med oplæsninger eller læsekreds? Skriv til os.",
-"w_werk": "Værk"
+"w_werk": "Værk",
+"best_p_gb": "De mest solgte bøger i Storbritannien – skønlitteratur og faglitteratur, sorterbare efter genre.",
+"best_p_us": "De mest solgte bøger i USA – skønlitteratur og faglitteratur, sorterbare efter genre.",
+"best_note_int": "Placeringer fra de nævnte lister, opdateres ugentligt.",
+"eu_h": "Europa læser – og skriver",
+"eu_p": "Litteraturen har dybe europæiske rødder – fra Homer, Dante og Cervantes til Tolstoj og Kafka – og mange læsere i USA og Storbritannien har familiebånd til Europa. Det læser Tyskland lige nu:",
+"eu_more": "Opdag Europas litteratur på eu-b2r.com"
 },
 "sv": {
 "n_heute": "I dag",
@@ -5142,7 +5178,13 @@
 "cf_next": "Nästa datum",
 "cf_list": "Kaféer med uppläsningar och läsecirklar",
 "cf_hint": "Utan garanti – kontrollera datum hos arrangören. Känner du till ett kafé med uppläsningar eller läsecirkel? Hör av dig.",
-"w_werk": "Verk"
+"w_werk": "Verk",
+"best_p_gb": "De mest sålda böckerna i Storbritannien – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_us": "De mest sålda böckerna i USA – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_note_int": "Placeringar från de nämnda listorna, uppdateras varje vecka.",
+"eu_h": "Europa läser – och skriver",
+"eu_p": "Litteraturen har djupa europeiska rötter – från Homeros, Dante och Cervantes till Tolstoj och Kafka – och många läsare i USA och Storbritannien har familjeband till Europa. Det här läser Tyskland just nu:",
+"eu_more": "Upptäck Europas litteratur på eu-b2r.com"
 },
 "no": {
 "n_heute": "I dag",
@@ -5893,6 +5935,12 @@
 "cf_next": "Neste dato",
 "cf_list": "Kafeer med opplesninger og lesesirkler",
 "cf_hint": "Uten garanti – sjekk datoene hos arrangøren. Kjenner du en kafé med opplesninger eller lesesirkel? Skriv til oss.",
-"w_werk": "Verk"
+"w_werk": "Verk",
+"best_p_gb": "De mest solgte bøkene i Storbritannia – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
+"best_p_us": "De mest solgte bøkene i USA – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
+"best_note_int": "Plasseringer fra de nevnte listene, oppdateres ukentlig.",
+"eu_h": "Europa leser – og skriver",
+"eu_p": "Litteraturen har dype europeiske røtter – fra Homer, Dante og Cervantes til Tolstoj og Kafka – og mange lesere i USA og Storbritannia har familiebånd til Europa. Dette leser Tyskland akkurat nå:",
+"eu_more": "Oppdag Europas litteratur på eu-b2r.com"
 }
 }
