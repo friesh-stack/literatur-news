@@ -1,0 +1,377 @@
+{
+ "stand": "2026-12-14",
+ "listen": {
+  "belletristik": {
+   "name": "Belletristik Hardcover",
+   "quelle": "Wochencharts KW 49/2026 des Hauptverbands des Österreichischen Buchhandels (buecher.at)",
+   "link": "https://buecher.at/wochencharts/"
+  },
+  "sachbuch": {
+   "name": "Sachbuch Hardcover",
+   "quelle": "Wochencharts KW 49/2026 des Hauptverbands des Österreichischen Buchhandels (buecher.at)",
+   "link": "https://buecher.at/wochencharts/"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Daniel Kehlmann",
+   "titel": "Afrika",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Politsatire über die Berliner Kongokonferenz 1884/85: Ein österreichischer Legationsrat verhandelt über Afrika und muss zugleich einen privaten Betrug vertuschen.",
+    "en": "Political satire about the 1884/85 Berlin Congo Conference: an Austrian diplomat negotiates over Africa while trying to cover up a private fraud.",
+    "it": "Satira politica sulla Conferenza di Berlino sul Congo (1884/85): un diplomatico austriaco tratta sull'Africa mentre cerca di nascondere una truffa privata.",
+    "fr": "Satire politique sur la conférence de Berlin de 1884/85 : un diplomate autrichien négocie le partage de l’Afrique tout en cachant une escroquerie privée.",
+    "es": "Sátira política sobre la Conferencia de Berlín de 1884/85: un diplomático austriaco negocia sobre África mientras intenta ocultar un fraude privado.",
+    "da": "Politisk satire om Berlinkonferencen 1884/85: En østrigsk diplomat forhandler om Afrika og prøver samtidig at skjule et privat bedrageri.",
+    "sv": "Politisk satir om Berlinkonferensen 1884/85: En österrikisk diplomat förhandlar om Afrika och försöker samtidigt dölja ett privat bedrägeri.",
+    "no": "Politisk satire om Berlinkonferansen 1884/85: En østerriksk diplomat forhandler om Afrika og prøver samtidig å skjule et privat bedrageri."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Rita Falk",
+   "titel": "Fleischpflanzerl-Misere",
+   "kat": "krimi",
+   "info": "Provinzkrimi, Eberhofer-Reihe Band 14",
+   "kurz": {
+    "de": "Nach einer Silvesternacht, in der der Altbürgermeister Schüsse gehört haben will, wird eine Leiche aus dem Mühlsee geborgen – Franz Eberhofer ermittelt, während daheim wieder einiges drunter und drüber geht.",
+    "en": "After a New Year's Eve on which the former mayor claims to have heard shots, a body is pulled from the Mühlsee – Franz Eberhofer investigates while chaos reigns at home once again.",
+    "it": "Dopo una notte di Capodanno in cui l'ex sindaco sostiene di aver sentito degli spari, dal Mühlsee viene recuperato un cadavere: Franz Eberhofer indaga, mentre a casa regna di nuovo il caos.",
+    "fr": "Après une Saint-Sylvestre où l'ancien maire affirme avoir entendu des coups de feu, un corps est repêché dans le Mühlsee : Franz Eberhofer enquête, tandis que le chaos règne une fois de plus à la maison.",
+    "es": "Tras una Nochevieja en la que el exalcalde asegura haber oído disparos, sacan un cadáver del Mühlsee: Franz Eberhofer investiga mientras en casa vuelve a reinar el caos.",
+    "da": "Efter en nytårsnat, hvor den tidligere borgmester mener at have hørt skud, bliver et lig fundet i Mühlsee – Franz Eberhofer efterforsker, mens der igen er kaos derhjemme.",
+    "sv": "Efter en nyårsnatt då den förre borgmästaren påstår sig ha hört skott dras ett lik upp ur Mühlsee – Franz Eberhofer utreder medan det återigen är kaos hemma.",
+    "no": "Etter en nyttårsnatt der den tidligere ordføreren mener å ha hørt skudd, blir et lik hentet opp av Mühlsee – Franz Eberhofer etterforsker mens det igjen er kaos hjemme."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Sebastian Fitzek",
+   "titel": "Der Nachtzug",
+   "kat": "krimi",
+   "info": "Psychothriller",
+   "kurz": {
+    "de": "Der neue Psychothriller von Sebastian Fitzek, vom Verlag als Jubiläumsband angekündigt.",
+    "en": "Sebastian Fitzek’s new psychological thriller, billed by the publisher as an anniversary book.",
+    "it": "Il nuovo thriller psicologico di Sebastian Fitzek, presentato dall'editore come volume celebrativo.",
+    "fr": "Le nouveau thriller psychologique de Sebastian Fitzek, annoncé par l’éditeur comme livre anniversaire.",
+    "es": "El nuevo thriller psicológico de Sebastian Fitzek, anunciado por la editorial como libro de aniversario.",
+    "da": "Sebastian Fitzeks nye psykologiske thriller, af forlaget præsenteret som jubilæumsbog.",
+    "sv": "Sebastian Fitzeks nya psykologiska thriller, av förlaget presenterad som jubileumsbok.",
+    "no": "Sebastian Fitzeks nye psykologiske thriller, av forlaget presentert som jubileumsbok."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Juli Zeh",
+   "titel": "Pony Show",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Eine prominente Hamburger Verlegerin steht unter Mordverdacht. Erzählt aus Sicht ihres Verteidigers wird der Prozess zum Medienspektakel.",
+    "en": "A prominent Hamburg publisher stands accused of murder. Told by her defence lawyer, the trial turns into a media spectacle.",
+    "it": "Una nota editrice di Amburgo è accusata di omicidio. Raccontato dal suo avvocato, il processo diventa uno spettacolo mediatico.",
+    "fr": "Une éditrice hambourgeoise en vue est soupçonnée de meurtre. Raconté par son avocat, le procès devient un spectacle médiatique.",
+    "es": "Una conocida editora de Hamburgo es acusada de asesinato. Contado por su abogado defensor, el juicio se convierte en un espectáculo mediático.",
+    "da": "En kendt forlagsdirektør fra Hamborg er mistænkt for mord. Fortalt af hendes forsvarer bliver retssagen et mediecirkus.",
+    "sv": "En känd förläggare i Hamburg misstänks för mord. Berättat av hennes försvarare blir rättegången ett mediespektakel.",
+    "no": "En kjent forlagssjef i Hamburg er mistenkt for drap. Fortalt av forsvareren hennes blir rettssaken et mediesirkus."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Martin Suter",
+   "titel": "Ein und Alles",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Sascha kommt eines Abends nicht nach Hause, Mia sucht ihn. Liebesgeschichte und Krimi zugleich – mit der Frage, ob unser Bewusstsein den Tod überdauert.",
+    "en": "One evening Sascha does not come home and Mia searches for him. A love story and a crime novel at once – asking whether consciousness outlives death.",
+    "it": "Una sera Sascha non torna a casa e Mia lo cerca. Storia d'amore e giallo insieme, con la domanda se la coscienza sopravviva alla morte.",
+    "fr": "Un soir, Sascha ne rentre pas et Mia le cherche. Histoire d’amour et polar à la fois – avec la question de savoir si la conscience survit à la mort.",
+    "es": "Una noche Sascha no vuelve a casa y Mia lo busca. Historia de amor y novela policíaca a la vez, con la pregunta de si la conciencia sobrevive a la muerte.",
+    "da": "En aften kommer Sascha ikke hjem, og Mia leder efter ham. Kærlighedshistorie og krimi på én gang – med spørgsmålet om bevidstheden overlever døden.",
+    "sv": "En kväll kommer Sascha inte hem och Mia letar efter honom. Kärlekshistoria och deckare på samma gång – med frågan om medvetandet överlever döden.",
+    "no": "En kveld kommer ikke Sascha hjem, og Mia leter etter ham. Kjærlighetshistorie og krim på én gang – med spørsmålet om bevisstheten overlever døden."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 6,
+   "autor": "Michael Köhlmeier",
+   "titel": "Mein privates Glück",
+   "kat": "roman",
+   "info": "Autobiografischer Roman",
+   "kurz": {
+    "de": "Köhlmeier erzählt von seiner Kindheit im Vorarlberg der 1950er-Jahre: Als Vierjähriger kommt er zu Eltern, die er kaum kennt, in eine Familie, die im Dorf als Außenseiter gilt.",
+    "en": "Köhlmeier recounts his childhood in 1950s Vorarlberg: at four he comes to live with parents he barely knows, in a family regarded as outsiders in the village.",
+    "it": "Köhlmeier racconta la sua infanzia nel Vorarlberg degli anni Cinquanta: a quattro anni va a vivere con genitori che quasi non conosce, in una famiglia considerata estranea dal paese.",
+    "fr": "Köhlmeier raconte son enfance dans le Vorarlberg des années 1950 : à quatre ans, il rejoint des parents qu'il connaît à peine, au sein d'une famille tenue pour marginale au village.",
+    "es": "Köhlmeier narra su infancia en el Vorarlberg de los años cincuenta: a los cuatro años se va a vivir con unos padres a los que apenas conoce, en una familia vista como marginal en el pueblo.",
+    "da": "Köhlmeier fortæller om sin barndom i 1950'ernes Vorarlberg: Som fireårig kommer han til forældre, han næsten ikke kender, i en familie, som landsbyen betragter som outsidere.",
+    "sv": "Köhlmeier berättar om sin barndom i 1950-talets Vorarlberg: som fyraåring kommer han till föräldrar han knappt känner, i en familj som byn ser som udda.",
+    "no": "Köhlmeier forteller om barndommen sin i 1950-tallets Vorarlberg: Som fireåring kommer han til foreldre han knapt kjenner, i en familie bygda ser på som outsidere."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Robert Harris",
+   "titel": "Agrippa",
+   "kat": "roman",
+   "info": "Historischer Roman",
+   "kurz": {
+    "de": "Erfundene Lebenserinnerungen des Feldherrn Agrippa, engster Freund und rechte Hand von Kaiser Augustus – Roms Weg von der Republik zur Alleinherrschaft.",
+    "en": "The imagined memoir of the general Agrippa, closest friend and right-hand man of Emperor Augustus – Rome’s path from republic to one-man rule.",
+    "it": "Le memorie immaginarie del generale Agrippa, amico più stretto e braccio destro dell'imperatore Augusto: Roma dalla repubblica al potere di uno solo.",
+    "fr": "Les mémoires imaginaires du général Agrippa, ami le plus proche et bras droit d’Auguste – le passage de Rome de la république au pouvoir d’un seul.",
+    "es": "Las memorias imaginadas del general Agripa, amigo íntimo y mano derecha del emperador Augusto: el paso de Roma de la república al poder de uno solo.",
+    "da": "Hærføreren Agrippas opdigtede erindringer – kejser Augustus’ nærmeste ven og højre hånd – og Roms vej fra republik til enevælde.",
+    "sv": "Fältherren Agrippas påhittade memoarer – kejsar Augustus närmaste vän och högra hand – och Roms väg från republik till envälde.",
+    "no": "Hærføreren Agrippas oppdiktede memoarer – keiser Augustus’ nærmeste venn og høyre hånd – og Romas vei fra republikk til enevelde."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 8,
+   "autor": "Elias Hirschl",
+   "titel": "Schleifen",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Franziska Denk wächst im Umfeld des Wiener Kreises auf und bekommt jedes Symptom, von dem sie erfährt. Mit dem Mathematiker Otto Mandl sucht sie nach der perfekten Sprache – ein verspielter Ideenroman.",
+    "en": "Franziska Denk grows up around the Vienna Circle and develops every symptom she hears about. With mathematician Otto Mandl she searches for the perfect language – a playful novel of ideas.",
+    "it": "Franziska Denk cresce nell'ambiente del Circolo di Vienna e sviluppa ogni sintomo di cui sente parlare. Con il matematico Otto Mandl cerca la lingua perfetta: un giocoso romanzo di idee.",
+    "fr": "Franziska Denk grandit dans l'entourage du Cercle de Vienne et contracte chaque symptôme dont elle entend parler. Avec le mathématicien Otto Mandl, elle cherche la langue parfaite – un roman d'idées ludique.",
+    "es": "Franziska Denk crece en el entorno del Círculo de Viena y desarrolla cada síntoma del que oye hablar. Con el matemático Otto Mandl busca el lenguaje perfecto: una lúdica novela de ideas.",
+    "da": "Franziska Denk vokser op i Wienerkredsens miljø og får ethvert symptom, hun hører om. Sammen med matematikeren Otto Mandl søger hun det perfekte sprog – en legende idéroman.",
+    "sv": "Franziska Denk växer upp i Wienkretsens miljö och får varje symtom hon hör talas om. Med matematikern Otto Mandl söker hon det perfekta språket – en lekfull idéroman.",
+    "no": "Franziska Denk vokser opp i Wienerkretsens miljø og får hvert symptom hun hører om. Sammen med matematikeren Otto Mandl leter hun etter det perfekte språket – en leken idéroman."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 9,
+   "autor": "Joesi Prokopetz",
+   "titel": "Es lebe der Zentralfriedhof",
+   "kat": "krimi",
+   "info": "Krimikomödie",
+   "kurz": {
+    "de": "Eine heitere Krimikomödie in den 1970er-Jahren, in der ungeschickte Polizisten, rätselhafte Okkultisten und Hippies aufeinandertreffen – vom Texter des gleichnamigen Ambros-Hits.",
+    "en": "A light-hearted crime comedy set in the 1970s in which bumbling police officers, mysterious occultists and hippies cross paths – by the lyricist of the Ambros hit of the same name.",
+    "it": "Una commedia gialla scanzonata ambientata negli anni Settanta, in cui poliziotti maldestri, occultisti misteriosi e hippy si incrociano – dall’autore del testo dell’omonimo successo di Ambros.",
+    "fr": "Une comédie policière enjouée dans les années 1970, où se croisent policiers maladroits, occultistes mystérieux et hippies – par le parolier du tube homonyme d’Ambros.",
+    "es": "Una divertida comedia policiaca ambientada en los años setenta en la que se cruzan policías torpes, ocultistas misteriosos y hippies, del letrista del éxito homónimo de Ambros.",
+    "da": "En munter krimikomedie i 1970’erne, hvor klodsede politifolk, gådefulde okkultister og hippier støder sammen – af tekstforfatteren bag Ambros-hittet af samme navn.",
+    "sv": "En lättsam kriminalkomedi i 1970-talet där klumpiga poliser, gåtfulla ockultister och hippier möts – av textförfattaren bakom Ambros-hiten med samma namn.",
+    "no": "En munter krimkomedie på 1970-tallet der klossete politifolk, gåtefulle okkultister og hippier møtes – av tekstforfatteren bak Ambros-hiten med samme navn."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 10,
+   "autor": "Charlotte Link",
+   "titel": "Kalte Tage",
+   "kat": "krimi",
+   "info": "Kate-Linville-Reihe, Band 6",
+   "kurz": {
+    "de": "Winter in Scarborough: Eine junge Frau trifft eine Internetbekanntschaft und kehrt nicht zurück. Detective Inspector Kate Linville jagt einen skrupellosen Täter.",
+    "en": "Winter in Scarborough: a young woman meets someone from a dating app and never returns. Detective Inspector Kate Linville hunts a ruthless killer.",
+    "it": "Inverno a Scarborough: una giovane donna incontra una conoscenza fatta online e non torna più. L'ispettrice Kate Linville dà la caccia a un assassino spietato.",
+    "fr": "L’hiver à Scarborough : une jeune femme rencontre un inconnu du web et ne revient pas. L’inspectrice Kate Linville traque un tueur sans scrupules.",
+    "es": "Invierno en Scarborough: una joven queda con alguien de una app de citas y no regresa. La inspectora Kate Linville persigue a un asesino sin escrúpulos.",
+    "da": "Vinter i Scarborough: En ung kvinde mødes med en internetbekendtskab og kommer ikke hjem. Kriminalinspektør Kate Linville jagter en hensynsløs gerningsmand.",
+    "sv": "Vinter i Scarborough: En ung kvinna träffar en nätbekantskap och kommer aldrig hem. Kriminalinspektör Kate Linville jagar en hänsynslös gärningsman.",
+    "no": "Vinter i Scarborough: En ung kvinne møter en nettbekjentskap og kommer aldri hjem. Førstebetjent Kate Linville jakter på en hensynsløs gjerningsmann."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Johannes Huber, Walter Eselböck",
+   "titel": "Heilwissen Nahrung",
+   "kat": "sachbuch",
+   "info": "Koch- und Gesundheitsbuch",
+   "kurz": {
+    "de": "Ein Arzt und ein Spitzenkoch verbinden Rezepte mit medizinischem Wissen: Huber erläutert, wie Zutaten Zivilisationskrankheiten vorbeugen sollen, Eselböck sorgt für Genuss auf dem Teller.",
+    "en": "A physician and a top chef combine recipes with medical knowledge: Huber explains how ingredients may help prevent lifestyle diseases, while Eselböck makes sure the food tastes great.",
+    "it": "Un medico e un grande chef uniscono ricette e sapere medico: Huber spiega come gli ingredienti possano prevenire le malattie della civiltà, Eselböck garantisce il piacere nel piatto.",
+    "fr": "Un médecin et un grand chef associent recettes et savoir médical : Huber explique comment les ingrédients peuvent prévenir les maladies de civilisation, Eselböck veille au plaisir dans l'assiette.",
+    "es": "Un médico y un chef de alto nivel combinan recetas y saber médico: Huber explica cómo los ingredientes pueden prevenir las enfermedades de la civilización y Eselböck pone el sabor en el plato.",
+    "da": "En læge og en topkok forbinder opskrifter med medicinsk viden: Huber forklarer, hvordan råvarer kan forebygge livsstilssygdomme, mens Eselböck sørger for nydelsen på tallerkenen.",
+    "sv": "En läkare och en toppkock förenar recept med medicinsk kunskap: Huber förklarar hur råvaror kan förebygga välfärdssjukdomar, medan Eselböck står för njutningen på tallriken.",
+    "no": "En lege og en toppkokk forener oppskrifter med medisinsk kunnskap: Huber forklarer hvordan råvarer kan forebygge livsstilssykdommer, mens Eselböck sørger for nytelsen på tallerkenen."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Christian Wehrschütz",
+   "titel": "Heimkehr",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Nach 27 Jahren als ORF-Auslandskorrespondent blickt Wehrschütz zurück: auf Lehren aus dem Krieg, auf guten Journalismus, historische Momente, das Loslassen und die Frage nach dem Sinn des Lebens.",
+    "en": "After 27 years as an ORF foreign correspondent, Wehrschütz looks back on lessons from war, good journalism, historic moments, letting go and the question of life's meaning.",
+    "it": "Dopo 27 anni come corrispondente estero dell'ORF, Wehrschütz ripercorre le lezioni della guerra, il buon giornalismo, i momenti storici, l'arte di lasciar andare e il senso della vita.",
+    "fr": "Après 27 ans comme correspondant à l'étranger de l'ORF, Wehrschütz revient sur les leçons de la guerre, le bon journalisme, des moments historiques, l'art de lâcher prise et le sens de la vie.",
+    "es": "Tras 27 años como corresponsal en el extranjero de la ORF, Wehrschütz repasa las lecciones de la guerra, el buen periodismo, momentos históricos, el arte de soltar y el sentido de la vida.",
+    "da": "Efter 27 år som ORF-udlandskorrespondent ser Wehrschütz tilbage på krigens lærdomme, god journalistik, historiske øjeblikke, kunsten at give slip og spørgsmålet om livets mening.",
+    "sv": "Efter 27 år som ORF:s utrikeskorrespondent blickar Wehrschütz tillbaka på krigets lärdomar, god journalistik, historiska ögonblick, konsten att släppa taget och frågan om livets mening.",
+    "no": "Etter 27 år som ORFs utenrikskorrespondent ser Wehrschütz tilbake på krigens lærdommer, god journalistikk, historiske øyeblikk, kunsten å gi slipp og spørsmålet om livets mening."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Reinhard Haller",
+   "titel": "Wandern für die Seele",
+   "kat": "sachbuch",
+   "info": "Ratgeber",
+   "kurz": {
+    "de": "Der Psychiater Reinhard Haller zeigt, wie Wandern die Psyche stärkt, Stress und Ängste mindert und neue Perspektiven eröffnet – mit Gedanken zu Jahreszeiten, Gipfeln und gehenden Denkern.",
+    "en": "Psychiatrist Reinhard Haller shows how hiking strengthens the mind, eases stress and anxiety and opens up new perspectives – with reflections on the seasons, summits and thinkers who walked.",
+    "it": "Lo psichiatra Reinhard Haller mostra come camminare in montagna rafforzi la psiche, riduca stress e ansia e apra nuove prospettive, con riflessioni su stagioni, vette e pensatori camminatori.",
+    "fr": "Le psychiatre Reinhard Haller montre comment la randonnée fortifie le psychisme, apaise stress et angoisses et ouvre de nouvelles perspectives – avec des réflexions sur les saisons, les sommets et les penseurs marcheurs.",
+    "es": "El psiquiatra Reinhard Haller muestra cómo el senderismo fortalece la psique, reduce el estrés y la ansiedad y abre nuevas perspectivas, con reflexiones sobre las estaciones, las cumbres y los pensadores caminantes.",
+    "da": "Psykiateren Reinhard Haller viser, hvordan vandring styrker psyken, mindsker stress og angst og åbner nye perspektiver – med tanker om årstider, bjergtoppe og vandrende tænkere.",
+    "sv": "Psykiatern Reinhard Haller visar hur vandring stärker psyket, minskar stress och ångest och öppnar nya perspektiv – med tankar om årstider, bergstoppar och vandrande tänkare.",
+    "no": "Psykiateren Reinhard Haller viser hvordan fotturer styrker psyken, demper stress og angst og åpner nye perspektiver – med tanker om årstider, fjelltopper og vandrende tenkere."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Fritz Dittlbacher",
+   "titel": "Österreich geschwindelt",
+   "kat": "sachbuch",
+   "info": "Geschichtsbuch",
+   "kurz": {
+    "de": "Der Journalist Fritz Dittlbacher nimmt liebgewonnene österreichische Geschichtsmythen unter die Lupe – von der rot-weiß-roten Fahne über die „Geburtsurkunde“ des Landes bis zu legendären Sporterfolgen.",
+    "en": "Journalist Fritz Dittlbacher puts cherished Austrian historical myths to the test – from the red-white-red flag and the country's \"birth certificate\" to legendary sporting triumphs.",
+    "it": "Il giornalista Fritz Dittlbacher esamina i miti più amati della storia austriaca: dalla bandiera rosso-bianco-rossa al \"certificato di nascita\" del Paese fino ai leggendari successi sportivi.",
+    "fr": "Le journaliste Fritz Dittlbacher passe au crible les mythes chéris de l'histoire autrichienne – du drapeau rouge-blanc-rouge à « l'acte de naissance » du pays, jusqu'aux exploits sportifs légendaires.",
+    "es": "El periodista Fritz Dittlbacher examina los queridos mitos de la historia austriaca: desde la bandera rojiblanquirroja y el «certificado de nacimiento» del país hasta legendarios éxitos deportivos.",
+    "da": "Journalisten Fritz Dittlbacher gransker elskede østrigske historiemyter – fra det rød-hvid-røde flag og landets „fødselsattest“ til legendariske sportssejre.",
+    "sv": "Journalisten Fritz Dittlbacher granskar älskade österrikiska historiemyter – från den röd-vit-röda flaggan och landets ”födelseattest” till legendariska idrottsframgångar.",
+    "no": "Journalisten Fritz Dittlbacher gransker kjære østerrikske historiemyter – fra det rød-hvit-røde flagget og landets «fødselsattest» til legendariske idrettsseire."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Richard David Precht",
+   "titel": "Auserzählt?",
+   "kat": "sachbuch",
+   "info": "Essay über KI und Kultur",
+   "kurz": {
+    "de": "Was bleibt von Kultur und Erzählen, wenn eine KI schneller denkt und origineller schafft als der Mensch?",
+    "en": "What remains of culture and storytelling when AI thinks faster and creates more originally than humans?",
+    "it": "Che cosa resta della cultura e del raccontare se un'IA pensa più in fretta e crea in modo più originale dell'uomo?",
+    "fr": "Que reste-t-il de la culture et du récit si une IA pense plus vite et crée plus originalement que l’humain ?",
+    "es": "¿Qué queda de la cultura y del relato si una IA piensa más rápido y crea de forma más original que el ser humano?",
+    "da": "Hvad bliver der tilbage af kultur og fortælling, når en AI tænker hurtigere og skaber mere originalt end mennesket?",
+    "sv": "Vad blir kvar av kultur och berättande när en AI tänker snabbare och skapar mer originellt än människan?",
+    "no": "Hva blir igjen av kultur og fortelling når en KI tenker raskere og skaper mer originalt enn mennesket?"
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 6,
+   "autor": "Charles Spencer",
+   "titel": "Swan Song",
+   "kat": "sachbuch",
+   "info": "Memoir",
+   "kurz": {
+    "de": "Charles Spencer schreibt über seine Schwester Diana.",
+    "en": "Charles Spencer writes about his sister Diana.",
+    "it": "Charles Spencer scrive di sua sorella Diana.",
+    "fr": "Charles Spencer écrit sur sa sœur Diana.",
+    "es": "Charles Spencer escribe sobre su hermana Diana.",
+    "da": "Charles Spencer skriver om sin søster Diana.",
+    "sv": "Charles Spencer skriver om sin syster Diana.",
+    "no": "Charles Spencer skriver om sin søster Diana."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 7,
+   "autor": "Georg Markus",
+   "titel": "Die besten Geschichten",
+   "kat": "sachbuch",
+   "info": "Historische Geschichten, Sammelband",
+   "kurz": {
+    "de": "Georg Markus versammelt überarbeitete Highlights aus Jahrzehnten seiner historischen Erzählungen: über Monarchen und Stars, Künstler und Ärzte, einfache Leute und spektakuläre Kriminalfälle.",
+    "en": "Georg Markus gathers revised highlights from decades of his historical stories: about monarchs and stars, artists and doctors, ordinary people and spectacular criminal cases.",
+    "it": "Georg Markus raccoglie, rivisti, i momenti migliori di decenni di racconti storici: monarchi e star, artisti e medici, gente comune e casi criminali clamorosi.",
+    "fr": "Georg Markus réunit, revus et actualisés, les meilleurs de ses récits historiques de plusieurs décennies : monarques et stars, artistes et médecins, gens ordinaires et affaires criminelles spectaculaires.",
+    "es": "Georg Markus reúne, revisadas, las mejores de sus historias de varias décadas: monarcas y estrellas, artistas y médicos, gente corriente y espectaculares casos criminales.",
+    "da": "Georg Markus samler reviderede højdepunkter fra årtiers historiske fortællinger: om monarker og stjerner, kunstnere og læger, almindelige mennesker og spektakulære kriminalsager.",
+    "sv": "Georg Markus samlar omarbetade höjdpunkter ur decennier av historiska berättelser: om monarker och stjärnor, konstnärer och läkare, vanligt folk och spektakulära brottsfall.",
+    "no": "Georg Markus samler bearbeidede høydepunkter fra tiår med historiske fortellinger: om monarker og stjerner, kunstnere og leger, vanlige folk og spektakulære kriminalsaker."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 8,
+   "autor": "Alexandra Stanić",
+   "titel": "Ausländergöre",
+   "kat": "sachbuch",
+   "info": "Memoir / Gesellschaftsanalyse",
+   "kurz": {
+    "de": "Die Journalistin erzählt vom Aufwachsen als Tochter bosnischer Gastwirte in Österreich, von queerer Selbstfindung und dem Gefühl, nie dazuzugehören – und verbindet das mit Analysen zu Klasse, Misogynie und Rechtspopulismus.",
+    "en": "The journalist recounts growing up in Austria as the daughter of Bosnian restaurateurs, finding her queer identity and never quite belonging – linked to analysis of class, misogyny and right-wing populism.",
+    "it": "La giornalista racconta la sua crescita in Austria come figlia di ristoratori bosniaci, la scoperta della propria identità queer e il sentirsi sempre esclusa, unendo il tutto ad analisi su classe, misoginia e populismo di destra.",
+    "fr": "La journaliste raconte son enfance en Autriche, fille de restaurateurs bosniaques, sa découverte d'une identité queer et le sentiment de ne jamais appartenir – en y mêlant une analyse de la classe, de la misogynie et du populisme de droite.",
+    "es": "La periodista narra su crianza en Austria como hija de hosteleros bosnios, su descubrimiento queer y la sensación de no pertenecer nunca, y lo vincula con análisis sobre clase, misoginia y populismo de derechas.",
+    "da": "Journalisten fortæller om at vokse op i Østrig som datter af bosniske restauratører, om sin queer-identitet og følelsen af aldrig at høre til – koblet med analyser af klasse, kvindehad og højrepopulisme.",
+    "sv": "Journalisten berättar om att växa upp i Österrike som dotter till bosniska krögare, om sin queera identitet och känslan av att aldrig höra till – kopplat till analyser av klass, kvinnohat och högerpopulism.",
+    "no": "Journalisten forteller om å vokse opp i Østerrike som datter av bosniske restauratører, om sin skeive identitet og følelsen av aldri å høre til – knyttet til analyser av klasse, kvinnehat og høyrepopulisme."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 9,
+   "autor": "Christine Haiden",
+   "titel": "365 Frauen – Eine Geschichte Österreichs",
+   "kat": "sachbuch",
+   "info": "Porträtsammlung, immerwährender Kalender",
+   "kurz": {
+    "de": "Als immerwährender Kalender angelegt, stellt das Buch an jedem Tag des Jahres eine Frau vor und erzählt so Österreichs Geschichte quer durch Epochen und Gesellschaftsschichten.",
+    "en": "Designed as a perpetual calendar, the book introduces one woman for each day of the year, telling Austria's history across eras and social classes.",
+    "it": "Concepito come calendario perpetuo, il libro presenta una donna per ogni giorno dell'anno, raccontando così la storia dell'Austria attraverso epoche e ceti sociali.",
+    "fr": "Conçu comme un calendrier perpétuel, le livre présente une femme pour chaque jour de l'année et raconte ainsi l'histoire de l'Autriche à travers les époques et les milieux sociaux.",
+    "es": "Concebido como calendario perpetuo, el libro presenta a una mujer por cada día del año y narra así la historia de Austria a través de épocas y clases sociales.",
+    "da": "Bogen er bygget op som en evighedskalender og præsenterer en kvinde for hver dag i året – og fortæller dermed Østrigs historie på tværs af epoker og samfundslag.",
+    "sv": "Boken är upplagd som en evighetskalender och presenterar en kvinna för varje dag på året – och berättar därmed Österrikes historia genom epoker och samhällsskikt.",
+    "no": "Boken er bygd opp som en evighetskalender og presenterer en kvinne for hver dag i året – og forteller slik Østerrikes historie på tvers av epoker og samfunnslag."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 10,
+   "autor": "Christian Enzinger",
+   "titel": "Das digitale Gehirn",
+   "kat": "sachbuch",
+   "info": "Populärwissenschaft",
+   "kurz": {
+    "de": "Der Grazer Neurologe erklärt, wie Smartphones, soziale Medien und KI unsere Aufmerksamkeit, unser Gedächtnis und Lernen verändern – sachlich, ohne Alarmismus und mit Tipps für den Alltag.",
+    "en": "The Graz neurologist explains how smartphones, social media and AI change our attention, memory and learning – soberly, without alarmism and with tips for everyday life.",
+    "it": "Il neurologo di Graz spiega come smartphone, social media e IA modifichino attenzione, memoria e apprendimento, con sobrietà, senza allarmismi e con consigli per la vita quotidiana.",
+    "fr": "Le neurologue de Graz explique comment smartphones, réseaux sociaux et IA modifient notre attention, notre mémoire et notre apprentissage – avec sobriété, sans alarmisme et avec des conseils pratiques.",
+    "es": "El neurólogo de Graz explica cómo los smartphones, las redes sociales y la IA cambian nuestra atención, memoria y aprendizaje, con sobriedad, sin alarmismo y con consejos prácticos.",
+    "da": "Neurologen fra Graz forklarer, hvordan smartphones, sociale medier og AI ændrer vores opmærksomhed, hukommelse og læring – sagligt, uden alarmisme og med råd til hverdagen.",
+    "sv": "Neurologen från Graz förklarar hur smartphones, sociala medier och AI förändrar vår uppmärksamhet, vårt minne och lärande – sakligt, utan alarmism och med tips för vardagen.",
+    "no": "Nevrologen fra Graz forklarer hvordan smarttelefoner, sosiale medier og KI endrer oppmerksomheten, hukommelsen og læringen vår – saklig, uten alarmisme og med råd for hverdagen."
+   }
+  }
+ ]
+}

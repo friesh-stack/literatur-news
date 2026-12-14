@@ -1,0 +1,737 @@
+{
+ "stand": "2026-12-14",
+ "listen": {
+  "belletristik": {
+   "name": "Skønlitteratur – romaner (1–10) og krimier (11–20)",
+   "quelle": "Din Boghandel, bedstsælgende bøger: top 10 Romaner og top 10 Krimier",
+   "link": "https://dinboghandel.dk/pages/bestseller-boger"
+  },
+  "sachbuch": {
+   "name": "Faglitteratur – biografier (1–10) og faglitteratur (11–20)",
+   "quelle": "Din Boghandel, bedstsælgende bøger: top 10 Biografier og top 10 Faglitteratur",
+   "link": "https://dinboghandel.dk/pages/bestseller-boger"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Benjamin Koppel",
+   "titel": "Håbets klang",
+   "kat": "roman",
+   "info": "Roman, Koppelman-sagaen 3",
+   "kurz": {
+    "de": "Dritter Band der Familiensaga: Die junge Bruche hält im polnischen Schtetl des späten 19. Jahrhunderts ihre Geschwister zusammen und baut sich später in Kopenhagen ein neues Leben auf; 1987 blickt sie im Pflegeheim zurück.",
+    "en": "Third volume of the family saga: young Bruche holds her siblings together in a late-19th-century Polish shtetl and later builds a new life in Copenhagen; in 1987 she looks back from a care home.",
+    "it": "Terzo volume della saga familiare: la giovane Bruche tiene unita la famiglia in uno shtetl polacco di fine Ottocento e poi si costruisce una nuova vita a Copenaghen; nel 1987 ripensa al passato in una casa di riposo.",
+    "fr": "Troisième tome de la saga familiale : la jeune Bruche maintient sa fratrie unie dans un shtetl polonais de la fin du XIXe siècle, puis refait sa vie à Copenhague ; en 1987, elle se souvient depuis une maison de retraite.",
+    "es": "Tercer volumen de la saga familiar: la joven Bruche mantiene unidos a sus hermanos en un shtetl polaco de finales del siglo XIX y después rehace su vida en Copenhague; en 1987 recuerda desde una residencia.",
+    "da": "Tredje bind i slægtssagaen: Den unge Bruche holder sammen på sine søskende i en polsk shtetl i slutningen af 1800-tallet og skaber siden et nyt liv i København; i 1987 ser hun tilbage fra plejehjemmet.",
+    "sv": "Tredje delen i släktsagan: unga Bruche håller ihop sina syskon i en polsk shtetl i slutet av 1800-talet och bygger senare ett nytt liv i Köpenhamn; 1987 blickar hon tillbaka från ett äldreboende.",
+    "no": "Tredje bind i slektssagaen: Unge Bruche holder søsknene samlet i en polsk shtetl på slutten av 1800-tallet og bygger senere et nytt liv i København; i 1987 ser hun tilbake fra et sykehjem."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Stine Pilgaard",
+   "titel": "Ti vilde heste",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Eine Ich-Erzählerin um die vierzig zieht mit ihren Kindern in den Kopenhagener Vorort Husum. In kurzen, komischen Szenen geht es um Elternschaft, Freundschaftssuche, Bewerbungen und den eigenen Platz in der Welt.",
+    "en": "A first-person narrator nearing forty moves with her children to the Copenhagen suburb of Husum. Short, comic scenes deal with parenting, looking for friends, job applications and her place in the world.",
+    "it": "Una narratrice vicina ai quarant'anni si trasferisce con i figli a Husum, sobborgo di Copenaghen. Brevi scene comiche parlano di genitorialità, ricerca di amicizie, candidature di lavoro e del proprio posto nel mondo.",
+    "fr": "Une narratrice approchant la quarantaine s'installe avec ses enfants à Husum, en banlieue de Copenhague. De courtes scènes comiques évoquent la parentalité, la quête d'amitiés, les candidatures et sa place dans le monde.",
+    "es": "Una narradora cercana a los cuarenta se muda con sus hijos a Husum, un suburbio de Copenhague. Breves escenas cómicas abordan la crianza, la búsqueda de amistades, las solicitudes de empleo y su lugar en el mundo.",
+    "da": "En jeg-fortæller på næsten fyrre flytter med sine børn til Husum i udkanten af København. I korte, komiske scener handler det om forældreskab, jagten på venskaber, jobansøgninger og hendes plads i verden.",
+    "sv": "En berättare som närmar sig fyrtio flyttar med sina barn till Köpenhamnsförorten Husum. Korta, komiska scener handlar om föräldraskap, jakten på vänner, jobbansökningar och hennes plats i världen.",
+    "no": "En jeg-forteller som nærmer seg førti flytter med barna til Husum i utkanten av København. Korte, komiske scener handler om foreldreskap, jakten på venner, jobbsøknader og hennes plass i verden."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Niels Krause-Kjær",
+   "titel": "Ude for uden",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Ein gescheiterter Politiker fährt mit seiner erwachsenen Tochter zum Hof seines verstorbenen Vaters in Jütland. Parallel erzählt der Roman das Leben des Vaters und den Wandel der dänischen Landwirtschaft seit den 1950er-Jahren.",
+    "en": "A politician whose career has collapsed visits his late father's farm in Jutland with his adult daughter. In parallel the novel tells the father's life and the transformation of Danish farming since the 1950s.",
+    "it": "Un politico dalla carriera ormai finita visita con la figlia adulta la fattoria del padre defunto nello Jutland. In parallelo il romanzo racconta la vita del padre e la trasformazione dell'agricoltura danese dagli anni Cinquanta.",
+    "fr": "Un homme politique à la carrière brisée se rend avec sa fille adulte dans la ferme de son défunt père, dans le Jutland. En parallèle, le roman retrace la vie du père et la mutation de l'agriculture danoise depuis les années 1950.",
+    "es": "Un político con la carrera hundida visita con su hija adulta la granja de su difunto padre en Jutlandia. En paralelo, la novela narra la vida del padre y la transformación de la agricultura danesa desde los años cincuenta.",
+    "da": "En politiker, hvis karriere er kørt af sporet, besøger med sin voksne datter sin afdøde fars gård i Jylland. Sideløbende fortæller romanen farens liv og det danske landbrugs forvandling siden 1950'erne.",
+    "sv": "En politiker vars karriär har rasat besöker med sin vuxna dotter sin döde fars gård på Jylland. Parallellt skildrar romanen faderns liv och det danska jordbrukets omvandling sedan 1950-talet.",
+    "no": "En politiker med en karriere i grus besøker sammen med sin voksne datter sin avdøde fars gård på Jylland. Parallelt forteller romanen farens liv og endringene i dansk landbruk siden 1950-tallet."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Ida Jessen",
+   "titel": "Ann Barbaras hvedebrødsdage",
+   "kat": "roman",
+   "info": "Historisk roman",
+   "kurz": {
+    "de": "Jütland um 1760: Die zu lebenslanger Haft verurteilte Ann Barbara heiratet auf dem Weg ins Gefängnis einen Hauptmann, flieht und findet Unterschlupf in einer neuen Kolonie deutscher Siedler auf der Heide. Auftakt einer Trilogie.",
+    "en": "Jutland, around 1760: Ann Barbara, sentenced to life imprisonment, marries a captain on her way to prison, escapes and hides among German settlers in a new heathland colony. First book of a trilogy.",
+    "it": "Jutland, intorno al 1760: Ann Barbara, condannata all'ergastolo, sposa un capitano mentre viene portata in prigione, fugge e trova rifugio tra coloni tedeschi in una nuova colonia nella brughiera. Primo volume di una trilogia.",
+    "fr": "Jutland, vers 1760 : condamnée à perpétuité, Ann Barbara épouse un capitaine en route vers la prison, s'évade et se réfugie parmi des colons allemands sur une lande. Premier volet d'une trilogie.",
+    "es": "Jutlandia, hacia 1760: Ann Barbara, condenada a cadena perpetua, se casa con un capitán camino de la prisión, huye y se refugia entre colonos alemanes en una nueva colonia del páramo. Primer libro de una trilogía.",
+    "da": "Jylland omkring 1760: Den livstidsdømte Ann Barbara gifter sig med en kaptajn på vej i fængsel, flygter og søger tilflugt blandt tyske kolonister i en ny by på heden. Første bind i en trilogi.",
+    "sv": "Jylland kring 1760: Den livstidsdömda Ann Barbara gifter sig med en kapten på väg till fängelset, flyr och söker skydd bland tyska nybyggare i en ny koloni på heden. Första delen i en trilogi.",
+    "no": "Jylland rundt 1760: Den livstidsdømte Ann Barbara gifter seg med en kaptein på vei til fengselet, rømmer og søker tilflukt blant tyske nybyggere i en ny koloni på heia. Første bind i en trilogi."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Harry Whittaker",
+   "titel": "Orlando",
+   "kat": "roman",
+   "info": "Roman, De syv søstre-universet",
+   "kurz": {
+    "de": "Aus der Welt von Lucinda Rileys „Sieben Schwestern“: 2009 gerät der exzentrische Antiquar Orlando Forbes in ein literarisches Rätsel; 1835 in London wird die junge Schriftstellerin Eliza von Charles Dickens entdeckt.",
+    "en": "Set in Lucinda Riley's Seven Sisters world: in 2009 eccentric antiquarian bookseller Orlando Forbes is drawn into a literary mystery; in 1835 London young writer Eliza is discovered by Charles Dickens.",
+    "it": "Nel mondo delle «Sette sorelle» di Lucinda Riley: nel 2009 l'eccentrico libraio antiquario Orlando Forbes si trova coinvolto in un mistero letterario; nella Londra del 1835 la giovane scrittrice Eliza viene notata da Charles Dickens.",
+    "fr": "Dans l'univers des « Sept Sœurs » de Lucinda Riley : en 2009, l'excentrique libraire Orlando Forbes se retrouve mêlé à une énigme littéraire ; à Londres en 1835, la jeune écrivaine Eliza est remarquée par Charles Dickens.",
+    "es": "En el universo de «Las siete hermanas» de Lucinda Riley: en 2009 el excéntrico librero anticuario Orlando Forbes se ve envuelto en un misterio literario; en el Londres de 1835, Charles Dickens descubre a la joven escritora Eliza.",
+    "da": "Fra Lucinda Rileys De syv søstre-univers: I 2009 bliver den excentriske antikvarboghandler Orlando Forbes viklet ind i et litterært mysterium; i London 1835 bliver den unge forfatter Eliza opdaget af Charles Dickens.",
+    "sv": "I Lucinda Rileys De sju systrarna-värld: 2009 dras den excentriske antikvariatsbokhandlaren Orlando Forbes in i ett litterärt mysterium; i London 1835 upptäcks den unga författaren Eliza av Charles Dickens.",
+    "no": "Fra Lucinda Rileys De sju søstre-univers: I 2009 blir den eksentriske antikvarbokhandleren Orlando Forbes dratt inn i et litterært mysterium; i London 1835 blir den unge forfatteren Eliza oppdaget av Charles Dickens."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 6,
+   "autor": "Valérie Perrin",
+   "titel": "Tata",
+   "kat": "roman",
+   "info": "Roman",
+   "kurz": {
+    "de": "Die Filmemacherin Agnès, frisch verlassen, erfährt vom Tod ihrer geliebten Tante Colette. Zwischen Gegenwart und Vergangenheit in der Industriestadt Gueugnon entfaltet sich eine Familiengeschichte voller alter Geheimnisse.",
+    "en": "Filmmaker Agnès, recently left by her husband, learns of the death of her beloved aunt Colette. Moving between present and past in the industrial town of Gueugnon, a family story full of old secrets unfolds.",
+    "it": "La regista Agnès, da poco lasciata dal marito, apprende la morte dell'amata zia Colette. Tra presente e passato nella cittadina industriale di Gueugnon si dipana una storia familiare piena di vecchi segreti.",
+    "fr": "La cinéaste Agnès, récemment quittée par son mari, apprend la mort de sa tante adorée Colette. Entre présent et passé, dans la ville industrielle de Gueugnon, se déploie une histoire familiale riche en vieux secrets.",
+    "es": "La cineasta Agnès, recién abandonada por su marido, se entera de la muerte de su querida tía Colette. Entre presente y pasado en la ciudad industrial de Gueugnon se despliega una historia familiar llena de viejos secretos.",
+    "da": "Filminstruktøren Agnès, der netop er blevet forladt, får besked om sin elskede tante Colettes død. Mellem nutid og fortid i industribyen Gueugnon udfolder sig en familiehistorie fuld af gamle hemmeligheder.",
+    "sv": "Filmregissören Agnès, nyss lämnad av sin man, får veta att hennes älskade faster Colette har dött. Mellan nutid och dåtid i industristaden Gueugnon vecklas en släkthistoria full av gamla hemligheter ut.",
+    "no": "Filmskaperen Agnès, nylig forlatt av mannen, får vite at hennes kjære tante Colette er død. Mellom nåtid og fortid i industribyen Gueugnon folder det seg ut en familiehistorie full av gamle hemmeligheter."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Giuliano da Empoli",
+   "titel": "Grundlæggeren",
+   "kat": "roman",
+   "info": "Roman, politisk satire",
+   "kurz": {
+    "de": "Ein in Ungnade gefallener Spin-Doctor soll die politischen Ambitionen eines Tech-Milliardärs lenken, dessen Überwachungsimperium mit künstlicher Intelligenz den „menschlichen Faktor“ ausschalten will. Ein Roman über Macht und Technologie.",
+    "en": "A disgraced spin doctor is hired to steer the political ambitions of a tech billionaire whose surveillance empire aims to eliminate the 'human factor' through artificial intelligence. A novel about power and technology.",
+    "it": "Uno spin doctor caduto in disgrazia viene ingaggiato per guidare le ambizioni politiche di un miliardario della tecnologia, il cui impero della sorveglianza vuole eliminare il «fattore umano» con l'intelligenza artificiale.",
+    "fr": "Un spin doctor tombé en disgrâce est engagé pour piloter les ambitions politiques d'un milliardaire de la tech dont l'empire de surveillance veut éliminer le « facteur humain » grâce à l'intelligence artificielle.",
+    "es": "Un asesor de imagen caído en desgracia es contratado para dirigir las ambiciones políticas de un multimillonario tecnológico cuyo imperio de vigilancia quiere eliminar el «factor humano» mediante la inteligencia artificial.",
+    "da": "En vanæret spindoktor hyres til at styre de politiske ambitioner hos en techmilliardær, hvis overvågningsimperium vil fjerne »den menneskelige faktor« med kunstig intelligens. En roman om magt og teknologi.",
+    "sv": "En vanärad spinndoktor anlitas för att styra en techmiljardärs politiska ambitioner, vars övervakningsimperium vill eliminera ”den mänskliga faktorn” med artificiell intelligens. En roman om makt och teknik.",
+    "no": "En vanæret spinndoktor hyres inn for å styre de politiske ambisjonene til en teknologimilliardær, hvis overvåkingsimperium vil fjerne «den menneskelige faktoren» med kunstig intelligens. En roman om makt og teknologi."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 8,
+   "autor": "Elsebeth Egholm",
+   "titel": "Småfolk",
+   "kat": "roman",
+   "info": "Roman, Indtil verdens ende 1",
+   "kurz": {
+    "de": "Auftakt einer Familientrilogie nach der Familiengeschichte der Autorin: 1934 heiratet Inga bei Aarhus einen Lehrer und will in Kopenhagen herausfinden, warum vor ihrer Geburt fünf ihrer Geschwister starben.",
+    "en": "First in a family trilogy drawing on the author's own family history: in 1934 Inga marries a teacher near Aarhus and, in Copenhagen, sets out to learn why five of her siblings died before she was born.",
+    "it": "Primo volume di una trilogia familiare ispirata alla storia della famiglia dell'autrice: nel 1934 Inga sposa un insegnante vicino ad Aarhus e a Copenaghen cerca di scoprire perché cinque suoi fratelli morirono prima della sua nascita.",
+    "fr": "Premier tome d'une trilogie familiale inspirée de l'histoire de la famille de l'autrice : en 1934, Inga épouse un instituteur près d'Aarhus et cherche à Copenhague pourquoi cinq de ses frères et sœurs sont morts avant sa naissance.",
+    "es": "Primer libro de una trilogía familiar basada en la historia de la familia de la autora: en 1934 Inga se casa con un maestro cerca de Aarhus y, en Copenhague, intenta averiguar por qué murieron cinco de sus hermanos antes de que ella naciera.",
+    "da": "Første bind i en slægtstrilogi bygget på forfatterens egen familiehistorie: I 1934 gifter Inga sig med en lærer ved Aarhus og vil i København finde ud af, hvorfor fem af hendes søskende døde, før hun blev født.",
+    "sv": "Första delen i en släkttrilogi byggd på författarens egen familjehistoria: 1934 gifter sig Inga med en lärare nära Aarhus och vill i Köpenhamn ta reda på varför fem av hennes syskon dog innan hon föddes.",
+    "no": "Første bind i en slektstrilogi bygget på forfatterens egen familiehistorie: I 1934 gifter Inga seg med en lærer ved Aarhus og vil i København finne ut hvorfor fem av søsknene hennes døde før hun ble født."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 9,
+   "autor": "Maren Uthaug",
+   "titel": "1%",
+   "kat": "fantasy",
+   "info": "Dystopisk roman, 3. bind efter 11% og 88%",
+   "kurz": {
+    "de": "Abschluss der satirischen Dystopie-Trilogie über eine von Frauen beherrschte Welt: Auf einer kleinen Insel, wo sich Männer noch frei bewegen dürfen, sorgt die Ankunft von zehn Männern vom Festland für Chaos.",
+    "en": "Final part of the satirical dystopian trilogy about a world ruled by women: on a small island where men may still move freely, the arrival of ten men from the mainland causes chaos.",
+    "it": "Capitolo conclusivo della trilogia distopica e satirica su un mondo governato dalle donne: su una piccola isola dove gli uomini possono ancora muoversi liberamente, l'arrivo di dieci uomini dalla terraferma scatena il caos.",
+    "fr": "Dernier volet de la trilogie dystopique et satirique sur un monde dominé par les femmes : sur une petite île où les hommes circulent encore librement, l'arrivée de dix hommes du continent sème le chaos.",
+    "es": "Cierre de la trilogía distópica y satírica sobre un mundo gobernado por mujeres: en una pequeña isla donde los hombres aún pueden moverse libremente, la llegada de diez hombres del continente desata el caos.",
+    "da": "Afslutningen på den satiriske dystopiske trilogi om en verden styret af kvinder: På en lille ø, hvor mænd stadig må færdes frit, skaber ankomsten af ti mænd fra fastlandet kaos.",
+    "sv": "Avslutningen på den satiriska dystopiska trilogin om en värld styrd av kvinnor: på en liten ö där män fortfarande får röra sig fritt skapar ankomsten av tio män från fastlandet kaos.",
+    "no": "Avslutningen på den satiriske dystopiske trilogien om en verden styrt av kvinner: På en liten øy der menn fortsatt kan ferdes fritt, skaper ankomsten av ti menn fra fastlandet kaos."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 10,
+   "autor": "Solvej Balle",
+   "titel": "Om udregning af rumfang II",
+   "kat": "roman",
+   "info": "Roman, Om udregning af rumfang 2",
+   "kurz": {
+    "de": "Zweiter Band der Romanserie: Tara Selter, gefangen in einem sich endlos wiederholenden 18. November, reist mit dem Zug quer durch Europa und erkundet die Möglichkeiten ihrer stillstehenden Zeit.",
+    "en": "Second volume of the novel series: Tara Selter, trapped in an endlessly repeating 18 November, travels by train across Europe and explores the possibilities of her stalled time.",
+    "it": "Secondo volume della serie: Tara Selter, intrappolata in un 18 novembre che si ripete all'infinito, attraversa l'Europa in treno ed esplora le possibilità del suo tempo immobile.",
+    "fr": "Deuxième tome de la série romanesque : Tara Selter, prisonnière d'un 18 novembre qui se répète sans fin, parcourt l'Europe en train et explore les possibilités de son temps figé.",
+    "es": "Segundo volumen de la serie: Tara Selter, atrapada en un 18 de noviembre que se repite sin fin, recorre Europa en tren y explora las posibilidades de su tiempo detenido.",
+    "da": "Andet bind i romanserien: Tara Selter, fanget i en 18. november der gentager sig i det uendelige, rejser med tog gennem Europa og udforsker mulighederne i sin stillestående tid.",
+    "sv": "Andra delen i romanserien: Tara Selter, fången i en 18 november som upprepas i det oändliga, reser med tåg genom Europa och utforskar möjligheterna i sin stillastående tid.",
+    "no": "Andre bind i romanserien: Tara Selter, fanget i en 18. november som gjentar seg i det uendelige, reiser med tog gjennom Europa og utforsker mulighetene i sin stillestående tid."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 11,
+   "autor": "Jussi Adler-Olsen, Stine Bolther & Line Holm",
+   "titel": "Udyr iblandt os",
+   "kat": "krimi",
+   "info": "Krimi, Afdeling Q 12",
+   "kurz": {
+    "de": "Zwölfter Fall für das Sonderdezernat Q: Eine vor fünf Jahren verschwundene, für ertrunken gehaltene Frau aus Nordjütland gibt ihrer Tochter ein Lebenszeichen – und Carl Mørck wird wieder in die Ermittlungen gezogen.",
+    "en": "Twelfth Department Q case: a woman from North Jutland who vanished five years ago and was presumed drowned sends her daughter a sign of life, drawing Carl Mørck back into an investigation.",
+    "it": "Dodicesimo caso della Sezione Q: una donna dello Jutland settentrionale scomparsa cinque anni prima e creduta annegata dà un segno di vita alla figlia, e Carl Mørck viene di nuovo coinvolto nelle indagini.",
+    "fr": "Douzième enquête du Département V : une femme du nord du Jutland disparue depuis cinq ans et crue noyée donne signe de vie à sa fille, et Carl Mørck se retrouve de nouveau mêlé à l'enquête.",
+    "es": "Duodécimo caso del Departamento Q: una mujer del norte de Jutlandia desaparecida hace cinco años y dada por ahogada envía una señal de vida a su hija, y Carl Mørck vuelve a verse arrastrado a la investigación.",
+    "da": "Afdeling Q's tolvte sag: En nordjysk kvinde, der forsvandt for fem år siden og blev antaget druknet, giver sin datter et livstegn – og Carl Mørck bliver igen trukket ind i efterforskningen.",
+    "sv": "Avdelning Q:s tolfte fall: en kvinna från Nordjylland som försvann för fem år sedan och antogs ha drunknat ger sin dotter ett livstecken, och Carl Mørck dras åter in i utredningen.",
+    "no": "Avdeling Qs tolvte sak: En kvinne fra Nord-Jylland som forsvant for fem år siden og ble antatt druknet, gir datteren et livstegn – og Carl Mørck blir igjen trukket inn i etterforskningen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 12,
+   "autor": "Sara Blædel",
+   "titel": "Drengen uden grav",
+   "kat": "krimi",
+   "info": "Krimi, Louise Rick 13",
+   "kurz": {
+    "de": "Dreizehnter Louise-Rick-Krimi: Nach einem ungeklärten Mord in Roskilde wird ein Junge, der auf einem Pfadfinderlager etwas Verdächtiges gesehen hat, bedroht; als ein Schulleiter in Holbæk getötet wird, vermutet die Polizei einen Zusammenhang.",
+    "en": "Thirteenth Louise Rick novel: after an unsolved shooting in Roskilde, a boy who saw something suspicious at a scout camp is targeted; when a school head in Holbæk is murdered, police suspect a link.",
+    "it": "Tredicesimo caso di Louise Rick: dopo un omicidio irrisolto a Roskilde, un ragazzo che ha notato qualcosa di sospetto in un campo scout viene preso di mira; quando un preside viene ucciso a Holbæk, la polizia sospetta un legame.",
+    "fr": "Treizième enquête de Louise Rick : après un meurtre non élucidé à Roskilde, un garçon qui a remarqué quelque chose de suspect dans un camp scout est pris pour cible ; quand un directeur d'école est tué à Holbæk, la police soupçonne un lien.",
+    "es": "Decimotercera novela de Louise Rick: tras un asesinato sin resolver en Roskilde, un chico que vio algo sospechoso en un campamento scout se convierte en blanco; cuando matan a un director de escuela en Holbæk, la policía sospecha una conexión.",
+    "da": "Trettende Louise Rick-krimi: Efter et uopklaret drab i Roskilde bliver en dreng, der så noget mistænkeligt på en spejderlejr, forfulgt; da en efterskoleforstander i Holbæk dræbes, aner politiet en sammenhæng.",
+    "sv": "Trettonde Louise Rick-deckaren: efter ett olöst mord i Roskilde utsätts en pojke som såg något misstänkt på ett scoutläger för hot; när en skolföreståndare i Holbæk mördas anar polisen ett samband.",
+    "no": "Trettende Louise Rick-krim: Etter et uoppklart drap i Roskilde blir en gutt som så noe mistenkelig på en speiderleir, forfulgt; når en skolebestyrer i Holbæk blir drept, aner politiet en sammenheng."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 13,
+   "autor": "Lars Kepler",
+   "titel": "Medusa",
+   "kat": "krimi",
+   "info": "Krimi, Joona Linna 11",
+   "kurz": {
+    "de": "Elfter Joona-Linna-Thriller: Nach rätselhaften Todesfällen in einer geschlossenen forensischen Psychiatrie lässt sich Saga Bauer undercover als Patientin einschleusen – Joona ist ihr einziger Kontakt nach draußen.",
+    "en": "Eleventh Joona Linna thriller: after mysterious deaths in a closed forensic psychiatric unit, Saga Bauer goes undercover as a patient, with Joona as her only contact on the outside.",
+    "it": "Undicesimo thriller con Joona Linna: dopo misteriose morti in un istituto psichiatrico giudiziario chiuso, Saga Bauer si infiltra come paziente, con Joona come unico contatto con l'esterno.",
+    "fr": "Onzième thriller avec Joona Linna : après des morts mystérieuses dans un établissement psychiatrique fermé, Saga Bauer s'infiltre comme patiente, Joona étant son seul contact avec l'extérieur.",
+    "es": "Undécimo thriller de Joona Linna: tras unas muertes misteriosas en un centro psiquiátrico penitenciario cerrado, Saga Bauer se infiltra como paciente, con Joona como único contacto con el exterior.",
+    "da": "Ellevte Joona Linna-thriller: Efter mystiske dødsfald på en lukket retspsykiatrisk afdeling lader Saga Bauer sig indsætte undercover som patient – med Joona som eneste kontakt til omverdenen.",
+    "sv": "Elfte Joona Linna-thrillern: efter mystiska dödsfall på en sluten rättspsykiatrisk klinik går Saga Bauer under täckmantel som patient, med Joona som enda kontakt utåt.",
+    "no": "Ellevte Joona Linna-thriller: Etter mystiske dødsfall på en lukket rettspsykiatrisk avdeling går Saga Bauer undercover som pasient, med Joona som eneste kontakt med omverdenen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 14,
+   "autor": "Katrine Engberg",
+   "titel": "Tandfeen",
+   "kat": "krimi",
+   "info": "Krimi",
+   "kurz": {
+    "de": "Ein einsamer Frührentner will sich endlich richtig verabreden, doch die Frau, auf die er wartet, verschwindet spurlos. Mit einer Therapeutin sucht er auf eigene Faust – und stößt auf mächtige Leute, die schweigen wollen.",
+    "en": "A lonely early retiree finally plans a real date, but the woman he is waiting for vanishes without a trace. With a therapist he starts searching on his own and runs into powerful people who want silence.",
+    "it": "Un pensionato anticipato e solo organizza finalmente un vero appuntamento, ma la donna che aspetta scompare nel nulla. Con una terapeuta inizia a cercarla da solo e si scontra con persone potenti che vogliono il silenzio.",
+    "fr": "Un préretraité solitaire prévoit enfin un vrai rendez-vous, mais la femme qu'il attend disparaît sans laisser de trace. Avec une thérapeute, il mène sa propre enquête et se heurte à des puissants qui veulent le silence.",
+    "es": "Un prejubilado solitario por fin planea una cita de verdad, pero la mujer a la que espera desaparece sin dejar rastro. Con una terapeuta empieza a buscarla por su cuenta y choca con gente poderosa que quiere silencio.",
+    "da": "En ensom førtidspensionist vil endelig på en rigtig date, men kvinden, han venter på, forsvinder sporløst. Sammen med en terapeut leder han på egen hånd – og støder på magtfulde folk, der vil have tavshed.",
+    "sv": "En ensam förtidspensionär planerar äntligen en riktig dejt, men kvinnan han väntar på försvinner spårlöst. Tillsammans med en terapeut letar han på egen hand och stöter på mäktiga personer som vill tysta ner allt.",
+    "no": "En ensom uførepensjonist planlegger endelig en ordentlig date, men kvinnen han venter på, forsvinner sporløst. Sammen med en terapeut leter han på egen hånd og møter mektige folk som vil ha taushet."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 15,
+   "autor": "Jo Nesbø",
+   "titel": "Nådeskud",
+   "kat": "krimi",
+   "info": "Krimi, Harry Hole 14",
+   "kurz": {
+    "de": "Vierzehnter Harry-Hole-Krimi: In Oslo werden mehrere Menschen aus der Filmbranche ermordet, die Taten sind wie berühmte Filmszenen inszeniert. Der aus dem Polizeidienst ausgeschiedene Harry wird um Hilfe gebeten.",
+    "en": "Fourteenth Harry Hole novel: in Oslo several people from the film industry are murdered, the killings staged like famous movie scenes. Harry, no longer with the police, is asked for help.",
+    "it": "Quattordicesimo romanzo con Harry Hole: a Oslo vengono uccise diverse persone del mondo del cinema, con delitti inscenati come celebri scene di film. Harry, che ha lasciato la polizia, viene chiamato in aiuto.",
+    "fr": "Quatorzième roman avec Harry Hole : à Oslo, plusieurs personnes du milieu du cinéma sont assassinées, les meurtres étant mis en scène comme des scènes de films célèbres. Harry, qui a quitté la police, est appelé à l'aide.",
+    "es": "Decimocuarta novela de Harry Hole: en Oslo asesinan a varias personas del mundo del cine, con crímenes escenificados como escenas de películas famosas. Harry, que ya no está en la policía, es llamado a ayudar.",
+    "da": "Fjortende Harry Hole-krimi: I Oslo bliver flere personer fra filmbranchen myrdet, og drabene er iscenesat som berømte filmscener. Harry, der har forladt politiet, bliver bedt om hjælp.",
+    "sv": "Fjortonde Harry Hole-deckaren: i Oslo mördas flera personer från filmbranschen, och morden är iscensatta som kända filmscener. Harry, som har lämnat polisen, ombeds hjälpa till.",
+    "no": "Fjortende Harry Hole-krim: I Oslo blir flere personer fra filmbransjen drept, og drapene er iscenesatt som kjente filmscener. Harry, som har sluttet i politiet, blir bedt om hjelp."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 16,
+   "autor": "Michael Katz Krefeld",
+   "titel": "Mumien",
+   "kat": "krimi",
+   "info": "Thriller, Ravn 11",
+   "kurz": {
+    "de": "Elfter Ravn-Thriller: Nach einem gescheiterten Nervengasanschlag in der Stockholmer U-Bahn führt die Spur zu einer Weltuntergangssekte, und aus einem dänischen Pharmaunternehmen wird ein tödliches Virus gestohlen.",
+    "en": "Eleventh Ravn thriller: after a failed nerve-gas attack on the Stockholm metro, the trail leads to a doomsday cult, and a deadly virus is stolen from a Danish pharmaceutical company.",
+    "it": "Undicesimo thriller della serie Ravn: dopo un fallito attacco con gas nervino nella metropolitana di Stoccolma, le tracce portano a una setta apocalittica, e da un'azienda farmaceutica danese viene rubato un virus letale.",
+    "fr": "Onzième thriller de la série Ravn : après un attentat raté au gaz neurotoxique dans le métro de Stockholm, la piste mène à une secte apocalyptique, et un virus mortel est volé dans un laboratoire pharmaceutique danois.",
+    "es": "Undécimo thriller de la serie Ravn: tras un fallido atentado con gas nervioso en el metro de Estocolmo, las pistas llevan a una secta apocalíptica, y roban un virus mortal de una farmacéutica danesa.",
+    "da": "Ellevte Ravn-thriller: Efter et mislykket nervegasangreb i Stockholms metro fører sporet til en dommedagssekt, og et dødeligt virus bliver stjålet fra en dansk medicinalvirksomhed.",
+    "sv": "Elfte Ravn-thrillern: efter ett misslyckat nervgasattentat i Stockholms tunnelbana leder spåren till en domedagssekt, och ett dödligt virus stjäls från ett danskt läkemedelsföretag.",
+    "no": "Ellevte Ravn-thriller: Etter et mislykket nervegassangrep i T-banen i Stockholm fører sporene til en dommedagssekt, og et dødelig virus blir stjålet fra et dansk legemiddelfirma."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 17,
+   "autor": "Anna Grue",
+   "titel": "Skyggen af et bedrag",
+   "kat": "krimi",
+   "info": "Hyggekrimi, Fru Mortensen",
+   "kurz": {
+    "de": "Neuer Fall für die Hobbydetektivin Anne-Maj Mortensen: Ein junger Straßenzeitungsverkäufer wird im Winter brutal ermordet, und sie ermittelt unter Obdachlosen, Pflegeeltern und Hobbybauern.",
+    "en": "A new case for amateur sleuth Anne-Maj Mortensen: a young street-magazine vendor is brutally murdered in winter, and she investigates among homeless people, foster parents and hobby farmers.",
+    "it": "Nuovo caso per l'investigatrice dilettante Anne-Maj Mortensen: un giovane venditore di un giornale di strada viene ucciso brutalmente in pieno inverno, e lei indaga tra senzatetto, genitori affidatari e contadini per hobby.",
+    "fr": "Nouvelle enquête pour la détective amateur Anne-Maj Mortensen : un jeune vendeur de journal de rue est sauvagement tué en plein hiver, et elle enquête parmi les sans-abri, les familles d'accueil et les fermiers amateurs.",
+    "es": "Nuevo caso para la detective aficionada Anne-Maj Mortensen: un joven vendedor de una revista callejera es brutalmente asesinado en invierno, y ella investiga entre personas sin hogar, familias de acogida y granjeros aficionados.",
+    "da": "Ny sag for amatørdetektiven Anne-Maj Mortensen: En ung Hus Forbi-sælger bliver brutalt dræbt midt i vinterkulden, og hun efterforsker blandt hjemløse, plejeforældre og hobbylandmænd.",
+    "sv": "Nytt fall för amatördetektiven Anne-Maj Mortensen: en ung gatutidningsförsäljare mördas brutalt mitt i vintern, och hon utreder bland hemlösa, fosterföräldrar och hobbybönder.",
+    "no": "Ny sak for amatørdetektiven Anne-Maj Mortensen: En ung gatemagasinselger blir brutalt drept midt på vinteren, og hun etterforsker blant hjemløse, fosterforeldre og hobbybønder."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 18,
+   "autor": "Daniel Silva",
+   "titel": "Løsepenge",
+   "kat": "krimi",
+   "info": "Thriller, Gabriel Allon 26",
+   "kurz": {
+    "de": "Sechsundzwanzigster Gabriel-Allon-Thriller (Original: Ransom): Vier Oxford-Freunde verbringen ihren jährlichen Urlaub, als eine von ihnen entführt wird – und Allon wird gezwungen, ihre Rückholung zu übernehmen.",
+    "en": "Twenty-sixth Gabriel Allon thriller (original: Ransom): four Oxford friends are on their annual holiday when one of them is kidnapped, and Allon is pressed into handling her return.",
+    "it": "Ventiseiesimo thriller con Gabriel Allon (titolo originale: Ransom): quattro amici di Oxford sono in vacanza quando una di loro viene rapita, e Allon è costretto a occuparsi della sua liberazione.",
+    "fr": "Vingt-sixième thriller avec Gabriel Allon (titre original : Ransom) : quatre amis d'Oxford sont en vacances quand l'une d'eux est enlevée, et Allon est contraint d'organiser sa libération.",
+    "es": "Vigesimosexto thriller de Gabriel Allon (título original: Ransom): cuatro amigos de Oxford están de vacaciones cuando una de ellas es secuestrada, y Allon se ve obligado a encargarse de su rescate.",
+    "da": "Gabriel Allon-thriller nr. 26 (originaltitel: Ransom): Fire venner fra Oxford er på deres årlige ferie, da en af dem bliver kidnappet – og Allon tvinges til at stå for at få hende hjem.",
+    "sv": "Tjugosjätte Gabriel Allon-thrillern (originaltitel: Ransom): fyra vänner från Oxford är på sin årliga semester när en av dem kidnappas, och Allon tvingas ta hand om att få henne tillbaka.",
+    "no": "Gabriel Allon-thriller nr. 26 (originaltittel: Ransom): Fire venner fra Oxford er på sin årlige ferie da en av dem blir kidnappet, og Allon blir tvunget til å sørge for at hun kommer hjem."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 19,
+   "autor": "John Grisham",
+   "titel": "Den franske illusion",
+   "kat": "krimi",
+   "info": "Thriller",
+   "kurz": {
+    "de": "Internationaler Thriller (Original: The French Illusion): Ein amerikanisches Paar wird auf der Hochzeitsreise bei einem Ausflug von Paris entführt; FBI, CIA und französische Geheimdienste ermitteln über Grenzen hinweg.",
+    "en": "International thriller (original: The French Illusion): an American couple on their honeymoon is kidnapped during a day trip from Paris; the FBI, CIA and French intelligence investigate across borders.",
+    "it": "Thriller internazionale (titolo originale: The French Illusion): una coppia americana in luna di miele viene rapita durante una gita fuori Parigi; FBI, CIA e servizi segreti francesi indagano oltre i confini.",
+    "fr": "Thriller international (titre original : The French Illusion) : un couple américain en voyage de noces est enlevé lors d'une excursion depuis Paris ; le FBI, la CIA et les services français enquêtent par-delà les frontières.",
+    "es": "Thriller internacional (título original: The French Illusion): una pareja estadounidense de luna de miel es secuestrada durante una excursión desde París; el FBI, la CIA y la inteligencia francesa investigan más allá de las fronteras.",
+    "da": "International thriller (originaltitel: The French Illusion): Et amerikansk par på bryllupsrejse bliver kidnappet på en udflugt fra Paris; FBI, CIA og fransk efterretningstjeneste efterforsker på tværs af grænser.",
+    "sv": "Internationell thriller (originaltitel: The French Illusion): ett amerikanskt par på bröllopsresa kidnappas under en utflykt från Paris; FBI, CIA och fransk underrättelsetjänst utreder över gränserna.",
+    "no": "Internasjonal thriller (originaltittel: The French Illusion): Et amerikansk par på bryllupsreise blir kidnappet på en utflukt fra Paris; FBI, CIA og fransk etterretning etterforsker på tvers av grenser."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 20,
+   "autor": "Kim Faber & Janni Pedersen",
+   "titel": "Styx",
+   "kat": "krimi",
+   "info": "Krimi, Juncker 6",
+   "kurz": {
+    "de": "Sechster Band der Reihe um Martin Juncker und Signe Kristiansen: Bandengewalt flammt auf, die albanische Mafia mischt mit, ein Serienmörder ist entkommen – und mehrere Morde fordern die Ermittler.",
+    "en": "Sixth book in the Martin Juncker and Signe Kristiansen series: gang violence flares up, the Albanian mafia is involved, a serial killer has escaped, and several murders challenge the investigators.",
+    "it": "Sesto volume della serie con Martin Juncker e Signe Kristiansen: esplode la violenza tra bande, c'è di mezzo la mafia albanese, un serial killer è evaso e diversi omicidi mettono alla prova gli investigatori.",
+    "fr": "Sixième tome de la série avec Martin Juncker et Signe Kristiansen : la violence des gangs s'embrase, la mafia albanaise s'en mêle, un tueur en série s'est évadé et plusieurs meurtres mettent les enquêteurs à l'épreuve.",
+    "es": "Sexto libro de la serie de Martin Juncker y Signe Kristiansen: estalla la violencia entre bandas, la mafia albanesa está implicada, un asesino en serie se ha fugado y varios asesinatos ponen a prueba a los investigadores.",
+    "da": "Sjette bind i serien om Martin Juncker og Signe Kristiansen: Bandevolden blusser op, den albanske mafia er involveret, en seriemorder er undsluppet – og flere drab sætter efterforskerne under pres.",
+    "sv": "Sjätte delen i serien om Martin Juncker och Signe Kristiansen: gängvåldet blossar upp, den albanska maffian är inblandad, en seriemördare har rymt och flera mord sätter utredarna på prov.",
+    "no": "Sjette bind i serien om Martin Juncker og Signe Kristiansen: Gjengvolden blusser opp, den albanske mafiaen er involvert, en seriemorder har rømt, og flere drap setter etterforskerne på prøve."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Ulla Terkelsen",
+   "titel": "Sidste udkald",
+   "kat": "sachbuch",
+   "info": "Samfund / Europa",
+   "kurz": {
+    "de": "Die langjährige Auslandskorrespondentin Ulla Terkelsen analysiert die Lage Europas, das sie an einem Wendepunkt sieht – mit scharfem Blick für kulturelle und politische Entwicklungen.",
+    "en": "Veteran foreign correspondent Ulla Terkelsen examines the state of Europe, which she sees at a turning point, with a sharp eye for cultural and political currents.",
+    "it": "La storica corrispondente estera Ulla Terkelsen analizza la situazione dell'Europa, che vede a un punto di svolta, con occhio acuto per le tendenze culturali e politiche.",
+    "fr": "La correspondante à l'étranger chevronnée Ulla Terkelsen analyse la situation de l'Europe, qu'elle voit à un tournant, avec un regard aiguisé sur les courants culturels et politiques.",
+    "es": "La veterana corresponsal Ulla Terkelsen analiza la situación de Europa, que ve en un punto de inflexión, con mirada aguda para las corrientes culturales y políticas.",
+    "da": "Den mangeårige udlandskorrespondent Ulla Terkelsen analyserer Europas situation, som hun ser ved et vendepunkt, med skarpt blik for kulturelle og politiske strømninger.",
+    "sv": "Den erfarna utrikeskorrespondenten Ulla Terkelsen analyserar Europas läge, som hon ser vid en vändpunkt, med skarp blick för kulturella och politiska strömningar.",
+    "no": "Den erfarne utenrikskorrespondenten Ulla Terkelsen analyserer Europas situasjon, som hun ser ved et vendepunkt, med skarpt blikk for kulturelle og politiske strømninger."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Troels Mylenberg",
+   "titel": "Skumring",
+   "kat": "sachbuch",
+   "info": "Erindringer",
+   "kurz": {
+    "de": "Der Journalist und TV-Moderator Troels Mylenberg erzählt, wie er mit einer unheilbaren Krebserkrankung lebt – zwischen Klinikalltag und Gedanken über Leben und Tod.",
+    "en": "Journalist and TV presenter Troels Mylenberg describes living with incurable cancer – between hospital routines and reflections on life and death.",
+    "it": "Il giornalista e conduttore televisivo Troels Mylenberg racconta come vive con un cancro incurabile, tra la routine ospedaliera e riflessioni sulla vita e sulla morte.",
+    "fr": "Le journaliste et présentateur télé Troels Mylenberg raconte sa vie avec un cancer incurable, entre quotidien hospitalier et réflexions sur la vie et la mort.",
+    "es": "El periodista y presentador de televisión Troels Mylenberg cuenta cómo vive con un cáncer incurable, entre la rutina hospitalaria y reflexiones sobre la vida y la muerte.",
+    "da": "Journalist og tv-vært Troels Mylenberg fortæller om at leve med uhelbredelig kræft – mellem hospitalshverdag og tanker om liv og død.",
+    "sv": "Journalisten och tv-programledaren Troels Mylenberg berättar om att leva med obotlig cancer – mellan sjukhusvardag och tankar om liv och död.",
+    "no": "Journalist og TV-programleder Troels Mylenberg forteller om å leve med uhelbredelig kreft – mellom sykehushverdag og tanker om liv og død."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Niels Krause-Kjær",
+   "titel": "I morgen bliver bedre end i dag",
+   "kat": "sachbuch",
+   "info": "Essay",
+   "kurz": {
+    "de": "Ein kurzer, optimistischer Essay: Niels Krause-Kjær hält dem verbreiteten Pessimismus entgegen, dass frühere Generationen ähnliche Sorgen hatten – und die Probleme der Gegenwart lösbar sind.",
+    "en": "A short, optimistic essay in which Niels Krause-Kjær counters today's pessimism, arguing that earlier generations had similar worries and that present problems can be solved.",
+    "it": "Un breve saggio ottimista in cui Niels Krause-Kjær contrasta il pessimismo diffuso: anche le generazioni passate avevano preoccupazioni simili e i problemi di oggi sono risolvibili.",
+    "fr": "Un court essai optimiste où Niels Krause-Kjær conteste le pessimisme ambiant : les générations passées avaient des soucis semblables et les problèmes d'aujourd'hui sont surmontables.",
+    "es": "Un breve ensayo optimista en el que Niels Krause-Kjær rebate el pesimismo actual: generaciones anteriores tuvieron preocupaciones parecidas y los problemas de hoy tienen solución.",
+    "da": "Et kort, optimistisk essay, hvor Niels Krause-Kjær tager til genmæle mod tidens pessimisme: tidligere generationer havde lignende bekymringer, og nutidens problemer kan løses.",
+    "sv": "En kort, optimistisk essä där Niels Krause-Kjær går emot tidens pessimism: tidigare generationer hade liknande oro, och dagens problem går att lösa.",
+    "no": "Et kort, optimistisk essay der Niels Krause-Kjær går imot tidens pessimisme: tidligere generasjoner hadde lignende bekymringer, og dagens problemer kan løses."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Emil Nielsen",
+   "titel": "Vejen til målet",
+   "kat": "sachbuch",
+   "info": "Selvbiografi / Sport",
+   "kurz": {
+    "de": "Die Autobiografie des dänischen Handball-Nationaltorhüters Emil Nielsen: große Turniere, entscheidende Momente und prägende Menschen, aber auch eine schwere Erkrankung, mühsame Reha und Erwartungsdruck.",
+    "en": "The autobiography of Danish national handball goalkeeper Emil Nielsen: major tournaments, decisive moments and key people, but also a serious illness, a hard recovery and the pressure of expectations.",
+    "it": "L'autobiografia del portiere della nazionale danese di pallamano Emil Nielsen: grandi tornei, momenti decisivi e persone chiave, ma anche una grave malattia, una dura riabilitazione e la pressione delle aspettative.",
+    "fr": "L'autobiographie du gardien de l'équipe du Danemark de handball Emil Nielsen : grands tournois, moments décisifs et personnes clés, mais aussi une grave maladie, une rééducation difficile et la pression des attentes.",
+    "es": "La autobiografía del portero de la selección danesa de balonmano Emil Nielsen: grandes torneos, momentos decisivos y personas clave, pero también una grave enfermedad, una dura rehabilitación y la presión de las expectativas.",
+    "da": "Håndboldlandsholdsmålmand Emil Nielsens selvbiografi: de store slutrunder, afgørende øjeblikke og nøglepersoner, men også alvorlig sygdom, hård genoptræning og forventningspres.",
+    "sv": "Danske handbollsmålvakten Emil Nielsens självbiografi: stora mästerskap, avgörande ögonblick och nyckelpersoner, men också allvarlig sjukdom, tuff rehabilitering och höga förväntningar.",
+    "no": "Den danske håndballkeeperen Emil Nielsens selvbiografi: store mesterskap, avgjørende øyeblikk og nøkkelpersoner, men også alvorlig sykdom, tøff opptrening og forventningspress."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Dorthe Løwendahl Bomann & Jørgen Skouboe",
+   "titel": "Utæmmet af natur",
+   "kat": "sachbuch",
+   "info": "Biografi / Natur",
+   "kurz": {
+    "de": "TV-Naturmensch Jørgen Skouboe besucht im Lauf der vier Jahreszeiten vier für ihn wichtige Orte in Dänemark, begleitet von Vertrauten – ein Porträt in Gesprächen, Anekdoten und Naturfotos.",
+    "en": "Over the four seasons, TV nature host Jørgen Skouboe revisits four places in Denmark that matter to him, accompanied by people close to him – a portrait in conversations, anecdotes and nature photography.",
+    "it": "Nel corso delle quattro stagioni il divulgatore televisivo Jørgen Skouboe visita quattro luoghi della Danimarca a lui cari, accompagnato da persone vicine: un ritratto fatto di conversazioni, aneddoti e foto naturalistiche.",
+    "fr": "Au fil des quatre saisons, l'animateur télé Jørgen Skouboe retourne dans quatre lieux du Danemark qui comptent pour lui, accompagné de proches – un portrait fait de conversations, d'anecdotes et de photos de nature.",
+    "es": "A lo largo de las cuatro estaciones, el presentador de naturaleza Jørgen Skouboe visita cuatro lugares de Dinamarca importantes para él, acompañado de personas cercanas: un retrato en conversaciones, anécdotas y fotografías.",
+    "da": "Gennem årets fire årstider besøger tv-naturmanden Jørgen Skouboe fire steder i Danmark, der betyder noget for ham, sammen med mennesker, der kender ham – et portræt i samtaler, anekdoter og naturfotos.",
+    "sv": "Under årets fyra årstider besöker tv-naturprofilen Jørgen Skouboe fyra platser i Danmark som betyder mycket för honom, tillsammans med närstående – ett porträtt i samtal, anekdoter och naturfoton.",
+    "no": "Gjennom årets fire årstider besøker TV-naturprofilen Jørgen Skouboe fire steder i Danmark som betyr mye for ham, sammen med folk som kjenner ham – et portrett i samtaler, anekdoter og naturfoto."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 6,
+   "autor": "Jørgen Høg og Lars Bech",
+   "titel": "Da guldet kom hjem til Aarhus",
+   "kat": "sachbuch",
+   "info": "Sport / Fodbold",
+   "kurz": {
+    "de": "Ein Buch über den Fußballklub AGF aus Aarhus, der im Mai 2026 nach rund 40 Jahren Wartezeit wieder die dänische Meisterschaft gewann.",
+    "en": "A book about Aarhus football club AGF, which won the Danish championship again in May 2026 after a wait of some 40 years.",
+    "it": "Un libro sull'AGF, la squadra di calcio di Aarhus, che nel maggio 2026 è tornata a vincere il campionato danese dopo circa 40 anni di attesa.",
+    "fr": "Un livre consacré à l'AGF, le club de football d'Aarhus, redevenu champion du Danemark en mai 2026 après quelque 40 ans d'attente.",
+    "es": "Un libro sobre el AGF, el club de fútbol de Aarhus, que en mayo de 2026 volvió a ganar el campeonato danés tras unos 40 años de espera.",
+    "da": "En bog om fodboldklubben AGF fra Aarhus, der i maj 2026 igen vandt det danske mesterskab efter omkring 40 års ventetid.",
+    "sv": "En bok om fotbollsklubben AGF från Aarhus, som i maj 2026 åter vann det danska mästerskapet efter ungefär 40 års väntan.",
+    "no": "En bok om fotballklubben AGF fra Aarhus, som i mai 2026 igjen vant det danske mesterskapet etter rundt 40 års venting."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 7,
+   "autor": "Birgitte Wulff & \"Aisha\"",
+   "titel": "Aisha Rebel",
+   "kat": "sachbuch",
+   "info": "Livshistorie",
+   "kurz": {
+    "de": "Die wahre Geschichte einer jungen Frau, die in Dänemark in einer gewalttätigen, streng kontrollierenden Clan-Familie aufwächst; unter Pseudonym erzählt und auf Akten und Interviews gestützt.",
+    "en": "The true story of a young woman growing up in Denmark within a violent, tightly controlling clan family; told under a pseudonym and backed by case files and interviews.",
+    "it": "La storia vera di una giovane donna cresciuta in Danimarca in una famiglia-clan violenta e oppressiva; raccontata sotto pseudonimo e basata su documenti e interviste.",
+    "fr": "L'histoire vraie d'une jeune femme qui grandit au Danemark dans un clan familial violent et étouffant ; racontée sous pseudonyme et étayée par des dossiers et des entretiens.",
+    "es": "La historia real de una joven que crece en Dinamarca en un clan familiar violento y controlador; contada bajo seudónimo y respaldada por expedientes y entrevistas.",
+    "da": "Den sande historie om en ung kvinde, der vokser op i Danmark i en voldelig og stærkt kontrollerende klanfamilie; fortalt under pseudonym og underbygget af sagsakter og interviews.",
+    "sv": "Den sanna berättelsen om en ung kvinna som växer upp i Danmark i en våldsam och hårt kontrollerande klanfamilj; berättad under pseudonym och underbyggd av akter och intervjuer.",
+    "no": "Den sanne historien om en ung kvinne som vokser opp i Danmark i en voldelig og sterkt kontrollerende klanfamilie; fortalt under pseudonym og underbygget av saksdokumenter og intervjuer."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 8,
+   "autor": "Charles Spencer",
+   "titel": "Svanesang",
+   "kat": "sachbuch",
+   "info": "Erindringer",
+   "kurz": {
+    "de": "Charles Spencer schreibt über seine Schwester Diana.",
+    "en": "Charles Spencer writes about his sister Diana.",
+    "it": "Charles Spencer scrive di sua sorella Diana.",
+    "fr": "Charles Spencer écrit sur sa sœur Diana.",
+    "es": "Charles Spencer escribe sobre su hermana Diana.",
+    "da": "Charles Spencer skriver om sin søster Diana.",
+    "sv": "Charles Spencer skriver om sin syster Diana.",
+    "no": "Charles Spencer skriver om sin søster Diana."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 9,
+   "autor": "Dustin Hoffman og Ariel Levy",
+   "titel": "Se på mig",
+   "kat": "sachbuch",
+   "info": "Erindringer",
+   "kurz": {
+    "de": "Dustin Hoffman blickt mit Ariel Levy auf sein Leben zurück: magere Schauspielerjahre in New York, Klassiker wie „Die Reifeprüfung“ und „Tootsie“ und seine Sicht aufs Schauspielen.",
+    "en": "With Ariel Levy, Dustin Hoffman looks back on his life: lean early years as an actor in New York, classics like The Graduate and Tootsie, and his view of the craft.",
+    "it": "Con Ariel Levy, Dustin Hoffman ripercorre la sua vita: gli anni difficili da attore a New York, classici come Il laureato e Tootsie e la sua idea della recitazione.",
+    "fr": "Avec Ariel Levy, Dustin Hoffman revient sur sa vie : les années de vache maigre à New York, des classiques comme Le Lauréat et Tootsie, et sa vision du métier d'acteur.",
+    "es": "Junto a Ariel Levy, Dustin Hoffman repasa su vida: los años de penurias como actor en Nueva York, clásicos como El graduado y Tootsie y su visión del oficio.",
+    "da": "Sammen med Ariel Levy ser Dustin Hoffman tilbage på sit liv: de magre år som skuespiller i New York, klassikere som Fagre voksne verden og Tootsie og hans syn på skuespilfaget.",
+    "sv": "Tillsammans med Ariel Levy blickar Dustin Hoffman tillbaka på sitt liv: de magra skådespelaråren i New York, klassiker som Mandomsprovet och Tootsie och hans syn på yrket.",
+    "no": "Sammen med Ariel Levy ser Dustin Hoffman tilbake på livet sitt: de magre skuespillerårene i New York, klassikere som Mandomsprøven og Tootsie og hans syn på skuespillerfaget."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 10,
+   "autor": "Anonym",
+   "titel": "Svinestreger: Et hemmeligt fodboldtalent taler ud",
+   "kat": "sachbuch",
+   "info": "Sport / Afsløring",
+   "kurz": {
+    "de": "Ein anonymer dänischer Fußballspieler berichtet aus Nachwuchsakademien, Jugendnationalteams und dem Profibetrieb – über Mobbing, Glücksspiel, regelwidrige Berater und Druck, verletzt zu spielen.",
+    "en": "An anonymous Danish footballer reports from youth academies, youth national teams and the professional game – on bullying, gambling, rule-breaking agents and pressure to play injured.",
+    "it": "Un calciatore danese anonimo racconta accademie giovanili, nazionali giovanili e professionismo: bullismo, scommesse, procuratori senza scrupoli e pressioni a giocare da infortunati.",
+    "fr": "Un footballeur danois anonyme témoigne des centres de formation, des sélections de jeunes et du monde pro : harcèlement, jeux d'argent, agents peu scrupuleux et pression pour jouer blessé.",
+    "es": "Un futbolista danés anónimo relata su paso por academias, selecciones juveniles y el fútbol profesional: acoso, apuestas, agentes sin escrúpulos y presión para jugar lesionado.",
+    "da": "En anonym dansk fodboldspiller fortæller fra talentakademier, ungdomslandshold og professionel fodbold – om mobning, spil, agenter, der bryder reglerne, og pres for at spille skadet.",
+    "sv": "En anonym dansk fotbollsspelare berättar från akademier, ungdomslandslag och proffsfotboll – om mobbning, spel, regelbrytande agenter och press att spela skadad.",
+    "no": "En anonym dansk fotballspiller forteller fra akademier, ungdomslandslag og profesjonell fotball – om mobbing, gambling, agenter som bryter regler og press om å spille skadet."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 11,
+   "autor": "Roald Als",
+   "titel": "Roalds danmarkshistorie 1980-2026. Fra Anker til Mette",
+   "kat": "sachbuch",
+   "info": "Satire / Historie",
+   "kurz": {
+    "de": "Der Karikaturist Roald Als erzählt die dänische Politikgeschichte von Anker Jørgensen bis Mette Frederiksen in satirischen Zeichnungen und Texten.",
+    "en": "Cartoonist Roald Als retells Danish political history from Anker Jørgensen to Mette Frederiksen through satirical drawings and texts.",
+    "it": "Il vignettista Roald Als ripercorre la storia politica danese da Anker Jørgensen a Mette Frederiksen con disegni e testi satirici.",
+    "fr": "Le dessinateur Roald Als retrace l'histoire politique danoise d'Anker Jørgensen à Mette Frederiksen en dessins et textes satiriques.",
+    "es": "El caricaturista Roald Als recorre la historia política danesa de Anker Jørgensen a Mette Frederiksen con dibujos y textos satíricos.",
+    "da": "Bladtegner Roald Als fortæller dansk politisk historie fra Anker Jørgensen til Mette Frederiksen i satiriske tegninger og tekster.",
+    "sv": "Tecknaren Roald Als berättar dansk politisk historia från Anker Jørgensen till Mette Frederiksen i satiriska teckningar och texter.",
+    "no": "Tegneren Roald Als forteller dansk politisk historie fra Anker Jørgensen til Mette Frederiksen i satiriske tegninger og tekster."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 12,
+   "autor": "Karsten Hvam Pedersen og Poul Holt Pedersen",
+   "titel": "Hemmelige historier inde fra Regan Vest",
+   "kat": "sachbuch",
+   "info": "Historie / Kold krig",
+   "kurz": {
+    "de": "Zwei Brüder erzählen von den Menschen, die den geheimen Atombunker Regan Vest bauten, betrieben oder neben ihm lebten – gestützt auf zahlreiche Interviews, Tagebücher und einst geheime Archive.",
+    "en": "Two brothers tell the stories of the people who built, ran or lived beside the secret nuclear bunker Regan Vest, drawing on many interviews, diaries and once-classified archives.",
+    "it": "Due fratelli raccontano le persone che costruirono, gestirono o vissero accanto al bunker antiatomico segreto Regan Vest, basandosi su interviste, diari e archivi un tempo segreti.",
+    "fr": "Deux frères racontent les personnes qui ont construit, fait fonctionner ou côtoyé le bunker antiatomique secret Regan Vest, à partir d'entretiens, de journaux intimes et d'archives autrefois secrètes.",
+    "es": "Dos hermanos cuentan las historias de quienes construyeron, operaron o vivieron junto al búnker nuclear secreto Regan Vest, a partir de entrevistas, diarios y archivos antes secretos.",
+    "da": "To brødre fortæller om menneskene, der byggede, drev eller boede ved den hemmelige atombunker Regan Vest, baseret på mange interviews, dagbøger og tidligere hemmelige arkiver.",
+    "sv": "Två bröder berättar om människorna som byggde, drev eller bodde vid den hemliga atombunkern Regan Vest, utifrån många intervjuer, dagböcker och tidigare hemliga arkiv.",
+    "no": "To brødre forteller om menneskene som bygde, drev eller bodde ved den hemmelige atombunkeren Regan Vest, basert på mange intervjuer, dagbøker og tidligere hemmelige arkiver."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 13,
+   "autor": "",
+   "titel": "Svikmøllen 2026",
+   "kat": "sachbuch",
+   "info": "Satire / Årshæfte",
+   "kurz": {
+    "de": "Die 112. Ausgabe des traditionsreichen dänischen Satireheftes nimmt das Jahr 2026 in Zeichnungen und Texten aufs Korn, u. a. mit Beiträgen von Roald Als.",
+    "en": "The 112th edition of Denmark's long-running satirical annual skewers the year 2026 in cartoons and texts, with contributors including Roald Als.",
+    "it": "La 112ª edizione dello storico annuario satirico danese prende di mira il 2026 con vignette e testi, con contributi tra gli altri di Roald Als.",
+    "fr": "La 112e édition de l'almanach satirique danois de référence épingle l'année 2026 en dessins et en textes, avec notamment Roald Als.",
+    "es": "La 112.ª edición del veterano anuario satírico danés repasa con humor el año 2026 en viñetas y textos, con colaboradores como Roald Als.",
+    "da": "112. årgang af det traditionsrige satirehæfte tager året 2026 under kærlig behandling i tegninger og tekster, bl.a. med bidrag fra Roald Als.",
+    "sv": "Den 112:e årgången av det anrika danska satirhäftet driver med år 2026 i teckningar och texter, bland annat med bidrag av Roald Als.",
+    "no": "Den 112. årgangen av det tradisjonsrike danske satireheftet tar for seg året 2026 i tegninger og tekster, blant annet med bidrag fra Roald Als."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 14,
+   "autor": "Svend Brinkmann",
+   "titel": "Som alle andre, som nogle andre, som ingen andre",
+   "kat": "sachbuch",
+   "info": "Filosofi / Humanisme",
+   "kurz": {
+    "de": "Ein „Handbuch des Humanismus“: Psychologe Svend Brinkmann verteidigt in sieben Thesen den Menschen und argumentiert, dass wir die von uns geschaffenen Krisen auch selbst lösen müssen.",
+    "en": "A 'handbook of humanism': psychologist Svend Brinkmann defends humanity in seven theses, arguing that we must solve the crises we ourselves have created.",
+    "it": "Un \"manuale di umanesimo\": lo psicologo Svend Brinkmann difende l'essere umano in sette tesi, sostenendo che dobbiamo risolvere noi stessi le crisi che abbiamo creato.",
+    "fr": "Un « manuel d'humanisme » : le psychologue Svend Brinkmann défend l'être humain en sept thèses et soutient que nous devons résoudre nous-mêmes les crises que nous avons créées.",
+    "es": "Un \"manual de humanismo\": el psicólogo Svend Brinkmann defiende al ser humano en siete tesis y sostiene que debemos resolver nosotros mismos las crisis que hemos creado.",
+    "da": "En håndbog i humanisme: Psykolog Svend Brinkmann forsvarer mennesket i syv teser og argumenterer for, at vi selv må løse de kriser, vi har skabt.",
+    "sv": "En handbok i humanism: psykologen Svend Brinkmann försvarar människan i sju teser och menar att vi själva måste lösa de kriser vi har skapat.",
+    "no": "En håndbok i humanisme: psykolog Svend Brinkmann forsvarer mennesket i sju teser og argumenterer for at vi selv må løse krisene vi har skapt."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 15,
+   "autor": "Martin Riis Kastrup & Mads Vangsgaard Hyldig",
+   "titel": "De sidste 9% - når bekymringer ikke skal slippes, men løses",
+   "kat": "sachbuch",
+   "info": "Psykologi / Selvhjælp",
+   "kurz": {
+    "de": "Die Psychologen hinter „HjerneRO“ zeigen, wie man Sorgen begegnet, hinter denen echte Probleme stecken: lösen, akzeptieren oder loslassen, statt eine „Problemschuld“ anzuhäufen.",
+    "en": "The psychologists behind 'HjerneRO' show how to deal with worries rooted in real problems: solve, accept or step away, rather than piling up 'problem debt'.",
+    "it": "Gli psicologi autori di \"HjerneRO\" spiegano come affrontare le preoccupazioni legate a problemi reali: risolverli, accettarli o allontanarsene, invece di accumulare \"debito di problemi\".",
+    "fr": "Les psychologues à l'origine de « HjerneRO » expliquent comment traiter les inquiétudes liées à de vrais problèmes : les résoudre, les accepter ou s'en éloigner, plutôt que d'accumuler une « dette de problèmes ».",
+    "es": "Los psicólogos autores de \"HjerneRO\" muestran cómo afrontar las preocupaciones que nacen de problemas reales: resolverlos, aceptarlos o alejarse, en vez de acumular una \"deuda de problemas\".",
+    "da": "Psykologerne bag HjerneRO viser, hvordan man tackler bekymringer, der bunder i reelle problemer: løs dem, acceptér dem eller træd væk, i stedet for at opbygge problemgæld.",
+    "sv": "Psykologerna bakom HjerneRO visar hur man hanterar oro som bottnar i verkliga problem: lös dem, acceptera dem eller kliv åt sidan, i stället för att bygga upp problemskuld.",
+    "no": "Psykologene bak HjerneRO viser hvordan man håndterer bekymringer som bunner i reelle problemer: løs dem, aksepter dem eller trekk deg unna, i stedet for å bygge opp problemgjeld."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 16,
+   "autor": "Svend Brinkmann, Tor Nørretranders, Rane Willerslev og Frederik Lindhardt",
+   "titel": "Vi har brug for at have brug for andre",
+   "kat": "sachbuch",
+   "info": "Samtalebog",
+   "kurz": {
+    "de": "Ein Gesprächsbuch, in dem Svend Brinkmann, Tor Nørretranders und Rane Willerslev darüber sprechen, warum der Umgang miteinander der Schlüssel zu einem guten Leben ist.",
+    "en": "A book of conversations in which Svend Brinkmann, Tor Nørretranders and Rane Willerslev discuss why the way we treat one another is key to a good life.",
+    "it": "Un libro-conversazione in cui Svend Brinkmann, Tor Nørretranders e Rane Willerslev discutono del perché il modo in cui ci trattiamo sia la chiave di una vita buona.",
+    "fr": "Un livre d'entretiens où Svend Brinkmann, Tor Nørretranders et Rane Willerslev expliquent pourquoi la manière dont nous nous traitons les uns les autres est la clé d'une bonne vie.",
+    "es": "Un libro de conversaciones en el que Svend Brinkmann, Tor Nørretranders y Rane Willerslev debaten por qué el trato entre las personas es clave para una buena vida.",
+    "da": "En samtalebog, hvor Svend Brinkmann, Tor Nørretranders og Rane Willerslev drøfter, hvorfor måden, vi behandler hinanden på, er nøglen til et godt liv.",
+    "sv": "En samtalsbok där Svend Brinkmann, Tor Nørretranders och Rane Willerslev diskuterar varför sättet vi behandlar varandra på är nyckeln till ett gott liv.",
+    "no": "En samtalebok der Svend Brinkmann, Tor Nørretranders og Rane Willerslev drøfter hvorfor måten vi behandler hverandre på er nøkkelen til et godt liv."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 17,
+   "autor": "Kathrine Lilleør",
+   "titel": "Vi elsker, fordi han elskede os først - den største fortælling",
+   "kat": "sachbuch",
+   "info": "Prædikener / Kristendom",
+   "kurz": {
+    "de": "Eine umfangreiche Sammlung von Predigten der Pastorin Kathrine Lilleør, eine für jeden Sonntag des Kirchenjahres, über Liebe, Zweifel, Trauer, Freude und Vergebung.",
+    "en": "An extensive collection of sermons by pastor Kathrine Lilleør, one for every Sunday of the church year, on love, doubt, grief, joy and forgiveness.",
+    "it": "Un'ampia raccolta di prediche della pastora Kathrine Lilleør, una per ogni domenica dell'anno liturgico, su amore, dubbio, lutto, gioia e perdono.",
+    "fr": "Un vaste recueil de sermons de la pasteure Kathrine Lilleør, un pour chaque dimanche de l'année liturgique, sur l'amour, le doute, le deuil, la joie et le pardon.",
+    "es": "Una amplia colección de sermones de la pastora Kathrine Lilleør, uno para cada domingo del año litúrgico, sobre el amor, la duda, el duelo, la alegría y el perdón.",
+    "da": "En omfattende samling prædikener af præst Kathrine Lilleør, én til hver søndag i kirkeåret, om kærlighed, tvivl, sorg, glæde og tilgivelse.",
+    "sv": "En omfattande samling predikningar av prästen Kathrine Lilleør, en för varje söndag i kyrkoåret, om kärlek, tvivel, sorg, glädje och förlåtelse.",
+    "no": "En omfattende samling prekener av presten Kathrine Lilleør, én for hver søndag i kirkeåret, om kjærlighet, tvil, sorg, glede og tilgivelse."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 18,
+   "autor": "Liv Martine og Simone Thorup Eriksen",
+   "titel": "Børnenes bagebog",
+   "kat": "sachbuch",
+   "info": "Bagebog",
+   "kurz": {
+    "de": "Ein Backbuch für Kinder mit 30 Rezepten – von Kuchen bis Brot; jeweils eine bebilderte Seite für Kinder und eine Seite mit Hinweisen für Erwachsene.",
+    "en": "A baking book for children with 30 recipes, from cakes to bread, each with an illustrated page for kids and a page of guidance for adults.",
+    "it": "Un libro di dolci per bambini con 30 ricette, dalle torte al pane, ognuna con una pagina illustrata per i piccoli e una con indicazioni per gli adulti.",
+    "fr": "Un livre de pâtisserie pour enfants avec 30 recettes, des gâteaux au pain, chacune avec une page illustrée pour les petits et une page de conseils pour les adultes.",
+    "es": "Un libro de repostería infantil con 30 recetas, de pasteles a pan, cada una con una página ilustrada para los niños y otra con indicaciones para los adultos.",
+    "da": "En bagebog for børn med 30 opskrifter fra kager til brød, hver med en illustreret side til børnene og en side med vejledning til de voksne.",
+    "sv": "En bakbok för barn med 30 recept, från kakor till bröd, var och ett med en illustrerad sida för barnen och en sida med vägledning för vuxna.",
+    "no": "En bakebok for barn med 30 oppskrifter fra kaker til brød, hver med en illustrert side for barna og en side med veiledning for de voksne."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 19,
+   "autor": "Maria Langbak",
+   "titel": "Kvinde kend dig selv",
+   "kat": "sachbuch",
+   "info": "Sundhed",
+   "kurz": {
+    "de": "Die Ärztin und Naturheilkundlerin Maria Langbak beschreibt den weiblichen Körper als zyklisch und gibt Anregungen zu Selbsterkenntnis, Grundbedürfnissen, Heilkräutern und Nährstoffen.",
+    "en": "Physician and natural-medicine practitioner Maria Langbak presents the female body as cyclical, offering guidance on self-knowledge, basic needs, healing herbs and nutrients.",
+    "it": "La medica e naturopata Maria Langbak descrive il corpo femminile come ciclico e offre spunti su conoscenza di sé, bisogni fondamentali, erbe e nutrienti.",
+    "fr": "Médecin et naturopathe, Maria Langbak présente le corps féminin comme cyclique et propose des pistes sur la connaissance de soi, les besoins essentiels, les plantes et les nutriments.",
+    "es": "La médica y naturópata Maria Langbak presenta el cuerpo femenino como cíclico y ofrece pautas sobre autoconocimiento, necesidades básicas, hierbas y nutrientes.",
+    "da": "Læge og naturlæge Maria Langbak beskriver kvindekroppen som cyklisk og giver redskaber til selvindsigt, basale behov, urter og næringsstoffer.",
+    "sv": "Läkaren och naturläkaren Maria Langbak beskriver kvinnokroppen som cyklisk och ger vägledning om självkännedom, grundläggande behov, örter och näringsämnen.",
+    "no": "Lege og naturlege Maria Langbak beskriver kvinnekroppen som syklisk og gir veiledning om selvinnsikt, grunnleggende behov, urter og næringsstoffer."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 20,
+   "autor": "Steffen Kretz",
+   "titel": "I orkanens øje",
+   "kat": "sachbuch",
+   "info": "Samfund / USA",
+   "kurz": {
+    "de": "Der langjährige USA-Korrespondent Steffen Kretz beschreibt die tiefe politische Krise der Vereinigten Staaten und warum sie Freiheit und Wohlstand auch in Europa bedroht.",
+    "en": "Longtime US correspondent Steffen Kretz describes America's deep political crisis and why it threatens freedom and prosperity in Europe too.",
+    "it": "Lo storico corrispondente dagli USA Steffen Kretz descrive la profonda crisi politica americana e perché minaccia libertà e benessere anche in Europa.",
+    "fr": "Correspondant de longue date aux États-Unis, Steffen Kretz décrit la profonde crise politique américaine et pourquoi elle menace aussi la liberté et la prospérité européennes.",
+    "es": "El veterano corresponsal en EE. UU. Steffen Kretz describe la profunda crisis política estadounidense y por qué amenaza también la libertad y la prosperidad de Europa.",
+    "da": "Den mangeårige USA-korrespondent Steffen Kretz beskriver Amerikas dybe politiske krise, og hvorfor den truer frihed og velstand også i Europa.",
+    "sv": "Den mångårige USA-korrespondenten Steffen Kretz beskriver USA:s djupa politiska kris och varför den hotar frihet och välstånd även i Europa.",
+    "no": "Den mangeårige USA-korrespondenten Steffen Kretz beskriver USAs dype politiske krise og hvorfor den truer frihet og velstand også i Europa."
+   }
+  }
+ ]
+}

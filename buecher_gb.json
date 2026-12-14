@@ -1,0 +1,233 @@
+{
+ "stand": "2026-12-14",
+ "listen": {
+  "belletristik": {
+   "name": "Fiction",
+   "quelle": "LoveReading UK Top 20 Books, week ending 5 December 2026 (fiction titles only, children's books excluded)",
+   "link": "https://www.lovereading.co.uk/genres/lrt10/uk-top-10-books"
+  },
+  "sachbuch": {
+   "name": "Non-Fiction",
+   "quelle": "LoveReading UK Top 20 Books, week ending 5 December 2026 (non-fiction titles only, children's books excluded)",
+   "link": "https://www.lovereading.co.uk/genres/lrt10/uk-top-10-books"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Bob Mortimer",
+   "titel": "Michael",
+   "kat": "roman",
+   "info": "Comic coming-of-age novel",
+   "kurz": {
+    "de": "Michael ist überzeugt, tot zu sein – und bekommt eine zweite Chance, die ihn ausgerechnet in sein schlimmstes Jugendjahr zurückwirft: neue Schule, keine Freunde, ein unangenehmer neuer Freund der Mutter. Komisch und berührend.",
+    "en": "Michael is fairly sure he has died – and his second chance sends him back to the worst year of his youth: a new school, no friends and his mum's unpleasant new partner. Funny and touching.",
+    "it": "Michael è quasi certo di essere morto, e la sua seconda possibilità lo riporta all'anno peggiore della sua giovinezza: scuola nuova, nessun amico e lo sgradevole nuovo compagno della madre. Divertente e commovente.",
+    "fr": "Michael est presque sûr d'être mort – et sa seconde chance le renvoie à la pire année de sa jeunesse : nouvelle école, aucun ami et le désagréable nouveau compagnon de sa mère. Drôle et émouvant.",
+    "es": "Michael está casi seguro de haber muerto, y su segunda oportunidad lo devuelve al peor año de su juventud: colegio nuevo, ningún amigo y la desagradable nueva pareja de su madre. Divertida y conmovedora.",
+    "da": "Michael er ret sikker på, at han er død – og hans anden chance sender ham tilbage til sin ungdoms værste år: ny skole, ingen venner og morens ubehagelige nye kæreste. Morsom og rørende.",
+    "sv": "Michael är ganska säker på att han är död – och hans andra chans skickar honom tillbaka till ungdomens värsta år: ny skola, inga vänner och mammans otrevliga nya pojkvän. Rolig och berörande.",
+    "no": "Michael er ganske sikker på at han er død – og den andre sjansen sender ham tilbake til ungdommens verste år: ny skole, ingen venner og morens ubehagelige nye kjæreste. Morsom og rørende."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Iris Starling",
+   "titel": "The Killer Isn't Alice",
+   "kat": "krimi",
+   "info": "Interactive murder-mystery puzzle book, The Killer Isn't series #1",
+   "kurz": {
+    "de": "Interaktiver Rätselkrimi: Nach einem Leichenfund ist Alice verschwunden und beteuert ihre Unschuld. Mit Hinweisen aus ihrem Brief müssen die Lesenden aus Tausenden Namen den wahren Täter ermitteln.",
+    "en": "An interactive puzzle mystery: after a body is found, Alice has vanished, insisting she is innocent. Using clues from her letter, readers must pick the real killer out of thousands of names.",
+    "it": "Un giallo-rompicapo interattivo: dopo il ritrovamento di un cadavere Alice è scomparsa e si proclama innocente. Con gli indizi della sua lettera, chi legge deve trovare il vero colpevole tra migliaia di nomi.",
+    "fr": "Un polar-casse-tête interactif : après la découverte d'un corps, Alice a disparu et clame son innocence. Grâce aux indices de sa lettre, le lecteur doit démasquer le vrai coupable parmi des milliers de noms.",
+    "es": "Un misterio interactivo de lógica: tras hallarse un cadáver, Alice ha desaparecido y jura ser inocente. Con las pistas de su carta, el lector debe encontrar al verdadero asesino entre miles de nombres.",
+    "da": "Et interaktivt krimipuslespil: Efter et ligfund er Alice forsvundet og påstår sig uskyldig. Med spor fra hendes brev skal læseren finde den rigtige morder blandt tusindvis af navne.",
+    "sv": "Ett interaktivt deckarpussel: efter att en kropp hittats är Alice försvunnen och hävdar sin oskuld. Med ledtrådar ur hennes brev ska läsaren hitta den verkliga mördaren bland tusentals namn.",
+    "no": "Et interaktivt krimpuslespill: Etter et likfunn er Alice forsvunnet og hevder at hun er uskyldig. Med spor fra brevet hennes må leseren finne den virkelige morderen blant tusenvis av navn."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Suzanne Collins",
+   "titel": "Sunrise on the Reaping",
+   "kat": "fantasy",
+   "info": "YA dystopia, Hunger Games prequel",
+   "kurz": {
+    "de": "Vorgeschichte zu den „Tributen von Panem“: Zum 50. Hungerspiel, dem zweiten Jubel-Jubiläum, wird der junge Haymitch Abernathy aus Distrikt 12 als Tribut in die tödliche Arena geschickt.",
+    "en": "A Hunger Games prequel: for the 50th Games, the second Quarter Quell, young Haymitch Abernathy of District 12 is sent into the deadly arena as a tribute.",
+    "it": "Prequel di Hunger Games: per i 50° Giochi, la seconda Edizione della Memoria, il giovane Haymitch Abernathy del Distretto 12 viene mandato come tributo nell'arena mortale.",
+    "fr": "Préquelle de Hunger Games : lors des 50e Jeux, la deuxième Expiation, le jeune Haymitch Abernathy du district 12 est envoyé comme tribut dans l'arène mortelle.",
+    "es": "Precuela de Los Juegos del Hambre: en los 50.º Juegos, el segundo Vasallaje de los Veinticinco, el joven Haymitch Abernathy del Distrito 12 es enviado como tributo a la arena mortal.",
+    "da": "Forhistorie til Dødens spil: Ved de 50. Hungerleges, det andet Kvartjubilæum, sendes den unge Haymitch Abernathy fra Distrikt 12 som tribut ind i den dødelige arena.",
+    "sv": "Förhistoria till Hungerspelen: vid de 50:e spelen, det andra Kvartsseklets jubileum, skickas unge Haymitch Abernathy från Distrikt 12 som tribut in på den dödliga arenan.",
+    "no": "Forhistorie til Dødslekene: Under de 50. lekene, det andre Kvartaljubileet, sendes unge Haymitch Abernathy fra Distrikt 12 som tributt inn på den dødelige arenaen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Virginia Evans",
+   "titel": "The Correspondent",
+   "kat": "roman",
+   "info": "Epistolary novel",
+   "kurz": {
+    "de": "Ein Roman in Briefen: Die pensionierte Juristin Sybil Van Antwerp schreibt unermüdlich Briefe an Freunde, Fremde und Prominente – und muss sich dabei nach und nach alten Verlusten und Versäumnissen stellen.",
+    "en": "A novel in letters: retired lawyer Sybil Van Antwerp writes tirelessly to friends, strangers and public figures – and gradually has to confront old losses and regrets.",
+    "it": "Un romanzo epistolare: l'avvocata in pensione Sybil Van Antwerp scrive instancabilmente ad amici, sconosciuti e personaggi pubblici, e a poco a poco deve fare i conti con vecchie perdite e rimpianti.",
+    "fr": "Un roman par lettres : Sybil Van Antwerp, juriste à la retraite, écrit sans relâche à des amis, des inconnus et des personnalités – et doit peu à peu affronter d'anciens deuils et regrets.",
+    "es": "Una novela epistolar: la abogada jubilada Sybil Van Antwerp escribe sin descanso a amigos, desconocidos y personajes públicos, y poco a poco debe afrontar viejas pérdidas y remordimientos.",
+    "da": "En brevroman: Den pensionerede jurist Sybil Van Antwerp skriver ufortrødent til venner, fremmede og kendte – og må efterhånden se gamle tab og fortrydelser i øjnene.",
+    "sv": "En brevroman: den pensionerade juristen Sybil Van Antwerp skriver outtröttligt till vänner, främlingar och kändisar – och måste så småningom konfrontera gamla förluster och ånger.",
+    "no": "En brevroman: Den pensjonerte juristen Sybil Van Antwerp skriver utrettelig til venner, fremmede og kjente personer – og må etter hvert konfrontere gamle tap og anger."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Richard Osman",
+   "titel": "We Chase Shadows",
+   "kat": "krimi",
+   "info": "Crime mystery, We Solve Murders #2",
+   "kurz": {
+    "de": "Zweiter Fall der „We Solve Murders“-Reihe: Nach einem Leichenfund vor einer Villa in den italienischen Hügeln jagen Amy, Rose und Steve einen skrupellosen Mörder – von Italien bis Palm Springs und Barcelona.",
+    "en": "The second We Solve Murders case: after a body turns up outside a villa in the Italian hills, Amy, Rose and Steve hunt a ruthless killer from Italy to Palm Springs and Barcelona.",
+    "it": "Secondo caso della serie We Solve Murders: dopo il ritrovamento di un cadavere davanti a una villa sulle colline italiane, Amy, Rose e Steve danno la caccia a uno spietato assassino tra Italia, Palm Springs e Barcellona.",
+    "fr": "Deuxième enquête de la série We Solve Murders : après la découverte d'un corps devant une villa des collines italiennes, Amy, Rose et Steve traquent un tueur impitoyable, de l'Italie à Palm Springs et Barcelone.",
+    "es": "Segundo caso de la serie We Solve Murders: tras aparecer un cadáver ante una villa en las colinas italianas, Amy, Rose y Steve persiguen a un asesino despiadado de Italia a Palm Springs y Barcelona.",
+    "da": "Anden sag i We Solve Murders-serien: Efter et ligfund foran en villa i de italienske bakker jagter Amy, Rose og Steve en hensynsløs morder fra Italien til Palm Springs og Barcelona.",
+    "sv": "Andra fallet i serien We Solve Murders: efter att en kropp hittats utanför en villa i de italienska kullarna jagar Amy, Rose och Steve en hänsynslös mördare från Italien till Palm Springs och Barcelona.",
+    "no": "Andre sak i We Solve Murders-serien: Etter et likfunn utenfor en villa i de italienske åsene jakter Amy, Rose og Steve på en hensynsløs morder fra Italia til Palm Springs og Barcelona."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 6,
+   "autor": "Andy Weir",
+   "titel": "Project Hail Mary",
+   "kat": "roman",
+   "info": "Science fiction",
+   "kurz": {
+    "de": "Ein Lehrer und Astronaut erwacht ohne Erinnerung allein auf einem Raumschiff fern der Erde und muss ein wissenschaftliches Rätsel lösen, um das Leben auf der Erde zu retten.",
+    "en": "A teacher turned astronaut wakes up alone and without memory on a spaceship far from Earth and must solve a scientific puzzle to save life on Earth.",
+    "it": "Un insegnante diventato astronauta si risveglia solo e senza memoria su un’astronave lontana dalla Terra e deve risolvere un enigma scientifico per salvare la vita sul pianeta.",
+    "fr": "Un professeur devenu astronaute se réveille seul et sans mémoire dans un vaisseau loin de la Terre et doit résoudre une énigme scientifique pour sauver la vie sur Terre.",
+    "es": "Un profesor convertido en astronauta despierta solo y sin memoria en una nave lejos de la Tierra y debe resolver un enigma científico para salvar la vida en el planeta.",
+    "da": "En lærer, der er blevet astronaut, vågner alene og uden hukommelse på et rumskib langt fra Jorden og må løse en videnskabelig gåde for at redde livet på Jorden.",
+    "sv": "En lärare som blivit astronaut vaknar ensam och utan minne på ett rymdskepp långt från jorden och måste lösa en vetenskaplig gåta för att rädda livet på jorden.",
+    "no": "En lærer som er blitt astronaut, våkner alene og uten hukommelse på et romskip langt fra Jorden og må løse en vitenskapelig gåte for å redde livet på Jorden."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 7,
+   "autor": "Lee Child, Andrew Child",
+   "titel": "Chain Reaction",
+   "kat": "krimi",
+   "info": "Thriller, Jack Reacher #31",
+   "kurz": {
+    "de": "Jack Reacher Band 31: Nach dem Mord an einem Mitglied ihres verdeckten Teams bittet General Susan Turner Reacher um Hilfe. Die Spur führt ihn in eine abgelegene Kleinstadt in Colorado voller Rechenzentren.",
+    "en": "Jack Reacher #31: after a member of her covert team is murdered, General Susan Turner asks Reacher for help. The trail leads him to a remote Colorado town full of data centres.",
+    "it": "Jack Reacher n. 31: dopo l'omicidio di un membro della sua squadra segreta, la generale Susan Turner chiede aiuto a Reacher. Le tracce lo portano in una remota cittadina del Colorado piena di data center.",
+    "fr": "Jack Reacher n° 31 : après le meurtre d'un membre de son équipe secrète, la générale Susan Turner demande l'aide de Reacher. La piste le mène dans une bourgade isolée du Colorado truffée de centres de données.",
+    "es": "Jack Reacher n.º 31: tras el asesinato de un miembro de su equipo encubierto, la general Susan Turner pide ayuda a Reacher. La pista lo lleva a un remoto pueblo de Colorado lleno de centros de datos.",
+    "da": "Jack Reacher bind 31: Efter mordet på et medlem af hendes hemmelige hold beder general Susan Turner Reacher om hjælp. Sporet fører ham til en afsides by i Colorado fuld af datacentre.",
+    "sv": "Jack Reacher del 31: efter mordet på en medlem av hennes hemliga team ber general Susan Turner Reacher om hjälp. Spåret leder honom till en avlägsen småstad i Colorado full av datacenter.",
+    "no": "Jack Reacher bok 31: Etter drapet på et medlem av hennes hemmelige team ber general Susan Turner Reacher om hjelp. Sporet leder ham til en avsidesliggende by i Colorado full av datasentre."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Guinness World Records",
+   "titel": "Guinness World Records 2027",
+   "kat": "sachbuch",
+   "info": "Annual record book",
+   "kurz": {
+    "de": "Die neue Ausgabe des jährlichen Rekordbuchs steht im Zeichen der Farbe Grün: Rekorde aus Natur, Wissenschaft, Sport und Alltag, dazu junge Rekordhalter und reich bebilderte Kapitel für die ganze Familie.",
+    "en": "The new edition of the annual record book has a green theme: records from nature, science, sport and everyday life, plus young record-breakers and richly illustrated chapters for the whole family.",
+    "it": "La nuova edizione dell'annuario dei record è all'insegna del verde: primati dalla natura, dalla scienza, dallo sport e dalla vita quotidiana, giovani recordman e capitoli riccamente illustrati per tutta la famiglia.",
+    "fr": "La nouvelle édition du livre annuel des records se décline en vert : records de la nature, des sciences, du sport et du quotidien, jeunes recordmen et chapitres richement illustrés pour toute la famille.",
+    "es": "La nueva edición del libro anual de récords tiene el verde como tema: récords de la naturaleza, la ciencia, el deporte y la vida diaria, jóvenes plusmarquistas y capítulos muy ilustrados para toda la familia.",
+    "da": "Den nye udgave af den årlige rekordbog har grøn som tema: rekorder fra natur, videnskab, sport og hverdag, unge rekordholdere og rigt illustrerede kapitler for hele familien.",
+    "sv": "Den nya upplagan av den årliga rekordboken går i grönt: rekord från natur, vetenskap, sport och vardag, unga rekordhållare och rikt illustrerade kapitel för hela familjen.",
+    "no": "Den nye utgaven av den årlige rekordboken har grønt som tema: rekorder fra natur, vitenskap, sport og hverdag, unge rekordholdere og rikt illustrerte kapitler for hele familien."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "M. Garand",
+   "titel": "Murdoku",
+   "kat": "sachbuch",
+   "info": "Murder-mystery logic puzzle book",
+   "kurz": {
+    "de": "Rätselbuch mit 80 Mordfall-Logikrätseln, die Sudoku-Prinzip und Krimi verbinden: An illustrierten Tatorten gilt es, per Ausschlussverfahren den Täter zu finden – von leicht bis sehr schwer.",
+    "en": "A puzzle book of 80 murder-mystery logic puzzles blending sudoku-style deduction with crime: at illustrated crime scenes, readers eliminate suspects to find the culprit, from easy to expert level.",
+    "it": "Un libro di 80 rompicapi logici a tema delitto che uniscono il principio del sudoku al giallo: sulle scene del crimine illustrate si procede per esclusione fino al colpevole, dal livello facile all'esperto.",
+    "fr": "Un recueil de 80 énigmes logiques criminelles mêlant principe du sudoku et polar : sur des scènes de crime illustrées, on procède par élimination pour trouver le coupable, du niveau facile à expert.",
+    "es": "Un libro con 80 acertijos lógicos de asesinatos que combinan el sudoku con la novela negra: en escenas del crimen ilustradas se descarta a sospechosos hasta dar con el culpable, de fácil a experto.",
+    "da": "En opgavebog med 80 logiske mordgåder, der kombinerer sudoku-princippet med krimi: På illustrerede gerningssteder udelukker man mistænkte for at finde gerningsmanden – fra let til ekspertniveau.",
+    "sv": "En pysselbok med 80 logiska mordgåtor som blandar sudokuprincipen med deckare: på illustrerade brottsplatser utesluter man misstänkta för att hitta gärningspersonen – från lätt till expertnivå.",
+    "no": "En oppgavebok med 80 logiske mordgåter som kombinerer sudoku-prinsippet med krim: På illustrerte åsteder utelukker man mistenkte for å finne gjerningspersonen – fra lett til ekspertnivå."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Nathan Anthony",
+   "titel": "Bored of Lunch. Prep & Go",
+   "kat": "sachbuch",
+   "info": "Cookbook, meal prep",
+   "kurz": {
+    "de": "Das neue „Bored of Lunch“-Kochbuch setzt auf Vorkochen: 100 gesunde Rezepte mit Kalorienangaben – vom Frühstück über Lunchboxen bis zu Gefrierbeutel-Gerichten –, die Zeit und Geld sparen sollen.",
+    "en": "The latest Bored of Lunch cookbook focuses on meal prep: 100 healthy recipes with calorie counts – from breakfasts and lunchboxes to freezer dump bags – designed to save time and money.",
+    "it": "Il nuovo libro di cucina Bored of Lunch punta sul meal prep: 100 ricette sane con le calorie indicate, dalle colazioni ai pranzi da portare fino ai sacchetti da freezer, per risparmiare tempo e denaro.",
+    "fr": "Le nouveau livre de cuisine Bored of Lunch mise sur le batch cooking : 100 recettes saines avec calories, du petit-déjeuner aux lunchbox et sachets pour congélateur, pour gagner du temps et de l'argent.",
+    "es": "El nuevo libro de cocina Bored of Lunch apuesta por cocinar con antelación: 100 recetas saludables con calorías, de desayunos y táperes a bolsas para congelar, para ahorrar tiempo y dinero.",
+    "da": "Den nye Bored of Lunch-kogebog handler om madforberedelse: 100 sunde opskrifter med kalorieangivelser – fra morgenmad og madpakker til fryseposer – der skal spare tid og penge.",
+    "sv": "Den nya Bored of Lunch-kokboken handlar om matlådor och förberedelse: 100 nyttiga recept med kalorier – från frukost och lunchlådor till frysrätter i påse – som sparar tid och pengar.",
+    "no": "Den nye Bored of Lunch-kokeboken handler om matforberedelse: 100 sunne oppskrifter med kalorier – fra frokost og matpakker til fryseposer – som skal spare tid og penger."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Judi Dench, Brendan O'Hea",
+   "titel": "Is It Too Late to Make a Run for It?",
+   "kat": "sachbuch",
+   "info": "Memoir, in conversation",
+   "kurz": {
+    "de": "Memoir im Gespräch mit Brendan O'Hea: Judi Dench blickt auf ihr Leben und ihre Laufbahn auf Bühne und Leinwand zurück – von Shakespeare bis James Bond, ihre Ehe mit Michael Williams und Anekdoten vom Set.",
+    "en": "A memoir in conversation with Brendan O'Hea: Judi Dench looks back on her life and career on stage and screen – from Shakespeare to James Bond, her marriage to Michael Williams and on-set anecdotes.",
+    "it": "Un memoir in dialogo con Brendan O'Hea: Judi Dench ripercorre la sua vita e la carriera tra teatro e cinema, da Shakespeare a James Bond, il matrimonio con Michael Williams e aneddoti dal set.",
+    "fr": "Des mémoires en conversation avec Brendan O'Hea : Judi Dench revient sur sa vie et sa carrière sur scène et à l'écran – de Shakespeare à James Bond, son mariage avec Michael Williams et des anecdotes de tournage.",
+    "es": "Unas memorias en conversación con Brendan O'Hea: Judi Dench repasa su vida y su carrera en el teatro y el cine, de Shakespeare a James Bond, su matrimonio con Michael Williams y anécdotas de rodaje.",
+    "da": "Erindringer i samtale med Brendan O'Hea: Judi Dench ser tilbage på sit liv og sin karriere på scenen og lærredet – fra Shakespeare til James Bond, ægteskabet med Michael Williams og anekdoter fra optagelser.",
+    "sv": "Memoarer i samtal med Brendan O'Hea: Judi Dench blickar tillbaka på sitt liv och sin karriär på scen och film – från Shakespeare till James Bond, äktenskapet med Michael Williams och anekdoter från inspelningar.",
+    "no": "Memoarer i samtale med Brendan O'Hea: Judi Dench ser tilbake på livet og karrieren på scenen og lerretet – fra Shakespeare til James Bond, ekteskapet med Michael Williams og anekdoter fra innspillinger."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Patrick Radden Keefe",
+   "titel": "London Falling",
+   "kat": "sachbuch",
+   "info": "True crime",
+   "kurz": {
+    "de": "Recherche zum ungeklärten Tod eines 19-Jährigen in der Themse im Jahr 2019: die Suche seiner Eltern nach Antworten und ein Blick in Londons Welt aus Reichtum, Kriminalität und Verschwiegenheit.",
+    "en": "An investigation into the unexplained death of a 19-year-old in the Thames in 2019: his parents’ search for answers and a look at London’s world of wealth, crime and secrecy.",
+    "it": "Inchiesta sulla morte inspiegata di un diciannovenne nel Tamigi nel 2019: la ricerca di risposte dei genitori e uno sguardo sulla Londra di ricchezza, crimine e segretezza.",
+    "fr": "Enquête sur la mort inexpliquée d’un jeune de 19 ans dans la Tamise en 2019 : la quête de réponses de ses parents et un regard sur le Londres de l’argent, du crime et du secret.",
+    "es": "Investigación sobre la muerte sin aclarar de un joven de 19 años en el Támesis en 2019: la búsqueda de respuestas de sus padres y una mirada al Londres de riqueza, crimen y secreto.",
+    "da": "Undersøgelse af en 19-årigs uopklarede død i Themsen i 2019: forældrenes jagt på svar og et blik ind i Londons verden af rigdom, kriminalitet og hemmelighedskræmmeri.",
+    "sv": "Granskning av en 19-årings ouppklarade död i Themsen 2019: föräldrarnas sökande efter svar och en inblick i Londons värld av rikedom, brottslighet och hemlighetsmakeri.",
+    "no": "Granskning av en 19-årings uoppklarte død i Themsen i 2019: foreldrenes leting etter svar og et innblikk i Londons verden av rikdom, kriminalitet og hemmelighold."
+   }
+  }
+ ]
+}
