@@ -2,6 +2,16 @@
 "stand": "2026-12-14",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind": {
+"de": "Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind",
+"en": "Everyone is reading \"Yesteryear\": How Tradwives Have Arrived in Literature",
+"it": "Tutti leggono \"Yesteryear\": come le tradwife sono approdate nella letteratura",
+"fr": "Tout le monde lit « Yesteryear » : comment les tradwives ont fait leur entrée en littérature",
+"es": "Todos leen «Yesteryear»: cómo las tradwives han llegado a la literatura",
+"da": "Alle læser \"Yesteryear\": Sådan er tradwives landet i litteraturen",
+"sv": "Alla läser \"Yesteryear\": Så har tradwives tagit sig in i litteraturen",
+"no": "Alle leser «Yesteryear»: Slik har tradwives havnet i litteraturen"
+},
 "Kann der junge Kollege den Fall lösen? So geht der Krimi im neunten Kapitel weiter": {
 "de": "Kann der junge Kollege den Fall lösen? So geht der Krimi im neunten Kapitel weiter",
 "en": "Can the young colleague solve the case? Here's how the crime story continues in chapter nine",
@@ -62,15 +72,15 @@
 "sv": "Kate Zambrenos essä \"Schaum\": Att fundera över moderskap med Sloterdijk - Kultur - SZ.de",
 "no": "Kate Zambrenos essay \"Schaum\": Å tenke over morskap med Sloterdijk - Kultur - SZ.de"
 },
-"Schriftstellerin Marie-Thérèse Kerschbaumer mit 90 Jahren gestorben": {
-"de": "Schriftstellerin Marie-Thérèse Kerschbaumer mit 90 Jahren gestorben",
-"en": "Writer Marie-Thérèse Kerschbaumer dies at the age of 90",
-"it": "È morta a 90 anni la scrittrice Marie-Thérèse Kerschbaumer",
-"fr": "L'écrivaine Marie-Thérèse Kerschbaumer est morte à 90 ans",
-"es": "Muere a los 90 años la escritora Marie-Thérèse Kerschbaumer",
-"da": "Forfatteren Marie-Thérèse Kerschbaumer er død, 90 år gammel",
-"sv": "Författaren Marie-Thérèse Kerschbaumer har avlidit, 90 år gammal",
-"no": "Forfatteren Marie-Thérèse Kerschbaumer er død, 90 år gammel"
+"Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca": {
+"de": "Polignano: Vorstellung von ''La ragazza greca'' von Marina D'Alessio zwischen Literatur, Kunst und Forschung",
+"en": "Polignano: presentation of ''La ragazza greca'' by Marina D'Alessio, bridging literature, art and research",
+"it": "Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca",
+"fr": "Polignano : présentation de ''La ragazza greca'' de Marina D'Alessio entre littérature, art et recherche",
+"es": "Polignano: presentación de ''La ragazza greca'' de Marina D'Alessio entre literatura, arte e investigación",
+"da": "Polignano: Præsentation af ''La ragazza greca'' af Marina D'Alessio mellem litteratur, kunst og forskning",
+"sv": "Polignano: presentation av ''La ragazza greca'' av Marina D'Alessio mellan litteratur, konst och forskning",
+"no": "Polignano: presentasjon av ''La ragazza greca'' av Marina D'Alessio mellom litteratur, kunst og forskning"
 },
 "What’s Up Piccolo Festival di Letteratura 2026 a Ostia: al via quattro giorni di letteratura, cinema, teatro e musica": {
 "de": "What’s Up Piccolo Festival di Letteratura 2026 in Ostia: Vier Tage voller Literatur, Kino, Theater und Musik beginnen",
@@ -132,16 +142,6 @@
 "sv": "Grazia Deledda | Vieusseux | Firenze",
 "no": "Grazia Deledda | Vieusseux | Firenze"
 },
-"Musica, letteratura e spettacolo, tanti appuntamenti per il Natale della VI Municipalità - Napoli Village -": {
-"de": "Musik, Literatur und Unterhaltung: viele Veranstaltungen zu Weihnachten im 6. Stadtbezirk – Napoli Village –",
-"en": "Music, literature and entertainment: plenty of Christmas events in the 6th Municipality – Napoli Village –",
-"it": "Musica, letteratura e spettacolo, tanti appuntamenti per il Natale della VI Municipalità - Napoli Village -",
-"fr": "Musique, littérature et spectacle : de nombreux rendez-vous pour Noël dans la 6e circonscription – Napoli Village –",
-"es": "Música, literatura y espectáculo: muchas citas para la Navidad en el Distrito VI – Napoli Village –",
-"da": "Musik, litteratur og underholdning: mange arrangementer til jul i 6. kommune – Napoli Village –",
-"sv": "Musik, litteratur och underhållning: många evenemang till jul i stadsdel VI – Napoli Village –",
-"no": "Musikk, litteratur og underholdning: mange arrangementer til jul i 6. bydel – Napoli Village –"
-},
 "Avec «Palerme. Une autobiographie dans la lumière», l’écrivain Giorgio Vasta et le photographe Ramak Fazel signent une plongée vertigineuse dans la ville, la mémoire et le temps": {
 "de": "Mit „Palerme. Une autobiographie dans la lumière“ legen der Schriftsteller Giorgio Vasta und der Fotograf Ramak Fazel einen schwindelerregenden Streifzug durch die Stadt, die Erinnerung und die Zeit vor",
 "en": "With “Palerme. Une autobiographie dans la lumière”, writer Giorgio Vasta and photographer Ramak Fazel deliver a dizzying plunge into the city, memory and time",
@@ -161,6 +161,16 @@
 "da": "Amadou Hampâté Bâ, vismanden, der ville redde Afrikas mundtlige hukommelse",
 "sv": "Amadou Hampâté Bâ, den vise mannen som ville rädda Afrikas muntliga minne",
 "no": "Amadou Hampâté Bâ, vismannen som ville redde Afrikas muntlige hukommelse"
+},
+"À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma": {
+"de": "In Bastia bringt „Cinemusa“ Literatur und Film miteinander ins Gespräch",
+"en": "In Bastia, \"Cinemusa\" sets literature and cinema in dialogue",
+"it": "A Bastia, \"Cinemusa\" fa dialogare letteratura e cinema",
+"fr": "À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma",
+"es": "En Bastia, «Cinemusa» pone en diálogo la literatura y el cine",
+"da": "I Bastia får \"Cinemusa\" litteratur og film til at tale sammen",
+"sv": "I Bastia låter \"Cinemusa\" litteratur och film föra en dialog",
+"no": "I Bastia får «Cinemusa» litteratur og film i dialog"
 },
 "Littérature : la sublime ballade de Peter Handke": {
 "de": "Literatur: Peter Handkes erhabene Ballade",
@@ -202,15 +212,15 @@
 "sv": "Michel Layaz presenterar sin nya roman \"Un imprévu\" på Éditions Zoé",
 "no": "Michel Layaz presenterer sin nye roman \"Un imprévu\" på Éditions Zoé"
 },
-"Bande dessinée | Le prochain Astérix sortira en octobre 2027": {
-"de": "Comic | Der nächste Asterix erscheint im Oktober 2027",
-"en": "Comics | The next Asterix will be released in October 2027",
-"it": "Fumetti | Il prossimo Asterix uscirà a ottobre 2027",
-"fr": "Bande dessinée | Le prochain Astérix sortira en octobre 2027",
-"es": "Cómic | El próximo Astérix saldrá en octubre de 2027",
-"da": "Tegneserie | Næste Asterix udkommer i oktober 2027",
-"sv": "Serier | Nästa Asterix kommer ut i oktober 2027",
-"no": "Tegneserie | Neste Asterix utkommer i oktober 2027"
+"Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'": {
+"de": "Orihuela, Kulturveranstaltung: Vorstellung der Schriftstellerin, Verlegerin, Illustratorin, Malerin und Fotografin Irene Zapata Belchí mit „Historias que inspiran, libros que acompañan“",
+"en": "Orihuela, cultural event: Presentation by the writer, publisher, illustrator, painter and photographer Irene Zapata Belchí of 'Historias que inspiran, libros que acompañan'",
+"it": "Orihuela, evento culturale: presentazione della scrittrice, editrice, illustratrice, pittrice e fotografa Irene Zapata Belchí con 'Historias que inspiran, libros que acompañan'",
+"fr": "Orihuela, événement culturel : présentation de l'écrivaine, éditrice, illustratrice, peintre et photographe Irene Zapata Belchí avec 'Historias que inspiran, libros que acompañan'",
+"es": "Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'",
+"da": "Orihuela, kulturarrangement: Præsentation af forfatteren, forlæggeren, illustratoren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
+"sv": "Orihuela, kulturevenemang: Presentation av författaren, förläggaren, illustratören, målaren och fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
+"no": "Orihuela, kulturarrangement: Presentasjon av forfatteren, forleggeren, illustratøren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'"
 },
 "Belenes, literatura y música para celebrar la Navidad en el Museo de San Isidro": {
 "de": "Krippen, Literatur und Musik zur Feier der Weihnachtszeit im Museo de San Isidro",
@@ -241,16 +251,6 @@
 "da": "Eduardo Mendoza, modtager af Prinsesse af Asturien-prisen 2025: Siden udgivelsen af denne roman kan man ikke længere være dum i den spanske litteratur",
 "sv": "Eduardo Mendoza, mottagare av Prinsessan av Asturien-priset 2025: Sedan denna roman utkom går det inte längre att vara dum i den spanska litteraturen",
 "no": "Eduardo Mendoza, mottaker av Prinsesse av Asturias-prisen 2025: Siden denne romanen ble utgitt, kan man ikke lenger være dum i spansk litteratur"
-},
-"Ricardo Falla Sánchez gana el Premio Nacional de Literatura Miguel Ángel Asturias 2026": {
-"de": "Ricardo Falla Sánchez gewinnt den Nationalen Literaturpreis Miguel Ángel Asturias 2026",
-"en": "Ricardo Falla Sánchez wins the 2026 Miguel Ángel Asturias National Prize in Literature",
-"it": "Ricardo Falla Sánchez vince il Premio Nazionale di Letteratura Miguel Ángel Asturias 2026",
-"fr": "Ricardo Falla Sánchez remporte le Prix national de littérature Miguel Ángel Asturias 2026",
-"es": "Ricardo Falla Sánchez gana el Premio Nacional de Literatura Miguel Ángel Asturias 2026",
-"da": "Ricardo Falla Sánchez vinder den nationale litteraturpris Miguel Ángel Asturias 2026",
-"sv": "Ricardo Falla Sánchez vinner nationella litteraturpriset Miguel Ángel Asturias 2026",
-"no": "Ricardo Falla Sánchez vinner den nasjonale litteraturprisen Miguel Ángel Asturias 2026"
 },
 "La Escuela Oficial de Idiomas de Astorga dedica una jornada al escritor alemán E.T.A. Hoffmann": {
 "de": "Die Escuela Oficial de Idiomas in Astorga widmet dem deutschen Schriftsteller E.T.A. Hoffmann einen Tag",
@@ -352,16 +352,6 @@
 "sv": "Mjuka taggar",
 "no": "Myke pigger"
 },
-"Høystatus med barn, KI-avsløringer og et NRK som mister grepet?": {
-"de": "Hoher Status mit Kind, KI-Enthüllungen und ein NRK, das die Kontrolle verliert?",
-"en": "High status with kids, AI revelations and an NRK losing its grip?",
-"it": "Alto status con figli, rivelazioni sull'IA e una NRK che perde il controllo?",
-"fr": "Statut élevé avec enfants, révélations sur l'IA et une NRK qui perd la main ?",
-"es": "Alto estatus con hijos, revelaciones sobre la IA y una NRK que pierde el control",
-"da": "Høystatus med barn, KI-avsløringer og et NRK som mister grepet?",
-"sv": "Hög status med barn, AI-avslöjanden och en NRK som tappar greppet?",
-"no": "Høystatus med barn, KI-avsløringer og et NRK som mister grepet?"
-},
 "Vissa hackare stjäl data nu för att låsa upp den senare. Företag tänker om kring hur de ska skydda den": {
 "de": "Manche Hacker stehlen jetzt Daten, um sie später zu entschlüsseln. Unternehmen überdenken, wie sie diese schützen sollen",
 "en": "Some hackers are stealing data now in order to unlock it later. Companies are rethinking how to protect it",
@@ -432,16 +422,6 @@
 "sv": "Kazuo Ishiguro får Nobelpriset i litteratur",
 "no": "Kazuo Ishiguro får Nobelprisen i litteratur"
 },
-"Författarförbundet slutar varna för hybridförlaget Lava": {
-"de": "Der schwedische Autorenverband warnt nicht länger vor dem Hybridverlag Lava",
-"en": "The Swedish Writers' Union stops warning against the hybrid publisher Lava",
-"it": "L'Unione svedese degli scrittori smette di mettere in guardia dalla casa editrice ibrida Lava",
-"fr": "L'Union suédoise des écrivains cesse de mettre en garde contre la maison d'édition hybride Lava",
-"es": "La Unión Sueca de Escritores deja de advertir sobre la editorial híbrida Lava",
-"da": "Det svenske Forfatterforbund holder op med at advare mod hybridforlaget Lava",
-"sv": "Författarförbundet slutar varna för hybridförlaget Lava",
-"no": "Det svenske Forfatterforbundet slutter å advare mot hybridforlaget Lava"
-},
 "Which Is India’s First UNESCO City of Literature?": {
 "de": "Welche ist Indiens erste UNESCO-Literaturstadt?",
 "en": "Which Is India’s First UNESCO City of Literature?",
@@ -472,16 +452,6 @@
 "sv": "Atta Galatta BLF Book Prize 2026: Rahul Bhattacharya och Anuradha Roy bland vinnarna",
 "no": "Atta Galatta BLF Book Prize 2026: Rahul Bhattacharya og Anuradha Roy blant vinnerne"
 },
-"From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing": {
-"de": "Vom falschen Übersetzer bis zu KI-Illustrationen, die ohne Wissen der Autoren hinzugefügt wurden ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
-"en": "From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing",
-"it": "Dal falso traduttore alle illustrazioni IA aggiunte all'insaputa degli autori... Una serie di «controversie sull'IA» nell'editoria",
-"fr": "Du faux traducteur aux illustrations IA ajoutées à l'insu des auteurs... Une série de « polémiques sur l'IA » dans l'édition",
-"es": "Del falso traductor a las ilustraciones de IA añadidas sin el conocimiento de los autores... Una serie de «polémicas sobre la IA» en el mundo editorial",
-"da": "Fra falsk oversætter til AI-illustrationer tilføjet uden forfatternes vidende... En stribe af «AI-stridigheder» i forlagsbranchen",
-"sv": "Från falsk översättare till AI-illustrationer tillagda utan författarnas vetskap... En rad «AI-tvister» inom förlagsbranschen",
-"no": "Fra falsk oversetter til AI-illustrasjoner lagt til uten forfatternes viten... En rekke «AI-stridigheter» i forlagsbransjen"
-},
 "After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing": {
 "de": "Nach dem falschen Übersetzer: KI-Illustrationen ohne Wissen des Autors hinzugefügt ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
 "en": "After Fake Translator, AI Illustrations Added Without the Author's Knowledge... A Series of \"AI Disputes\" in Publishing",
@@ -491,6 +461,16 @@
 "da": "Efter den falske oversætter: AI-illustrationer tilføjet uden forfatterens vidende... En række \"AI-stridigheder\" i forlagsbranchen",
 "sv": "Efter den falska översättaren: AI-illustrationer tillagda utan författarens vetskap... En rad \"AI-tvister\" inom förlagsbranschen",
 "no": "Etter den falske oversetteren: AI-illustrasjoner lagt til uten forfatterens viten... En rekke «AI-stridigheter» i forlagsbransjen"
+},
+"From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing": {
+"de": "Vom falschen Übersetzer bis zu KI-Illustrationen, die ohne Wissen der Autoren hinzugefügt wurden ... Eine Reihe von „KI-Streitfällen“ im Verlagswesen",
+"en": "From Fake Translator to AI Illustrations Added Without Authors’ Knowledge... A String of “AI Disputes” in Publishing",
+"it": "Dal falso traduttore alle illustrazioni IA aggiunte all'insaputa degli autori... Una serie di «controversie sull'IA» nell'editoria",
+"fr": "Du faux traducteur aux illustrations IA ajoutées à l'insu des auteurs... Une série de « polémiques sur l'IA » dans l'édition",
+"es": "Del falso traductor a las ilustraciones de IA añadidas sin el conocimiento de los autores... Una serie de «polémicas sobre la IA» en el mundo editorial",
+"da": "Fra falsk oversætter til AI-illustrationer tilføjet uden forfatternes vidende... En stribe af «AI-stridigheder» i forlagsbranchen",
+"sv": "Från falsk översättare till AI-illustrationer tillagda utan författarnas vetskap... En rad «AI-tvister» inom förlagsbranschen",
+"no": "Fra falsk oversetter til AI-illustrasjoner lagt til uten forfatternes viten... En rekke «AI-stridigheter» i forlagsbransjen"
 },
 "Novelist - SCENES (Album) | MP3 Download": {
 "de": "Novelist - SCENES (Album) | MP3-Download",
@@ -732,6 +712,16 @@
 "sv": "Kommunens plan: att betala poeter för att delta i begravningar för människor som dör ensamma",
 "no": "Kommunes plan om å betale dikterere for å delta i begravelser for mennesker som dør alene"
 },
+"Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum": {
+"de": "Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum",
+"en": "First reading from \"Kaltes Kotelett\" delights audience in Altlußheim",
+"it": "La prima lettura da \"Kaltes Kotelett\" entusiasma il pubblico di Altlußheim",
+"fr": "La première lecture de « Kaltes Kotelett » enthousiasme le public d'Altlußheim",
+"es": "La primera lectura de «Kaltes Kotelett» entusiasma al público de Altlußheim",
+"da": "Første oplæsning fra \"Kaltes Kotelett\" begejstrer publikum i Altlußheim",
+"sv": "Första uppläsningen ur \"Kaltes Kotelett\" hänförde publiken i Altlußheim",
+"no": "Første opplesning fra «Kaltes Kotelett» begeistret publikum i Altlußheim"
+},
 "Elke Heidenreich flucht nun doch über das Altern": {
 "de": "Elke Heidenreich flucht nun doch über das Altern",
 "en": "Elke Heidenreich Complains About Getting Old After All",
@@ -741,6 +731,16 @@
 "da": "Elke Heidenreich bander alligevel over alderdommen",
 "sv": "Elke Heidenreich svär nu trots allt över åldrandet",
 "no": "Elke Heidenreich banner likevel over aldring"
+},
+"Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst": {
+"de": "Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst",
+"en": "Music, Rilke and standing ovations: Advent afternoon in Borghorst",
+"it": "Musica, Rilke e standing ovation: pomeriggio d'Avvento a Borghorst",
+"fr": "Musique, Rilke et standing ovations : après-midi de l'Avent à Borghorst",
+"es": "Música, Rilke y ovaciones en pie: tarde de Adviento en Borghorst",
+"da": "Musik, Rilke og stående ovationer: Adventseftermiddag i Borghorst",
+"sv": "Musik, Rilke och stående ovationer: adventseftermiddag i Borghorst",
+"no": "Musikk, Rilke og stående applaus: adventsettermiddag i Borghorst"
 },
 "Literaturfestival: Sieben Lesungen bei Speyer.Lit": {
 "de": "Literaturfestival: Sieben Lesungen bei Speyer.Lit",
@@ -1172,296 +1172,6 @@
 "sv": "Familjeminnen",
 "no": "Familieminner"
 },
-"Das Haus hinter den Dünen": {
-"de": "Das Haus hinter den Dünen",
-"en": "The House Behind the Dunes",
-"it": "La casa dietro le dune",
-"fr": "La Maison derrière les dunes",
-"es": "La casa detrás de las dunas",
-"da": "Huset bag klitterne",
-"sv": "Huset bakom dynerna",
-"no": "Huset bak sanddynene"
-},
-"Der Wind kannte jedes Fenster im Haus beim Namen.": {
-"de": "Der Wind kannte jedes Fenster im Haus beim Namen.",
-"en": "The wind knew every window in the house by name.",
-"it": "Il vento conosceva per nome ogni finestra della casa.",
-"fr": "Le vent connaissait chaque fenêtre de la maison par son nom.",
-"es": "El viento conocía por su nombre cada ventana de la casa.",
-"da": "Vinden kendte hvert eneste vindue i huset ved navn.",
-"sv": "Vinden kände varje fönster i huset vid namn.",
-"no": "Vinden kjente hvert eneste vindu i huset ved navn."
-},
-"Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.": {
-"de": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
-"en": "After many years, a family returns to their grandparents' holiday home – and finds letters that no one was meant to read.",
-"it": "Dopo anni, una famiglia torna nella casa di vacanza dei nonni e trova lettere che nessuno avrebbe dovuto leggere.",
-"fr": "Après des années, une famille retourne dans la maison de vacances des grands-parents – et découvre des lettres que personne n'était censé lire.",
-"es": "Tras muchos años, una familia regresa a la casa de vacaciones de los abuelos y encuentra cartas que nadie debía leer.",
-"da": "Efter mange år vender en familie tilbage til bedsteforældrenes sommerhus – og finder breve, som ingen skulle have læst.",
-"sv": "Efter många år återvänder en familj till farföräldrarnas och morföräldrarnas sommarhus – och hittar brev som ingen var ämnad att läsa.",
-"no": "Etter mange år vender en familie tilbake til besteforeldrenes feriehus – og finner brev som ingen skulle lese."
-},
-"Gedichte": {
-"de": "Gedichte",
-"en": "Poems",
-"it": "Poesie",
-"fr": "Poèmes",
-"es": "Poemas",
-"da": "Digte",
-"sv": "Dikter",
-"no": "Dikt"
-},
-"Lagunenlicht": {
-"de": "Lagunenlicht",
-"en": "Lagoon Light",
-"it": "Luce di laguna",
-"fr": "Lumière de lagune",
-"es": "Luz de laguna",
-"da": "Lagunelys",
-"sv": "Lagunljus",
-"no": "Lagunelys"
-},
-"Die Häuser tragen ihre Farben wie Antworten aufs Grau.": {
-"de": "Die Häuser tragen ihre Farben wie Antworten aufs Grau.",
-"en": "The houses wear their colours like answers to the grey.",
-"it": "Le case portano i loro colori come risposte al grigio.",
-"fr": "Les maisons portent leurs couleurs comme des réponses au gris.",
-"es": "Las casas llevan sus colores como respuestas al gris.",
-"da": "Husene bærer deres farver som svar på det grå.",
-"sv": "Husen bär sina färger som svar på det grå.",
-"no": "Husene bærer fargene sine som svar på det grå."
-},
-"Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.": {
-"de": "Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.",
-"en": "Short poems about water, light and the colourful façades of a small island.",
-"it": "Brevi poesie sull'acqua, sulla luce e sulle facciate colorate di una piccola isola.",
-"fr": "Courts poèmes sur l'eau, la lumière et les façades colorées d'une petite île.",
-"es": "Poemas breves sobre el agua, la luz y las fachadas de colores de una pequeña isla.",
-"da": "Korte digte om vand, lys og de farverige facader på en lille ø.",
-"sv": "Korta dikter om vatten, ljus och de färgglada fasaderna på en liten ö.",
-"no": "Korte dikt om vann, lys og de fargerike fasadene på en liten øy."
-},
-"Lesung": {
-"de": "Lesung",
-"en": "Reading",
-"it": "Lettura",
-"fr": "Lecture",
-"es": "Lectura",
-"da": "Oplæsning",
-"sv": "Uppläsning",
-"no": "Opplesning"
-},
-"Inselgeschichten am Kamin": {
-"de": "Inselgeschichten am Kamin",
-"en": "Island Stories by the Fireplace",
-"it": "Storie dell'isola accanto al camino",
-"fr": "Histoires d'île au coin du feu",
-"es": "Historias de la isla junto a la chimenea",
-"da": "Ø-historier ved kaminen",
-"sv": "Önberättelser vid brasan",
-"no": "Øyhistorier ved peisen"
-},
-"Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.": {
-"de": "Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.",
-"en": "Open reading evening: everyone brings a story about the sea.",
-"it": "Serata di lettura aperta: ognuno porta con sé una storia di mare.",
-"fr": "Soirée de lecture ouverte : chacun apporte une histoire de la mer.",
-"es": "Velada de lectura abierta: cada persona trae una historia del mar.",
-"da": "Åben læseaften: Alle medbringer en historie om havet.",
-"sv": "Öppen läsekväll: Alla tar med sig en berättelse om havet.",
-"no": "Åpen lesekveld: Alle tar med en historie om havet."
-},
-"Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.": {
-"de": "Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.",
-"en": "Writes novels about coasts, families and what the wind carries away.",
-"it": "Scrive romanzi su coste, famiglie e ciò che il vento porta via.",
-"fr": "Écrit des romans sur les côtes, les familles et ce que le vent emporte.",
-"es": "Escribe novelas sobre costas, familias y lo que se lleva el viento.",
-"da": "Skriver romaner om kyster, familier og det, vinden tager med sig.",
-"sv": "Skriver romaner om kuster, familjer och det som vinden tar med sig.",
-"no": "Skriver romaner om kyster, familier og det vinden tar med seg."
-},
-"Lena Dünberg ist eine erfundene Beispiel-Autorin. Sie lebt am Rand der Dünen in Thiessow, hat lange als Buchhändlerin gearbeitet und schreibt seit zehn Jahren Romane über Küstenorte, Familiengeheimnisse und Menschen, die nach langer Zeit zurückkehren.": {
-"de": "Lena Dünberg ist eine erfundene Beispiel-Autorin. Sie lebt am Rand der Dünen in Thiessow, hat lange als Buchhändlerin gearbeitet und schreibt seit zehn Jahren Romane über Küstenorte, Familiengeheimnisse und Menschen, die nach langer Zeit zurückkehren.",
-"en": "Lena Dünberg is a fictional sample author. She lives on the edge of the dunes in Thiessow, worked as a bookseller for many years, and for the past ten years has been writing novels about coastal towns, family secrets, and people who return after a long time away.",
-"it": "Lena Dünberg è un'autrice di esempio immaginaria. Vive ai margini delle dune a Thiessow, ha lavorato a lungo come libraia e da dieci anni scrive romanzi su località costiere, segreti di famiglia e persone che tornano dopo molto tempo.",
-"fr": "Lena Dünberg est une autrice fictive, donnée en exemple. Elle vit en lisière des dunes à Thiessow, a longtemps travaillé comme libraire et écrit depuis dix ans des romans sur les villages côtiers, les secrets de famille et les personnes qui reviennent après une longue absence.",
-"es": "Lena Dünberg es una autora de ejemplo inventada. Vive al borde de las dunas en Thiessow, trabajó durante mucho tiempo como librera y desde hace diez años escribe novelas sobre localidades costeras, secretos familiares y personas que regresan tras mucho tiempo.",
-"da": "Lena Dünberg er en opdigtet eksempelforfatter. Hun bor i udkanten af klitterne i Thiessow, har arbejdet som boghandler i lang tid og skriver siden for ti år siden romaner om kystbyer, familiehemmeligheder og mennesker, der vender tilbage efter lang tid.",
-"sv": "Lena Dünberg är en påhittad exempelförfattare. Hon bor vid dynernas kant i Thiessow, har arbetat som bokhandlare under lång tid och har i tio år skrivit romaner om kustorter, familjehemligheter och människor som återvänder efter lång tid.",
-"no": "Lena Dünberg er en oppdiktet eksempelforfatter. Hun bor i utkanten av sanddynene i Thiessow, har lenge jobbet som bokhandler og har i ti år skrevet romaner om kystsamfunn, familiehemmeligheter og mennesker som vender tilbake etter lang tid."
-},
-"Roman einer Rückkehr": {
-"de": "Roman einer Rückkehr",
-"en": "A Novel of Return",
-"it": "Romanzo di un ritorno",
-"fr": "Roman d'un retour",
-"es": "Novela de un regreso",
-"da": "Roman om en hjemkomst",
-"sv": "Roman om en återkomst",
-"no": "Roman om en hjemkomst"
-},
-"Nach dem Tod der Großmutter kehrt Marie mit ihren Geschwistern in das alte Ferienhaus auf Mönchgut zurück. Zwischen Sand, Salz und vergilbten Briefen stößt sie auf eine Geschichte, die ihre Familie jahrzehntelang verschwiegen hat.": {
-"de": "Nach dem Tod der Großmutter kehrt Marie mit ihren Geschwistern in das alte Ferienhaus auf Mönchgut zurück. Zwischen Sand, Salz und vergilbten Briefen stößt sie auf eine Geschichte, die ihre Familie jahrzehntelang verschwiegen hat.",
-"en": "After her grandmother's death, Marie returns with her siblings to the old holiday house on Mönchgut. Amid sand, salt and yellowed letters, she comes across a story her family kept silent about for decades.",
-"it": "Dopo la morte della nonna, Marie torna con i suoi fratelli nella vecchia casa delle vacanze a Mönchgut. Tra sabbia, sale e lettere ingiallite si imbatte in una storia che la sua famiglia ha taciuto per decenni.",
-"fr": "Après la mort de sa grand-mère, Marie retourne avec ses frères et sœurs dans l'ancienne maison de vacances de Mönchgut. Entre sable, sel et lettres jaunies, elle découvre une histoire que sa famille a passée sous silence pendant des décennies.",
-"es": "Tras la muerte de su abuela, Marie regresa con sus hermanos a la antigua casa de vacaciones en Mönchgut. Entre arena, sal y cartas amarillentas, descubre una historia que su familia silenció durante décadas.",
-"da": "Efter bedstemoderens død vender Marie sammen med sine søskende tilbage til det gamle sommerhus på Mönchgut. Mellem sand, salt og gulnede breve støder hun på en historie, som hendes familie har fortiet i årtier.",
-"sv": "Efter mormoderns död återvänder Marie tillsammans med sina syskon till det gamla sommarhuset på Mönchgut. Mellan sand, salt och gulnade brev stöter hon på en historia som hennes familj har tigit om i årtionden.",
-"no": "Etter bestemorens død vender Marie sammen med søsknene tilbake til det gamle feriehuset på Mönchgut. Mellom sand, salt og gulnede brev støter hun på en historie som familien har fortiet i flere tiår."
-},
-"Das Haus hinter den Dünen hat drei Generationen kommen und gehen sehen. Als Marie es nach dem Tod der Großmutter ausräumen soll, findet sie im Dachboden einen Karton mit Briefen aus dem Winter 1962 – adressiert an einen Mann, den in der Familie niemand je erwähnt hat.\nWährend draußen die Herbststürme über die Halbinsel ziehen, folgt Marie den Spuren dieser Briefe zu den Nachbarn, in das Archiv der Kurverwaltung und schließlich zu einer Frage, die ihre eigene Herkunft berührt.\nEin leiser, atmosphärischer Roman über Familie, Erinnerung und die Kraft eines Ortes, der alles aufbewahrt.": {
-"de": "Das Haus hinter den Dünen hat drei Generationen kommen und gehen sehen. Als Marie es nach dem Tod der Großmutter ausräumen soll, findet sie im Dachboden einen Karton mit Briefen aus dem Winter 1962 – adressiert an einen Mann, den in der Familie niemand je erwähnt hat.\nWährend draußen die Herbststürme über die Halbinsel ziehen, folgt Marie den Spuren dieser Briefe zu den Nachbarn, in das Archiv der Kurverwaltung und schließlich zu einer Frage, die ihre eigene Herkunft berührt.\nEin leiser, atmosphärischer Roman über Familie, Erinnerung und die Kraft eines Ortes, der alles aufbewahrt.",
-"en": "The house behind the dunes has seen three generations come and go. When Marie is tasked with clearing it out after her grandmother's death, she finds a box of letters in the attic from the winter of 1962 – addressed to a man no one in the family has ever mentioned.\nAs the autumn storms sweep across the peninsula outside, Marie follows the trail of these letters to the neighbors, to the archive of the spa administration, and finally to a question that touches on her own origins.\nA quiet, atmospheric novel about family, memory, and the power of a place that preserves everything.",
-"it": "La casa dietro le dune ha visto avvicendarsi tre generazioni. Quando, dopo la morte della nonna, Marie deve svuotarla, trova in soffitta una scatola di lettere dell'inverno 1962, indirizzate a un uomo che in famiglia nessuno ha mai nominato.\nMentre fuori le tempeste autunnali attraversano la penisola, Marie segue le tracce di quelle lettere: dai vicini all'archivio dell'amministrazione termale, fino a una domanda che tocca le sue stesse origini.\nUn romanzo sommesso e ricco di atmosfera su famiglia, memoria e sul potere di un luogo che conserva tutto.",
-"fr": "La maison derrière les dunes a vu passer trois générations. Lorsque Marie doit la vider après la mort de sa grand-mère, elle découvre au grenier un carton de lettres datant de l'hiver 1962, adressées à un homme que personne dans la famille n'a jamais mentionné.\nPendant que les tempêtes d'automne balaient la presqu'île, Marie suit la piste de ces lettres chez les voisins, dans les archives de l'administration thermale, puis jusqu'à une question qui touche à ses propres origines.\nUn roman discret et plein d'atmosphère sur la famille, la mémoire et la force d'un lieu qui garde tout.",
-"es": "La casa tras las dunas ha visto pasar a tres generaciones. Cuando Marie debe vaciarla tras la muerte de su abuela, encuentra en el desván una caja con cartas del invierno de 1962, dirigidas a un hombre al que nadie en la familia ha mencionado jamás.\nMientras las tormentas otoñales azotan la península, Marie sigue el rastro de esas cartas hasta los vecinos, el archivo de la administración del balneario y, por último, una pregunta que afecta a sus propios orígenes.\nUna novela sosegada y llena de atmósfera sobre la familia, la memoria y la fuerza de un lugar que lo guarda todo.",
-"da": "Huset bag klitterne har set tre generationer komme og gå. Da Marie efter bedstemoderens død skal tømme det, finder hun på loftet en æske med breve fra vinteren 1962 – adresseret til en mand, som ingen i familien nogensinde har nævnt.\nMens efterårsstormene raser hen over halvøen udenfor, følger Marie sporene fra brevene til naboerne, til kurforvaltningens arkiv og til sidst til et spørgsmål, der rører ved hendes egen oprindelse.\nEn stille, atmosfærisk roman om familie, erindring og kraften i et sted, der gemmer på alt.",
-"sv": "Huset bakom dynerna har sett tre generationer komma och gå. När Marie efter mormoderns död ska tömma det hittar hon på vinden en kartong med brev från vintern 1962 – adresserade till en man som ingen i familjen någonsin har nämnt.\nMedan höststormarna drar fram över halvön utanför följer Marie spåren efter breven till grannarna, till kurortsförvaltningens arkiv och slutligen till en fråga som rör vid hennes egen härkomst.\nEn stillsam, stämningsfull roman om familj, minne och kraften hos en plats som bevarar allt.",
-"no": "Huset bak dynene har sett tre generasjoner komme og gå. Da Marie skal tømme det etter bestemorens død, finner hun på loftet en eske med brev fra vinteren 1962 – adressert til en mann som ingen i familien noensinne har nevnt.\nMens høststormene feier over halvøya utenfor, følger Marie sporene etter brevene til naboene, til kurforvaltningens arkiv og til slutt til et spørsmål som berører hennes egen opprinnelse.\nEn stille, atmosfærisk roman om familie, erindring og kraften i et sted som tar vare på alt."
-},
-"Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.\nJakob stellte die Taschen ab und sagte nichts. Er hatte das Haus immer gehasst, behauptete er, aber jetzt strich er mit der Hand über das Treppengeländer, so vorsichtig, als könnte es zerbrechen.\nIch ging nach oben. Die Dachluke klemmte wie früher, und als sie endlich nachgab, fiel mir ein Karton entgegen, verschnürt mit einer Paketschnur, die längst ihre Farbe verloren hatte. Auf dem Deckel stand in Großmutters schräger Schrift nur ein Wort: Später.": {
-"de": "Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.\nJakob stellte die Taschen ab und sagte nichts. Er hatte das Haus immer gehasst, behauptete er, aber jetzt strich er mit der Hand über das Treppengeländer, so vorsichtig, als könnte es zerbrechen.\nIch ging nach oben. Die Dachluke klemmte wie früher, und als sie endlich nachgab, fiel mir ein Karton entgegen, verschnürt mit einer Paketschnur, die längst ihre Farbe verloren hatte. Auf dem Deckel stand in Großmutters schräger Schrift nur ein Wort: Später.",
-"en": "When we arrived, the door stood open, as if the house had been expecting us. Grandmother's coat still hung on its hook, and the kitchen smelled of sand and old wood.\nJakob set down the bags and said nothing. He had always hated the house, he claimed, but now he ran his hand along the banister, so carefully, as if it might break.\nI went upstairs. The attic hatch stuck just as it used to, and when it finally gave way, a cardboard box fell toward me, tied with a string that had long since lost its color. On the lid, in Grandmother's slanted handwriting, was just one word: Later.",
-"it": "Quando arrivammo, la porta era aperta, come se la casa ci stesse aspettando. Il cappotto della nonna era ancora appeso al gancio, e in cucina c'era odore di sabbia e di legno vecchio.\nJakob posò le borse e non disse nulla. Aveva sempre odiato quella casa, sosteneva, ma ora faceva scorrere la mano sulla ringhiera della scala, con tanta cautela come se potesse spezzarsi.\nSalii al piano di sopra. La botola del tetto era incastrata come un tempo, e quando finalmente cedette, mi cadde incontro una scatola di cartone, legata con uno spago da pacchi che aveva perso il colore da molto tempo. Sul coperchio, con la grafia inclinata della nonna, c'era scritta una sola parola: Dopo.",
-"fr": "Quand nous sommes arrivés, la porte était ouverte, comme si la maison nous avait attendus. Le manteau de grand-mère était encore accroché à la patère, et dans la cuisine, il flottait une odeur de sable et de vieux bois.\nJakob posa les sacs et ne dit rien. Il avait toujours détesté cette maison, prétendait-il, mais là, il faisait glisser sa main sur la rampe de l'escalier, avec tant de précaution qu'on aurait dit qu'elle risquait de se briser.\nJe montai à l'étage. La trappe du toit coinçait comme autrefois, et quand elle céda enfin, un carton me tomba dessus, ficelé avec une ficelle de colis qui avait depuis longtemps perdu sa couleur. Sur le couvercle, de l'écriture penchée de grand-mère, il n'y avait qu'un seul mot : Plus tard.",
-"es": "Cuando llegamos, la puerta estaba abierta, como si la casa nos hubiera estado esperando. El abrigo de la abuela seguía colgado del gancho, y en la cocina olía a arena y a madera vieja.\nJakob dejó las bolsas y no dijo nada. Siempre había odiado la casa, aseguraba, pero ahora pasaba la mano por la barandilla de la escalera, con tanto cuidado como si pudiera romperse.\nSubí. La trampilla del tejado se atascaba como antes, y cuando por fin cedió, me cayó encima una caja de cartón, atada con una cuerda de embalar que hacía mucho que había perdido el color. En la tapa, con la letra inclinada de la abuela, había una sola palabra: Después.",
-"da": "Da vi kom, stod døren åben, som om huset havde ventet os. Bedstemors frakke hang stadig på knagen, og i køkkenet duftede der af sand og gammelt træ.\nJakob satte taskerne fra sig og sagde ingenting. Han havde altid hadet huset, påstod han, men nu lod han hånden glide over trappegelænderet, så forsigtigt, som om det kunne gå i stykker.\nJeg gik op ad trappen. Taglugen sad fast som før, og da den endelig gav efter, faldt der en papkasse ned mod mig, bundet sammen med en pakkesnor, der for længst havde mistet sin farve. På låget stod der med bedstemors skrå håndskrift kun ét ord: Senere.",
-"sv": "När vi kom fram stod dörren öppen, som om huset hade väntat på oss. Mormors kappa hängde kvar på kroken, och i köket luktade det sand och gammalt trä.\nJakob ställde ner väskorna och sa ingenting. Han hade alltid hatat huset, påstod han, men nu lät han handen glida över trappräcket, så försiktigt som om det kunde gå sönder.\nJag gick upp. Takluckan satt fast som förr, och när den till sist gav med sig föll en kartong ner mot mig, hopsnörd med ett paketsnöre som för länge sedan förlorat sin färg. På locket stod det, med mormors lutande handstil, bara ett ord: Senare.",
-"no": "Da vi kom frem, sto døren åpen, som om huset hadde ventet på oss. Bestemors kåpe hang fortsatt på kroken, og i kjøkkenet luktet det sand og gammelt tre.\nJakob satte fra seg bagene og sa ingenting. Han hadde alltid hatet huset, påstod han, men nå lot han hånden gli over trappegelenderet, så forsiktig som om det kunne gå i stykker.\nJeg gikk opp. Takluka satt fast som før, og da den endelig ga seg, falt en pappeske mot meg, surret med en pakkesnor som for lengst hadde mistet fargen. På lokket sto det med bestemors skrå håndskrift bare ett ord: Senere."
-},
-"Erzählungen": {
-"de": "Erzählungen",
-"en": "Stories",
-"it": "Racconti",
-"fr": "Récits",
-"es": "Relatos",
-"da": "Fortællinger",
-"sv": "Berättelser",
-"no": "Fortellinger"
-},
-"Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.": {
-"de": "Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.",
-"en": "Twelve short stories about life on Mönchgut, to be read aloud on long winter evenings.",
-"it": "Dodici brevi storie sulla vita a Mönchgut, da leggere ad alta voce nelle lunghe sere d'inverno.",
-"fr": "Douze courtes histoires sur la vie à Mönchgut, à lire à voix haute pendant les longues soirées d'hiver.",
-"es": "Doce historias breves sobre la vida en Mönchgut, para leer en voz alta en las largas noches de invierno.",
-"da": "Tolv korte fortællinger om livet på Mönchgut, til højtlæsning på lange vinteraftener.",
-"sv": "Tolv korta berättelser om livet på Mönchgut, att läsa högt under långa vinterkvällar.",
-"no": "Tolv korte fortellinger om livet på Mönchgut, til høytlesning på lange vinterkvelder."
-},
-"Salz auf der Haut": {
-"de": "Salz auf der Haut",
-"en": "Salt on the Skin",
-"it": "Sale sulla pelle",
-"fr": "Du sel sur la peau",
-"es": "Sal en la piel",
-"da": "Salt på huden",
-"sv": "Salt på huden",
-"no": "Salt på huden"
-},
-"Projekt in Arbeit": {
-"de": "Projekt in Arbeit",
-"en": "Project in progress",
-"it": "Progetto in corso",
-"fr": "Projet en cours",
-"es": "Proyecto en curso",
-"da": "Projekt under udarbejdelse",
-"sv": "Pågående projekt",
-"no": "Prosjekt under arbeid"
-},
-"Ein neuer Roman über eine Fischerfamilie in Thiessow, erzählt über drei Sommer. Wer möchte, kann sich vormerken lassen.": {
-"de": "Ein neuer Roman über eine Fischerfamilie in Thiessow, erzählt über drei Sommer. Wer möchte, kann sich vormerken lassen.",
-"en": "A new novel about a fishing family in Thiessow, told over the course of three summers. Anyone interested can sign up to be put on the list.",
-"it": "Un nuovo romanzo su una famiglia di pescatori a Thiessow, raccontato nell'arco di tre estati. Chi lo desidera può prenotarsi.",
-"fr": "Un nouveau roman sur une famille de pêcheurs à Thiessow, raconté sur trois étés. Ceux qui le souhaitent peuvent se faire inscrire sur la liste.",
-"es": "Una nueva novela sobre una familia de pescadores en Thiessow, narrada a lo largo de tres veranos. Quien lo desee puede apuntarse en la lista.",
-"da": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den, der har lyst, kan lade sig skrive op.",
-"sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
-"no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
-},
-"Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind": {
-"de": "Alle lesen „Yesteryear“: Wie die Tradwives in der Literatur angekommen sind",
-"en": "Everyone is reading \"Yesteryear\": How Tradwives Have Arrived in Literature",
-"it": "Tutti leggono \"Yesteryear\": come le tradwife sono approdate nella letteratura",
-"fr": "Tout le monde lit « Yesteryear » : comment les tradwives ont fait leur entrée en littérature",
-"es": "Todos leen «Yesteryear»: cómo las tradwives han llegado a la literatura",
-"da": "Alle læser \"Yesteryear\": Sådan er tradwives landet i litteraturen",
-"sv": "Alla läser \"Yesteryear\": Så har tradwives tagit sig in i litteraturen",
-"no": "Alle leser «Yesteryear»: Slik har tradwives havnet i litteraturen"
-},
-"Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca": {
-"de": "Polignano: Vorstellung von ''La ragazza greca'' von Marina D'Alessio zwischen Literatur, Kunst und Forschung",
-"en": "Polignano: presentation of ''La ragazza greca'' by Marina D'Alessio, bridging literature, art and research",
-"it": "Polignano, presentazione di ''La ragazza greca'' di Marina D'Alessio tra letteratura, arte e ricerca",
-"fr": "Polignano : présentation de ''La ragazza greca'' de Marina D'Alessio entre littérature, art et recherche",
-"es": "Polignano: presentación de ''La ragazza greca'' de Marina D'Alessio entre literatura, arte e investigación",
-"da": "Polignano: Præsentation af ''La ragazza greca'' af Marina D'Alessio mellem litteratur, kunst og forskning",
-"sv": "Polignano: presentation av ''La ragazza greca'' av Marina D'Alessio mellan litteratur, konst och forskning",
-"no": "Polignano: presentasjon av ''La ragazza greca'' av Marina D'Alessio mellom litteratur, kunst og forskning"
-},
-"À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma": {
-"de": "In Bastia bringt „Cinemusa“ Literatur und Film miteinander ins Gespräch",
-"en": "In Bastia, \"Cinemusa\" sets literature and cinema in dialogue",
-"it": "A Bastia, \"Cinemusa\" fa dialogare letteratura e cinema",
-"fr": "À Bastia, \"Cinemusa\" fait dialoguer littérature et cinéma",
-"es": "En Bastia, «Cinemusa» pone en diálogo la literatura y el cine",
-"da": "I Bastia får \"Cinemusa\" litteratur og film til at tale sammen",
-"sv": "I Bastia låter \"Cinemusa\" litteratur och film föra en dialog",
-"no": "I Bastia får «Cinemusa» litteratur og film i dialog"
-},
-"Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'": {
-"de": "Orihuela, Kulturveranstaltung: Vorstellung der Schriftstellerin, Verlegerin, Illustratorin, Malerin und Fotografin Irene Zapata Belchí mit „Historias que inspiran, libros que acompañan“",
-"en": "Orihuela, cultural event: Presentation by the writer, publisher, illustrator, painter and photographer Irene Zapata Belchí of 'Historias que inspiran, libros que acompañan'",
-"it": "Orihuela, evento culturale: presentazione della scrittrice, editrice, illustratrice, pittrice e fotografa Irene Zapata Belchí con 'Historias que inspiran, libros que acompañan'",
-"fr": "Orihuela, événement culturel : présentation de l'écrivaine, éditrice, illustratrice, peintre et photographe Irene Zapata Belchí avec 'Historias que inspiran, libros que acompañan'",
-"es": "Orihuela, evento cultural: Presentación de la escritora, editora, ilustradora, pintora y fotógrafa, Irene Zapata Belchí, con 'Historias que inspiran, libros que acompañan'",
-"da": "Orihuela, kulturarrangement: Præsentation af forfatteren, forlæggeren, illustratoren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
-"sv": "Orihuela, kulturevenemang: Presentation av författaren, förläggaren, illustratören, målaren och fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'",
-"no": "Orihuela, kulturarrangement: Presentasjon av forfatteren, forleggeren, illustratøren, maleren og fotografen Irene Zapata Belchí med 'Historias que inspiran, libros que acompañan'"
-},
-"Young Multi – Lost Media (Album)": {
-"de": "Young Multi – Lost Media (Album)",
-"en": "Young Multi – Lost Media (Album)",
-"it": "Young Multi – Lost Media (Album)",
-"fr": "Young Multi – Lost Media (Album)",
-"es": "Young Multi – Lost Media (Álbum)",
-"da": "Young Multi – Lost Media (Album)",
-"sv": "Young Multi – Lost Media (Album)",
-"no": "Young Multi – Lost Media (Album)"
-},
-"The Prison That Became A Public Square: 15 Years Of The Bangalore Literature Festival": {
-"de": "Das Gefängnis, das zum öffentlichen Platz wurde: 15 Jahre Bangalore Literature Festival",
-"en": "The Prison That Became A Public Square: 15 Years Of The Bangalore Literature Festival",
-"it": "La prigione diventata piazza pubblica: 15 anni del Bangalore Literature Festival",
-"fr": "La prison devenue place publique : 15 ans du Bangalore Literature Festival",
-"es": "La prisión que se convirtió en plaza pública: 15 años del Bangalore Literature Festival",
-"da": "Fængslet, der blev til et offentligt torv: 15 år med Bangalore Literature Festival",
-"sv": "Fängelset som blev ett offentligt torg: 15 år med Bangalore Literature Festival",
-"no": "Fengselet som ble et offentlig torg: 15 år med Bangalore Literature Festival"
-},
-"Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum": {
-"de": "Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum",
-"en": "First reading from \"Kaltes Kotelett\" delights audience in Altlußheim",
-"it": "La prima lettura da \"Kaltes Kotelett\" entusiasma il pubblico di Altlußheim",
-"fr": "La première lecture de « Kaltes Kotelett » enthousiasme le public d'Altlußheim",
-"es": "La primera lectura de «Kaltes Kotelett» entusiasma al público de Altlußheim",
-"da": "Første oplæsning fra \"Kaltes Kotelett\" begejstrer publikum i Altlußheim",
-"sv": "Första uppläsningen ur \"Kaltes Kotelett\" hänförde publiken i Altlußheim",
-"no": "Første opplesning fra «Kaltes Kotelett» begeistret publikum i Altlußheim"
-},
-"Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst": {
-"de": "Musik, Rilke und Standing Ovations: Adventsnachmittag in Borghorst",
-"en": "Music, Rilke and standing ovations: Advent afternoon in Borghorst",
-"it": "Musica, Rilke e standing ovation: pomeriggio d'Avvento a Borghorst",
-"fr": "Musique, Rilke et standing ovations : après-midi de l'Avent à Borghorst",
-"es": "Música, Rilke y ovaciones en pie: tarde de Adviento en Borghorst",
-"da": "Musik, Rilke og stående ovationer: Adventseftermiddag i Borghorst",
-"sv": "Musik, Rilke och stående ovationer: adventseftermiddag i Borghorst",
-"no": "Musikk, Rilke og stående applaus: adventsettermiddag i Borghorst"
-},
 "Science fiction, deluxe edition": {
 "de": "Science-Fiction, Deluxe-Ausgabe",
 "en": "Science fiction, deluxe edition",
@@ -1732,6 +1442,36 @@
 "sv": "Litterärt kafé – Club des Couronnes",
 "no": "Litterært kafé – Club des Couronnes"
 },
+"Das Haus hinter den Dünen": {
+"de": "Das Haus hinter den Dünen",
+"en": "The House Behind the Dunes",
+"it": "La casa dietro le dune",
+"fr": "La Maison derrière les dunes",
+"es": "La casa detrás de las dunas",
+"da": "Huset bag klitterne",
+"sv": "Huset bakom dynerna",
+"no": "Huset bak sanddynene"
+},
+"Der Wind kannte jedes Fenster im Haus beim Namen.": {
+"de": "Der Wind kannte jedes Fenster im Haus beim Namen.",
+"en": "The wind knew every window in the house by name.",
+"it": "Il vento conosceva per nome ogni finestra della casa.",
+"fr": "Le vent connaissait chaque fenêtre de la maison par son nom.",
+"es": "El viento conocía por su nombre cada ventana de la casa.",
+"da": "Vinden kendte hvert eneste vindue i huset ved navn.",
+"sv": "Vinden kände varje fönster i huset vid namn.",
+"no": "Vinden kjente hvert eneste vindu i huset ved navn."
+},
+"Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.": {
+"de": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
+"en": "After many years, a family returns to their grandparents' holiday home – and finds letters that no one was meant to read.",
+"it": "Dopo anni, una famiglia torna nella casa di vacanza dei nonni e trova lettere che nessuno avrebbe dovuto leggere.",
+"fr": "Après des années, une famille retourne dans la maison de vacances des grands-parents – et découvre des lettres que personne n'était censé lire.",
+"es": "Tras muchos años, una familia regresa a la casa de vacaciones de los abuelos y encuentra cartas que nadie debía leer.",
+"da": "Efter mange år vender en familie tilbage til bedsteforældrenes sommerhus – og finder breve, som ingen skulle have læst.",
+"sv": "Efter många år återvänder en familj till farföräldrarnas och morföräldrarnas sommarhus – och hittar brev som ingen var ämnad att läsa.",
+"no": "Etter mange år vender en familie tilbake til besteforeldrenes feriehus – og finner brev som ingen skulle lese."
+},
 "Beispiel-Autorin": {
 "de": "Beispiel-Autorin",
 "en": "Sample Author",
@@ -1741,6 +1481,46 @@
 "da": "Eksempelforfatter",
 "sv": "Exempelförfattare",
 "no": "Eksempelforfatter"
+},
+"Gedichte": {
+"de": "Gedichte",
+"en": "Poems",
+"it": "Poesie",
+"fr": "Poèmes",
+"es": "Poemas",
+"da": "Digte",
+"sv": "Dikter",
+"no": "Dikt"
+},
+"Lagunenlicht": {
+"de": "Lagunenlicht",
+"en": "Lagoon Light",
+"it": "Luce di laguna",
+"fr": "Lumière de lagune",
+"es": "Luz de laguna",
+"da": "Lagunelys",
+"sv": "Lagunljus",
+"no": "Lagunelys"
+},
+"Die Häuser tragen ihre Farben wie Antworten aufs Grau.": {
+"de": "Die Häuser tragen ihre Farben wie Antworten aufs Grau.",
+"en": "The houses wear their colours like answers to the grey.",
+"it": "Le case portano i loro colori come risposte al grigio.",
+"fr": "Les maisons portent leurs couleurs comme des réponses au gris.",
+"es": "Las casas llevan sus colores como respuestas al gris.",
+"da": "Husene bærer deres farver som svar på det grå.",
+"sv": "Husen bär sina färger som svar på det grå.",
+"no": "Husene bærer fargene sine som svar på det grå."
+},
+"Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.": {
+"de": "Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.",
+"en": "Short poems about water, light and the colourful façades of a small island.",
+"it": "Brevi poesie sull'acqua, sulla luce e sulle facciate colorate di una piccola isola.",
+"fr": "Courts poèmes sur l'eau, la lumière et les façades colorées d'une petite île.",
+"es": "Poemas breves sobre el agua, la luz y las fachadas de colores de una pequeña isla.",
+"da": "Korte digte om vand, lys og de farverige facader på en lille ø.",
+"sv": "Korta dikter om vatten, ljus och de färgglada fasaderna på en liten ö.",
+"no": "Korte dikt om vann, lys og de fargerike fasadene på en liten øy."
 },
 "Beispiel-Autor": {
 "de": "Beispiel-Autor",
@@ -1752,6 +1532,36 @@
 "sv": "Exempelförfattare",
 "no": "Eksempelforfatter"
 },
+"Lesung": {
+"de": "Lesung",
+"en": "Reading",
+"it": "Lettura",
+"fr": "Lecture",
+"es": "Lectura",
+"da": "Oplæsning",
+"sv": "Uppläsning",
+"no": "Opplesning"
+},
+"Inselgeschichten am Kamin": {
+"de": "Inselgeschichten am Kamin",
+"en": "Island Stories by the Fireplace",
+"it": "Storie dell'isola accanto al camino",
+"fr": "Histoires d'île au coin du feu",
+"es": "Historias de la isla junto a la chimenea",
+"da": "Ø-historier ved kaminen",
+"sv": "Önberättelser vid brasan",
+"no": "Øyhistorier ved peisen"
+},
+"Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.": {
+"de": "Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.",
+"en": "Open reading evening: everyone brings a story about the sea.",
+"it": "Serata di lettura aperta: ognuno porta con sé una storia di mare.",
+"fr": "Soirée de lecture ouverte : chacun apporte une histoire de la mer.",
+"es": "Velada de lectura abierta: cada persona trae una historia del mar.",
+"da": "Åben læseaften: Alle medbringer en historie om havet.",
+"sv": "Öppen läsekväll: Alla tar med sig en berättelse om havet.",
+"no": "Åpen lesekveld: Alle tar med en historie om havet."
+},
 "Beispiel-Lesekreis": {
 "de": "Beispiel-Lesekreis",
 "en": "Sample Book Club",
@@ -1761,6 +1571,216 @@
 "da": "Eksempel-læsekreds",
 "sv": "Exempelläscirkel",
 "no": "Eksempel-leseklubb"
+},
+"Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.": {
+"de": "Schreibt Romane über Küsten, Familien und das, was der Wind mitnimmt.",
+"en": "Writes novels about coasts, families and what the wind carries away.",
+"it": "Scrive romanzi su coste, famiglie e ciò che il vento porta via.",
+"fr": "Écrit des romans sur les côtes, les familles et ce que le vent emporte.",
+"es": "Escribe novelas sobre costas, familias y lo que se lleva el viento.",
+"da": "Skriver romaner om kyster, familier og det, vinden tager med sig.",
+"sv": "Skriver romaner om kuster, familjer och det som vinden tar med sig.",
+"no": "Skriver romaner om kyster, familier og det vinden tar med seg."
+},
+"Lena Dünberg ist eine erfundene Beispiel-Autorin. Sie lebt am Rand der Dünen in Thiessow, hat lange als Buchhändlerin gearbeitet und schreibt seit zehn Jahren Romane über Küstenorte, Familiengeheimnisse und Menschen, die nach langer Zeit zurückkehren.": {
+"de": "Lena Dünberg ist eine erfundene Beispiel-Autorin. Sie lebt am Rand der Dünen in Thiessow, hat lange als Buchhändlerin gearbeitet und schreibt seit zehn Jahren Romane über Küstenorte, Familiengeheimnisse und Menschen, die nach langer Zeit zurückkehren.",
+"en": "Lena Dünberg is a fictional sample author. She lives on the edge of the dunes in Thiessow, worked as a bookseller for many years, and for the past ten years has been writing novels about coastal towns, family secrets, and people who return after a long time away.",
+"it": "Lena Dünberg è un'autrice di esempio immaginaria. Vive ai margini delle dune a Thiessow, ha lavorato a lungo come libraia e da dieci anni scrive romanzi su località costiere, segreti di famiglia e persone che tornano dopo molto tempo.",
+"fr": "Lena Dünberg est une autrice fictive, donnée en exemple. Elle vit en lisière des dunes à Thiessow, a longtemps travaillé comme libraire et écrit depuis dix ans des romans sur les villages côtiers, les secrets de famille et les personnes qui reviennent après une longue absence.",
+"es": "Lena Dünberg es una autora de ejemplo inventada. Vive al borde de las dunas en Thiessow, trabajó durante mucho tiempo como librera y desde hace diez años escribe novelas sobre localidades costeras, secretos familiares y personas que regresan tras mucho tiempo.",
+"da": "Lena Dünberg er en opdigtet eksempelforfatter. Hun bor i udkanten af klitterne i Thiessow, har arbejdet som boghandler i lang tid og skriver siden for ti år siden romaner om kystbyer, familiehemmeligheder og mennesker, der vender tilbage efter lang tid.",
+"sv": "Lena Dünberg är en påhittad exempelförfattare. Hon bor vid dynernas kant i Thiessow, har arbetat som bokhandlare under lång tid och har i tio år skrivit romaner om kustorter, familjehemligheter och människor som återvänder efter lång tid.",
+"no": "Lena Dünberg er en oppdiktet eksempelforfatter. Hun bor i utkanten av sanddynene i Thiessow, har lenge jobbet som bokhandler og har i ti år skrevet romaner om kystsamfunn, familiehemmeligheter og mennesker som vender tilbake etter lang tid."
+},
+"Roman einer Rückkehr": {
+"de": "Roman einer Rückkehr",
+"en": "A Novel of Return",
+"it": "Romanzo di un ritorno",
+"fr": "Roman d'un retour",
+"es": "Novela de un regreso",
+"da": "Roman om en hjemkomst",
+"sv": "Roman om en återkomst",
+"no": "Roman om en hjemkomst"
+},
+"Nach dem Tod der Großmutter kehrt Marie mit ihren Geschwistern in das alte Ferienhaus auf Mönchgut zurück. Zwischen Sand, Salz und vergilbten Briefen stößt sie auf eine Geschichte, die ihre Familie jahrzehntelang verschwiegen hat.": {
+"de": "Nach dem Tod der Großmutter kehrt Marie mit ihren Geschwistern in das alte Ferienhaus auf Mönchgut zurück. Zwischen Sand, Salz und vergilbten Briefen stößt sie auf eine Geschichte, die ihre Familie jahrzehntelang verschwiegen hat.",
+"en": "After her grandmother's death, Marie returns with her siblings to the old holiday house on Mönchgut. Amid sand, salt and yellowed letters, she comes across a story her family kept silent about for decades.",
+"it": "Dopo la morte della nonna, Marie torna con i suoi fratelli nella vecchia casa delle vacanze a Mönchgut. Tra sabbia, sale e lettere ingiallite si imbatte in una storia che la sua famiglia ha taciuto per decenni.",
+"fr": "Après la mort de sa grand-mère, Marie retourne avec ses frères et sœurs dans l'ancienne maison de vacances de Mönchgut. Entre sable, sel et lettres jaunies, elle découvre une histoire que sa famille a passée sous silence pendant des décennies.",
+"es": "Tras la muerte de su abuela, Marie regresa con sus hermanos a la antigua casa de vacaciones en Mönchgut. Entre arena, sal y cartas amarillentas, descubre una historia que su familia silenció durante décadas.",
+"da": "Efter bedstemoderens død vender Marie sammen med sine søskende tilbage til det gamle sommerhus på Mönchgut. Mellem sand, salt og gulnede breve støder hun på en historie, som hendes familie har fortiet i årtier.",
+"sv": "Efter mormoderns död återvänder Marie tillsammans med sina syskon till det gamla sommarhuset på Mönchgut. Mellan sand, salt och gulnade brev stöter hon på en historia som hennes familj har tigit om i årtionden.",
+"no": "Etter bestemorens død vender Marie sammen med søsknene tilbake til det gamle feriehuset på Mönchgut. Mellom sand, salt og gulnede brev støter hun på en historie som familien har fortiet i flere tiår."
+},
+"Das Haus hinter den Dünen hat drei Generationen kommen und gehen sehen. Als Marie es nach dem Tod der Großmutter ausräumen soll, findet sie im Dachboden einen Karton mit Briefen aus dem Winter 1962 – adressiert an einen Mann, den in der Familie niemand je erwähnt hat.\nWährend draußen die Herbststürme über die Halbinsel ziehen, folgt Marie den Spuren dieser Briefe zu den Nachbarn, in das Archiv der Kurverwaltung und schließlich zu einer Frage, die ihre eigene Herkunft berührt.\nEin leiser, atmosphärischer Roman über Familie, Erinnerung und die Kraft eines Ortes, der alles aufbewahrt.": {
+"de": "Das Haus hinter den Dünen hat drei Generationen kommen und gehen sehen. Als Marie es nach dem Tod der Großmutter ausräumen soll, findet sie im Dachboden einen Karton mit Briefen aus dem Winter 1962 – adressiert an einen Mann, den in der Familie niemand je erwähnt hat.\nWährend draußen die Herbststürme über die Halbinsel ziehen, folgt Marie den Spuren dieser Briefe zu den Nachbarn, in das Archiv der Kurverwaltung und schließlich zu einer Frage, die ihre eigene Herkunft berührt.\nEin leiser, atmosphärischer Roman über Familie, Erinnerung und die Kraft eines Ortes, der alles aufbewahrt.",
+"en": "The house behind the dunes has seen three generations come and go. When Marie is tasked with clearing it out after her grandmother's death, she finds a box of letters in the attic from the winter of 1962 – addressed to a man no one in the family has ever mentioned.\nAs the autumn storms sweep across the peninsula outside, Marie follows the trail of these letters to the neighbors, to the archive of the spa administration, and finally to a question that touches on her own origins.\nA quiet, atmospheric novel about family, memory, and the power of a place that preserves everything.",
+"it": "La casa dietro le dune ha visto avvicendarsi tre generazioni. Quando, dopo la morte della nonna, Marie deve svuotarla, trova in soffitta una scatola di lettere dell'inverno 1962, indirizzate a un uomo che in famiglia nessuno ha mai nominato.\nMentre fuori le tempeste autunnali attraversano la penisola, Marie segue le tracce di quelle lettere: dai vicini all'archivio dell'amministrazione termale, fino a una domanda che tocca le sue stesse origini.\nUn romanzo sommesso e ricco di atmosfera su famiglia, memoria e sul potere di un luogo che conserva tutto.",
+"fr": "La maison derrière les dunes a vu passer trois générations. Lorsque Marie doit la vider après la mort de sa grand-mère, elle découvre au grenier un carton de lettres datant de l'hiver 1962, adressées à un homme que personne dans la famille n'a jamais mentionné.\nPendant que les tempêtes d'automne balaient la presqu'île, Marie suit la piste de ces lettres chez les voisins, dans les archives de l'administration thermale, puis jusqu'à une question qui touche à ses propres origines.\nUn roman discret et plein d'atmosphère sur la famille, la mémoire et la force d'un lieu qui garde tout.",
+"es": "La casa tras las dunas ha visto pasar a tres generaciones. Cuando Marie debe vaciarla tras la muerte de su abuela, encuentra en el desván una caja con cartas del invierno de 1962, dirigidas a un hombre al que nadie en la familia ha mencionado jamás.\nMientras las tormentas otoñales azotan la península, Marie sigue el rastro de esas cartas hasta los vecinos, el archivo de la administración del balneario y, por último, una pregunta que afecta a sus propios orígenes.\nUna novela sosegada y llena de atmósfera sobre la familia, la memoria y la fuerza de un lugar que lo guarda todo.",
+"da": "Huset bag klitterne har set tre generationer komme og gå. Da Marie efter bedstemoderens død skal tømme det, finder hun på loftet en æske med breve fra vinteren 1962 – adresseret til en mand, som ingen i familien nogensinde har nævnt.\nMens efterårsstormene raser hen over halvøen udenfor, følger Marie sporene fra brevene til naboerne, til kurforvaltningens arkiv og til sidst til et spørgsmål, der rører ved hendes egen oprindelse.\nEn stille, atmosfærisk roman om familie, erindring og kraften i et sted, der gemmer på alt.",
+"sv": "Huset bakom dynerna har sett tre generationer komma och gå. När Marie efter mormoderns död ska tömma det hittar hon på vinden en kartong med brev från vintern 1962 – adresserade till en man som ingen i familjen någonsin har nämnt.\nMedan höststormarna drar fram över halvön utanför följer Marie spåren efter breven till grannarna, till kurortsförvaltningens arkiv och slutligen till en fråga som rör vid hennes egen härkomst.\nEn stillsam, stämningsfull roman om familj, minne och kraften hos en plats som bevarar allt.",
+"no": "Huset bak dynene har sett tre generasjoner komme og gå. Da Marie skal tømme det etter bestemorens død, finner hun på loftet en eske med brev fra vinteren 1962 – adressert til en mann som ingen i familien noensinne har nevnt.\nMens høststormene feier over halvøya utenfor, følger Marie sporene etter brevene til naboene, til kurforvaltningens arkiv og til slutt til et spørsmål som berører hennes egen opprinnelse.\nEn stille, atmosfærisk roman om familie, erindring og kraften i et sted som tar vare på alt."
+},
+"Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.\nJakob stellte die Taschen ab und sagte nichts. Er hatte das Haus immer gehasst, behauptete er, aber jetzt strich er mit der Hand über das Treppengeländer, so vorsichtig, als könnte es zerbrechen.\nIch ging nach oben. Die Dachluke klemmte wie früher, und als sie endlich nachgab, fiel mir ein Karton entgegen, verschnürt mit einer Paketschnur, die längst ihre Farbe verloren hatte. Auf dem Deckel stand in Großmutters schräger Schrift nur ein Wort: Später.": {
+"de": "Als wir ankamen, stand die Tür offen, als hätte das Haus uns erwartet. Großmutters Mantel hing noch am Haken, und in der Küche roch es nach Sand und altem Holz.\nJakob stellte die Taschen ab und sagte nichts. Er hatte das Haus immer gehasst, behauptete er, aber jetzt strich er mit der Hand über das Treppengeländer, so vorsichtig, als könnte es zerbrechen.\nIch ging nach oben. Die Dachluke klemmte wie früher, und als sie endlich nachgab, fiel mir ein Karton entgegen, verschnürt mit einer Paketschnur, die längst ihre Farbe verloren hatte. Auf dem Deckel stand in Großmutters schräger Schrift nur ein Wort: Später.",
+"en": "When we arrived, the door stood open, as if the house had been expecting us. Grandmother's coat still hung on its hook, and the kitchen smelled of sand and old wood.\nJakob set down the bags and said nothing. He had always hated the house, he claimed, but now he ran his hand along the banister, so carefully, as if it might break.\nI went upstairs. The attic hatch stuck just as it used to, and when it finally gave way, a cardboard box fell toward me, tied with a string that had long since lost its color. On the lid, in Grandmother's slanted handwriting, was just one word: Later.",
+"it": "Quando arrivammo, la porta era aperta, come se la casa ci stesse aspettando. Il cappotto della nonna era ancora appeso al gancio, e in cucina c'era odore di sabbia e di legno vecchio.\nJakob posò le borse e non disse nulla. Aveva sempre odiato quella casa, sosteneva, ma ora faceva scorrere la mano sulla ringhiera della scala, con tanta cautela come se potesse spezzarsi.\nSalii al piano di sopra. La botola del tetto era incastrata come un tempo, e quando finalmente cedette, mi cadde incontro una scatola di cartone, legata con uno spago da pacchi che aveva perso il colore da molto tempo. Sul coperchio, con la grafia inclinata della nonna, c'era scritta una sola parola: Dopo.",
+"fr": "Quand nous sommes arrivés, la porte était ouverte, comme si la maison nous avait attendus. Le manteau de grand-mère était encore accroché à la patère, et dans la cuisine, il flottait une odeur de sable et de vieux bois.\nJakob posa les sacs et ne dit rien. Il avait toujours détesté cette maison, prétendait-il, mais là, il faisait glisser sa main sur la rampe de l'escalier, avec tant de précaution qu'on aurait dit qu'elle risquait de se briser.\nJe montai à l'étage. La trappe du toit coinçait comme autrefois, et quand elle céda enfin, un carton me tomba dessus, ficelé avec une ficelle de colis qui avait depuis longtemps perdu sa couleur. Sur le couvercle, de l'écriture penchée de grand-mère, il n'y avait qu'un seul mot : Plus tard.",
+"es": "Cuando llegamos, la puerta estaba abierta, como si la casa nos hubiera estado esperando. El abrigo de la abuela seguía colgado del gancho, y en la cocina olía a arena y a madera vieja.\nJakob dejó las bolsas y no dijo nada. Siempre había odiado la casa, aseguraba, pero ahora pasaba la mano por la barandilla de la escalera, con tanto cuidado como si pudiera romperse.\nSubí. La trampilla del tejado se atascaba como antes, y cuando por fin cedió, me cayó encima una caja de cartón, atada con una cuerda de embalar que hacía mucho que había perdido el color. En la tapa, con la letra inclinada de la abuela, había una sola palabra: Después.",
+"da": "Da vi kom, stod døren åben, som om huset havde ventet os. Bedstemors frakke hang stadig på knagen, og i køkkenet duftede der af sand og gammelt træ.\nJakob satte taskerne fra sig og sagde ingenting. Han havde altid hadet huset, påstod han, men nu lod han hånden glide over trappegelænderet, så forsigtigt, som om det kunne gå i stykker.\nJeg gik op ad trappen. Taglugen sad fast som før, og da den endelig gav efter, faldt der en papkasse ned mod mig, bundet sammen med en pakkesnor, der for længst havde mistet sin farve. På låget stod der med bedstemors skrå håndskrift kun ét ord: Senere.",
+"sv": "När vi kom fram stod dörren öppen, som om huset hade väntat på oss. Mormors kappa hängde kvar på kroken, och i köket luktade det sand och gammalt trä.\nJakob ställde ner väskorna och sa ingenting. Han hade alltid hatat huset, påstod han, men nu lät han handen glida över trappräcket, så försiktigt som om det kunde gå sönder.\nJag gick upp. Takluckan satt fast som förr, och när den till sist gav med sig föll en kartong ner mot mig, hopsnörd med ett paketsnöre som för länge sedan förlorat sin färg. På locket stod det, med mormors lutande handstil, bara ett ord: Senare.",
+"no": "Da vi kom frem, sto døren åpen, som om huset hadde ventet på oss. Bestemors kåpe hang fortsatt på kroken, og i kjøkkenet luktet det sand og gammelt tre.\nJakob satte fra seg bagene og sa ingenting. Han hadde alltid hatet huset, påstod han, men nå lot han hånden gli over trappegelenderet, så forsiktig som om det kunne gå i stykker.\nJeg gikk opp. Takluka satt fast som før, og da den endelig ga seg, falt en pappeske mot meg, surret med en pakkesnor som for lengst hadde mistet fargen. På lokket sto det med bestemors skrå håndskrift bare ett ord: Senere."
+},
+"Erzählungen": {
+"de": "Erzählungen",
+"en": "Stories",
+"it": "Racconti",
+"fr": "Récits",
+"es": "Relatos",
+"da": "Fortællinger",
+"sv": "Berättelser",
+"no": "Fortellinger"
+},
+"Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.": {
+"de": "Zwölf kurze Geschichten vom Leben auf Mönchgut, zum Vorlesen an langen Winterabenden.",
+"en": "Twelve short stories about life on Mönchgut, to be read aloud on long winter evenings.",
+"it": "Dodici brevi storie sulla vita a Mönchgut, da leggere ad alta voce nelle lunghe sere d'inverno.",
+"fr": "Douze courtes histoires sur la vie à Mönchgut, à lire à voix haute pendant les longues soirées d'hiver.",
+"es": "Doce historias breves sobre la vida en Mönchgut, para leer en voz alta en las largas noches de invierno.",
+"da": "Tolv korte fortællinger om livet på Mönchgut, til højtlæsning på lange vinteraftener.",
+"sv": "Tolv korta berättelser om livet på Mönchgut, att läsa högt under långa vinterkvällar.",
+"no": "Tolv korte fortellinger om livet på Mönchgut, til høytlesning på lange vinterkvelder."
+},
+"Salz auf der Haut": {
+"de": "Salz auf der Haut",
+"en": "Salt on the Skin",
+"it": "Sale sulla pelle",
+"fr": "Du sel sur la peau",
+"es": "Sal en la piel",
+"da": "Salt på huden",
+"sv": "Salt på huden",
+"no": "Salt på huden"
+},
+"Projekt in Arbeit": {
+"de": "Projekt in Arbeit",
+"en": "Project in progress",
+"it": "Progetto in corso",
+"fr": "Projet en cours",
+"es": "Proyecto en curso",
+"da": "Projekt under udarbejdelse",
+"sv": "Pågående projekt",
+"no": "Prosjekt under arbeid"
+},
+"Ein neuer Roman über eine Fischerfamilie in Thiessow, erzählt über drei Sommer. Wer möchte, kann sich vormerken lassen.": {
+"de": "Ein neuer Roman über eine Fischerfamilie in Thiessow, erzählt über drei Sommer. Wer möchte, kann sich vormerken lassen.",
+"en": "A new novel about a fishing family in Thiessow, told over the course of three summers. Anyone interested can sign up to be put on the list.",
+"it": "Un nuovo romanzo su una famiglia di pescatori a Thiessow, raccontato nell'arco di tre estati. Chi lo desidera può prenotarsi.",
+"fr": "Un nouveau roman sur une famille de pêcheurs à Thiessow, raconté sur trois étés. Ceux qui le souhaitent peuvent se faire inscrire sur la liste.",
+"es": "Una nueva novela sobre una familia de pescadores en Thiessow, narrada a lo largo de tres veranos. Quien lo desee puede apuntarse en la lista.",
+"da": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den, der har lyst, kan lade sig skrive op.",
+"sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
+"no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
+},
+"Stadt würdigt Schriftstellerin Marie-Thérèse Kerschbaumer": {
+"de": "Stadt würdigt Schriftstellerin Marie-Thérèse Kerschbaumer",
+"en": "City honours author Marie-Thérèse Kerschbaumer",
+"it": "La città rende omaggio alla scrittrice Marie-Thérèse Kerschbaumer",
+"fr": "La ville rend hommage à l'écrivaine Marie-Thérèse Kerschbaumer",
+"es": "La ciudad homenajea a la escritora Marie-Thérèse Kerschbaumer",
+"da": "Byen hylder forfatteren Marie-Thérèse Kerschbaumer",
+"sv": "Staden hedrar författaren Marie-Thérèse Kerschbaumer",
+"no": "Byen hedrer forfatteren Marie-Thérèse Kerschbaumer"
+},
+"Anne Carson in texani rossi ritira il Nobel per la letteratura (e lo stile)": {
+"de": "Anne Carson nimmt in roten Cowboystiefeln den Nobelpreis für Literatur entgegen (und für den Stil)",
+"en": "Anne Carson collects the Nobel Prize in Literature in red cowboy boots (and for style)",
+"it": "Anne Carson in texani rossi ritira il Nobel per la letteratura (e lo stile)",
+"fr": "Anne Carson, en santiags rouges, reçoit le prix Nobel de littérature (et celui du style)",
+"es": "Anne Carson recoge el Nobel de Literatura con botas camperas rojas (y el del estilo)",
+"da": "Anne Carson modtager Nobelprisen i litteratur i røde cowboystøvler (og for stil)",
+"sv": "Anne Carson tar emot Nobelpriset i litteratur i röda cowboystövlar (och för stil)",
+"no": "Anne Carson mottar Nobelprisen i litteratur i røde cowboystøvler (og for stil)"
+},
+"Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)": {
+"de": "Anatole Edouard Nicolo, „Chronique d'un rêve“ (Calmann-Lévy)",
+"en": "Anatole Edouard Nicolo, “Chronique d'un rêve” (Calmann-Lévy)",
+"it": "Anatole Edouard Nicolo, «Chronique d'un rêve» (Calmann-Lévy)",
+"fr": "Anatole Edouard Nicolo, « Chronique d'un rêve » (Calmann-Lévy)",
+"es": "Anatole Edouard Nicolo, «Chronique d'un rêve» (Calmann-Lévy)",
+"da": "Anatole Edouard Nicolo, »Chronique d'un rêve« (Calmann-Lévy)",
+"sv": "Anatole Edouard Nicolo, ”Chronique d'un rêve” (Calmann-Lévy)",
+"no": "Anatole Edouard Nicolo, «Chronique d'un rêve» (Calmann-Lévy)"
+},
+"Una vida de novela y una escritora irrepetible: ¿Quién era Carmen Martín Gaite?": {
+"de": "Ein Leben wie ein Roman und eine unnachahmliche Schriftstellerin: Wer war Carmen Martín Gaite?",
+"en": "A life like a novel and an inimitable writer: who was Carmen Martín Gaite?",
+"it": "Una vita da romanzo e una scrittrice irripetibile: chi era Carmen Martín Gaite?",
+"fr": "Une vie de roman et une écrivaine inimitable : qui était Carmen Martín Gaite ?",
+"es": "Una vida de novela y una escritora irrepetible: ¿Quién era Carmen Martín Gaite?",
+"da": "Et liv som en roman og en uforlignelig forfatter: Hvem var Carmen Martín Gaite?",
+"sv": "Ett liv som en roman och en oefterhärmlig författare: Vem var Carmen Martín Gaite?",
+"no": "Et liv som en roman og en uforlignelig forfatter: Hvem var Carmen Martín Gaite?"
+},
+"Trend 2027: Reiser gjennom litteraturfestivaler.": {
+"de": "Trend 2027: Reisen durch Literaturfestivals.",
+"en": "Trend 2027: Travelling through literature festivals.",
+"it": "Tendenza 2027: viaggiare attraverso i festival letterari.",
+"fr": "Tendance 2027 : voyager de festival littéraire en festival littéraire.",
+"es": "Tendencia 2027: viajar a través de festivales literarios.",
+"da": "Trend 2027: Reiser gjennom litteraturfestivaler.",
+"sv": "Trend 2027: Resor genom litteraturfestivaler.",
+"no": "Trend 2027: Reiser gjennom litteraturfestivaler."
+},
+"Dag Solstads sista bok är både hjärtskärande och ljus": {
+"de": "Dag Solstads letztes Buch ist herzzerreißend und hell zugleich",
+"en": "Dag Solstad's last book is both heartbreaking and luminous",
+"it": "L'ultimo libro di Dag Solstad è struggente e luminoso allo stesso tempo",
+"fr": "Le dernier livre de Dag Solstad est à la fois déchirant et lumineux",
+"es": "El último libro de Dag Solstad es desgarrador y luminoso a la vez",
+"da": "Dag Solstads sidste bog er både hjerteskærende og lys",
+"sv": "Dag Solstads sista bok är både hjärtskärande och ljus",
+"no": "Dag Solstads siste bok er både hjerteskjærende og lys"
+},
+"Morravey - Little Miss Sunshine (EP) Album | MP3 Download": {
+"de": "Morravey - Little Miss Sunshine (EP) Album | MP3-Download",
+"en": "Morravey - Little Miss Sunshine (EP) Album | MP3 Download",
+"it": "Morravey - Little Miss Sunshine (EP) Album | Download MP3",
+"fr": "Morravey - Little Miss Sunshine (EP) Album | Téléchargement MP3",
+"es": "Morravey - Little Miss Sunshine (EP) Álbum | Descarga MP3",
+"da": "Morravey - Little Miss Sunshine (EP) Album | MP3-download",
+"sv": "Morravey - Little Miss Sunshine (EP) Album | MP3-nedladdning",
+"no": "Morravey - Little Miss Sunshine (EP) Album | MP3-nedlasting"
+},
+"Ibraah - 1B (EP) Album | MP3 Download": {
+"de": "Ibraah - 1B (EP) Album | MP3-Download",
+"en": "Ibraah - 1B (EP) Album | MP3 Download",
+"it": "Ibraah - 1B (EP) Album | Download MP3",
+"fr": "Ibraah - 1B (EP) Album | Téléchargement MP3",
+"es": "Ibraah - 1B (EP) Álbum | Descarga MP3",
+"da": "Ibraah - 1B (EP) Album | MP3-download",
+"sv": "Ibraah - 1B (EP) Album | MP3-nedladdning",
+"no": "Ibraah - 1B (EP) Album | MP3-nedlasting"
+},
+"Sigbjørn Skåden adds the Blixprisen after the Nordic Council Literature Prize": {
+"de": "Sigbjørn Skåden erhält nach dem Literaturpreis des Nordischen Rates auch den Blixprisen",
+"en": "Sigbjørn Skåden adds the Blixprisen after the Nordic Council Literature Prize",
+"it": "Sigbjørn Skåden si aggiudica il Blixprisen dopo il Premio di letteratura del Consiglio nordico",
+"fr": "Sigbjørn Skåden remporte le Blixprisen après le Prix de littérature du Conseil nordique",
+"es": "Sigbjørn Skåden suma el Blixprisen tras el Premio de Literatura del Consejo Nórdico",
+"da": "Sigbjørn Skåden får Blixprisen efter Nordisk Råds Litteraturpris",
+"sv": "Sigbjørn Skåden får Blixprisen efter Nordiska rådets litteraturpris",
+"no": "Sigbjørn Skåden får Blixprisen etter Nordisk råds litteraturpris"
+},
+"Biblioteca di Monfalcone, un incontro sul pensiero di Guido Ceronetti": {
+"de": "Bibliothek von Monfalcone: eine Veranstaltung über das Denken von Guido Ceronetti",
+"en": "Monfalcone Library hosts an event on the thought of Guido Ceronetti",
+"it": "Biblioteca di Monfalcone, un incontro sul pensiero di Guido Ceronetti",
+"fr": "Bibliothèque de Monfalcone : une rencontre autour de la pensée de Guido Ceronetti",
+"es": "Biblioteca de Monfalcone: un encuentro sobre el pensamiento de Guido Ceronetti",
+"da": "Biblioteket i Monfalcone: et møde om Guido Ceronettis tankegods",
+"sv": "Biblioteket i Monfalcone: ett möte om Guido Ceronettis tänkande",
+"no": "Biblioteket i Monfalcone: et møte om Guido Ceronettis tankegods"
 }
 }
 }
