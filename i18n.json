@@ -648,7 +648,10 @@
 "ar_prev": "Zurück",
 "ar_next": "Weiter",
 "ar_close": "Schließen",
-"ap_list_title": "Autorinnen und Autoren – Lesezeichen"
+"ap_list_title": "Autorinnen und Autoren – Lesezeichen",
+"best_p_at": "Die meistverkauften Bücher in Österreich – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_dk": "Die meistverkauften Bücher in Dänemark – Romane und Sachbücher, nach Gattung sortierbar.",
+"sites_h": "Lesezeichen in Europa und der Welt"
 },
 "en": {
 "n_heute": "Today",
@@ -1411,7 +1414,10 @@
 "ar_prev": "Previous",
 "ar_next": "Next",
 "ar_close": "Close",
-"ap_list_title": "Authors – Lesezeichen"
+"ap_list_title": "Authors – Lesezeichen",
+"best_p_at": "Austria’s best-selling books – fiction and non-fiction, sortable by genre.",
+"best_p_dk": "Denmark’s best-selling books – fiction and non-fiction, sortable by genre.",
+"sites_h": "Lesezeichen in Europe and worldwide"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2174,7 +2180,10 @@
 "ar_prev": "Indietro",
 "ar_next": "Avanti",
 "ar_close": "Chiudi",
-"ap_list_title": "Autrici e autori – Lesezeichen"
+"ap_list_title": "Autrici e autori – Lesezeichen",
+"best_p_at": "I libri più venduti in Austria – narrativa e saggistica, ordinabili per genere.",
+"best_p_dk": "I libri più venduti in Danimarca – narrativa e saggistica, ordinabili per genere.",
+"sites_h": "Lesezeichen in Europa e nel mondo"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2937,7 +2946,10 @@
 "ar_prev": "Précédent",
 "ar_next": "Suivant",
 "ar_close": "Fermer",
-"ap_list_title": "Autrices et auteurs – Lesezeichen"
+"ap_list_title": "Autrices et auteurs – Lesezeichen",
+"best_p_at": "Les meilleures ventes en Autriche – romans et essais, triables par genre.",
+"best_p_dk": "Les meilleures ventes au Danemark – romans et essais, triables par genre.",
+"sites_h": "Lesezeichen en Europe et dans le monde"
 },
 "es": {
 "n_heute": "Hoy",
@@ -3700,7 +3712,10 @@
 "ar_prev": "Anterior",
 "ar_next": "Siguiente",
 "ar_close": "Cerrar",
-"ap_list_title": "Autoras y autores – Lesezeichen"
+"ap_list_title": "Autoras y autores – Lesezeichen",
+"best_p_at": "Los libros más vendidos en Austria – ficción y no ficción, ordenables por género.",
+"best_p_dk": "Los libros más vendidos en Dinamarca – ficción y no ficción, ordenables por género.",
+"sites_h": "Lesezeichen en Europa y el mundo"
 },
 "da": {
 "n_heute": "I dag",
@@ -4463,7 +4478,10 @@
 "ar_prev": "Forrige",
 "ar_next": "Næste",
 "ar_close": "Luk",
-"ap_list_title": "Forfattere – Lesezeichen"
+"ap_list_title": "Forfattere – Lesezeichen",
+"best_p_at": "De mest solgte bøger i Østrig – skønlitteratur og faglitteratur, sorterbare efter genre.",
+"best_p_dk": "Danmarks mest solgte bøger – skønlitteratur og faglitteratur, sorterbare efter genre.",
+"sites_h": "Lesezeichen i Europa og verden"
 },
 "sv": {
 "n_heute": "I dag",
@@ -5226,7 +5244,10 @@
 "ar_prev": "Föregående",
 "ar_next": "Nästa",
 "ar_close": "Stäng",
-"ap_list_title": "Författare – Lesezeichen"
+"ap_list_title": "Författare – Lesezeichen",
+"best_p_at": "De mest sålda böckerna i Österrike – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_dk": "De mest sålda böckerna i Danmark – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"sites_h": "Lesezeichen i Europa och världen"
 },
 "no": {
 "n_heute": "I dag",
@@ -5989,6 +6010,9 @@
 "ar_prev": "Forrige",
 "ar_next": "Neste",
 "ar_close": "Lukk",
-"ap_list_title": "Forfattere – Lesezeichen"
+"ap_list_title": "Forfattere – Lesezeichen",
+"best_p_at": "De mest solgte bøkene i Østerrike – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
+"best_p_dk": "De mest solgte bøkene i Danmark – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
+"sites_h": "Lesezeichen i Europa og verden"
 }
 }

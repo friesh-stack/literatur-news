@@ -7,6 +7,8 @@
 <meta name="description" content="Tägliche Literatur-Nachrichten aus Deutschland und Europa, die Top-20-Bestseller mit Inhaltsangabe, Termine von Buchmessen und Literaturfestivals, Karte der Buchhandlungen sowie Autorenseiten und Plagiatsprüfung.">
 <link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/">
 <link rel="alternate" hreflang="de" href="https://db2r.de/">
+<link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/">
+<link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/">
 <link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
 <link rel="alternate" hreflang="en-US" href="https://us-b2r.com/">
 <link rel="alternate" type="application/rss+xml" title="Lesezeichen" href="feed.xml">
@@ -600,7 +602,7 @@ let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
 /* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
-const LAENDER_SEITEN=[["db2r.de","DE"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
+const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["dk-b2r.dk","DK"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
   const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
   if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
@@ -724,7 +726,7 @@ gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:st
 function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
 function siteBrand(){
   $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld);ofMail();
-  if(SITE.land)document.title=`${SITE.pre}b2r${SITE.tld} · Lesezeichen ${landName(SITE.land)} – Literatur-News`;
+  if(SITE.land)document.title=`${SITE.pre}b2r${SITE.tld} · Lesezeichen ${landName(SITE.land)}`;
   const links=[];if(SITE.land)links.push(["eu-b2r.com","eu-","com",t("dom_eu")]);
   LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)$/);links.push([d,m[1],m[2],landName(c)])}});
   $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
@@ -897,14 +899,14 @@ loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList"
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
 let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
-const BFILE=SITE.land==="GB"?"buecher_gb.json":SITE.land==="US"?"buecher_us.json":"buecher.json";
+const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json"},BFILE=BFILES[SITE.land]||"buecher.json";
 const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
 function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
   const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
   $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc(kurzTxt(b))}</span>`:""}</li>`).join("");box.hidden=false}
 function renderBest(){
-  $("#bestP").textContent=t(SITE.land==="GB"?"best_p_gb":SITE.land==="US"?"best_p_us":"best_p");
-  $("#bestNote").textContent=t(SITE.land==="GB"||SITE.land==="US"?"best_note_int":"best_note");
+  $("#bestP").textContent=t(BFILES[SITE.land]?"best_p_"+SITE.land.toLowerCase():"best_p");
+  $("#bestNote").textContent=t(BFILES[SITE.land]?"best_note_int":"best_note");
   renderEU();
   if(!$("#katBar"))return;
   const b=BUCH.buecher||[];

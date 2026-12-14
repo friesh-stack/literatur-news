@@ -73,7 +73,7 @@ footer{max-width:860px;margin:0 auto;padding:0 max(4vw,14px) 40px;font-size:14px
     </form>
   </section>
 </main>
-<footer><a href="./">Lesezeichen</a> · <a href="feed.xml">RSS</a> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut · friesh@gmx.de · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a></footer>
+<footer><a href="./">Lesezeichen</a> · <a href="feed.xml">RSS</a> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut · friesh@gmx.de · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a><div class="lzsites" style="margin-top:8px;font-size:13px"><a href="https://eu-b2r.com/" hreflang="x-default">🇪🇺 eu-b2r.com</a> · <a href="https://db2r.de/" hreflang="de">🇩🇪 db2r.de</a> · <a href="https://at-b2r.at/" hreflang="de-AT">🇦🇹 at-b2r.at</a> · <a href="https://dk-b2r.dk/" hreflang="da-DK">🇩🇰 dk-b2r.dk</a> · <a href="https://uk-b2r.com/" hreflang="en-GB">🇬🇧 uk-b2r.com</a> · <a href="https://us-b2r.com/" hreflang="en-US">🇺🇸 us-b2r.com</a></div></footer>
 <script src="partner.js"></script>
 <script>
 {
@@ -132,7 +132,7 @@ function mailHtml(){
   return h}
 $("#copyHtml").addEventListener("click",async()=>{const h=mailHtml();try{await navigator.clipboard.writeText(h);$("#copyMsg").textContent=t("wb_copied")}catch(e){const ta=document.createElement("textarea");ta.value=h;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("#copyMsg").textContent=t("wb_copied")}catch(err){}ta.remove()}});
 (async()=>{
-  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(m0&&m0[1]==="uk-"?"buecher_gb.json":m0&&m0[1]==="us-"?"buecher_us.json":"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
+  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(({"uk-":"buecher_gb.json","us-":"buecher_us.json","at-":"buecher_at.json","dk-":"buecher_dk.json"})[m0&&m0[1]]||"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
   NEWS.meldungen=NEWS.meldungen||[];
   const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
