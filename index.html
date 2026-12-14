@@ -90,7 +90,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
     <div>
       <h1><span data-i18n="h1">Literatur-News aus Ihrem Land und aus aller Welt</span></h1>
       <p><span data-i18n="hero_p">Jeden Morgen frisch gesammelt: Neuerscheinungen, Preise, Lesungen und Debatten. Dazu Meldungen aus Ihrer Umgebung und eine Bühne für Ihre eigenen Texte.</span></p>
-      <p class="privacy"><b>🔒 <span data-i18n="pv_h">Keine Cookies, kein Tracking</span></b> <span data-i18n="pv_p">Beim Lesen speichern wir keine Daten über Sie; Ihre Einstellungen bleiben auf Ihrem Gerät. Daten speichern wir nur, wenn Autorinnen und Autoren ein Konto anlegen. Bestellungen laufen direkt beim jeweiligen Shop.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Datenschutz</span> ›</a></p>
+      <p class="privacy"><b>🔒 <span data-i18n="pv_h">Keine Cookies, kein Tracking</span></b> <span data-i18n="pv_p">Beim Lesen speichern wir keine Daten über Sie; Ihre Einstellungen bleiben auf Ihrem Gerät. Daten speichern wir nur, wenn Autorinnen und Autoren ein Konto anlegen. Bestellungen laufen direkt beim jeweiligen Shop.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Datenschutz</span> ›</a><br><b>💶 <span data-i18n="pv_aff_h">Ohne Aufschlag</span></b> <span data-i18n="pv_aff">Wir finanzieren uns über Provisionen: Kaufen Sie ein Buch über unsere Shop-Links, erhalten wir vom Shop einen kleinen Anteil. Sie zahlen keinen Cent mehr – es gilt der Originalpreis des Buchladens bzw. von Amazon.</span></p>
       <div class="stats">
         <div><b id="stCount">–</b><span><span data-i18n="st_count">Meldungen heute</span></span></div>
         <div><b id="stLands">–</b><span><span data-i18n="st_lands">Länder</span></span></div>
@@ -197,7 +197,7 @@ dialog.bd::backdrop{background:#0b2420b3}
       <ol class="eulist" id="euList"></ol>
       <p class="small"><a href="https://eu-b2r.com/"><span data-i18n="eu_more">Discover Europe’s literature on eu-b2r.com</span> ›</a></p>
     </div>
-    <p class="note"><span data-i18n="best_note" id="bestNote">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
+    <p class="note"><b>💶 <span data-i18n="b_noextra">Kein Aufschlag:</span></b> <span data-i18n="b_noextra_p">Sie zahlen den Originalpreis, den der Buchladen oder Amazon vorgibt. Bei Partnerlinks (*) erhalten wir eine kleine Provision vom Shop.</span><br><span data-i18n="best_note" id="bestNote">Platzierungen aus den genannten Listen, wöchentlich aktualisiert. Für Comics und Manga gibt es noch keine verlässliche deutsche Wochenliste – hier zeigen wir bald Tipps unserer Leserinnen und Leser.</span> <a href="#mitmachen"><span data-i18n="best_link">Comic-Tipp einreichen</span></a></p>
   </div>
 </section>
 
@@ -243,6 +243,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 #map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
 .mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
 .mchip{display:inline-flex;align-items:center;gap:8px}
+.fl{font-size:.8em;margin-left:4px;vertical-align:.1em}
 .privacy{display:block;margin:14px 0 4px;padding:10px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy b{color:var(--accent)}.privacy a{color:inherit;white-space:nowrap}
 .eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
@@ -725,13 +726,14 @@ $("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"
 $("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
 gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
 
+const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
 function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
 function siteBrand(){
-  $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld);ofMail();
+  $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld)+` <span class="fl" aria-hidden="true">${flagOf(SITE.host)}</span>`;ofMail();
   if(SITE.land)document.title=`${SITE.pre}b2r${SITE.tld} · Lesezeichen ${landName(SITE.land)}`;
   const links=[];if(SITE.land)links.push(["eu-b2r.com","eu-","com",t("dom_eu")]);
   LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)$/);links.push([d,m[1],m[2],landName(c)])}});
-  $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
+  $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span aria-hidden="true">${flagOf(d)}</span> <span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
 }
 function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTermine();if(typeof renderCafes==="function"&&CAFE.orte.length)renderCafes();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
 (async()=>{
@@ -867,7 +869,7 @@ function shopRow(b,g){
   const sh=Partner.shops(q,LANG,SITE.land||(LANG==="de"?"DE":null));
   $("#bdShL").textContent=sh.length?t("bk_shops"):"";
   $("#bdShops").innerHTML=sh.map(x=>`<a class="btn shopb" href="${esc(x.url)}" target="_blank" rel="${x.aff?"sponsored noopener":"noopener"}">${esc(x.name)}${x.aff?" *":""}</a>`).join("");
-  const aff=sh.some(x=>x.aff);$("#bdAff").hidden=!aff;$("#bdAff").textContent=aff?"* "+t("aff_note"):"";
+  const aff=sh.some(x=>x.aff);$("#bdAff").hidden=false;$("#bdAff").textContent=(aff?"* "+t("aff_note")+" ":"")+t("b_noextra")+" "+t("b_price");
 }
 async function openBook(i){
   const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
