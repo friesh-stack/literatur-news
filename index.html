@@ -84,6 +84,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
     <div class="scroll">
       <a href="#heute"><span data-i18n="n_heute">Heute</span></a><a href="#welt"><span data-i18n="n_welt">Weltweit</span></a><a href="#bestseller"><span data-i18n="n_best">Bestseller</span></a><a href="#region"><span data-i18n="n_region">Region</span></a><a href="#orte"><span data-i18n="n_orte">Orte</span></a><a href="#karte"><span data-i18n="n_karte">Karte</span></a><a href="#termine"><span data-i18n="n_term">Termine</span></a><a href="#werke"><span data-i18n="n_werke">Werke</span></a><a href="#autoren"><span data-i18n="n_autoren">Autoren</span></a><a href="#ki"><span data-i18n="n_ki">KI &amp; Literatur</span></a><a href="#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="#wochenbrief"><span data-i18n="n_wb">Wochenbrief</span></a><a href="#mitmachen"><span data-i18n="n_mit">Mitmachen</span></a><a href="#technik"><span data-i18n="n_tech">So läuft's</span></a>
     </div>
+    <span class="chlang" id="chLang" hidden><button type="button" data-l="de">Deutsch</button><button type="button" data-l="fr">Français</button></span>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
   </nav>
   <div class="hwrap">
@@ -251,6 +252,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 .mchip{display:inline-flex;align-items:center;gap:8px}
 .fl{font-size:.8em;margin-left:4px;vertical-align:.1em}
 .otherlists{margin:14px 0 0;font-size:14.5px;line-height:1.9}.otherlists a{display:inline-block;margin-right:12px;white-space:nowrap}
+.chlang{display:inline-flex;gap:4px;margin-right:8px}.chlang button{font:600 14px Inter,system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:inherit;cursor:pointer}.chlang button.on{background:var(--accent);border-color:var(--accent);color:#1b1b1b}
 .privacy{display:block;margin:14px 0 4px;padding:8px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy summary{cursor:pointer;list-style:none;display:grid;gap:2px;padding-right:22px;position:relative}.privacy summary::-webkit-details-marker{display:none}.privacy summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--accent)}.privacy[open] summary::after{content:"▴"}.privacy b{color:var(--accent)}.privacy p{margin:8px 0 0}.privacy a{color:inherit;white-space:nowrap}
 .eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
@@ -658,7 +660,7 @@ function renderNews(){
   const q=$("#q").value.trim().toLowerCase();
   let list=NEWS.meldungen.filter(m=>!m.international&&!m.region&&(land==="alle"||m.land===land));
   if(q)list=list.filter(m=>(m.titel+" "+(m.quelle||"")+" "+(m.anriss||"")).toLowerCase().includes(q));
-  $("#newsTitle").textContent=land==="alle"?t("d_all"):t("d_from",{x:landName(land)});
+  $("#newsTitle").textContent=land==="alle"?t("d_all"):t("d_from",{x:LANG==="de"&&{CH:"der Schweiz",US:"den USA",GB:"Großbritannien",NL:"den Niederlanden",CZ:"Tschechien"}[land]||landName(land)});
   $("#newsGrid").innerHTML=list.length?list.slice(0,shown).map(m=>card(m,land==="alle")).join(""):`<div class="empty">${q?t("d_none_q",{q:esc(q)}):t("d_none")}</div>`;
   $("#moreBtn").hidden=list.length<=shown;
 }
@@ -736,6 +738,7 @@ gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:st
 const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","ch-b2r.ch":"🇨🇭","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
 function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
 function siteBrand(){
+  const cl=$("#chLang");if(cl&&SITE.land==="CH"){cl.hidden=false;cl.querySelectorAll("button").forEach(b=>{b.classList.toggle("on",b.dataset.l===LANG);b.onclick=()=>{const sel=$("#langSel");sel.value=b.dataset.l;sel.dispatchEvent(new Event("change"))}})}
   $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld)+` <span class="fl" aria-hidden="true">${flagOf(SITE.host)}</span>`;ofMail();
   if(SITE.land)document.title=`${SITE.pre}b2r${SITE.tld} · Lesezeichen ${landName(SITE.land)}`;
   const links=[];if(SITE.land)links.push(["eu-b2r.com","eu-","com",t("dom_eu")]);
@@ -746,7 +749,7 @@ function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTerm
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
-  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
   if(SITE.land&&store.get("land",null)==null)land=SITE.land;
   else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
   siteBrand();
@@ -939,5 +942,6 @@ document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=
 loadJson(BFILE,null).then(async d=>{if(!d||!(d.buecher||[]).length)d=BFILE==="buecher.json"?BUCH:{listen:{},buecher:[]};if(BFILE!=="buecher.json")BUCH_DE=await loadJson("buecher.json",null);BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
 }
 </script>
+<script>(function(){if(!/(^|\.)ch-b2r\.ch$/.test(location.hostname))return;function fx(n){if(n.nodeType===3){if(n.nodeValue.indexOf("ß")>-1)n.nodeValue=n.nodeValue.replace(/ß/g,"ss")}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.nodeName)){if(n.placeholder&&n.placeholder.indexOf("ß")>-1)n.placeholder=n.placeholder.replace(/ß/g,"ss");for(var c=n.firstChild;c;c=c.nextSibling)fx(c)}}function run(){if((document.documentElement.lang||"de").slice(0,2)==="de"){fx(document.body);if(document.title.indexOf("ß")>-1)document.title=document.title.replace(/ß/g,"ss")}}run();new MutationObserver(function(ms){if((document.documentElement.lang||"de").slice(0,2)!=="de")return;ms.forEach(function(m){if(m.type==="characterData")fx(m.target);else m.addedNodes.forEach(fx)})}).observe(document.body,{childList:true,subtree:true,characterData:true});new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script>
 </body>
 </html>
