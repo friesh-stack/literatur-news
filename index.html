@@ -634,7 +634,7 @@ const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=
   if(m&&PRE[m[1]])return{host:h,pre:m[1],tld:"."+m[2],land:PRE[m[1]][0],lang:PRE[m[1]][1]};
   return{host:"eu-b2r.com",pre:"eu-",tld:".com",land:null,lang:null}})();
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
-let DN=null;const landName=c=>{try{DN=DN||new Intl.DisplayNames([LOC[LANG]||"de-DE"],{type:"region"});return DN.of(c)}catch(e){return LANDS[c]||c}};
+const DN={};const landName=c=>{try{const l=LOC[LANG]||LANG||"de-DE";DN[l]=DN[l]||new Intl.DisplayNames([l],{type:"region"});return DN[l].of(c)}catch(e){return LANDS[c]||c}};
 const regName=k=>t("r_"+k);
 const ORIG={};
 function applyLang(){
