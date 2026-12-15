@@ -1,0 +1,197 @@
+{
+ "stand": "2026-12-15",
+ "listen": {
+  "belletristik": {
+   "name": "Skönlitteratur",
+   "quelle": "Svenska Förläggareföreningens veckotopplista, 30 november – 6 december 2026 (topp 5)",
+   "link": "https://forlaggare.se/topplistor/"
+  },
+  "sachbuch": {
+   "name": "Facklitteratur",
+   "quelle": "Svenska Förläggareföreningens veckotopplista, 30 november – 6 december 2026 (topp 5)",
+   "link": "https://forlaggare.se/topplistor/"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Ruth Kvarnström-Jones",
+   "titel": "Systrarna på Sophiahemmet",
+   "kat": "roman",
+   "info": "Historisk roman, Stockholms pärlor 3",
+   "kurz": {
+    "de": "Stockholm, 1883: Königin Sophia will eine Krankenpflegeschule nach dem Vorbild von Florence Nightingale gründen und sucht gebildete, unverheiratete Frauen mit Berufung. Charlotte, Gerda, Ragnhild und Vera ziehen als Erste ins Schwesternheim und werden Freundinnen fürs Leben, während sie gegen Seuchen und das Misstrauen der Ärzte kämpfen. Der dritte Band der Reihe „Stockholms pärlor“ von Ruth Kvarnström-Jones lässt sich unabhängig lesen. Warmherzige historische Unterhaltung für Fans starker Frauenfiguren.",
+    "en": "Stockholm, 1883: Queen Sophia wants to found a nursing school modelled on Florence Nightingale's ideas and looks for educated, unmarried women with a calling. Charlotte, Gerda, Ragnhild and Vera are the first to move into the nurses' residence and become friends for life as they face epidemics and the doctors' mistrust. The third book in Ruth Kvarnström-Jones's Stockholms pärlor series can be read on its own. Warm-hearted historical fiction for fans of strong female characters.",
+    "it": "Stoccolma, 1883: la regina Sofia vuole fondare una scuola per infermiere ispirata a Florence Nightingale e cerca donne istruite, nubili e con vocazione. Charlotte, Gerda, Ragnhild e Vera sono le prime a trasferirsi nella residenza e diventano amiche per la vita, tra epidemie e diffidenza dei medici. Il terzo volume della serie «Stockholms pärlor» di Ruth Kvarnström-Jones si può leggere da solo. Narrativa storica calorosa per chi ama i personaggi femminili forti.",
+    "fr": "Stockholm, 1883 : la reine Sophie veut fonder une école d'infirmières inspirée de Florence Nightingale et cherche des femmes instruites, célibataires et animées d'une vocation. Charlotte, Gerda, Ragnhild et Vera sont les premières à s'installer dans la résidence et deviennent amies pour la vie, entre épidémies et méfiance des médecins. Le troisième tome de la série « Stockholms pärlor » de Ruth Kvarnström-Jones peut se lire seul. Un roman historique chaleureux pour les amateurs d'héroïnes fortes.",
+    "es": "Estocolmo, 1883: la reina Sofía quiere fundar una escuela de enfermería inspirada en Florence Nightingale y busca mujeres instruidas, solteras y con vocación. Charlotte, Gerda, Ragnhild y Vera son las primeras en mudarse a la residencia y se hacen amigas para toda la vida, entre epidemias y la desconfianza de los médicos. El tercer libro de la serie «Stockholms pärlor» de Ruth Kvarnström-Jones puede leerse por separado. Cálida novela histórica para amantes de personajes femeninos fuertes.",
+    "da": "Stockholm, 1883: Dronning Sophia vil grundlægge en sygeplejeskole efter Florence Nightingales forbillede og søger dannede, ugifte kvinder med et kald. Charlotte, Gerda, Ragnhild og Vera flytter som de første ind i søsterboligen og bliver venner for livet, mens de kæmper mod epidemier og lægernes mistro. Tredje bind i Ruth Kvarnström-Jones' serie „Stockholms pärlor“ kan læses selvstændigt. Varmhjertet historisk underholdning for fans af stærke kvindeskikkelser.",
+    "sv": "Stockholm, 1883: Drottning Sophia vill grunda en sjuksköterskeskola i Florence Nightingales anda och söker bildade, ogifta kvinnor med ett kall. Charlotte, Gerda, Ragnhild och Vera flyttar först in i systerhemmet och blir vänner för livet, medan de möter epidemier och läkarnas misstro. Tredje boken i Ruth Kvarnström-Jones serie Stockholms pärlor kan läsas fristående. Varmhjärtad historisk underhållning för den som gillar starka kvinnoporträtt.",
+    "no": "Stockholm, 1883: Dronning Sophia vil grunnlegge en sykepleierskole i Florence Nightingales ånd og søker dannede, ugifte kvinner med et kall. Charlotte, Gerda, Ragnhild og Vera er de første som flytter inn i søsterhjemmet, og de blir venner for livet mens de møter epidemier og legenes mistro. Tredje bok i Ruth Kvarnström-Jones' serie «Stockholms pärlor» kan leses frittstående. Varmhjertet historisk underholdning for dem som liker sterke kvinneskikkelser."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Andrev Walden",
+   "titel": "Oheligt hantverk",
+   "kat": "roman",
+   "info": "Roman med skräckinslag",
+   "kurz": {
+    "de": "Drei Zeitebenen greifen ineinander: 1937 baut ein begabter, aber misstrauisch beäugter Fremder in einer schwedischen Landgemeinde an einem Pfarrhaus mit, im WM-Sommer 1994 steht das Land im Zeichen der Partei Ny demokrati, und 2026 wirkt das Vergangene nach. Im Zentrum liegt ein Ort hinter einer Tür, eine Art Wartezimmer des Todes. Nach dem Augustpreis-Debüt „Jävla karlar“ verbindet Andrev Walden Geistergeschichte, Volksglauben und Sozialrealismus. Für Leser, die literarischen Grusel über Trauer und Sehnsucht schätzen.",
+    "en": "Three time periods interlock: in 1937 a gifted but distrusted newcomer helps build a vicarage in a Swedish country parish, in the World Cup summer of 1994 the populist party Ny demokrati is making its mark, and in 2026 the past still echoes. At the centre lies a place behind a door, a kind of waiting room of death. After his August Prize-winning debut Jävla karlar, Andrev Walden combines ghost story, folklore and social realism. For readers who enjoy literary chills about grief and longing.",
+    "it": "Tre piani temporali si intrecciano: nel 1937 un forestiero abile ma guardato con sospetto lavora alla canonica di una parrocchia svedese, nell'estate mondiale del 1994 si fa strada il partito populista Ny demokrati e nel 2026 il passato fa ancora sentire la sua eco. Al centro c'è un luogo dietro una porta, una sorta di sala d'attesa della morte. Dopo «Jävla karlar», esordio premiato con l'Augustpriset, Andrev Walden unisce storia di fantasmi, folklore e realismo sociale. Per chi ama i brividi letterari su lutto e nostalgia.",
+    "fr": "Trois époques s'entrecroisent : en 1937, un étranger doué mais regardé avec méfiance travaille au presbytère d'une paroisse suédoise ; à l'été du Mondial 1994, le parti populiste Ny demokrati monte ; en 2026, le passé résonne encore. Au centre se trouve un lieu derrière une porte, sorte de salle d'attente de la mort. Après Jävla karlar, premier roman couronné par le prix August, Andrev Walden mêle histoire de fantômes, folklore et réalisme social. Pour les amateurs de frissons littéraires sur le deuil et le manque.",
+    "es": "Tres épocas se entrelazan: en 1937 un forastero hábil pero mirado con recelo trabaja en la rectoría de una parroquia sueca; en el verano del Mundial de 1994 irrumpe el partido populista Ny demokrati; y en 2026 el pasado sigue resonando. En el centro hay un lugar tras una puerta, una especie de sala de espera de la muerte. Tras su debut Jävla karlar, ganador del premio August, Andrev Walden une historia de fantasmas, folclore y realismo social. Para quienes disfrutan del escalofrío literario sobre el duelo y la añoranza.",
+    "da": "Tre tidsplaner griber ind i hinanden: I 1937 bygger en dygtig, men mistænkeliggjort fremmed med på en præstegård i et svensk landsogn, i VM-sommeren 1994 er partiet Ny demokrati på fremmarch, og i 2026 giver fortiden stadig genlyd. I centrum ligger et sted bag en dør, en slags dødens venteværelse. Efter debuten Jävla karlar, der vandt Augustprisen, forener Andrev Walden spøgelseshistorie, folketro og socialrealisme. For læsere, der holder af litterær uhygge om sorg og længsel.",
+    "sv": "Tre tidsplan flätas samman: 1937 bygger en skicklig men misstrodd främling på en prästgård i en svensk landsbygdssocken, VM-sommaren 1994 är Ny demokrati på frammarsch och 2026 ekar det förflutna ännu. I centrum finns en plats bakom en dörr, ett slags dödens väntrum. Efter den Augustprisade debuten Jävla karlar förenar Andrev Walden spökhistoria, folktro och socialrealism. För läsare som uppskattar litterär rysning om sorg och längtan.",
+    "no": "Tre tidsplan flettes sammen: I 1937 bygger en dyktig, men mistrodd fremmed på en prestegård i et svensk landsogn, VM-sommeren 1994 er partiet Ny demokrati på frammarsj, og i 2026 gir fortiden fortsatt gjenklang. I sentrum ligger et sted bak en dør, et slags dødens venterom. Etter den Augustprisvinnende debuten Jävla karlar forener Andrev Walden spøkelseshistorie, folketro og sosialrealisme. For lesere som setter pris på litterær uhygge om sorg og lengsel."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Denise Rudberg",
+   "titel": "Tretton skäl att tiga still",
+   "kat": "krimi",
+   "info": "Deckare, Marianne Jidhoff",
+   "kurz": {
+    "de": "Denise Rudberg kehrt zu ihrer beliebten Ermittlerin Marianne Jidhoff zurück. Hinter den gepflegten Fassaden des Stockholmer Nobelviertels Östermalm stößt man auf doppelte Loyalitäten, zermürbende Konflikte und Motive, die niemand offenlegen will. Ein Krimi aus der besseren Gesellschaft für Fans der Reihe und für Freunde eleganter Großstadtspannung.",
+    "en": "Denise Rudberg returns to her popular investigator Marianne Jidhoff. Behind the polished facades of Östermalm, Stockholm's upmarket district, lie double loyalties, wrenching conflicts and motives nobody wants revealed. A high-society crime novel for fans of the series and lovers of elegant big-city suspense.",
+    "it": "Denise Rudberg torna alla sua amata investigatrice Marianne Jidhoff. Dietro le facciate curate di Östermalm, il quartiere elegante di Stoccolma, si celano doppie lealtà, conflitti laceranti e moventi che nessuno vuole rivelare. Un giallo dell'alta società per i fan della serie e per chi ama la suspense metropolitana elegante.",
+    "fr": "Denise Rudberg retrouve son enquêtrice fétiche, Marianne Jidhoff. Derrière les façades soignées d'Östermalm, le quartier chic de Stockholm, se cachent doubles loyautés, conflits déchirants et mobiles que personne ne veut dévoiler. Un polar de la haute société pour les fidèles de la série et les amateurs de suspense urbain élégant.",
+    "es": "Denise Rudberg vuelve a su popular investigadora Marianne Jidhoff. Tras las cuidadas fachadas de Östermalm, el barrio elegante de Estocolmo, se esconden dobles lealtades, conflictos desgarradores y móviles que nadie quiere revelar. Una novela policíaca de la alta sociedad para seguidores de la serie y amantes del suspense urbano elegante.",
+    "da": "Denise Rudberg vender tilbage til sin populære efterforsker Marianne Jidhoff. Bag de velplejede facader på Östermalm, Stockholms fine kvarter, gemmer der sig dobbelte loyaliteter, opslidende konflikter og motiver, som ingen vil afsløre. En krimi fra det bedre borgerskab for fans af serien og for læsere af elegant storbyspænding.",
+    "sv": "Denise Rudberg återvänder till sin populära utredare Marianne Jidhoff. Bakom de välputsade fasaderna på Östermalm i Stockholm finns dubbla lojaliteter, slitsamma konflikter och motiv som ingen vill avslöja. En societetsdeckare för seriens fans och för den som gillar elegant storstadsspänning.",
+    "no": "Denise Rudberg vender tilbake til sin populære etterforsker Marianne Jidhoff. Bak de velstelte fasadene på Östermalm, Stockholms fine strøk, skjuler det seg doble lojaliteter, opprivende konflikter og motiver ingen vil avsløre. En krim fra sosieteten for seriens fans og for dem som liker elegant storbyspenning."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Lars Kepler",
+   "titel": "Medusa",
+   "kat": "krimi",
+   "info": "Deckare, Joona Linna 11",
+   "kurz": {
+    "de": "Im elften Fall der Joona-Linna-Reihe des schwedischen Autorenduos Lars Kepler stirbt nachts ein Arzt bei einem Brand in Helix, einer geschlossenen forensischen Psychiatrie. Die Ermittlungen stocken, weil Schweigepflicht und die psychotischen Zustände der schwer vorbestraften Patienten jede Befragung erschweren. Nach einem zweiten Todesfall lässt sich Saga Bauer als Patientin auf die Station mit Schwedens gefährlichsten Straftätern einweisen, wo eine Frau, die sich Königin nennt, eine ergebene Gefolgschaft um sich schart. Joona Linna bleibt ihre einzige Verbindung nach draußen. Ein düsterer, beklemmender Psychothriller für Fans harter skandinavischer Spannung.",
+    "en": "In the eleventh Joona Linna novel by the Swedish writing duo Lars Kepler, a doctor dies one night in a fire at Helix, a locked forensic psychiatric unit. The investigation stalls because medical confidentiality and the psychotic states of the patients, all with serious criminal records, make every interview difficult. After a second death, Saga Bauer goes undercover as a patient on the ward holding Sweden's most dangerous offenders, where a woman calling herself the queen commands a devoted following. Joona Linna is her only link to the outside. A dark, claustrophobic psychological thriller for fans of hard-edged Nordic suspense.",
+    "it": "Nell'undicesimo caso della serie di Joona Linna, firmata dal duo svedese Lars Kepler, un medico muore di notte in un incendio a Helix, un istituto psichiatrico forense chiuso. Le indagini si arenano: il segreto medico e gli stati psicotici dei pazienti, tutti con gravi precedenti, rendono difficile ogni interrogatorio. Dopo una seconda morte, Saga Bauer si fa ricoverare sotto copertura nel reparto che ospita i criminali più pericolosi della Svezia, dove una donna che si fa chiamare regina raccoglie attorno a sé un gruppo di fedeli. Joona Linna è il suo unico contatto con l'esterno. Un thriller psicologico cupo e opprimente per chi ama la suspense nordica più dura.",
+    "fr": "Dans la onzième enquête de Joona Linna, signée par le duo suédois Lars Kepler, un médecin meurt une nuit dans un incendie à Helix, un établissement psychiatrique médico-légal fermé. L'enquête piétine, car le secret médical et l'état psychotique des patients, tous lourdement condamnés, compliquent chaque audition. Après un deuxième décès, Saga Bauer se fait interner sous couverture dans le service qui accueille les criminels les plus dangereux de Suède, où une femme se faisant appeler la reine règne sur une cour de fidèles. Joona Linna est son seul lien avec l'extérieur. Un thriller psychologique sombre et oppressant pour les amateurs de suspense nordique sans concession.",
+    "es": "En el undécimo caso de la serie de Joona Linna, del dúo sueco Lars Kepler, un médico muere una noche en un incendio en Helix, un centro psiquiátrico forense cerrado. La investigación se atasca porque el secreto médico y los estados psicóticos de los pacientes, todos con graves antecedentes, dificultan cada interrogatorio. Tras una segunda muerte, Saga Bauer ingresa de incógnito como paciente en la planta que alberga a los delincuentes más peligrosos de Suecia, donde una mujer que se hace llamar la reina reúne a un grupo de seguidores. Joona Linna es su único contacto con el exterior. Un thriller psicológico oscuro y asfixiante para amantes del suspense nórdico más duro.",
+    "da": "I den ellevte bog i serien om Joona Linna fra den svenske forfatterduo Lars Kepler dør en læge en nat ved en brand på Helix, en lukket retspsykiatrisk institution. Efterforskningen går i stå, fordi tavshedspligt og de stærkt kriminelle patienters psykotiske tilstande gør hver afhøring svær. Efter endnu et dødsfald lader Saga Bauer sig indlægge undercover på afdelingen med Sveriges farligste forbrydere, hvor en kvinde, der kalder sig dronningen, har samlet en hengiven skare omkring sig. Joona Linna er hendes eneste forbindelse til omverdenen. En mørk og klaustrofobisk psykologisk thriller for fans af hård nordisk spænding.",
+    "sv": "I den elfte boken om Joona Linna av författarduon Lars Kepler dör en läkare en natt i en brand på Helix, en låst rättspsykiatrisk anstalt. Utredningen kör fast eftersom sekretess och de grovt kriminella patienternas psykotiska tillstånd försvårar varje förhör. Efter ytterligare ett dödsfall låter sig Saga Bauer skrivas in som patient under täckmantel på avdelningen med Sveriges farligaste brottslingar, där en kvinna som kallar sig drottningen har en hängiven skara omkring sig. Joona Linna är hennes enda kontakt med omvärlden. En mörk och klaustrofobisk psykologisk thriller för den som gillar hård nordisk spänning.",
+    "no": "I den ellevte boken om Joona Linna fra den svenske forfatterduoen Lars Kepler dør en lege en natt i en brann på Helix, en lukket rettspsykiatrisk institusjon. Etterforskningen stopper opp fordi taushetsplikt og de tungt kriminelle pasientenes psykotiske tilstander gjør hvert avhør vanskelig. Etter enda et dødsfall lar Saga Bauer seg legge inn undercover på avdelingen med Sveriges farligste forbrytere, der en kvinne som kaller seg dronningen har samlet en hengiven flokk rundt seg. Joona Linna er hennes eneste kontakt med omverdenen. En mørk og klaustrofobisk psykologisk thriller for dem som liker hard nordisk spenning."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Anders de la Motte",
+   "titel": "Frostkungen",
+   "kat": "krimi",
+   "info": "Deckare, Leo Asker 5",
+   "kurz": {
+    "de": "Mitten in einem harten schwedischen Winter werden zwei Reichstagsabgeordnete erfroren in einem abgelegenen Waldsee gefunden; der Täter hat eine Botschaft aus gefrorenem Blut hinterlassen. Ausgerechnet jetzt ist Kriminalinspektorin Leo Asker suspendiert und verschanzt sich in ihrer einsamen Hütte. Im Keller des Polizeigebäudes von Malmö nimmt ihr Team, die Abteilung für verlorene Seelen, trotzdem eine Spur auf. Der fünfte Band von Anders de la Mottes Reihe, am besten nach den Vorgängern zu lesen. Eisige Spannung für Fans nordischer Thriller.",
+    "en": "In the middle of a harsh Swedish winter, two members of parliament are found frozen in a remote forest lake; the killer has left a message in frozen blood. Just now, Detective Inspector Leo Asker is suspended and holed up in her isolated cabin. In the basement of Malmö police station her team, the Department of Lost Souls, nevertheless picks up a trail. The fifth book in Anders de la Motte's series is best read after its predecessors. Icy suspense for fans of Nordic thrillers.",
+    "it": "Nel pieno di un rigido inverno svedese, due parlamentari vengono trovati congelati in un remoto lago nel bosco; l'assassino ha lasciato un messaggio di sangue gelato. Proprio ora l'ispettrice Leo Asker è sospesa e rintanata nella sua baita isolata. Nel seminterrato della polizia di Malmö la sua squadra, la sezione delle anime perdute, trova comunque una pista. Quinto volume della serie di Anders de la Motte, da leggere preferibilmente dopo i precedenti. Suspense glaciale per chi ama i thriller nordici.",
+    "fr": "Au cœur d'un rude hiver suédois, deux députés sont retrouvés gelés dans un lac forestier isolé ; le tueur a laissé un message de sang gelé. Or l'inspectrice Leo Asker est suspendue et retranchée dans sa cabane. Au sous-sol du commissariat de Malmö, son équipe, le service des âmes perdues, flaire pourtant une piste. Cinquième tome de la série d'Anders de la Motte, à lire de préférence après les précédents. Un suspense glacial pour les amateurs de thrillers nordiques.",
+    "es": "En pleno y crudo invierno sueco, dos diputados aparecen congelados en un remoto lago del bosque; el asesino ha dejado un mensaje de sangre helada. Justo ahora la inspectora Leo Asker está suspendida y recluida en su cabaña aislada. En el sótano de la policía de Malmö, su equipo, el departamento de las almas perdidas, da aun así con una pista. Quinto libro de la serie de Anders de la Motte, mejor leído tras los anteriores. Suspense gélido para amantes del thriller nórdico.",
+    "da": "Midt i en barsk svensk vinter findes to rigsdagsmedlemmer frosne i en afsidesliggende skovsø; gerningsmanden har efterladt en besked af frosset blod. Netop nu er kriminalinspektør Leo Asker suspenderet og har forskanset sig i sin ensomme hytte. I kælderen under Malmøs politistation får hendes hold, afdelingen for fortabte sjæle, alligevel færten af et spor. Femte bind i Anders de la Mottes serie, bedst læst efter forgængerne. Iskold spænding for fans af nordiske thrillere.",
+    "sv": "Mitt i en hård vinter hittas två riksdagsledamöter ihjälfrusna i en avlägsen skogssjö; mördaren har lämnat ett meddelande av fruset blod. Just nu är kriminalinspektör Leo Asker avstängd och har förskansat sig i sin ensliga stuga. I polishusets källare i Malmö får hennes grupp, avdelningen för förlorade själar, ändå upp ett spår. Femte boken i Anders de la Mottes serie läses helst efter föregångarna. Iskall spänning för den som gillar nordiska thrillers.",
+    "no": "Midt i en hard svensk vinter blir to riksdagsmedlemmer funnet frosne i et avsidesliggende skogsvann; drapsmannen har etterlatt en beskjed av frosset blod. Akkurat nå er kriminalinspektør Leo Asker suspendert og har forskanset seg i den ensomme hytta si. I kjelleren på politihuset i Malmö får teamet hennes, avdelingen for fortapte sjeler, likevel ferten av et spor. Femte bok i Anders de la Mottes serie, helst lest etter forgjengerne. Iskald spenning for fans av nordiske thrillere."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Guinness World Records",
+   "titel": "Guinness World Records 2027",
+   "kat": "sachbuch",
+   "info": "Rekordbok",
+   "kurz": {
+    "de": "Die Ausgabe 2027 des weltbekannten Rekordbuchs trägt ein leuchtend grünes Cover und widmet sich auffällig oft allem, was grün ist – von Fröschen und Smaragden bis zu Filmfiguren wie Yoda, Hulk oder Elphaba aus „Wicked“. In acht Kapiteln versammelt sie aktuelle Bestleistungen aus Natur, Wissenschaft, Sport und menschlichem Erfindergeist. Bildstarke Doppelseiten zeigen Rekorde an ungewöhnlichen Orten, dazu kommen Porträts junger Rekordhalter unter 16 Jahren und neu gekürter „GWR Icons“. Ein Nachschlage- und Staunbuch für Neugierige jeden Alters, ideal zum gemeinsamen Blättern in der Familie.",
+    "en": "The 2027 edition of the world-famous record book comes with a bright green cover and gives a lot of space to all things green – from frogs and emeralds to screen characters such as Yoda, the Hulk and Elphaba from Wicked. Across eight chapters it gathers the latest achievements from nature, science, sport and human ingenuity. Striking photo spreads show records set in unusual places, alongside profiles of young record-holders under 16 and newly named GWR Icons. A book for browsing and marvelling, suited to curious readers of all ages and perfect for families to share.",
+    "it": "L'edizione 2027 del celebre libro dei record si presenta con una copertina verde brillante e dedica ampio spazio a tutto ciò che è verde: dalle rane agli smeraldi, fino a personaggi come Yoda, Hulk ed Elphaba di Wicked. In otto capitoli raccoglie i primati più recenti di natura, scienza, sport e ingegno umano. Pagine fotografiche d'impatto mostrano record in luoghi insoliti, accanto ai ritratti di giovani primatisti sotto i 16 anni e delle nuove „GWR Icons“. Un libro da sfogliare e di cui stupirsi, adatto a lettori curiosi di ogni età e perfetto da condividere in famiglia.",
+    "fr": "L'édition 2027 du célèbre livre des records arbore une couverture vert fluo et fait la part belle à tout ce qui est vert : grenouilles, émeraudes ou encore personnages comme Yoda, Hulk et Elphaba de Wicked. En huit chapitres, elle réunit les exploits les plus récents de la nature, des sciences, du sport et de l'ingéniosité humaine. De spectaculaires doubles pages montrent des records réalisés dans des lieux insolites, complétées par des portraits de jeunes recordmen de moins de 16 ans et des nouvelles « GWR Icons ». Un livre à feuilleter et à s'émerveiller, pour les curieux de tout âge et toute la famille.",
+    "es": "La edición 2027 del famoso libro de los récords luce una portada verde brillante y presta especial atención a todo lo verde: desde ranas y esmeraldas hasta personajes como Yoda, Hulk o Elphaba de Wicked. En ocho capítulos reúne las últimas marcas de la naturaleza, la ciencia, el deporte y el ingenio humano. Llamativas páginas fotográficas muestran récords logrados en lugares insólitos, junto a perfiles de jóvenes plusmarquistas menores de 16 años y de los nuevos «GWR Icons». Un libro para hojear y asombrarse, pensado para curiosos de todas las edades e ideal para compartir en familia.",
+    "da": "2027-udgaven af den verdenskendte rekordbog har et knaldgrønt omslag og giver plads til alt, hvad der er grønt – fra frøer og smaragder til figurer som Yoda, Hulk og Elphaba fra Wicked. I otte kapitler samler den de nyeste rekorder fra natur, videnskab, sport og menneskelig opfindsomhed. Billedstærke opslag viser rekorder sat på usædvanlige steder, og der er portrætter af unge rekordholdere under 16 år samt nyudnævnte „GWR Icons“. En bog at bladre og forundres i, for nysgerrige i alle aldre og oplagt til hele familien.",
+    "sv": "2027 års upplaga av den världsberömda rekordboken har ett lysande grönt omslag och ägnar mycket utrymme åt allt som är grönt – från grodor och smaragder till figurer som Yoda, Hulken och Elphaba från Wicked. I åtta kapitel samlas de senaste rekorden inom natur, vetenskap, sport och mänsklig uppfinningsrikedom. Bildstarka uppslag visar rekord satta på ovanliga platser, och här finns porträtt av unga rekordhållare under 16 år samt nyutnämnda ”GWR Icons”. En bok att bläddra i och förundras över, för nyfikna i alla åldrar och perfekt för hela familjen.",
+    "no": "2027-utgaven av den verdenskjente rekordboka har et knallgrønt omslag og gir mye plass til alt som er grønt – fra frosker og smaragder til figurer som Yoda, Hulken og Elphaba fra Wicked. I åtte kapitler samler den de ferskeste rekordene innen natur, vitenskap, sport og menneskelig oppfinnsomhet. Bildesterke oppslag viser rekorder satt på uvanlige steder, og boka byr på portretter av unge rekordholdere under 16 år og nyutnevnte «GWR Icons». En bok å bla i og la seg forbløffe av, for nysgjerrige i alle aldre og fin for hele familien."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Tommy Myllymäki",
+   "titel": "Vardag",
+   "kat": "sachbuch",
+   "info": "Kokbok",
+   "kurz": {
+    "de": "Der schwedische Spitzenkoch Tommy Myllymäki, Medaillengewinner beim Kochwettbewerb Bocuse d'Or, widmet sich hier dem, was „Vardag“ bedeutet: dem Alltag. Ein Kochbuch für alle, die auch unter der Woche gut essen möchten.",
+    "en": "Swedish top chef Tommy Myllymäki, a medallist at the Bocuse d'Or cooking contest, turns to what the title Vardag means: everyday life. A cookbook for anyone who wants to eat well on weekdays too.",
+    "it": "Il grande chef svedese Tommy Myllymäki, medagliato al concorso Bocuse d'Or, si dedica a ciò che il titolo «Vardag» significa: la vita di tutti i giorni. Un libro di cucina per chi vuole mangiare bene anche durante la settimana.",
+    "fr": "Le grand chef suédois Tommy Myllymäki, médaillé au concours Bocuse d'Or, se consacre à ce que signifie le titre Vardag : le quotidien. Un livre de cuisine pour tous ceux qui veulent bien manger aussi en semaine.",
+    "es": "El gran chef sueco Tommy Myllymäki, medallista en el concurso Bocuse d'Or, se dedica a lo que significa el título Vardag: el día a día. Un libro de cocina para quienes quieren comer bien también entre semana.",
+    "da": "Den svenske topkok Tommy Myllymäki, medaljevinder ved kokkekonkurrencen Bocuse d'Or, tager fat på det, titlen Vardag betyder: hverdagen. En kogebog for alle, der også vil spise godt til hverdag.",
+    "sv": "Stjärnkocken Tommy Myllymäki, medaljör i kocktävlingen Bocuse d'Or, ägnar sig här åt det titeln lovar: vardagsmaten. En kokbok för alla som vill äta gott även mitt i veckan.",
+    "no": "Den svenske toppkokken Tommy Myllymäki, medaljevinner i kokkekonkurransen Bocuse d'Or, tar for seg det tittelen Vardag betyr: hverdagen. En kokebok for alle som vil spise godt også midt i uken."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Klara Peters Bastin",
+   "titel": "Om julens wälgång",
+   "kat": "sachbuch",
+   "info": "Jultraditioner och recept",
+   "kurz": {
+    "de": "Klara Peters Bastin führt durch die schwedische Weihnachtszeit vom Advent bis Neujahr und verbindet Wissenswertes über alte Bräuche mit Rezepten. Ein Hausbuch für alle, die skandinavische Weihnachtstraditionen kennenlernen oder wiederbeleben möchten.",
+    "en": "Klara Peters Bastin leads readers through the Swedish festive season from Advent to New Year, combining background on old customs with recipes. A book for the home for anyone wanting to discover or revive Scandinavian Christmas traditions.",
+    "it": "Klara Peters Bastin accompagna nelle feste svedesi dall'Avvento al Capodanno, unendo notizie su antiche usanze e ricette. Un libro di casa per chi vuole scoprire o far rivivere le tradizioni natalizie scandinave.",
+    "fr": "Klara Peters Bastin guide à travers les fêtes suédoises, de l'Avent au Nouvel An, en associant l'histoire des vieilles coutumes à des recettes. Un livre de maison pour découvrir ou faire revivre les traditions de Noël scandinaves.",
+    "es": "Klara Peters Bastin recorre las fiestas suecas desde el Adviento hasta Año Nuevo y combina datos sobre viejas costumbres con recetas. Un libro para el hogar, para quienes quieran descubrir o revivir las tradiciones navideñas escandinavas.",
+    "da": "Klara Peters Bastin fører gennem den svenske juletid fra advent til nytår og forbinder viden om gamle skikke med opskrifter. En bog til hjemmet for alle, der vil lære skandinaviske juletraditioner at kende eller genoplive dem.",
+    "sv": "Klara Peters Bastin leder genom den svenska julen, från advent till nyår, och förenar kunskap om gamla seder med recept. En bok för hemmet till alla som vill upptäcka eller återuppliva jultraditioner.",
+    "no": "Klara Peters Bastin tar leseren med gjennom den svenske julen fra advent til nyttår og forener kunnskap om gamle skikker med oppskrifter. En bok for hjemmet for alle som vil bli kjent med eller gjenopplive skandinaviske juletradisjoner."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Laleh Pourkarim",
+   "titel": "Jag såg hur vi var stjärnor",
+   "kat": "sachbuch",
+   "info": "Självbiografi",
+   "kurz": {
+    "de": "Die schwedische Musikerin und Produzentin Laleh Pourkarim hat ihr Privatleben lange abgeschirmt. In ihrem ersten Buch folgt sie den Unterlagen ihres Vaters, die die Flucht der Familie aus dem Iran über die Sowjetunion nachzeichnen, und stellt sich seinem frühen Tod durch Ertrinken. Sie erzählt außerdem von ihren Eltern, dem Ankommen in Göteborg, ihrer Partnerschaft und dem Muttersein. Ein persönliches Erinnerungsbuch über Herkunft und Dankbarkeit, nicht nur für Fans ihrer Musik.",
+    "en": "Swedish musician and producer Laleh Pourkarim long kept her private life out of view. In her first book she follows her father's papers, which trace the family's flight from Iran via the Soviet Union, and confronts his early death by drowning. She also writes about her parents, settling in Gothenburg, her relationship and becoming a mother. A personal memoir about origins and gratitude, not only for fans of her music.",
+    "it": "La musicista e produttrice svedese Laleh Pourkarim ha a lungo protetto la sua vita privata. Nel suo primo libro segue i documenti del padre, che ricostruiscono la fuga della famiglia dall'Iran attraverso l'Unione Sovietica, e affronta la sua morte precoce per annegamento. Racconta anche dei genitori, dell'arrivo a Göteborg, della vita di coppia e della maternità. Un memoir personale su origini e gratitudine, non solo per i fan della sua musica.",
+    "fr": "La musicienne et productrice suédoise Laleh Pourkarim a longtemps protégé sa vie privée. Dans son premier livre, elle suit les papiers de son père, qui retracent la fuite de la famille hors d'Iran via l'Union soviétique, et affronte la mort précoce de celui-ci par noyade. Elle évoque aussi ses parents, l'arrivée à Göteborg, sa vie de couple et la maternité. Des mémoires personnels sur les origines et la gratitude, pas seulement pour ses fans.",
+    "es": "La música y productora sueca Laleh Pourkarim protegió durante mucho tiempo su vida privada. En su primer libro sigue los papeles de su padre, que reconstruyen la huida de la familia desde Irán a través de la Unión Soviética, y afronta su temprana muerte ahogado. Habla también de sus padres, la llegada a Gotemburgo, su relación de pareja y la maternidad. Unas memorias personales sobre los orígenes y la gratitud, no solo para seguidores de su música.",
+    "da": "Den svenske musiker og producer Laleh Pourkarim har længe holdt sit privatliv for sig selv. I sin første bog følger hun faderens papirer, der tegner familiens flugt fra Iran via Sovjetunionen, og ser hans tidlige død ved drukning i øjnene. Hun fortæller også om forældrene, om at finde sig til rette i Göteborg, om sit parforhold og om at blive mor. En personlig erindringsbog om ophav og taknemmelighed, ikke kun for fans af hendes musik.",
+    "sv": "Artisten och producenten Laleh Pourkarim har länge hållit sitt privatliv för sig själv. I sin första bok följer hon pappans dokument, som tecknar familjens flykt från Iran via Sovjetunionen, och närmar sig hans tidiga död i en drunkningsolycka. Hon berättar också om föräldrarna, om att komma till Göteborg, om sin relation och om att bli mamma. En personlig självbiografi om ursprung och tacksamhet, inte bara för den som älskar hennes musik.",
+    "no": "Den svenske musikeren og produsenten Laleh Pourkarim har lenge skjermet privatlivet sitt. I sin første bok følger hun farens papirer, som tegner familiens flukt fra Iran via Sovjetunionen, og tar for seg hans tidlige død i en drukningsulykke. Hun forteller også om foreldrene, om å finne seg til rette i Göteborg, om samlivet og om å bli mor. En personlig selvbiografi om opphav og takknemlighet, ikke bare for fans av musikken hennes."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Patrick Radden Keefe",
+   "titel": "Oligarkens son",
+   "kat": "sachbuch",
+   "info": "True crime, reportage",
+   "kurz": {
+    "de": "Patrick Radden Keefe („Imperium der Schmerzen“) rekonstruiert den rätselhaften Tod des 19-jährigen Zac Brettler, der 2019 vom Balkon einer Luxuswohnung in die Themse stürzte. Im Mittelpunkt stehen seine Eltern, die nach Antworten suchen und dabei erfahren, dass ihr Sohn sich als Sprössling eines russischen Oligarchen ausgegeben hatte. Die Spur führt in ein Londoner Milieu, in dem Geschäftswelt, Geldwäsche und organisiertes Verbrechen ineinanderfließen. Spannend wie ein Krimi erzählt, zugleich ein Porträt einer Stadt und eines Familienschmerzes – für Leser anspruchsvoller True-Crime-Reportagen.",
+    "en": "Patrick Radden Keefe (Empire of Pain) reconstructs the baffling death of 19-year-old Zac Brettler, who fell from the balcony of a luxury flat into the Thames in 2019. At the centre are his parents, who search for answers and discover that their son had been passing himself off as the child of a Russian oligarch. The trail leads into a London world where business, money laundering and organised crime blur together. Told with the pace of a thriller, it is also a portrait of a city and of a family's grief – for readers of serious true-crime reporting.",
+    "it": "Patrick Radden Keefe (L'impero del dolore) ricostruisce la morte misteriosa del diciannovenne Zac Brettler, precipitato nel 2019 dal balcone di un appartamento di lusso nel Tamigi. Al centro ci sono i genitori, che cercano risposte e scoprono che il figlio si spacciava per il rampollo di un oligarca russo. Le tracce portano in una Londra in cui affari, riciclaggio e criminalità organizzata si confondono. Raccontato con il ritmo di un thriller, è anche il ritratto di una città e del dolore di una famiglia: per chi ama il true crime d'inchiesta.",
+    "fr": "Patrick Radden Keefe (L'Empire de la douleur) reconstitue la mort mystérieuse de Zac Brettler, 19 ans, tombé en 2019 du balcon d'un appartement de luxe dans la Tamise. Au cœur du récit, ses parents cherchent des réponses et découvrent que leur fils se faisait passer pour l'héritier d'un oligarque russe. L'enquête mène dans un Londres où affaires, blanchiment d'argent et crime organisé se confondent. Mené avec le rythme d'un thriller, le livre est aussi le portrait d'une ville et d'un deuil familial – pour les lecteurs de true crime exigeant.",
+    "es": "Patrick Radden Keefe (El imperio del dolor) reconstruye la desconcertante muerte de Zac Brettler, de 19 años, que en 2019 cayó al Támesis desde el balcón de un piso de lujo. En el centro están sus padres, que buscan respuestas y descubren que su hijo se hacía pasar por hijo de un oligarca ruso. La pista conduce a un Londres donde negocios, blanqueo de dinero y crimen organizado se entremezclan. Narrado con ritmo de thriller, es también el retrato de una ciudad y del duelo de una familia, para lectores de true crime riguroso.",
+    "da": "Patrick Radden Keefe (Empire of Pain) rekonstruerer den gådefulde død af 19-årige Zac Brettler, der i 2019 faldt fra altanen i en luksuslejlighed ned i Themsen. I centrum står forældrene, som leder efter svar og opdager, at deres søn havde udgivet sig for at være søn af en russisk oligark. Sporet fører ind i et London, hvor forretningsliv, hvidvask og organiseret kriminalitet flyder sammen. Fortalt med thrillerens tempo og samtidig et portræt af en by og en families sorg – til læsere af grundig true crime.",
+    "sv": "Patrick Radden Keefe (Empire of Pain) rekonstruerar den gåtfulla döden av 19-årige Zac Brettler, som 2019 föll från balkongen i en lyxlägenhet ner i Themsen. I centrum står föräldrarna, som söker svar och upptäcker att deras son hade utgett sig för att vara son till en rysk oligark. Spåret leder in i ett London där affärsliv, penningtvätt och organiserad brottslighet flyter ihop. Berättad med en thrillers tempo och samtidigt ett porträtt av en stad och en familjs sorg – för läsare av gedigen true crime.",
+    "no": "Patrick Radden Keefe (Empire of Pain) rekonstruerer den gåtefulle døden til 19 år gamle Zac Brettler, som i 2019 falt fra balkongen i en luksusleilighet ned i Themsen. I sentrum står foreldrene, som leter etter svar og oppdager at sønnen hadde utgitt seg for å være sønn av en russisk oligark. Sporene fører inn i et London der forretningsliv, hvitvasking og organisert kriminalitet glir over i hverandre. Fortalt med thrillertempo og samtidig et portrett av en by og en families sorg – for lesere av grundig true crime."
+   }
+  }
+ ]
+}
