@@ -6,7 +6,8 @@
     "us-b2r.com": ["$11.99", "$119"],
     "uk-b2r.com": ["£8.99", "£89"],
     "ch-b2r.ch": ["CHF 9.99", "CHF 99"],
-    "se-b2r.com": ["119 kr", "1 190 kr"]
+    "se-b2r.com": ["119 kr", "1 190 kr"],
+    "dk-b2r.dk": ["75 kr.", "750 kr."]
   };
   var h = location.hostname.toLowerCase().replace(/^www\./, ""), x = P[h];
   window.LZPreis = { monat: x ? x[0] : "9,99 €", jahr: x ? x[1] : "99 €", lokal: !!x };
