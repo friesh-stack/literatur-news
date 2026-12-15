@@ -330,6 +330,34 @@
    "status": "bestaetigt",
    "link": "https://www.hayfestival.com/wales/home",
    "quelle": "visitwales.com"
+  },
+  {
+   "id": "solothurn-2027",
+   "name": "Solothurner Literaturtage",
+   "land": "CH",
+   "stadt": "Solothurn",
+   "lat": 47.2078,
+   "lon": 7.5371,
+   "art": "festival",
+   "von": "2027-05-07",
+   "bis": "2027-05-09",
+   "status": "bestaetigt",
+   "link": "https://www.literatur.ch",
+   "quelle": "myswitzerland.com"
+  },
+  {
+   "id": "buchwien-2027",
+   "name": "Buch Wien",
+   "land": "AT",
+   "stadt": "Wien",
+   "lat": 48.2082,
+   "lon": 16.3738,
+   "art": "messe",
+   "von": "2027-11-10",
+   "bis": "2027-11-14",
+   "status": "bestaetigt",
+   "link": "https://www.buchwien.at",
+   "quelle": "wien.orf.at"
   }
  ]
 }
