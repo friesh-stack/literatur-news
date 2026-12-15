@@ -966,5 +966,6 @@ loadJson(BFILE,null).then(async d=>{if(!d||!(d.buecher||[]).length)d=BFILE==="bu
 }
 </script>
 <script>(function(){if(!/(^|\.)ch-b2r\.ch$/.test(location.hostname))return;function fx(n){if(n.nodeType===3){if(n.nodeValue.indexOf("ß")>-1)n.nodeValue=n.nodeValue.replace(/ß/g,"ss")}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.nodeName)){if(n.placeholder&&n.placeholder.indexOf("ß")>-1)n.placeholder=n.placeholder.replace(/ß/g,"ss");for(var c=n.firstChild;c;c=c.nextSibling)fx(c)}}function run(){if((document.documentElement.lang||"de").slice(0,2)==="de"){fx(document.body);if(document.title.indexOf("ß")>-1)document.title=document.title.replace(/ß/g,"ss")}}run();new MutationObserver(function(ms){if((document.documentElement.lang||"de").slice(0,2)!=="de")return;ms.forEach(function(m){if(m.type==="characterData")fx(m.target);else m.addedNodes.forEach(fx)})}).observe(document.body,{childList:true,subtree:true,characterData:true});new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script>
+<script src="preise.js"></script>
 </body>
 </html>
