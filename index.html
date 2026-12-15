@@ -732,7 +732,7 @@ $("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"
 $("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
 gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
 
-const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
+const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","ch-b2r.ch":"🇨🇭","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
 function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
 function siteBrand(){
   $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld)+` <span class="fl" aria-hidden="true">${flagOf(SITE.host)}</span>`;ofMail();
@@ -762,7 +762,7 @@ $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage
 /* Karte (OpenStreetMap + Overpass) */
 const MC={lib:"#1f6fb2",shop:"#17423b",anti:"#c27c0e"};
 const CITIES=[["Hamburg",53.551,9.993],["Oldenburg",53.143,8.214],["Rügen",54.37,13.5],["Berlin",52.52,13.405],["München",48.137,11.575],["Wien",48.208,16.373],["Zürich",47.377,8.54],["Venezia",45.438,12.335],["Roma",41.903,12.496],["Paris",48.857,2.352],["Madrid",40.417,-3.704],["København",55.676,12.568],["Stockholm",59.329,18.069],["Oslo",59.914,10.752],["London",51.507,-0.128],["Bruxelles",50.847,4.357],["New York",40.758,-73.986]];
-const SITE_CITY={AT:"Wien",GB:"London",US:"New York",DK:"København",SE:"Stockholm"}[SITE.land]||(SITE.land?null:"Bruxelles");
+const SITE_CITY={AT:"Wien",GB:"London",US:"New York",DK:"København",SE:"Stockholm",CH:"Zürich"}[SITE.land]||(SITE.land?null:"Bruxelles");
 if(SITE_CITY){const i=CITIES.findIndex(c=>c[0]===SITE_CITY);if(i>0)CITIES.unshift(CITIES.splice(i,1)[0])}
 const START={de:0,en:14,it:7,fr:9,es:10,da:11,sv:12,no:13};
 let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true,term:true,cafe:true},mData=[],mTimer=null,mReq=0;
@@ -912,7 +912,7 @@ loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList"
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
 let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
-const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json",SE:"buecher_se.json"},BFILE=BFILES[SITE.land]||"buecher.json";
+const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json",SE:"buecher_se.json",CH:"buecher_ch.json"},BFILE=BFILES[SITE.land]||"buecher.json";
 const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
 function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
   const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);

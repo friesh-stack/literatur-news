@@ -133,7 +133,7 @@ function mailHtml(){
   return h}
 $("#copyHtml").addEventListener("click",async()=>{const h=mailHtml();try{await navigator.clipboard.writeText(h);$("#copyMsg").textContent=t("wb_copied")}catch(e){const ta=document.createElement("textarea");ta.value=h;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("#copyMsg").textContent=t("wb_copied")}catch(err){}ta.remove()}});
 (async()=>{
-  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(({"uk-":"buecher_gb.json","us-":"buecher_us.json","at-":"buecher_at.json","dk-":"buecher_dk.json","se-":"buecher_se.json"})[m0&&m0[1]]||"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
+  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(({"uk-":"buecher_gb.json","us-":"buecher_us.json","at-":"buecher_at.json","dk-":"buecher_dk.json","se-":"buecher_se.json","ch-":"buecher_ch.json"})[m0&&m0[1]]||"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
   NEWS.meldungen=NEWS.meldungen||[];
   const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
@@ -145,6 +145,6 @@ $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage
 document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:"friesh@gmx.de"}));
 }
 </script>
-<script>(function(){var h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),d=document.getElementById("dm");if(!d)return;var F={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"};if(m)d.innerHTML="<b>"+m[1]+"</b>b2r<b>."+m[2]+"</b>";d.insertAdjacentHTML("beforeend",' <span class="fl" aria-hidden="true">'+(F[h]||"🇪🇺")+"</span>")})()</script>
+<script>(function(){var h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),d=document.getElementById("dm");if(!d)return;var F={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","ch-b2r.ch":"🇨🇭","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"};if(m)d.innerHTML="<b>"+m[1]+"</b>b2r<b>."+m[2]+"</b>";d.insertAdjacentHTML("beforeend",' <span class="fl" aria-hidden="true">'+(F[h]||"🇪🇺")+"</span>")})()</script>
 </body>
 </html>

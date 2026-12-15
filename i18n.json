@@ -663,7 +663,8 @@
 "ol_h": "Schauen Sie sich auch die Top 10 und Top 20 aus anderen Ländern an:",
 "ol_more": "oder unten in unserer Domainliste",
 "pv_aff_s": "Originalpreis",
-"best_p_se": "Die meistverkauften Bücher in Schweden – Romane und Sachbücher, nach Gattung sortierbar."
+"best_p_se": "Die meistverkauften Bücher in Schweden – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_ch": "Die meistverkauften Bücher in der Schweiz – Romane und Sachbücher, nach Gattung sortierbar."
 },
 "en": {
 "n_heute": "Today",
@@ -1441,7 +1442,8 @@
 "ol_h": "See the top 10 and top 20 from other countries too:",
 "ol_more": "or in our list of sites below",
 "pv_aff_s": "original price",
-"best_p_se": "Sweden’s best-selling books – fiction and non-fiction, sortable by genre."
+"best_p_se": "Sweden’s best-selling books – fiction and non-fiction, sortable by genre.",
+"best_p_ch": "Switzerland’s best-selling books – fiction and non-fiction, sortable by genre."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2219,7 +2221,8 @@
 "ol_h": "Guarda anche le top 10 e top 20 di altri paesi:",
 "ol_more": "oppure nell’elenco dei nostri siti qui sotto",
 "pv_aff_s": "prezzo originale",
-"best_p_se": "I libri più venduti in Svezia – narrativa e saggistica, ordinabili per genere."
+"best_p_se": "I libri più venduti in Svezia – narrativa e saggistica, ordinabili per genere.",
+"best_p_ch": "I libri più venduti in Svizzera – narrativa e saggistica, ordinabili per genere."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2997,7 +3000,8 @@
 "ol_h": "Découvrez aussi les top 10 et top 20 d’autres pays :",
 "ol_more": "ou dans la liste de nos sites ci-dessous",
 "pv_aff_s": "prix d’origine",
-"best_p_se": "Les meilleures ventes en Suède – romans et essais, triables par genre."
+"best_p_se": "Les meilleures ventes en Suède – romans et essais, triables par genre.",
+"best_p_ch": "Les meilleures ventes en Suisse – romans et essais, triables par genre."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3775,7 +3779,8 @@
 "ol_h": "Mira también los top 10 y top 20 de otros países:",
 "ol_more": "o en nuestra lista de sitios abajo",
 "pv_aff_s": "precio original",
-"best_p_se": "Los libros más vendidos en Suecia – ficción y no ficción, ordenables por género."
+"best_p_se": "Los libros más vendidos en Suecia – ficción y no ficción, ordenables por género.",
+"best_p_ch": "Los libros más vendidos en Suiza – ficción y no ficción, ordenables por género."
 },
 "da": {
 "n_heute": "I dag",
@@ -4553,7 +4558,8 @@
 "ol_h": "Se også top 10 og top 20 fra andre lande:",
 "ol_more": "eller i vores liste over sider nedenfor",
 "pv_aff_s": "originalpris",
-"best_p_se": "De mest solgte bøger i Sverige – skønlitteratur og faglitteratur, sorterbare efter genre."
+"best_p_se": "De mest solgte bøger i Sverige – skønlitteratur og faglitteratur, sorterbare efter genre.",
+"best_p_ch": "De mest solgte bøger i Schweiz – skønlitteratur og faglitteratur, sorterbare efter genre."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5331,7 +5337,8 @@
 "ol_h": "Se även topp 10 och topp 20 från andra länder:",
 "ol_more": "eller i vår lista över sajter nedan",
 "pv_aff_s": "ordinarie pris",
-"best_p_se": "Sveriges mest sålda böcker – skönlitteratur och facklitteratur, sorterbara efter genre."
+"best_p_se": "Sveriges mest sålda böcker – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_ch": "De mest sålda böckerna i Schweiz – skönlitteratur och facklitteratur, sorterbara efter genre."
 },
 "no": {
 "n_heute": "I dag",
@@ -6109,6 +6116,7 @@
 "ol_h": "Se også topp 10 og topp 20 fra andre land:",
 "ol_more": "eller i listen over våre sider nedenfor",
 "pv_aff_s": "originalpris",
-"best_p_se": "De mest solgte bøkene i Sverige – skjønnlitteratur og sakprosa, sorterbare etter sjanger."
+"best_p_se": "De mest solgte bøkene i Sverige – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
+"best_p_ch": "De mest solgte bøkene i Sveits – skjønnlitteratur og sakprosa, sorterbare etter sjanger."
 }
 }
