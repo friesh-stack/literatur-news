@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11",
+ "stand": "2026-12-15",
  "hinweis": "Große Buchmessen, Literaturfestivals und Aktionstage. status: bestaetigt = offizielles Datum; voraussichtlich = Monat aus dem jährlichen Rhythmus, Termin noch nicht veröffentlicht.",
  "termine": [
   {
@@ -92,10 +92,11 @@
    "lat": 49.598,
    "lon": 11.004,
    "art": "festival",
-   "monat": "2027-08",
-   "status": "voraussichtlich",
+   "von": "2027-08-27",
+   "bis": "2027-08-29",
+   "status": "bestaetigt",
    "link": "https://www.poetenfest-erlangen.de",
-   "quelle": "poetenfest-erlangen.de (letztes Augustwochenende)"
+   "quelle": "poetenfest-erlangen.de (Bilanz 31.8.2026)"
   },
   {
    "id": "ilb-2027",
@@ -105,10 +106,11 @@
    "lat": 52.4996,
    "lon": 13.3236,
    "art": "festival",
-   "monat": "2027-09",
-   "status": "voraussichtlich",
+   "von": "2027-09-16",
+   "bis": "2027-09-26",
+   "status": "bestaetigt",
    "link": "https://literaturfestival.com",
-   "quelle": "literaturfestival.com (jährlich im September)"
+   "quelle": "visitberlin.de"
   },
   {
    "id": "harbourfront-2027",
@@ -145,10 +147,11 @@
    "lat": 51.4865,
    "lon": 7.043,
    "art": "festival",
-   "monat": "2027-10",
-   "status": "voraussichtlich",
+   "von": "2027-10-13",
+   "bis": "2027-10-17",
+   "status": "bestaetigt",
    "link": "https://www.lit.ruhr",
-   "quelle": "lit.ruhr (jährlich im Oktober)"
+   "quelle": "bochum-journal.de (12.10.2026)"
   },
   {
    "id": "vorlesetag-2027",
@@ -156,10 +159,11 @@
    "land": "DE",
    "stadt": "",
    "art": "aktionstag",
-   "monat": "2027-11",
-   "status": "voraussichtlich",
+   "von": "2027-11-19",
+   "bis": "2027-11-19",
+   "status": "bestaetigt",
    "link": "https://www.vorlesetag.de",
-   "quelle": "Stiftung Lesen (jährlich im November)"
+   "quelle": "vorlesetag.de"
   },
   {
    "id": "bcbf-2027",
@@ -183,10 +187,11 @@
    "lat": 45.0325,
    "lon": 7.668,
    "art": "messe",
-   "monat": "2027-05",
-   "status": "voraussichtlich",
+   "von": "2027-05-13",
+   "bis": "2027-05-17",
+   "status": "bestaetigt",
    "link": "https://www.salonelibro.it",
-   "quelle": "salonelibro.it (Mitte Mai)"
+   "quelle": "salonelibro.it"
   },
   {
    "id": "festivaletteratura-2027",
@@ -196,10 +201,11 @@
    "lat": 45.1564,
    "lon": 10.7914,
    "art": "festival",
-   "monat": "2027-09",
-   "status": "voraussichtlich",
+   "von": "2027-09-08",
+   "bis": "2027-09-12",
+   "status": "bestaetigt",
    "link": "https://www.festivaletteratura.it",
-   "quelle": "festivaletteratura.it (jährlich im September)"
+   "quelle": "libero.it (14.9.2026)"
   },
   {
    "id": "plpl-2027",
@@ -209,10 +215,11 @@
    "lat": 41.831,
    "lon": 12.4719,
    "art": "messe",
-   "monat": "2027-12",
-   "status": "voraussichtlich",
+   "von": "2027-12-08",
+   "bis": "2027-12-12",
+   "status": "bestaetigt",
    "link": "https://plpl.it",
-   "quelle": "plpl.it (jährlich Anfang Dezember)"
+   "quelle": "romalife24.it (Abschlussbericht 2026)"
   },
   {
    "id": "angouleme-2027",
@@ -277,10 +284,10 @@
    "lat": 55.6377,
    "lon": 12.5786,
    "art": "messe",
-   "monat": "2027-10",
+   "monat": "2027-11",
    "status": "voraussichtlich",
    "link": "https://bogforum.dk",
-   "quelle": "bogforum.dk (Ende Oktober / Anfang November)"
+   "quelle": "messekalender.dk (Anfang November; Bestätigung des Veranstalters steht aus)"
   },
   {
    "id": "nlf-2027",
@@ -292,9 +299,9 @@
    "art": "festival",
    "von": "2027-05-24",
    "bis": "2027-05-30",
-   "status": "voraussichtlich",
+   "status": "bestaetigt",
    "link": "https://litteraturfestival.no",
-   "quelle": "lillehammer.com"
+   "quelle": "litteraturfestival.no"
   },
   {
    "id": "lbf-2027",
@@ -309,6 +316,20 @@
    "status": "bestaetigt",
    "link": "https://www.londonbookfair.co.uk",
    "quelle": "londonbookfair.co.uk"
+  },
+  {
+   "id": "hay-2027",
+   "name": "Hay Festival",
+   "land": "GB",
+   "stadt": "Hay-on-Wye",
+   "lat": 52.0742,
+   "lon": -3.1257,
+   "art": "festival",
+   "von": "2027-05-27",
+   "bis": "2027-06-06",
+   "status": "bestaetigt",
+   "link": "https://www.hayfestival.com/wales/home",
+   "quelle": "visitwales.com"
   }
  ]
 }

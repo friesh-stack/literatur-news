@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13",
+ "stand": "2026-12-15",
  "hinweis": "Lesungen und Literaturrunden in Cafés. typ: lesung = Autorenlesungen, runde = Lesekreis, Buchclub oder Lesetreff. termine = feste Daten; regel = wiederkehrend (n = n-ter Wochentag im Monat, wd = Wochentag 0 So … 6 Sa); rhythmus = Text, wenn kein Datum bekannt ist. lat/lon füllt scripts/cafes_geo.py aus 'geo'.",
  "orte": [
   {
@@ -116,18 +116,7 @@
     "wd": 6,
     "zeit": "15:00"
    },
-   "termine": [
-    {
-     "datum": "2027-01-16",
-     "zeit": "15:00",
-     "titel": "Book Club"
-    },
-    {
-     "datum": "2027-02-20",
-     "zeit": "15:00",
-     "titel": "Book Club"
-    }
-   ],
+   "termine": [],
    "link": "https://rptu.de/en/campuskultur/campuskreativ/book-club",
    "quelle": "rptu.de",
    "osm": "42kaiserslautern, 42, Eisenbahnstraße, Betzenberg, Kaiserslautern, Rheinland-Pfalz, 67655, Deutschland"
@@ -320,6 +309,54 @@
    "link": "https://www.paris.fr/evenements/cafe-litteraire-club-des-couronnes-125591",
    "quelle": "paris.fr",
    "osm": "Bibliothèque Naguib Mahfouz, Rue des Couronnes, Quartier de Belleville, 20th Arrondissement, Paris, Île-de-France, Metropolitanes Frankreich, 75020, Frankreich"
+  },
+  {
+   "id": "lumis-bern",
+   "name": "Lumis Kaffeebar – Silent Book Club",
+   "stadt": "Bern",
+   "land": "CH",
+   "adresse": "Effingerstrasse 10, 3011 Bern",
+   "geo": "Effingerstrasse 10, 3011 Bern",
+   "lat": null,
+   "lon": null,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Etwa einmal im Monat sonntags, 10–12 Uhr: in Ruhe im eigenen Buch lesen, danach freiwilliger Austausch. Kostenlos, nur die Getränke werden bezahlt.",
+    "en": "Roughly once a month on a Sunday, 10 am–noon: read your own book in quiet, then chat if you like. Free, you only pay for drinks."
+   },
+   "termine": [
+    {
+     "datum": "2027-01-17",
+     "zeit": "10:00",
+     "titel": "Silent Book Club"
+    }
+   ],
+   "link": "https://www.lumis.ch/",
+   "quelle": "lumis.ch"
+  },
+  {
+   "id": "bremis-bromsgrove",
+   "name": "Bremi’s – Bromsgrove Silent Book Club",
+   "stadt": "Bromsgrove",
+   "land": "GB",
+   "adresse": "7 Stoke Road, Aston Fields, Bromsgrove B60 3EQ",
+   "geo": "7 Stoke Road, Bromsgrove B60 3EQ",
+   "lat": null,
+   "lon": null,
+   "typ": "runde",
+   "rhythmus": {
+    "de": "Abendliches Lesetreffen in der Café-Bar: ankommen und Getränk bestellen, gemeinsam still lesen, danach freiwilliges Gespräch. Termine werden einzeln online angekündigt.",
+    "en": "Evening reading meet-up in the café-bar: arrive and order a drink, read quietly together, then chat if you like. Dates are announced online one by one."
+   },
+   "termine": [
+    {
+     "datum": "2027-01-06",
+     "zeit": "19:30",
+     "titel": "Silent Book Club"
+    }
+   ],
+   "link": "https://oazis.app/en/event/bromsgrove-silent-book-club-january-2027",
+   "quelle": "oazis.app"
   }
  ]
 }
