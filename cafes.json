@@ -317,8 +317,8 @@
    "land": "CH",
    "adresse": "Effingerstrasse 10, 3011 Bern",
    "geo": "Effingerstrasse 10, 3011 Bern",
-   "lat": null,
-   "lon": null,
+   "lat": 46.94593,
+   "lon": 7.43585,
    "typ": "runde",
    "rhythmus": {
     "de": "Etwa einmal im Monat sonntags, 10–12 Uhr: in Ruhe im eigenen Buch lesen, danach freiwilliger Austausch. Kostenlos, nur die Getränke werden bezahlt.",
@@ -332,7 +332,8 @@
     }
    ],
    "link": "https://www.lumis.ch/",
-   "quelle": "lumis.ch"
+   "quelle": "lumis.ch",
+   "osm": "10, Effingerstrasse, Villette, Monbijou, Stadtteil III, Bern, Verwaltungskreis Bern-Mittelland, Bernese Mittelland administrative region, Bern, 3011, Schweiz"
   },
   {
    "id": "bremis-bromsgrove",
@@ -341,8 +342,8 @@
    "land": "GB",
    "adresse": "7 Stoke Road, Aston Fields, Bromsgrove B60 3EQ",
    "geo": "7 Stoke Road, Bromsgrove B60 3EQ",
-   "lat": null,
-   "lon": null,
+   "lat": 52.323,
+   "lon": -2.049,
    "typ": "runde",
    "rhythmus": {
     "de": "Abendliches Lesetreffen in der Café-Bar: ankommen und Getränk bestellen, gemeinsam still lesen, danach freiwilliges Gespräch. Termine werden einzeln online angekündigt.",
@@ -356,7 +357,8 @@
     }
    ],
    "link": "https://oazis.app/en/event/bromsgrove-silent-book-club-january-2027",
-   "quelle": "oazis.app"
+   "quelle": "oazis.app",
+   "osm": "Stoke Road, Aston Fields, Bromsgrove, Stoke Pound, Bromsgrove, Worcestershire, England, B60 3EJ, Vereinigtes Königreich"
   }
  ]
 }
