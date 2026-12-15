@@ -670,7 +670,9 @@
 "s2p": "Jeden Morgen um 5:17 Uhr holen wir die neuen Meldungen ab und zeigen nur die Überschriften. Quelle, Datum und Link kommen direkt von den Nachrichtenseiten.",
 "s3p": "Eingereichte Werke landen bei uns und werden geprüft. Nach der Freigabe steht das Werk am nächsten Morgen auf der Seite.",
 "s4p": "Die Seite lädt alles aus verschiedenen Quellen zusammen und holt die Bilder der Orte direkt von Wikipedia.",
-"b_send": "Beitrag einreichen"
+"b_send": "Beitrag einreichen",
+"co_zoom_h": "Online per Zoom – gerne in der Gruppe",
+"co_zoom_p": "Das Coaching findet online statt, Sie brauchen nur Computer, Tablet oder Handy. Mehrere Teilnehmende sind ausdrücklich erwünscht: Wir begleiten Gruppen bis zu 15 Personen – ideal für Schreibgruppen, Lesekreise oder Freundeskreise."
 },
 "en": {
 "n_heute": "Today",
@@ -1450,7 +1452,9 @@
 "pv_aff_s": "original price",
 "best_p_se": "Sweden’s best-selling books – fiction and non-fiction, sortable by genre.",
 "best_p_ch": "Switzerland’s best-selling books – fiction and non-fiction, sortable by genre.",
-"b_send": "Submit your entry"
+"b_send": "Submit your entry",
+"co_zoom_h": "Online via Zoom – groups welcome",
+"co_zoom_p": "The coaching takes place online – all you need is a computer, tablet or phone. Several participants are very welcome: we work with groups of up to 15 people – ideal for writing groups, reading circles or friends."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2230,7 +2234,9 @@
 "pv_aff_s": "prezzo originale",
 "best_p_se": "I libri più venduti in Svezia – narrativa e saggistica, ordinabili per genere.",
 "best_p_ch": "I libri più venduti in Svizzera – narrativa e saggistica, ordinabili per genere.",
-"b_send": "Invia il contributo"
+"b_send": "Invia il contributo",
+"co_zoom_h": "Online su Zoom – anche in gruppo",
+"co_zoom_p": "Il coaching si svolge online: basta un computer, un tablet o uno smartphone. Più partecipanti sono benvenuti: seguiamo gruppi fino a 15 persone – ideale per gruppi di scrittura, circoli di lettura o amici."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3010,7 +3016,9 @@
 "pv_aff_s": "prix d’origine",
 "best_p_se": "Les meilleures ventes en Suède – romans et essais, triables par genre.",
 "best_p_ch": "Les meilleures ventes en Suisse – romans et essais, triables par genre.",
-"b_send": "Envoyer la contribution"
+"b_send": "Envoyer la contribution",
+"co_zoom_h": "En ligne sur Zoom – les groupes sont bienvenus",
+"co_zoom_p": "Le coaching a lieu en ligne : un ordinateur, une tablette ou un téléphone suffit. Plusieurs participants sont les bienvenus : nous accompagnons des groupes jusqu’à 15 personnes – idéal pour les ateliers d’écriture, les cercles de lecture ou entre amis."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3790,7 +3798,9 @@
 "pv_aff_s": "precio original",
 "best_p_se": "Los libros más vendidos en Suecia – ficción y no ficción, ordenables por género.",
 "best_p_ch": "Los libros más vendidos en Suiza – ficción y no ficción, ordenables por género.",
-"b_send": "Enviar la aportación"
+"b_send": "Enviar la aportación",
+"co_zoom_h": "En línea por Zoom – grupos bienvenidos",
+"co_zoom_p": "El coaching es en línea: solo necesitas un ordenador, una tableta o un móvil. Varios participantes son bienvenidos: acompañamos grupos de hasta 15 personas, ideal para talleres de escritura, clubes de lectura o grupos de amigos."
 },
 "da": {
 "n_heute": "I dag",
@@ -4570,7 +4580,9 @@
 "pv_aff_s": "originalpris",
 "best_p_se": "De mest solgte bøger i Sverige – skønlitteratur og faglitteratur, sorterbare efter genre.",
 "best_p_ch": "De mest solgte bøger i Schweiz – skønlitteratur og faglitteratur, sorterbare efter genre.",
-"b_send": "Indsend bidrag"
+"b_send": "Indsend bidrag",
+"co_zoom_h": "Online via Zoom – gerne i grupper",
+"co_zoom_p": "Coachingen foregår online – du skal kun bruge computer, tablet eller telefon. Flere deltagere er meget velkomne: Vi arbejder med grupper på op til 15 personer – ideelt til skrivegrupper, læsekredse eller vennegrupper."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5350,7 +5362,9 @@
 "pv_aff_s": "ordinarie pris",
 "best_p_se": "Sveriges mest sålda böcker – skönlitteratur och facklitteratur, sorterbara efter genre.",
 "best_p_ch": "De mest sålda böckerna i Schweiz – skönlitteratur och facklitteratur, sorterbara efter genre.",
-"b_send": "Skicka in bidrag"
+"b_send": "Skicka in bidrag",
+"co_zoom_h": "Online via Zoom – gärna i grupp",
+"co_zoom_p": "Coachingen sker online – du behöver bara dator, surfplatta eller mobil. Flera deltagare är varmt välkomna: vi arbetar med grupper på upp till 15 personer – perfekt för skrivargrupper, läsecirklar eller vängäng."
 },
 "no": {
 "n_heute": "I dag",
@@ -6130,6 +6144,8 @@
 "pv_aff_s": "originalpris",
 "best_p_se": "De mest solgte bøkene i Sverige – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
 "best_p_ch": "De mest solgte bøkene i Sveits – skjønnlitteratur og sakprosa, sorterbare etter sjanger.",
-"b_send": "Send inn bidrag"
+"b_send": "Send inn bidrag",
+"co_zoom_h": "Nettbasert via Zoom – gjerne i grupper",
+"co_zoom_p": "Coachingen foregår på nett – du trenger bare datamaskin, nettbrett eller mobil. Flere deltakere er hjertelig velkommen: Vi jobber med grupper på opptil 15 personer – ideelt for skrivegrupper, lesesirkler eller vennegjenger."
 }
 }
