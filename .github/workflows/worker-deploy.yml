@@ -1,0 +1,39 @@
+name: Autoren-API zu Cloudflare hochladen
+# Lädt worker/autoren-api.js automatisch als Worker „autoren-api“ hoch, sobald sich die Datei ändert.
+# Vorhandene Einstellungen in Cloudflare (KV-Speicher AUTOREN, Secrets wie ADMIN_KEY, Variablen, Cron) bleiben erhalten.
+# Benötigt zwei Repository-Secrets: CF_API_TOKEN (Cloudflare-API-Token mit „Workers Scripts: Edit“) und CF_ACCOUNT_ID.
+on:
+  push:
+    branches: [main]
+    paths: ["worker/autoren-api.js"]
+  workflow_dispatch:
+concurrency: worker-deploy
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prüfen
+        run: node --check worker/autoren-api.js || node -e "import('./worker/autoren-api.js').then(()=>console.log('ok'))"
+      - name: Hochladen
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CF_API_TOKEN" ] || [ -z "$CF_ACCOUNT_ID" ]; then
+            echo "::error::Secrets CF_API_TOKEN und CF_ACCOUNT_ID fehlen (Repository → Settings → Secrets and variables → Actions)."; exit 1; fi
+          cat > /tmp/meta.json <<'JSON'
+          {"main_module":"autoren-api.js","compatibility_date":"2024-11-01","keep_bindings":["kv_namespace","secret_text","plain_text","r2_bucket","service"]}
+          JSON
+          code=$(curl -s -o /tmp/antwort.json -w '%{http_code}' -X PUT \
+            "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/autoren-api" \
+            -H "Authorization: Bearer $CF_API_TOKEN" \
+            -F "metadata=@/tmp/meta.json;type=application/json" \
+            -F "autoren-api.js=@worker/autoren-api.js;type=application/javascript+module")
+          python3 -c "import json;d=json.load(open('/tmp/antwort.json'));print('Erfolg:',d.get('success'));[print('Fehler:',e.get('code'),e.get('message')) for e in d.get('errors',[])]"
+          [ "$code" = "200" ] || exit 1
+      - name: Testabruf
+        run: |
+          sleep 5
+          curl -s https://autoren-api.friesh.workers.dev/ ; echo
+          curl -s "https://autoren-api.friesh.workers.dev/kommentare?werke=test" ; echo
