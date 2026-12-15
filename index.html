@@ -521,6 +521,12 @@ textarea{resize:vertical;min-height:120px}
       </div>
       <label class="f"><span data-i18n="f_desc">Beschreibung</span> <span class="count" id="fCount">0 / 600</span>
         <textarea id="fText" maxlength="600" placeholder="Worum geht es? Für wen ist es?" data-i18n-ph="f_desc_ph"></textarea></label>
+      <label class="f"><span data-i18n="f_voll">Ganzer Text (optional, bis 12 000 Zeichen)</span> <span class="count" id="fVCount">0 / 12000</span>
+        <textarea id="fVoll" maxlength="12000" rows="6" placeholder="Hier können Sie Ihre ganze Geschichte, Ihre Gedichte oder ein längeres Kapitel einfügen." data-i18n-ph="f_voll_ph"></textarea></label>
+      <div class="two">
+        <label class="f"><span data-i18n="aa_st_1">Erster Knopf nach</span> <select id="fSt1"><option value="50">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
+        <label class="f"><span data-i18n="aa_st_2">Zweiter Knopf nach</span> <select id="fSt2"><option value="300">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">kein zweiter Knopf</option></select></label>
+      </div>
       <label class="f"><span data-i18n="f_satz">Lieblingssatz (optional)</span> <input id="fSatz" maxlength="200"></label>
       <label class="f"><span data-i18n="f_link">Link zu Verlag, Shop oder Veranstaltung (optional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="f_ki">KI-Unterstützung</span>
@@ -701,7 +707,8 @@ function renderGallery(){
 function teaser(s){const w=String(s||"").split(/\s+/).filter(Boolean);return w.length>40?w.slice(0,40).join(" ")+" …":w.join(" ")}
 async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
-  const w=d.werke||[];
+  let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok)live=(await r.json()).werke||[]}}catch(e){}
+  const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
   $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk" id="werk-${esc(werkId(x))}">
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
@@ -709,11 +716,11 @@ async function renderWerke(){
     <a class="btn ghost wmore" href="werk.html?id=${encodeURIComponent(werkId(x))}">${esc(t("st_more"))} →</a>
     <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div>
     <div class="kom" data-werk="${esc(werkId(x))}"></div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
-  $("#werkNote").textContent=d.beispiel?t("w_sample"):"";
+  $("#werkNote").textContent=d.beispiel&&!live.length?t("w_sample"):"";
   Kom.laden(w.map(werkId),{t,lang:LANG,kurz:true});
 }
 /* Formular */
-const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fSatz","fLink","fKi"];
+const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fVoll","fSt1","fSt2","fSatz","fLink","fKi"];
 $("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
 const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});if(!$("#fKi").value)$("#fKi").value="Keine Angabe";
 function text(){const v=id=>$("#"+id).value.trim();
@@ -724,12 +731,20 @@ function valid(){
 function updLinks(){
   const body=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
   $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(body)}`;
-  $("#fCount").textContent=$("#fText").value.length+" / 600";
+  $("#fCount").textContent=$("#fText").value.length+" / 600";$("#fVCount").textContent=$("#fVoll").value.length+" / 12000";
   const d={};F.forEach(id=>d[id]=$("#"+id).value);store.set("draft",d);
 }
 $("#form").addEventListener("input",updLinks);
 $("#form").addEventListener("submit",e=>e.preventDefault());
-["#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent=t("fm_thanks")}));
+$("#sendMail").addEventListener("click",async e=>{e.preventDefault();updLinks();if(!valid())return;
+  if(!$("#fText").value.trim()&&!$("#fVoll").value.trim()){$("#fMsg").textContent=t("fm_miss")+t("f_desc");return}
+  const v=id=>$("#"+id).value.trim();$("#fMsg").textContent="…";
+  try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)throw 0;
+    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked})});
+    if(r.status===429){$("#fMsg").textContent=t("fm_toomany");return}
+    if(!r.ok)throw 0;
+    $("#fMsg").textContent=t("fm_sent");F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
+  catch(err){if($("#fVoll").value.length>1500){$("#fMsg").textContent=t("fm_err_long");return}location.href=$("#sendMail").href;$("#fMsg").textContent=t("fm_thanks")}});
 $("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();
 

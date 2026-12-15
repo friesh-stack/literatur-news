@@ -121,7 +121,7 @@ function render(){
   const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();
   LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
   applyLang();
-  UE=await load("uebersetzung.json",{t:{}});W=(await load("werke.json",{werke:[]})).werke||[];render();
+  UE=await load("uebersetzung.json",{t:{}});W=(await load("werke.json",{werke:[]})).werke||[];try{const dn=await load("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok)W=[...((await r.json()).werke||[]),...W]}}catch(e){}render();
 })();
 $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();render()});
 }

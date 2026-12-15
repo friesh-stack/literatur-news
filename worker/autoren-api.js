@@ -36,6 +36,9 @@
  *  - Jedes Werk ist ab dem ersten Erscheinen auf der Seite für KOMMENTAR_STUNDEN (Standard 48) zum Kommentieren offen,
  *    danach schließt es sich von selbst. Kommentare erscheinen sofort; löschen über admin-autoren.html.
  *  - Optional: WERKE_URL (Standard https://eu-b2r.com/werke.json).
+ *
+ * Eingereichte Werke (Formular „Beitrag einreichen“): landen als Einreichung, werden in admin-autoren.html freigegeben
+ *  und sind danach über GET /werke auf allen Lesezeichen-Seiten sichtbar.
  */
 
 const TEST_TAGE_STD = 30;
@@ -312,7 +315,14 @@ async function werkeListe(env) {
     r = new Response(JSON.stringify((d.werke || []).map(werkId)), { headers: { "Cache-Control": "max-age=300" } });
     await cache.put(key, r.clone());
   }
-  return r.json();
+  const ids = await r.json();
+  for (const k of (await env.AUTOREN.list({ prefix: "werkpub:" })).keys) ids.push(k.name.slice(8));
+  return ids;
+}
+async function werkeVeroeffentlicht(env) {
+  const out = [];
+  for (const k of (await env.AUTOREN.list({ prefix: "werkpub:" })).keys) { const w = await env.AUTOREN.get(k.name, "json"); if (w) out.push(w); }
+  return out.sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
 }
 async function werkFenster(env, id) {
   const ids = await werkeListe(env);
@@ -424,6 +434,27 @@ export default {
         if (!slug || !grund) return fehler(req, 400, "daten", "Angaben fehlen.");
         await env.AUTOREN.put("meldung:" + Date.now() + ":" + slug, JSON.stringify({ slug, grund, datum: new Date().toISOString() }), { expirationTtl: 60 * 60 * 24 * 180 });
         return json(req, { ok: true });
+      }
+
+      if (req.method === "GET" && p === "/werke") return json(req, { werke: await werkeVeroeffentlicht(env) }, 200, { "Cache-Control": "public, max-age=60" });
+
+      if (req.method === "POST" && p === "/einreichen") {
+        const b = await req.json().catch(() => ({}));
+        if (b.website) return json(req, { ok: true });
+        const e = {
+          art: S(b.art, 60), name: S(b.name, 80), ort: S(b.ort, 80), titel: S(b.titel, 160), gattung: S(b.gattung, 120),
+          text: S(b.text, 700), volltext: S(b.volltext, 12500), satz: S(b.satz, 240), link: /^https:\/\//i.test(b.link || "") ? S(b.link, 400) : "",
+          ki: S(b.ki, 40), st1: [50, 100, 300].includes(+b.st1) ? +b.st1 : 50, st2: [0, 300, 500, 1000].includes(+b.st2) ? +b.st2 : 300,
+          sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", seite: S((req.headers.get("Origin") || "").replace(/^https?:\/\//, ""), 60), datum: new Date().toISOString(),
+        };
+        if (!e.name || !e.titel || (!e.text && !e.volltext)) return fehler(req, 400, "daten", "Name, Titel und Text werden gebraucht.");
+        if (!b.rechte) return fehler(req, 400, "rechte", "Bitte die Rechte bestätigen.");
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "erl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
+        const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= 3) return fehler(req, 429, "zu_oft", "Heute wurden schon drei Beiträge gesendet.");
+        await env.AUTOREN.put("einr:" + Date.now() + "-" + Math.random().toString(36).slice(2, 7), JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        return json(req, { ok: true }, 201);
       }
 
       if (req.method === "GET" && p === "/kommentare") {
@@ -554,6 +585,25 @@ export default {
       /* ----- Verwaltung ----- */
       if (p.startsWith("/admin")) {
         if (!env.ADMIN_KEY || !gleich(req.headers.get("X-Admin-Key") || "", env.ADMIN_KEY)) return fehler(req, 401, "admin", "Kein Zugriff.");
+        if (req.method === "GET" && p === "/admin/einreichungen") {
+          const out = [];
+          for (const key of (await env.AUTOREN.list({ prefix: "einr:" })).keys) out.push({ key: key.name, ...(await env.AUTOREN.get(key.name, "json")) });
+          return json(req, { einreichungen: out.reverse(), veroeffentlicht: await werkeVeroeffentlicht(env) });
+        }
+        if (req.method === "POST" && p === "/admin/einreichung") {
+          const b = await req.json().catch(() => ({}));
+          const key = S(b.key, 80);
+          if (!/^einr:[0-9a-z-]+$/.test(key)) return fehler(req, 400, "key", "Unbekannt.");
+          const e = await env.AUTOREN.get(key, "json");
+          if (!e) return fehler(req, 404, "weg", "Nicht mehr vorhanden.");
+          if (b.aktion === "freigeben") {
+            const w = { art: e.art === "Werk vorstellen" ? (e.gattung || "Werk") : (e.gattung || e.art), titel: e.titel, autor: e.name, ort: e.ort, satz: e.satz, text: e.text || e.volltext.split(/\s+/).slice(0, 60).join(" ") + " …", volltext: e.volltext || "", stufen: [e.st1, e.st2].filter(Boolean), link: e.link, ki: e.ki, sprache: e.sprache, datum: new Date().toISOString() };
+            await env.AUTOREN.put("werkpub:" + werkId(w), JSON.stringify(w));
+          }
+          await env.AUTOREN.delete(key);
+          return json(req, { ok: true });
+        }
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/werk\/([a-z0-9-]{3,80})$/))) { await env.AUTOREN.delete("werkpub:" + m[1]); return json(req, { ok: true }); }
         if (req.method === "GET" && p === "/admin/kommentare") {
           const out = [];
           for (const key of (await env.AUTOREN.list({ prefix: "kom:" })).keys) {

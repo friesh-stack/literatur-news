@@ -712,7 +712,12 @@
 "aa_st_url": "Link zum Weiterlesen gegen Betrag (Ihr Bezahl- oder Shop-Link, z. B. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Ist der letzte Teil kostenpflichtig, veröffentlichen wir nur den Text bis zum zweiten Knopf. Der Rest bleibt bei Ihnen.",
 "aa_vid_h": "Kurzvideo (optional)",
-"aa_vid_l": "Link zu Ihrem Video oder Short auf YouTube oder Vimeo"
+"aa_vid_l": "Link zu Ihrem Video oder Short auf YouTube oder Vimeo",
+"f_voll": "Ganzer Text (optional, bis 12 000 Zeichen)",
+"f_voll_ph": "Hier können Sie Ihre ganze Geschichte, Ihre Gedichte oder ein längeres Kapitel einfügen.",
+"fm_sent": "Danke! Ihr Beitrag ist bei uns angekommen. Nach der Prüfung erscheint er auf der Seite.",
+"fm_toomany": "Heute wurden von Ihrem Anschluss schon drei Beiträge gesendet. Bitte morgen wieder.",
+"fm_err_long": "Das Senden hat gerade nicht geklappt. Bitte versuchen Sie es in ein paar Minuten noch einmal – Ihr Text bleibt hier gespeichert."
 },
 "en": {
 "n_heute": "Today",
@@ -1533,7 +1538,12 @@
 "aa_st_url": "Link for paid reading (your payment or shop link, e.g. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "If the last part is paid, we only publish the text up to the second button. The rest stays with you.",
 "aa_vid_h": "Short video (optional)",
-"aa_vid_l": "Link to your video or short on YouTube or Vimeo"
+"aa_vid_l": "Link to your video or short on YouTube or Vimeo",
+"f_voll": "Full text (optional, up to 12,000 characters)",
+"f_voll_ph": "Paste your whole story, your poems or a longer chapter here.",
+"fm_sent": "Thank you! Your entry has reached us. It will appear on the site once reviewed.",
+"fm_toomany": "Three entries have already been sent from your connection today. Please try again tomorrow.",
+"fm_err_long": "Sending didn’t work just now. Please try again in a few minutes – your text stays saved here."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2354,7 +2364,12 @@
 "aa_st_url": "Link per la lettura a pagamento (il vostro link di pagamento, ad es. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Se l’ultima parte è a pagamento, pubblichiamo solo il testo fino al secondo pulsante. Il resto resta a voi.",
 "aa_vid_h": "Video breve (facoltativo)",
-"aa_vid_l": "Link al vostro video o short su YouTube o Vimeo"
+"aa_vid_l": "Link al vostro video o short su YouTube o Vimeo",
+"f_voll": "Testo completo (facoltativo, fino a 12.000 caratteri)",
+"f_voll_ph": "Incolla qui la tua storia intera, le tue poesie o un capitolo più lungo.",
+"fm_sent": "Grazie! Il tuo contributo è arrivato. Dopo la verifica comparirà sul sito.",
+"fm_toomany": "Oggi dalla tua connessione sono già stati inviati tre contributi. Riprova domani.",
+"fm_err_long": "L’invio non è riuscito. Riprova tra qualche minuto: il tuo testo resta salvato qui."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3175,7 +3190,12 @@
 "aa_st_url": "Lien pour la lecture payante (votre lien de paiement, p. ex. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Si la dernière partie est payante, nous ne publions le texte que jusqu’au deuxième bouton. Le reste reste chez vous.",
 "aa_vid_h": "Courte vidéo (facultatif)",
-"aa_vid_l": "Lien vers votre vidéo ou short sur YouTube ou Vimeo"
+"aa_vid_l": "Lien vers votre vidéo ou short sur YouTube ou Vimeo",
+"f_voll": "Texte complet (facultatif, jusqu’à 12 000 caractères)",
+"f_voll_ph": "Collez ici votre histoire entière, vos poèmes ou un chapitre plus long.",
+"fm_sent": "Merci ! Votre contribution nous est parvenue. Elle apparaîtra sur le site après vérification.",
+"fm_toomany": "Trois contributions ont déjà été envoyées aujourd’hui depuis votre connexion. Réessayez demain.",
+"fm_err_long": "L’envoi n’a pas fonctionné. Réessayez dans quelques minutes – votre texte reste enregistré ici."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3996,7 +4016,12 @@
 "aa_st_url": "Enlace para la lectura de pago (tu enlace de pago, p. ej. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Si la última parte es de pago, solo publicamos el texto hasta el segundo botón. El resto se queda contigo.",
 "aa_vid_h": "Vídeo corto (opcional)",
-"aa_vid_l": "Enlace a tu vídeo o short en YouTube o Vimeo"
+"aa_vid_l": "Enlace a tu vídeo o short en YouTube o Vimeo",
+"f_voll": "Texto completo (opcional, hasta 12 000 caracteres)",
+"f_voll_ph": "Pega aquí tu historia completa, tus poemas o un capítulo más largo.",
+"fm_sent": "¡Gracias! Hemos recibido tu aportación. Aparecerá en la página tras revisarla.",
+"fm_toomany": "Hoy ya se han enviado tres aportaciones desde tu conexión. Vuelve a intentarlo mañana.",
+"fm_err_long": "El envío no ha funcionado. Inténtalo en unos minutos; tu texto queda guardado aquí."
 },
 "da": {
 "n_heute": "I dag",
@@ -4817,7 +4842,12 @@
 "aa_st_url": "Link til betalt læsning (dit betalingslink, fx Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Er sidste del betalt, offentliggør vi kun teksten frem til anden knap. Resten bliver hos dig.",
 "aa_vid_h": "Kort video (valgfri)",
-"aa_vid_l": "Link til din video eller short på YouTube eller Vimeo"
+"aa_vid_l": "Link til din video eller short på YouTube eller Vimeo",
+"f_voll": "Hele teksten (valgfri, op til 12.000 tegn)",
+"f_voll_ph": "Indsæt hele din historie, dine digte eller et længere kapitel her.",
+"fm_sent": "Tak! Dit bidrag er modtaget. Det vises på siden, når det er gennemgået.",
+"fm_toomany": "Der er allerede sendt tre bidrag fra din forbindelse i dag. Prøv igen i morgen.",
+"fm_err_long": "Afsendelsen lykkedes ikke lige nu. Prøv igen om et par minutter – din tekst er gemt her."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5638,7 +5668,12 @@
 "aa_st_url": "Länk för betald läsning (din betallänk, t.ex. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Är sista delen betald publicerar vi bara texten fram till andra knappen. Resten stannar hos dig.",
 "aa_vid_h": "Kort video (valfritt)",
-"aa_vid_l": "Länk till din video eller short på YouTube eller Vimeo"
+"aa_vid_l": "Länk till din video eller short på YouTube eller Vimeo",
+"f_voll": "Hela texten (valfritt, upp till 12 000 tecken)",
+"f_voll_ph": "Klistra in hela din berättelse, dina dikter eller ett längre kapitel här.",
+"fm_sent": "Tack! Ditt bidrag har kommit fram. Det visas på sidan när det har granskats.",
+"fm_toomany": "Tre bidrag har redan skickats från din anslutning i dag. Försök igen i morgon.",
+"fm_err_long": "Det gick inte att skicka just nu. Försök igen om några minuter – din text finns kvar här."
 },
 "no": {
 "n_heute": "I dag",
@@ -6459,6 +6494,11 @@
 "aa_st_url": "Lenke for betalt lesing (betalingslenken din, f.eks. Payhip, Gumroad, PayPal)",
 "aa_st_hint": "Er siste del betalt, publiserer vi bare teksten fram til andre knapp. Resten blir hos deg.",
 "aa_vid_h": "Kort video (valgfritt)",
-"aa_vid_l": "Lenke til videoen eller shorten din på YouTube eller Vimeo"
+"aa_vid_l": "Lenke til videoen eller shorten din på YouTube eller Vimeo",
+"f_voll": "Hele teksten (valgfritt, opptil 12 000 tegn)",
+"f_voll_ph": "Lim inn hele historien, diktene dine eller et lengre kapittel her.",
+"fm_sent": "Takk! Bidraget ditt er mottatt. Det vises på siden når det er gjennomgått.",
+"fm_toomany": "Det er allerede sendt tre bidrag fra tilkoblingen din i dag. Prøv igjen i morgen.",
+"fm_err_long": "Sendingen fungerte ikke akkurat nå. Prøv igjen om noen minutter – teksten din er lagret her."
 }
 }
