@@ -8,13 +8,13 @@
   const safe = u => /^https:\/\//i.test(String(u || "")) ? String(u) : "";
 
   function schneiden(text, n) {
-    const abs = String(text || "").split(/\n+/).map(a => a.trim()).filter(Boolean);
+    const abs = String(text || "").replace(/\r/g, "").split(/\n\s*\n/).map(a => a.trim()).filter(Boolean);
     const out = []; let z = 0, gekuerzt = false;
     for (const a of abs) {
-      const w = a.split(/\s+/);
-      if (z + w.length <= n) { out.push(a); z += w.length; continue; }
+      const w = a.split(/[ \t]+|(?<=\n)/).filter(Boolean), wz = a.split(/\s+/).length;
+      if (z + wz <= n) { out.push(a); z += wz; continue; }
       const rest = n - z;
-      if (rest > 0) out.push(w.slice(0, rest).join(" ") + " …");
+      if (rest > 0) { const t = a.split(/(\s+)/); let c = 0, o = ""; for (const x of t) { if (/\S/.test(x)) { if (c >= rest) break; c++; } o += x; } out.push(o.trim() + " …"); }
       gekuerzt = true; break;
     }
     return { abs: out, gekuerzt };
@@ -57,7 +57,7 @@
         knopf = `<a class="btn gold st-more" href="${esc(rest.url)}" target="_blank" rel="noopener">${esc(rest.preis ? t("st_paid", { p: rest.preis }) : t("st_paid0"))}</a>`;
       }
       const sichtbar = abs.join("\n");
-      el.innerHTML = abs.map(a => `<p>${esc(a)}</p>`).join("") +
+      el.innerHTML = abs.map(a => `<p>${esc(a).replace(/\n/g, "<br>")}</p>`).join("") +
         `<div class="st-acts">${knopf}${window.speechSynthesis ? `<button type="button" class="btn ghost st-voice">🔊 ${esc(t("st_listen"))}</button>` : ""}</div>`;
       const b = el.querySelector("[data-st]");
       if (b) b.addEventListener("click", () => { stufe++; zeigen(); });

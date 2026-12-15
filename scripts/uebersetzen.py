@@ -45,7 +45,7 @@ def sammeln():
         for x in o.get("termine", []) or []:
             add(x.get("titel"), sp)
     for w in laden("werke.json", {}).get("werke", []):
-        for f in ("art", "titel", "satz", "text", "autor"):
+        for f in ("art", "titel", "satz", "text", "autor", "volltext"):
             add(w.get(f), "de")
     for a in laden("autoren.json", {}).get("autoren", []):
         sp = a.get("sprache") or "de"

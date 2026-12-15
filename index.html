@@ -712,7 +712,7 @@ async function renderWerke(){
   $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk" id="werk-${esc(werkId(x))}">
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
-    <div class="muted small">${esc(teaser(tx(x.volltext||x.text)))}</div>
+    <div class="muted small">${esc(teaser(tx(x.text||x.volltext)))}</div>
     <a class="btn ghost wmore" href="werk.html?id=${encodeURIComponent(werkId(x))}">${esc(t("st_more"))} →</a>
     <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div>
     <div class="kom" data-werk="${esc(werkId(x))}"></div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;

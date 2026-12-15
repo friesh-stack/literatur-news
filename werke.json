@@ -8,7 +8,12 @@
    "ort": "Rügen",
    "satz": "Der Wind kannte jedes Fenster im Haus beim Namen.",
    "text": "Eine Familie kehrt nach Jahren in das Ferienhaus der Großeltern zurück – und findet Briefe, die niemand lesen sollte.",
-   "link": ""
+   "link": "",
+   "volltext": "Der Schlüssel lag noch immer unter dem dritten Stein links vom Gartentor. Marlene hielt ihn in der Hand und wunderte sich, wie leicht er war, nach all den Jahren.\n\nDas Haus stand hinter den Dünen, als hätte es sich vor dem Meer ein wenig versteckt. Die Fensterläden waren grau geworden, der Lack an der Tür blätterte, aber das Reetdach trug noch die Form, die sie aus jedem Sommer ihrer Kindheit kannte.\n\n„Hier hat Oma gewohnt?“, fragte Jonas, der neben ihr fror und so tat, als würde er nicht frieren.\n\n„Hier haben wir alle gewohnt. Jeden August.“\n\nDrinnen roch es nach kaltem Holz und Salz. Auf dem Küchentisch stand eine Teekanne, als sei jemand nur kurz hinausgegangen. Marlene öffnete die Fenster, eins nach dem anderen, und der Wind kam herein, als hätte er gewartet. Er kannte jedes Fenster im Haus beim Namen.\n\nIm Schlafzimmer unter der Schräge fand Jonas den Koffer. Braunes Leder, zwei Schnallen, ein Aufkleber von einer Fähre, die es längst nicht mehr gab.\n\n„Mama, da sind Briefe drin. Ganz viele.“\n\nMarlene setzte sich auf die Bettkante. Auf dem obersten Umschlag stand in der Schrift ihrer Großmutter: Nicht öffnen, bevor das Haus verkauft ist.\n\nDraußen schlug das Meer gegen den Strand, gleichmäßig, geduldig.\n\n„Wir verkaufen es nicht“, sagte sie.",
+   "stufen": [
+    60,
+    350
+   ]
   },
   {
    "art": "Gedichte",
@@ -17,7 +22,12 @@
    "ort": "Burano",
    "satz": "Die Häuser tragen ihre Farben wie Antworten aufs Grau.",
    "text": "Kurze Gedichte über Wasser, Licht und die bunten Fassaden einer kleinen Insel.",
-   "link": ""
+   "link": "",
+   "volltext": "Morgen auf Burano\n\nBevor die Boote kommen,\ngehört die Insel den Möwen\nund einer Frau mit Besen,\ndie das Licht vom Pflaster fegt.\n\nEin Fischer zählt die Netze,\nder Kanal zählt die Häuser:\ngelb, rot, ein Blau,\ndas sich in Grün verliebt hat.\n\nFarben\n\nDie Häuser tragen ihre Farben\nwie Antworten aufs Grau.\nWer im Nebel heimkehrt,\nerkennt sein Fenster\nan einem Streifen Ocker,\nan einer Tür in Türkis.\n\nSo hält die Insel zusammen,\nwas das Wasser trennt:\njedes Haus ein Satz,\ndie Gasse ein Gedicht.\n\nSpitze\n\nAm Fenster klöppelt eine Alte,\nFaden um Faden, Stunde um Stunde.\nWas sie knüpft, ist so leicht,\ndass man das Wasser hindurch sieht.\n\nIch frage, wie lange.\nSie lacht und zeigt aufs Meer:\nSo lange wie die Wellen\nfür einen Stein.\n\nMittag\n\nDie Touristen kommen in Wellen,\nfotografieren die Farben\nund gehen wieder,\nohne den Faden zu sehen,\nder alles zusammenhält:\neine Wäscheleine von Haus zu Haus,\nan der Hemd und Himmel trocknen.\n\nAbend\n\nDas letzte Vaporetto\nnimmt die Stimmen mit.\nZurück bleibt das Plätschern,\nein Hund, ein offenes Fenster,\nund auf dem Kanal\ndas ganze Licht des Tages,\nnoch einmal, verkehrt herum.",
+   "stufen": [
+    60,
+    350
+   ]
   },
   {
    "art": "Lesung",
@@ -26,7 +36,12 @@
    "ort": "Thiessow",
    "satz": "",
    "text": "Offener Leseabend: Jede und jeder bringt eine Geschichte vom Meer mit.",
-   "link": ""
+   "link": "",
+   "volltext": "Einmal im Monat, wenn die Abende lang werden, treffen wir uns im Gemeinderaum am Hafen. Der Kamin brennt, es gibt Tee mit Sanddorn und Kuchen, den immer jemand mitbringt. Jede und jeder darf eine Geschichte vom Meer vorlesen – selbst geschrieben, erinnert oder aus einem Buch, das man liebt. Niemand muss etwas können, alle dürfen zuhören.\n\nZum Hineinlesen, eine Geschichte vom letzten Abend:\n\nMein Großvater fuhr jeden Morgen um vier hinaus, auch im Winter. Ich durfte einmal mit, da war ich neun. Er sagte die ganze Fahrt kein Wort, nur einmal, als die Sonne über dem Bodden aufging, nahm er die Mütze ab. Ich habe ihn später gefragt, warum. „Damit sie weiß, dass ich sie gesehen habe“, sagte er.\n\nWir fingen an diesem Morgen fast nichts. Auf dem Rückweg drückte er mir das Ruder in die Hand und ließ mich steuern, bis die Mole kam. Zu Hause erzählte er der Großmutter, ich hätte das Boot ganz allein heimgebracht.\n\nSeitdem nehme ich auch die Mütze ab, wenn die Sonne aufgeht. Meistens sieht es keiner.\n\nWer mag, bringt beim nächsten Mal seine eigene Geschichte mit. Der Eintritt ist frei.",
+   "stufen": [
+    60,
+    350
+   ]
   }
  ]
 }
