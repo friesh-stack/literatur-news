@@ -8,6 +8,7 @@
 <link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/">
 <link rel="alternate" hreflang="de" href="https://db2r.de/">
 <link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/">
+<link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/">
 <link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/">
 <link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/">
 <link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
@@ -611,7 +612,7 @@ let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
 /* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
-const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["dk-b2r.dk","DK"],["se-b2r.com","SE"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
+const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["ch-b2r.ch","CH"],["dk-b2r.dk","DK"],["se-b2r.com","SE"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
   const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
   if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
@@ -922,7 +923,7 @@ function renderBest(){
   $("#bestNote").textContent=t(BFILES[SITE.land]?"best_note_int":"best_note");
   renderEU();
   const ol=LAENDER_SEITEN.filter(([d,c])=>d!==SITE.host&&!(SITE.land===null&&c==="DE"));
-  $("#otherLists").innerHTML=ol.length?`${esc(t("ol_h"))} `+ol.map(([d,c])=>`<a href="https://${d}/#bestseller" hreflang="${c==="GB"?"en-GB":c==="US"?"en-US":c==="DK"?"da":c==="SE"?"sv":"de"}">${flagOf(d)} ${esc(landName(c))}</a>`).join("")+` <a href="#domainliste">${esc(t("ol_more"))} ↓</a>`:"";
+  $("#otherLists").innerHTML=ol.length?`${esc(t("ol_h"))} `+ol.map(([d,c])=>`<a href="https://${d}/#bestseller" hreflang="${c==="GB"?"en-GB":c==="US"?"en-US":c==="DK"?"da":c==="SE"?"sv":c==="CH"?"de-CH":"de"}">${flagOf(d)} ${esc(landName(c))}</a>`).join("")+` <a href="#domainliste">${esc(t("ol_more"))} ↓</a>`:"";
   if(!$("#katBar"))return;
   const b=BUCH.buecher||[];
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
