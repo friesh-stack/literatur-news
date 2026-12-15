@@ -73,7 +73,7 @@ footer{max-width:860px;margin:0 auto;padding:0 max(4vw,14px) 40px;font-size:14px
     </form>
   </section>
 </main>
-<footer><a href="./">Lesezeichen</a> · <a href="feed.xml">RSS</a> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut · friesh@gmx.de · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a><div class="lzsites" style="margin-top:8px;font-size:13px"><a href="https://eu-b2r.com/" hreflang="x-default">🇪🇺 eu-b2r.com</a> · <a href="https://db2r.de/" hreflang="de">🇩🇪 db2r.de</a> · <a href="https://at-b2r.at/" hreflang="de-AT">🇦🇹 at-b2r.at</a> · <a href="https://dk-b2r.dk/" hreflang="da-DK">🇩🇰 dk-b2r.dk</a> · <a href="https://uk-b2r.com/" hreflang="en-GB">🇬🇧 uk-b2r.com</a> · <a href="https://us-b2r.com/" hreflang="en-US">🇺🇸 us-b2r.com</a></div></footer>
+<footer><a href="./">Lesezeichen</a> · <a href="feed.xml">RSS</a> · Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut · friesh@gmx.de · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a><div class="lzsites" style="margin-top:8px;font-size:13px"><a href="https://eu-b2r.com/" hreflang="x-default">🇪🇺 eu-b2r.com</a> · <a href="https://db2r.de/" hreflang="de">🇩🇪 db2r.de</a> · <a href="https://at-b2r.at/" hreflang="de-AT">🇦🇹 at-b2r.at</a> · <a href="https://dk-b2r.dk/" hreflang="da-DK">🇩🇰 dk-b2r.dk</a> · <a href="https://se-b2r.com/" hreflang="sv-SE">🇸🇪 se-b2r.com</a> · <a href="https://uk-b2r.com/" hreflang="en-GB">🇬🇧 uk-b2r.com</a> · <a href="https://us-b2r.com/" hreflang="en-US">🇺🇸 us-b2r.com</a></div></footer>
 <script src="partner.js"></script>
 <script>
 {
@@ -84,7 +84,8 @@ const LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv
 const LAND_OF={de:"DE",it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO",en:"GB"};
 const h0=location.hostname.toLowerCase().replace(/^www\./,""),m0=h0.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
 const TL={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
-const SITE=m0&&TL[m0[2]]?{land:TL[m0[2]][0],lang:TL[m0[2]][1]}:{land:null,lang:null};
+const PX={"uk-":["GB","en"],"us-":["US","en"],"se-":["SE","sv"]};
+const SITE=m0&&TL[m0[2]]?{land:TL[m0[2]][0],lang:TL[m0[2]][1]}:m0&&PX[m0[1]]?{land:PX[m0[1]][0],lang:PX[m0[1]][1]}:{land:null,lang:null};
 if(m0)$("#dm").innerHTML=`<b>${esc(m0[1])}</b>b2r<b>.${esc(m0[2])}</b>`;
 let I18N={},LANG="de",BUCH={buecher:[]},NEWS={meldungen:[]},AUT={autoren:[]};const ORIG={};
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
@@ -132,9 +133,9 @@ function mailHtml(){
   return h}
 $("#copyHtml").addEventListener("click",async()=>{const h=mailHtml();try{await navigator.clipboard.writeText(h);$("#copyMsg").textContent=t("wb_copied")}catch(e){const ta=document.createElement("textarea");ta.value=h;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("#copyMsg").textContent=t("wb_copied")}catch(err){}ta.remove()}});
 (async()=>{
-  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(({"uk-":"buecher_gb.json","us-":"buecher_us.json","at-":"buecher_at.json","dk-":"buecher_dk.json"})[m0&&m0[1]]||"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
+  [I18N,BUCH,NEWS,AUT]=await Promise.all([load("i18n.json",{}),load(({"uk-":"buecher_gb.json","us-":"buecher_us.json","at-":"buecher_at.json","dk-":"buecher_dk.json","se-":"buecher_se.json"})[m0&&m0[1]]||"buecher.json",{buecher:[]}),load("news.json",{meldungen:[]}),load("autoren.json",{autoren:[]}),Partner.load()]);UE=await load("uebersetzung.json",{t:{}});
   NEWS.meldungen=NEWS.meldungen||[];
-  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();const saved=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})();
   const nav=(navigator.language||"de").slice(0,2).toLowerCase(),n2=nav==="nb"||nav==="nn"?"no":nav;
   LANG=saved||SITELANG;$("#langSel").value=LANG;
   $("#admin").hidden=new URLSearchParams(location.search).get("versand")!=="1";
@@ -144,6 +145,6 @@ $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage
 document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:"friesh@gmx.de"}));
 }
 </script>
-<script>(function(){var h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),d=document.getElementById("dm");if(!d)return;var F={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"};if(m)d.innerHTML="<b>"+m[1]+"</b>b2r<b>."+m[2]+"</b>";d.insertAdjacentHTML("beforeend",' <span class="fl" aria-hidden="true">'+(F[h]||"🇪🇺")+"</span>")})()</script>
+<script>(function(){var h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),d=document.getElementById("dm");if(!d)return;var F={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"};if(m)d.innerHTML="<b>"+m[1]+"</b>b2r<b>."+m[2]+"</b>";d.insertAdjacentHTML("beforeend",' <span class="fl" aria-hidden="true">'+(F[h]||"🇪🇺")+"</span>")})()</script>
 </body>
 </html>

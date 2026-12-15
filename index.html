@@ -9,6 +9,7 @@
 <link rel="alternate" hreflang="de" href="https://db2r.de/">
 <link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/">
 <link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/">
+<link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/">
 <link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
 <link rel="alternate" hreflang="en-US" href="https://us-b2r.com/">
 <link rel="alternate" type="application/rss+xml" title="Lesezeichen" href="feed.xml">
@@ -610,11 +611,11 @@ let I18N={},LANG="de";
 const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
 const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
 /* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
-const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["dk-b2r.dk","DK"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
+const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["dk-b2r.dk","DK"],["se-b2r.com","SE"],["uk-b2r.com","GB"],["us-b2r.com","US"]];
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
   const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
   if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
-  const PRE={"uk-":["GB","en"],"us-":["US","en"],"ca-":["CA","en"],"au-":["AU","en"],"fi-":["FI","en"]};
+  const PRE={"uk-":["GB","en"],"us-":["US","en"],"ca-":["CA","en"],"au-":["AU","en"],"fi-":["FI","en"],"se-":["SE","sv"]};
   if(m&&PRE[m[1]])return{host:h,pre:m[1],tld:"."+m[2],land:PRE[m[1]][0],lang:PRE[m[1]][1]};
   return{host:"eu-b2r.com",pre:"eu-",tld:".com",land:null,lang:null}})();
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
@@ -731,7 +732,7 @@ $("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"
 $("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
 gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
 
-const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
+const DFLAG={"db2r.de":"🇩🇪","at-b2r.at":"🇦🇹","dk-b2r.dk":"🇩🇰","se-b2r.com":"🇸🇪","uk-b2r.com":"🇬🇧","us-b2r.com":"🇺🇸"},flagOf=h=>DFLAG[h]||"🇪🇺";
 function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
 function siteBrand(){
   $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld)+` <span class="fl" aria-hidden="true">${flagOf(SITE.host)}</span>`;ofMail();
@@ -744,7 +745,7 @@ function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTerm
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
-  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&T[m[2]]||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
+  const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
   if(SITE.land&&store.get("land",null)==null)land=SITE.land;
   else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
   siteBrand();
@@ -761,7 +762,7 @@ $("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage
 /* Karte (OpenStreetMap + Overpass) */
 const MC={lib:"#1f6fb2",shop:"#17423b",anti:"#c27c0e"};
 const CITIES=[["Hamburg",53.551,9.993],["Oldenburg",53.143,8.214],["Rügen",54.37,13.5],["Berlin",52.52,13.405],["München",48.137,11.575],["Wien",48.208,16.373],["Zürich",47.377,8.54],["Venezia",45.438,12.335],["Roma",41.903,12.496],["Paris",48.857,2.352],["Madrid",40.417,-3.704],["København",55.676,12.568],["Stockholm",59.329,18.069],["Oslo",59.914,10.752],["London",51.507,-0.128],["Bruxelles",50.847,4.357],["New York",40.758,-73.986]];
-const SITE_CITY={AT:"Wien",GB:"London",US:"New York",DK:"København"}[SITE.land]||(SITE.land?null:"Bruxelles");
+const SITE_CITY={AT:"Wien",GB:"London",US:"New York",DK:"København",SE:"Stockholm"}[SITE.land]||(SITE.land?null:"Bruxelles");
 if(SITE_CITY){const i=CITIES.findIndex(c=>c[0]===SITE_CITY);if(i>0)CITIES.unshift(CITIES.splice(i,1)[0])}
 const START={de:0,en:14,it:7,fr:9,es:10,da:11,sv:12,no:13};
 let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true,term:true,cafe:true},mData=[],mTimer=null,mReq=0;
@@ -911,7 +912,7 @@ loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList"
 /* Bestseller */
 const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
 let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
-const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json"},BFILE=BFILES[SITE.land]||"buecher.json";
+const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json",SE:"buecher_se.json"},BFILE=BFILES[SITE.land]||"buecher.json";
 const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
 function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
   const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
@@ -921,7 +922,7 @@ function renderBest(){
   $("#bestNote").textContent=t(BFILES[SITE.land]?"best_note_int":"best_note");
   renderEU();
   const ol=LAENDER_SEITEN.filter(([d,c])=>d!==SITE.host&&!(SITE.land===null&&c==="DE"));
-  $("#otherLists").innerHTML=ol.length?`${esc(t("ol_h"))} `+ol.map(([d,c])=>`<a href="https://${d}/#bestseller" hreflang="${c==="GB"?"en-GB":c==="US"?"en-US":c==="DK"?"da":"de"}">${flagOf(d)} ${esc(landName(c))}</a>`).join("")+` <a href="#domainliste">${esc(t("ol_more"))} ↓</a>`:"";
+  $("#otherLists").innerHTML=ol.length?`${esc(t("ol_h"))} `+ol.map(([d,c])=>`<a href="https://${d}/#bestseller" hreflang="${c==="GB"?"en-GB":c==="US"?"en-US":c==="DK"?"da":c==="SE"?"sv":"de"}">${flagOf(d)} ${esc(landName(c))}</a>`).join("")+` <a href="#domainliste">${esc(t("ol_more"))} ↓</a>`:"";
   if(!$("#katBar"))return;
   const b=BUCH.buecher||[];
   $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
