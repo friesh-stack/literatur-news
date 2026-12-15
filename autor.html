@@ -72,6 +72,7 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
+<style>.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.st-acts .btn{cursor:pointer}</style>
 </head>
 <body>
 <header class="top">
@@ -89,6 +90,7 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 <dialog id="demoDlg"><h3 style="margin-bottom:10px"><span data-i18n="ap_demo_h">So funktioniert der E-Book-Kauf</span></h3><p><span data-i18n="ap_demo_t">Auf einer echten Autorenseite führt dieser Knopf zu Ihrem eigenen Bezahllink, z. B. bei Payhip, Gumroad, Digistore24 oder PayPal. Nach der Zahlung erhalten Leserinnen und Leser sofort den Download.</span></p><form method="dialog"><button class="btn gold">OK</button></form></dialog>
 <footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a><div class="lzsites" style="margin-top:8px;font-size:13px"><a href="https://eu-b2r.com/" hreflang="x-default"><img class='flg' src='/flags/eu.svg' alt='' width='18' height='12'> eu-b2r.com</a> · <a href="https://db2r.de/" hreflang="de"><img class='flg' src='/flags/de.svg' alt='' width='18' height='12'> db2r.de</a> · <a href="https://at-b2r.at/" hreflang="de-AT"><img class='flg' src='/flags/at.svg' alt='' width='18' height='12'> at-b2r.at</a> · <a href="https://ch-b2r.ch/" hreflang="de-CH"><img class='flg' src='/flags/ch.svg' alt='' width='18' height='12'> ch-b2r.ch</a> · <a href="https://dk-b2r.dk/" hreflang="da-DK"><img class='flg' src='/flags/dk.svg' alt='' width='18' height='12'> dk-b2r.dk</a> · <a href="https://se-b2r.com/" hreflang="sv-SE"><img class='flg' src='/flags/se.svg' alt='' width='18' height='12'> se-b2r.com</a> · <a href="https://uk-b2r.com/" hreflang="en-GB"><img class='flg' src='/flags/gb.svg' alt='' width='18' height='12'> uk-b2r.com</a> · <a href="https://us-b2r.com/" hreflang="en-US"><img class='flg' src='/flags/us.svg' alt='' width='18' height='12'> us-b2r.com</a></div></div></footer>
 <script src="partner.js"></script>
+<script src="stufen.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -125,13 +127,19 @@ function one(x,wi){
   const facts=[[t("ap_f_art"),b.art],[t("ap_f_jahr"),b.jahr],[t("ap_f_seiten"),b.seiten],[t("ap_f_verlag"),b.verlag],["ISBN",b.isbn]].filter(f=>f[1]);
   const probe=b.leseprobe?String(b.leseprobe).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join(""):"";
   const others=ws.map((w,i)=>[w,i]).filter(([w,i])=>w!==b);
-  $("#out").innerHTML=`<div class="cols"><div class="sec">${b.beschreibung||b.text?`<h2>${esc(t("ap_story"))}</h2>${String(b.beschreibung||b.text).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}`:""}${b.satz?`<blockquote class="quote">„${esc(b.satz)}“</blockquote>`:""}${probe?`<h2 style="margin-top:28px">${esc(t("ap_sample_read"))}</h2><div class="probe">${probe}</div>`:""}</div>
+  $("#out").innerHTML=`<div class="cols"><div class="sec">${b.beschreibung||b.text?`<h2>${esc(t("ap_story"))}</h2>${String(b.beschreibung||b.text).split(/\n+/).map(p=>`<p>${esc(p)}</p>`).join("")}`:""}${b.satz?`<blockquote class="quote">„${esc(b.satz)}“</blockquote>`:""}${probe?`<h2 style="margin-top:28px">${esc(t("ap_sample_read"))}</h2><div class="probe" id="probeBox"></div>`:""}${b.video?`<div class="vidbox" id="vidBox"><button type="button" class="btn ghost" id="vidBtn">▶ ${esc(t("st_video"))}</button><p class="small muted">${esc(t("st_video_note"))}</p></div>`:""}</div>
   <aside class="aside">${facts.length?`<div class="box"><h3>${esc(t("ap_f_h"))}</h3><dl class="facts">${facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>`:""}
   <div class="box" id="ueber"><h3>${esc(t("ap_about"))}</h3>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p style="margin:0 0 10px">${esc(x.bio||x.kurz||"")}</p>${safeUrl(x.web)?`<a href="${esc(x.web)}" target="_blank" rel="noopener">${esc(x.web.replace(/^https:\/\//,""))}</a>`:""}${x.ki?`<p class="ki">✨ ${esc(t("ap_ki"))}</p>`:""}</div></aside></div>
   ${others.length?`<section class="sec" style="margin-top:36px"><h2>${esc(t("ap_more"))}</h2><div class="more">${others.map(([w,i])=>`<a class="card" href="autor.html?id=${encodeURIComponent(x.id)}&w=${i}">${cover(w,x.name,true)}<div>${w.art?`<span class="tag">${esc(w.art)}</span>`:""}<h3>${esc(w.titel)}</h3><span class="small">${esc(w.status||w.jahr||"")}</span></div></a>`).join("")}</div></section>`:""}
   ${extras(x)}
   ${cta()}${meldenLink(x)}`;
   bindExtras(x);
+  const vb=$("#vidBtn");if(vb)vb.addEventListener("click",()=>{const u=String(b.video);let src="";let m;
+    if((m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{6,})/)))src="https://www.youtube-nocookie.com/embed/"+m[1]+"?autoplay=1";
+    else if((m=u.match(/vimeo\.com\/(\d+)/)))src="https://player.vimeo.com/video/"+m[1]+"?autoplay=1&dnt=1";
+    if(!src){window.open(u,"_blank","noopener");return}
+    const short=/shorts\//.test(u);$("#vidBox").innerHTML=`<iframe src="${src}" style="width:100%;${short?"max-width:360px;aspect-ratio:9/16":"aspect-ratio:16/9"};border:0;border-radius:14px" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`});
+  const pb=$("#probeBox");if(pb&&window.Stufen)Stufen.render(pb,b.leseprobe,{stufen:b.stufen,rest:b.rest,volltextGekuerzt:!!b.gekuerzt,t,lang:LANG});
   const d=$("#demoBtn");if(d)d.addEventListener("click",()=>{try{$("#demoDlg").showModal()}catch(e){$("#demoDlg").setAttribute("open","")}});
   window.scrollTo(0,0);
 }

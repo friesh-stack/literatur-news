@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="de">
-<head><script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<head><script src="stufen.js"></script>
+<script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Autoren-App – Lesezeichen</title>
@@ -218,6 +219,18 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <label class="f"><span data-i18n="aa_w_besch">Ausführliche Beschreibung</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
     <label class="f"><span data-i18n="aa_w_satz">Lieblingssatz</span> <input data-w="satz" maxlength="240"></label>
     <label class="f"><span data-i18n="aa_w_probe2">Leseprobe (max. 12 000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="12000"></textarea></label>
+    <h3 style="margin-top:16px">📖 <span data-i18n="aa_st_h">„Weiterlesen“-Knöpfe</span></h3>
+    <p class="muted small"><span data-i18n="aa_st_p">Leserinnen und Leser sehen zuerst den Anfang Ihrer Leseprobe und öffnen den Rest Schritt für Schritt. Legen Sie fest, wann der Knopf „Weiterlesen“ erscheint – und ob der letzte Teil frei oder gegen einen Betrag zu lesen ist.</span></p>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_st_1">Erster Knopf nach</span> <select data-w="st1"><option value="">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
+      <label class="f"><span data-i18n="aa_st_2">Zweiter Knopf nach</span> <select data-w="st2"><option value="">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">kein zweiter Knopf</option></select></label>
+      <label class="f"><span data-i18n="aa_st_rest">Der letzte Teil ist</span> <select data-w="restArt"><option value="" data-i18n="aa_st_frei">frei lesbar</option><option value="bezahlt" data-i18n="aa_st_bez">gegen Betrag lesbar</option></select></label>
+      <label class="f"><span data-i18n="aa_w_preis">Preis</span> <input data-w="restPreis" placeholder="1,99 €"></label>
+    </div>
+    <label class="f"><span data-i18n="aa_st_url">Link zum Weiterlesen gegen Betrag (Ihr Bezahl- oder Shop-Link, z. B. Payhip, Gumroad, PayPal)</span> <input data-w="restUrl" type="url" placeholder="https://"></label>
+    <p class="muted small"><span data-i18n="aa_st_hint">Ist der letzte Teil kostenpflichtig, veröffentlichen wir nur den Text bis zum zweiten Knopf. Der Rest bleibt bei Ihnen.</span></p>
+    <h3 style="margin-top:16px">🎬 <span data-i18n="aa_vid_h">Kurzvideo (optional)</span></h3>
+    <label class="f"><span data-i18n="aa_vid_l">Link zu Ihrem Video oder Short auf YouTube oder Vimeo</span> <input data-w="video" type="url" placeholder="https://youtube.com/shorts/…"></label>
     <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Bestell-Links</span></h3>
     <div class="two">
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s1n" placeholder="Amazon"></label><label class="f">Link <input data-w="s1u" type="url" placeholder="https://"></label>
@@ -449,7 +462,10 @@ $("#sImp").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)r
 $("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_s_wipe_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_s_wipe"))}</span>`},5000);return}D=blank();try{localStorage.removeItem(KEY)}catch(e){}renderAll();$("#sMsg").textContent=t("aa_s_wiped")});
 
 /* Veröffentlichen: nur öffentliche Felder */
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:p.foto||"",ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,leseprobe:w.leseprobe,shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
+function probeStufen(w){const s1=+w.st1||50,s2=w.st2==="0"?0:(+w.st2||300),st=[s1,s2].filter(n=>n>0).sort((a,b)=>a-b),bez=w.restArt==="bezahlt"&&/^https:\/\//i.test(w.restUrl||"");
+  let probe=w.leseprobe||"",gek=false;if(bez&&window.Stufen){const g=st[st.length-1],c=Stufen.schneiden(probe,g);if(c.gekuerzt){probe=c.abs.join("\n\n").replace(/ …$/,"");gek=true}}
+  return{leseprobe:probe,stufen:st,rest:{art:bez?"bezahlt":"frei",preis:bez?(w.restPreis||""):"",url:bez?w.restUrl:""},gekuerzt:gek,video:/^https:\/\/(www\.)?(youtube\.com|youtu\.be|vimeo\.com)\//i.test(w.video||"")?w.video:""}}
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:p.foto||"",ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
