@@ -520,11 +520,10 @@ textarea{resize:vertical;min-height:120px}
       <label class="f"><span data-i18n="f_satz">Lieblingssatz (optional)</span> <input id="fSatz" maxlength="200"></label>
       <label class="f"><span data-i18n="f_link">Link zu Verlag, Shop oder Veranstaltung (optional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="f_ki">KI-Unterstützung</span>
-        <select id="fKi"><option value="Ohne KI geschrieben" data-i18n="o_ohne">Ohne KI geschrieben</option><option value="Mit KI-Unterstützung" data-i18n="o_mit">Mit KI-Unterstützung</option><option value="Keine Angabe" data-i18n="o_keine">Keine Angabe</option></select></label>
+        <select id="fKi"><option value="Keine Angabe" data-i18n="o_keine" selected>Keine Angabe</option><option value="Mit KI-Unterstützung" data-i18n="o_mit">Mit KI-Unterstützung</option></select></label>
       <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="fOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> <span data-i18n="f_ok">Ich habe die Rechte an Text und Angaben und bin einverstanden, dass der Beitrag nach Prüfung veröffentlicht wird.</span></label>
       <div class="acts">
-        <a class="btn gold" id="sendGh" href="#" target="_blank" rel="noopener"><span data-i18n="b_gh">Über GitHub einreichen</span></a>
-        <a class="btn" id="sendMail" href="#"><span data-i18n="b_mail">Per E-Mail senden</span></a>
+        <a class="btn gold" id="sendMail" href="#"><span data-i18n="b_send">Beitrag einreichen</span></a>
         <button class="btn" type="button" id="copyBtn"><span data-i18n="b_copy">Text kopieren</span></button>
       </div>
       <p class="ok" id="fMsg" role="status"></p>
@@ -707,7 +706,7 @@ async function renderWerke(){
 /* Formular */
 const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fSatz","fLink","fKi"];
 $("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
-const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});
+const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});if(!$("#fKi").value)$("#fKi").value="Keine Angabe";
 function text(){const v=id=>$("#"+id).value.trim();
   return `Art: ${v("fArt")}\nName: ${v("fName")}\nOrt: ${v("fOrt")}\nTitel: ${v("fTitel")}\nGattung/Datum: ${v("fGattung")}\nBeschreibung: ${v("fText")}\nLieblingssatz: ${v("fSatz")}\nLink: ${v("fLink")}\nKI-Hilfe: ${v("fKi")}`}
 function valid(){
@@ -715,14 +714,13 @@ function valid(){
   $("#fMsg").textContent=miss.length?t("fm_miss")+miss.join(", "):"";return!miss.length}
 function updLinks(){
   const body=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
-  $("#sendGh").href=`https://github.com/${CFG.repo}/issues/new?labels=werk-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
   $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(body)}`;
   $("#fCount").textContent=$("#fText").value.length+" / 600";
   const d={};F.forEach(id=>d[id]=$("#"+id).value);store.set("draft",d);
 }
 $("#form").addEventListener("input",updLinks);
 $("#form").addEventListener("submit",e=>e.preventDefault());
-["#sendGh","#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent=t("fm_thanks")}));
+["#sendMail"].forEach(s=>$(s).addEventListener("click",e=>{updLinks();if(!valid())e.preventDefault();else $("#fMsg").textContent=t("fm_thanks")}));
 $("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();
 
