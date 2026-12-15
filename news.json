@@ -1,364 +1,436 @@
 {
- "aktualisiert": "2026-12-15T11:10:41.475772+00:00",
+ "aktualisiert": "2026-12-15T17:37:04.803686+00:00",
  "beispiel": false,
  "meldungen": [
-  {
-   "titel": "Spannende Kinderbuch-Lesung mit Markus Theisen in Mendig",
-   "quelle": "Blick aktuell",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORHRSVzFLQ2JDQ005ZzVUZWhMTEwtUllMNmcyclBzN2NjLUJpY0Uwb2o3YmZMaTRyMElOQUJZZDlKSEdndGdZcWo1LURTQmZ4V0pCSXZnWnNvdjgwZXBGNjhWV3VRYXJTYk9JTXVRUzFzc3pvNGM0MU9hRVhlMHE0dHJkMXBld0NEWGxGdE43eHBhYnR1ZGFOS055OWtvU3V6UDB6Q1k1Zw?oc=5",
-   "datum": "2026-12-15T10:57:00+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "„Ein Signal für die Freiheit der Literatur“",
-   "quelle": "SZ.de",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQc0dOZWN1QTZNanV4OEtTUnNkWTFGWnE5aFNuMzR4WWptdWhRWXZvRFhQU1dOU0JGTVJia3JEa2JnOVlUZHhoMHJNYjlmT1dNeWV6V2ZnUzBDYWItRlowR2RlNmRhVXBJUmZIX2VTbzBjeFRZLTAwY3pLOW4zT2dIMmltYTZyUmFBNEQzaFI2M2M5ZGxWTkR5M1hMM2oxOXJCdWdTb3RESC1hOXI4cm9F?oc=5",
-   "datum": "2026-12-15T10:21:05+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Lesung von Manfred Schlüter: „Tanze nachts auf wilden Wellen“",
-   "quelle": "shz",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1BEUmpBMnoxSmtfeU1OYlZlRFE5OU8yekVVeDNIRzZhT0xIa2RhR1dMbWxZOFZ1S2psSmM0amU4WVpscVZqOEE5SEhhTFZZQ09UZFdFNGZ2aWRlbDdERzBhTEstM0wweU9MNUtIeTFKRC1TbTEzVV9fUTdZMmh0eXA5V3didlJpYUNrdVVnUGdzMzlWTlUtWW9nS19aN3BqM3VLbHlRUms0SHNteDd3S2pDbWx6cVQ5ejR0dE83ZGRZLUxt?oc=5",
-   "datum": "2026-12-15T10:05:00+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Schriftsteller „schlug“ Alpinistin: Straße in Seekirchen wieder nicht nach einer Frau benannt",
-   "quelle": "Salzburger Nachrichten",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTl9pZnBEdS1MSlhCVGZ6Wmc1aGZZQy0wUjJ1cXpPU0tuVmJJOVdGaGVtZWNvRkRxV3B0bUZ3UklETkdFWmx3cXN1aXhsNlhGZ1hQTGhjVjFJVmg1TjdrR1NoTVVocFBDVFAtUXJkUlFNUXkxanpqNnAtLUZBc1V2N1dRZ19HbWkzSW41emU5OFNQSzBaTElWaEhZVVU3aTU3OEY4QlBPbXdVQzZjMFdRNmxNWFdUZ1VQcHMwSVAyam9GYXpSUVQ2ekFKM3ItRGE1ajkw?oc=5",
-   "datum": "2026-12-15T09:30:00+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Lutz Seiler: Das tickende Herz (32/36)",
-   "quelle": "rbb | radio3",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS2NMWWRwaVRsc1Z5YnJqcl9ENW9uY3AwVUNxNlZOMjlhbzdOSXBpU2UwT01lMHk0bVFxcVZBS1VCNTMzTDFfVnlwTW1sLW9qMXFkLUxMc3NKY1pGYkxLNG9pdVpOa2t6XzJVTElqWktEdVkyTmQ3SW5uNmgtOFF5Z1daNk13aXlFUFBv?oc=5",
-   "datum": "2026-12-15T09:03:05+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Literatur LIVE und Thalia beenden Zusammenarbeit",
-   "quelle": "Börsenblatt",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1qT3hHQjF6WVpJYUtraU5DOTBUenpGdmNOR3FNV1lJdjRFdHNQZ0J4R2wyVnN5OXZKMWQ5M241M2drM3pOcnRxMmlGYjRYelF5RzdDamozSDh4OTQ5NW4xZWx0clViaU5mVUJ5YTZHRzViVTc3Mk9BdTI4WkhPbUdSWHdPOERnU2lsU1VQbm1TOHg3NTAwbWhUYkRMOERnQ3E2YzJmaw?oc=5",
-   "datum": "2026-12-15T08:47:01+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Trauer um österreichische Schriftstellerin Marie-Thérèse Kerschbaumer",
-   "quelle": "5 Minuten",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNXMzOEVHY24wZEFQa3h6bVcyMFlZekZJN2lsdWl3djVqejVXRy1JdEtmLXhhczNLdHdOZmFXdDVHMV95QXRUOUctUnppQy1BOUIzcHYtR2FzMlItb1I5a2lSSUhBX1dZNTNKSnd4S2xMQ01OR0hFa3lacjhWR3psbUNBT3Jrbm9lUFR2Y2Q1aUxUSVQ0bHdsanJtbkhDM0Z1SmJwalhGQnpvNl91V1Vn?oc=5",
-   "datum": "2026-12-15T08:41:52+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
   {
    "titel": "Memorial für den Schriftsteller W.G. Sebald | DI | 15 12 2026 | 16:05",
    "quelle": "oe1.ORF.at",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjZHUDBNVUI3UkZROW1FWnpuTlBqZ01Fd1Z2ZllUOE1DNlhwZGlFWDl1VGJJVmFCdGVabUE3UHRxN2hqdHNsZV8ydWNtMEFGVkIzWFNjVHp5MTY5emQ4MXhWZUwwMFhVZk1iNnI2azRYMTZGUXVrdGVLeEZNcmdpYWpyTFl5WTFNOGRqUi1yTnk?oc=5",
-   "datum": "2026-12-15T08:32:46+00:00",
+   "datum": "2026-12-15T16:02:46+00:00",
    "land": "DE",
    "region": null,
    "international": false
   },
   {
-   "titel": "\"Castelnuovo tra le righe\", quattro serata con firme autorevoli della letteratura italiana",
-   "quelle": "VIVO MODENA",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQy1WSFFfbmYyYmNNNVZtZVdnVVJkaUNiVmt3QjZvR2N4MzI0TTdpdy1NZWFkamdEVHh0ZVdzMmRIRFpKbWtEVU5qSkY0Y0h6LVB6dTFTRUVmZnFBMUpKckpKS01yTVpRVjZ1RkZPd2s2ZW5SbW1mNEtiSW5aQjdYakhaV3pXRzJ1ckxFVGhrYmJrRjNHQmY2UTRwamZpWWptNDBMaGVLNWR5MlJZYVNvWW1Ha3FFRGY4bjNoa2dpRlZSOU9pNlNqVUFwNA?oc=5",
-   "datum": "2026-12-15T11:03:19+00:00",
+   "titel": "Tipp Literatur: Benefizlesung von Barbi Marković – Auf der Suche nach der verschissenen Zeit",
+   "quelle": "FALTER",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcWNQQzRtaHdHcEtvSGdyWUs2WndIUlBnZzlZdHRadkdHdUdMNmNkcHdGanNaYVhIZ1Iwc2ZHbU9JT3ZwanEzdnZSU0U0QUlNSjVrUWVXaVpkUWVTUHZvZ1luTmo1U3pNS0ZrOUdsSmZEMFdycnNkcnBpM3JBUE1OY210YUZkZWM?oc=5",
+   "datum": "2026-12-15T16:00:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Tipp Literatur: Tagebuch Slam – Hier wappnet man sich fürs Fest",
+   "quelle": "FALTER",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVlVyTHV5dm94WkdnVS1vcVFvMXRxSmZVN2NUSEZVaDRzT0IwaUV5d2UtV2hGb2NfbkJwY0hmemtmd25Mbmh5dlE1cUFwZHYtNmFDVmFUOTcwWl9yaVFPUEhubkhtYnlGVnNmN3NuRk8xazFJOS1aYXVGNA?oc=5",
+   "datum": "2026-12-15T16:00:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Nordsee-Zeitung",
+   "quelle": "Nordsee-Zeitung",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSeEFjVjdCWmtfZ0hWaDZROFJOX3pBeDlIdVdiR00wRDhVYWUxYmlWbmNZbTJqbk5xbF9uc2NtUXNYY29MSkJmUHZ6X1JYN3lhdHVsVnBtTTVKRFQzWlRGcW1idkc?oc=5",
+   "datum": "2026-12-15T15:57:24+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Literatur – Fritz Senn: Der ideale James-Joyce-Leser",
+   "quelle": "nd-aktuell.de",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcm9GT0czMWhneUtGQThMYUdrV05MZ1NYUDFHVUxHU1EtTDBFal9MWWE3MFAtQnk2dDc2T1dCMVRzdkVnampCYWFxLUc1UzMxVzZxeGl5ZXhGeE8tUllGVnVxVnh1TU1vdjZSbHdsWm1HVW9nLVBEbUhoNmNfMUhFZ2NFMWlrMnBfQzNoRnd1cFJkdFhpUjlEVDlWYnE?oc=5",
+   "datum": "2026-12-15T14:52:07+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Gefährliche Chlordioxid-Therapie: Autor liest bei Plattform",
+   "quelle": "RiffReporter",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNc1hKLV9vQ09HcGx4dmFaa1YteEYwNlp6VHNtTmFhdU1xdzcxN3NxNVpsVVpPeE9jTWRfZUlIVlNBcWxTQXpLV1ZkeWRTamx5TzVEeTBKR092RVpHRm9lSk8tVGItNnBiY2lnNFZwSTVuUzk2X0lyZWhwNFVJbzJPVTBtSFJ0VE1lbkE?oc=5",
+   "datum": "2026-12-15T14:42:07+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Lesung, Genuss und eine Hotelübernachtung für zwei in Leipzig",
+   "quelle": "urbanite",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZ1o3ZVR6M2FYM2JkdzlTbzg0X1lJR1A3d21rVExXMG9DM19mTWVnUncxSk9CV3pKUzFjZWVSSy1mdzBhdXJBa3prMVZSbkh6aWNqbHFfcFNmclRTT2RZWjBjYkJxOXAzY2RSYjk4YjQ0LUx0ZDY2R1BKT0xsRnc1MFRTRk5va3JvRl9NUy10RFZ5YWlJdHhOUmZPTUczblZqbm0yWmRqYktoNTM0?oc=5",
+   "datum": "2026-12-15T14:15:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Der Preis der Einmischung: Julia Maliks „Ich will dich lebend“",
+   "quelle": "SWR",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzZ4dVJSXzZ4Y2gzN05KOGZkcUIwQThtZEJ0NWhRUGxBN2lSazk2Yy1FNUw5c3FUOVpiemRaaHFLWEc0TXB5a2ZhUlFkWlBuUVpCV2c2YnR3b1FCTjVaUU5fTm1vVjVTbjJzMThOdjB6TXpPaFNLWWItMk0xbkN5SGFoWQ?oc=5",
+   "datum": "2026-12-15T14:05:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Autorenlesung: LESUNG mit dem Autor JOSEF SCHÖCHL \"Der Rabe und der schlechte Leumund\"",
+   "quelle": "MeinBezirk.at",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazNEcVFkbGJXYndLNG94bFZFamE2RkhBU1VSNnExUEJNaXJ4aHA0d19xSnpzTTFKR0hWSXhIdFBtUXpmNW5mREgycVRwQW5uOGpfVTZJNzRlRGJUd1JDYTBzTGhOYmw2SWFOWHR6dTZ2YzdMSTItYjVqY2lYUFUtQS1TbnZCLVZ0RGtMdEtRZHgtX0dabF9pNTQtN1hnV0FWTjNnS3B1b0FlR1lrcDdMNGxBUktDeE55dWpvbU80M3FsRzVOS25kbi1iLU9zU3FQOXc?oc=5",
+   "datum": "2026-12-15T14:39:09+00:00",
+   "land": "AT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Grazia Deledda, a cento anni dal Nobel due appuntamenti con Mauro Novelli",
+   "quelle": "Tempo Libero Toscana",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHdyNU53LWFVNm1WY3pwMURLdzlUQ3luVldVcS14UktqamFJNWtFNDRueTQwTjhobEpBTVpKb3dZSGxYT0dBZmU3RkUxbVdEQVhXR1cwcGxUUUl1WGNFNFBkQkJRS3ltWmJRTDdvZlJ2NmN3cHhJb0NFRkJEWjF6Wk5VVFVXTHgzSFE3SmkyMkxvb1ZxUVdLOVAwcmswVjFTWmp0SklmSGpiRFdiWGlmM3NIcw?oc=5",
+   "datum": "2026-12-15T17:06:45+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "RE DI TUTTO IL PERDUTO: IL RECITAL DEL POETA E SCRITTORE GIAN MARIO VILLALTA PER IL GRAN FINALE DELLA PRIMA PARTE DEL 45° ANNO DI ATTIVITÀ DELL’UNIVERSITÀ DELLA TERZA ETÀ PORDENONE | NordestNews",
-   "quelle": "NordestNews |",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQckFrakhnZjhRM3daVkxtbWVSM3NIRE5RLVo0aTJ6OG5FODNyWUV6SlpwX2FwNGdORW9QZUJUSGVieERXc0FzcEtibllNRFdJd3BkbWt0THdFcUN2bEdFQkRlNHJiSGpSczJlTkRTbGZvT0pmd29SLTB0RzBpRThLejJQNnFMdUJFQ19rT013X0FuQ1A0UFpIWndoR2RsbmpLNlJtS1JDOF9tSzFWczJacnhaQWRJM0xPdGFFbFNURjJYMm9YYk1sMnI0WEVyOGd5QW0tWFkxUjR3c2hHNE1YeTFSMVM4YzI0YzBocVlRZnp2ZDlnMnZLbW1nb2NHN2o1bzRlVVhRc2JsWkgyR0swSjZfM3FocnlwMVdxWGdBNnZneG5oNllWaUg1U0Ytbk9XRW1MN05Ua3JMTWtD?oc=5",
-   "datum": "2026-12-15T10:42:27+00:00",
+   "titel": "\"Parole d'inverno\", a Capoterra due giorni tra giornalismo e letteratura nella cornice di Casa Melis",
+   "quelle": "Sardiniapost.it",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbWFXY2FnTDFaWFFvT1Z2YTY5Z0ZDN2NyajJDcU5RYUIzTEgzVGdPWTl6bnRsLXhCYlNrZU4xZlYtT2F2YjJXYXN5QU5mQnpuWndRcUtYMkdSWkJKLURPUjcySTRsakM3MGNqZVNkNzR4YzBVU3RjdFZFMHZYMEJFU25PckdkdVBOSE9XR19kY2Z3cTR5YXRlNXY5aTVGNWdIV0NEYld4NFVCZ0JxaHZLM1hhUXROSHpKd0FNc21mVHdGMlJuLXhyX1hrR0p4Zw?oc=5",
+   "datum": "2026-12-15T16:16:37+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Gossip Girl, il ritorno di Blair Waldorf: a 40 anni una nuova vita a Manhattan tra scandali e vecchi segreti",
-   "quelle": "Rumors.it",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81UnVsUzdEXzduQzFVa2JaSzU0WmFQOUVpOU10dUxDTm1nVG9nVHlWWnBaZ1U5QTRkZjJQNzBBRXV4QUVBaHcxTHpQbTFUeW5wakZuVzAxeVBrMDIxdWZNVW4yUy1jbWhLa280UG5ySmRyUzlleEVwWlhaNjlhdmc?oc=5",
-   "datum": "2026-12-15T10:30:12+00:00",
+   "titel": "Un Natale tinto di giallo tra le nevi del Tirolo: nuova indagine per lo scrittore-detective ispirato ai K-drama nel romanzo di Marta Brioschi, “L’ultima caccia”",
+   "quelle": "imgpress",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPTS1Sc0pzTll2d0pkTkdfRGhMNld6ZHI0Ymszc3RrS01oNnJVR2RxdHdJb2xrZTFNNDhUeEc4RWcydVNVUENRTFI2SUlxcFNqYW9HZlU5RjFCM0k1c3VIR1lPeDZTS2pqN05Od0JNQk5NYlRBLXpfTm8zdkZTM3g2RVd3WXF3ZHg1QUQteEp0WG02RkVOdU1pR2JKN0s3bEY3WnZkOGkzZjBubU1GLXBQTGRYcnhsWEJrZEhFbkFDUjI4VmQwNlJoS2lQdFJMRUhjRWR2Z2huWVp1WWRvcHlNSEtkM2JGNlJqYVlEbW9PYmVJalIycUlVQTMxUGpfc2RYYlVNOGZvWVJUSHdwZ01ab21ZOWE4eXJYdzZR?oc=5",
+   "datum": "2026-12-15T15:50:56+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "“Vivi felice Domenico Scarlatti”: l’ultimo libro della scrittrice catanzarese Maria Primerano",
-   "quelle": "Catanzaro Informa",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOEVJQmZDQ09sTG96SHZDMGppTjUwc0NGQUJ2cHdUVmpjcHNEU19YYWNkM2ZuMFdGRkI3V3U0bk94dW5jcGY3NTBRNmdyX05qLV8wQnZ3UkZFcGk5TkdsaHV5cFY3WnltbVhOSmhrVFROOTJrQzNxYThHUjI4NERhX3UtWXg2NmdKNllsOEV2R0tQV3czVDZRclNWSExYLWdhanhPb1Rvd19nRGRVTmlUUU5yZU9RVmlCMVl1aUJCMl9kZnlDWEJzaDZGc3JVNWl5UHRXNHdKTkk5YVROTDhjQXlHcEVEaWV2RjA00gHwAUFVX3lxTE9CV3lvZjlOejZwSlhRQmFIS0x0ajRtOW1IWHpWMGZQQVZFTTJKNEI2Z2RxaFE2QV84ZWowUUpGNENUR241WmxLeU8wcDdSVGJ0R29KUDVWUU9aTnVsZnp2c20wcDhiaDFmZkdIZnBqeEhNVk9kMld3d05kNnJLaVhKaW1zajBGVm4yQ1RmWjFCb0tOTVhyOTl0YTEzemxUdEtRX3lONTRpV1ZNLVRBQ3hWX1duLTlRbWNfT2ptQTBHSG9tVVhoVnozVFNnTThiTF9Hdk5NaTdONUEyWTIzMjFINjNQaDZ5bm1qTm50N3lTaQ?oc=5",
-   "datum": "2026-12-15T10:22:00+00:00",
+   "titel": "Tondelli, lo scrittore che svelò l’altra faccia della Riviera",
+   "quelle": "La Voce di Cesenatico",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSlpUMVVEVTNSc0Eta1IwODVXQ2RmT0M0Q1ZybFMyVkYwQXZGTDRrQ2V3b0loVnIwNEhucU9rbEhWdUNJSzMwb19Ba2thN2k1c0FCX185a0MtMl9WNzQ2d2d3MUJOeXBRdDhTbzdIaEk4aVFnMEtXOFd4YkJTdVVvTnk3Y3FaVVJpYWdGcEVvNGZaYnBB?oc=5",
+   "datum": "2026-12-15T15:30:00+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Chieti, la cultura riparte con Donatella Di Pietrantonio: il 16 dicembre incontro con la scrittrice abruzzese",
-   "quelle": "Il Giornale di Chieti",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRUlBcnJnSDA0TGhRb25DVEkxWVMteE52X0xGQXBWNG4wclRRMHI2bE81WFZIWkFGTmZJdU1xMWFORVdfUE5hVHFleS14Tmp0QzFNMkxuSUw3TWdaVFVlVURKbm5UREc0c1g5S3V1VVRVUkdNbzA5NDNXUDdoSEFPUktMSmJNVjhKWHhPdTlVYld0eGxGbFZ2N1c4VXVsby1Rcklpb3owQnB2aUUwc09OSDRVbEdEa0hQZElWMjRGN1FVbjZrRG5LSjBhdFRzSnVmXzhLSFlURTJlNnpVVFpzVXNyU2hTbndoT0g0U3d2WHhzczlnRjJmdA?oc=5",
-   "datum": "2026-12-15T10:17:26+00:00",
+   "titel": "'Verità sepolte – L’acaro della morte': un nuovo romanzo per la scrittrice inverunese Maria Pia Di Prossimo",
+   "quelle": "Logos News",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXhHcWdsRm9OcTY5UUktSDBVc2lkLURybWl5YW9zejdGOEhVZHBjN2tQaWcwRDAwdlU1SlpzSFpaYnA2YUdlRVVEN09HYXVucWcyN1pxZWwtLUhlcjJ3UjhRWkdWcnBzUUxCSmVIRmY0YmNELXdObHFwaDJIV2FiVWw1X0FqQXpJM1JvY3FzMGNlVWxPbkNvQkUwU1VyVkJqSHI3R0UzdzhpZUNUUzluazM5M3htdDFjeTRaVzB3aw?oc=5",
+   "datum": "2026-12-15T15:10:55+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Sito Istituzionale | Torna \"What's Up\", il Piccolo festival di letteratura per ragazzi",
-   "quelle": "Roma Capitale",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQnhrV1NJN2NLWUwyTnYwRmNmU2djSHlUV1BIZGxWb3VTWC0yNi1wUHhtRlZhSERRc18tSTdBVDVLdzZXRl81bDlKUDBPVDMxQUNrcEdueFFxdGtqeFFGaHdHWEZEOHFHa3EtTWNoM3ZReHRiN0gxckNJQk5hYm9ISndYLWI0eFhzVjRCTzhON1R1X2NoZm9CZlBaUQ?oc=5",
-   "datum": "2026-12-15T09:58:16+00:00",
+   "titel": "VIVA TONDELLI. UNO SCRITTORE DELLE NOSTRE PARTI - Su Sky Arte il 6 dicembre",
+   "quelle": "Cinema Italiano info",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOVc0NTVIanhKVUx4N3I3c0NHQ1BlZ2o1ZTJpN3RhVmVDcjJvRVdoZ0dnRk9FZnF5RFNzdnd6a2pMdGxCODlNRHNsZ0JBOEs5N2dkbFlzcEZlSTBLU1FIY2dkUzQ1eWRSMERfVXhJcGwtT0hwMEQwekRYTDRlWjBKNk9MaktFZnR0al95TkdhMldQZw?oc=5",
+   "datum": "2026-12-15T15:07:00+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Il cecchino di Prati verso il processo: con la carabina a piombini ha sparato a 15 persone dal suo balcone",
-   "quelle": "Fanpage",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEJNV2NSZVdtUk1XTGVjckthMUhaVkw1RHJYQTdZTWppa1pyUjhPcC1RTzRabWRQZVdrSkRGU1d6RnpPWTdYeGh3dkstY3RHOWhGS05mQkVVRWlRNDB1a21HT3lXc0xuQ2YxYUt4NVBSbXhuZTBYTkZ3cTBXR0ZlZlN1YWtyNFVPQWNSZlJvcFVxZTlDMmlIMXFFVGRXN21uTE9HTW92emVjX3ozQUZ5UkUtcDFXS0lwbHNxcVFTN3RUc2hCa2NEMWlxSi1qVkU?oc=5",
-   "datum": "2026-12-15T09:52:46+00:00",
+   "titel": "Roccasecca \"Cantastoria - Otto Racconti\": la memoria dei luoghi diventa letteratura",
+   "quelle": "Leggo Cassino",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTXM0WkVwN3NMUTRieWlSNjBWemctek9mOWtrbDRib19OaHV0QmRZeWdMOFkzMGtyRFBjdzZ2RUhFT244b014X1REN2NhQ1puZ2xKbHhxX3FYY3J1eG5WcHNXMGFXM1BKQmVCLTRqSWN6NEFGOEd1d1hpTjdQeFFscmo1bk5RWDRSVmM1N3NWdjc3c2ZtT3AydVdlMHBKNmhJeGtjMVlJRExSRnpXSHpoQ1N6aHJ2M255?oc=5",
+   "datum": "2026-12-15T14:20:00+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Pomigliano Letteratura apre con Vinicio Marchioni: Le vite in atto all’Aula Consiliare",
-   "quelle": "Napoliclick",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUHJVY0JlMEtoR3AzT0RQcW5hTkFJTDdCcTk4ZDhfY2xBakg5Q01CTWZScmZ6UkJGaVE5ckNuc1NIc2JOZ3pzSVUzdGNpQ0hLeHYwczJvMVQ3cTBaZURHWk5HN3NCVWZzQUNUZzU4UzMtSl9RTEFzcXhXcG50ZEhrVEFpTE5Fa1B4eWV0cy1NRUllXzlGYmkzcU1TN1JTTXJ5MGFIbmM1RUhtTFdS?oc=5",
-   "datum": "2026-12-15T09:42:24+00:00",
+   "titel": "Chieti è cultura: arriva la scrittrice Donatella Di Pietrantonio, dopo il successo dell’esordio con Raffaele Fraticelli",
+   "quelle": "ChietiToday",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEFmT2htekpMNXVMUFo2VEktOF9YTzZCWEpNX0R1UXpMNDdrdUhMdW9saVVaVjdTVFI0UHI3cnh4aU5qVktKS00zM0NrcERLcmY0eVpqQWFZdm5XWlpOXzdhWDdMaDRxQ0JYekdlMVJKU0RQN0k2RWZRMF9SeUNSSzR4YTRIdDV0UlBJMmYyTkZ6RFBkQTh6U0ctRVh4SlRrYktJdkhLNE8?oc=5",
+   "datum": "2026-12-15T14:03:45+00:00",
    "land": "IT",
    "region": null,
    "international": false
   },
   {
-   "titel": "Christine Angot : «On prétend que la vérité est importante mais on ne la supporte pas»",
-   "quelle": "La Règle du Jeu",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTkRtVDcwNVg3bVZvay1XbGxpR3VLanBya1haeldoSk1UOGpMbnhHcHFIX28xOGtpdXpfRUJfaW10bkRUNk1MVjdaUnVZdG9waHFxWEFwRHZ4TGhxZ2FwWDBOMVh6aUFKLUVpWnI0TnRDbjQzY3FGd2dtWTBidDU1M1Z4ekVkeGkxMHNuWlVsdVZxVHR1X2Y0YWQ3Vnc3R3czXzRBVmlPN2FqYzBwOE53cGhvYmZBeEhv?oc=5",
-   "datum": "2026-12-15T10:20:17+00:00",
+   "titel": "Le Goncourt des détenus a été décerné à Sylvain Prudhomme",
+   "quelle": "20 Minutes",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWU1IRWw0WTNEZEsxSzgwTFN0dHE3N210ODdVeEJ2SFRsUGg2aDZTMHhHekw0TmlFNXBjazB5cW80MGw0WTl4emtvQ2o5eHNTU1VQN09wYmtKZU5wYUdQN2dHM3MxdS1HczA3eThKN0VlazlKUkJ2MTNaZjlTMkNJTm9uZ1h5bHIyanNLN1IzbGpBeTh2TktCbUZLUUNXSXpDUG03T2JGMmVHLV9LM2lneVl0ZENQNVUyTG5GeW42SXpJQmF0aXpqQXVIZUVsZEczTDI4NA?oc=5",
+   "datum": "2026-12-15T17:13:00+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Littérature: Dans «Nos histoires d’écoles», Harouna Henhenri Toguyeni raconte l’école de l’intérieur",
-   "quelle": "L'economiste du faso",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdEVnbHZUR1ExVUh4U2tDNGozd0J5OWQzTmNXX09GQ1JKbmQ0WUtoQkJJdE1VTW43WVFQVFJUYzJPeHU3Q080OTZSX0FxR25lTTdYS1VPb3QxbEZoWENKRV9wQTlKbG9lT0tqdkQ1dENaOUN0WDU2QURCVWczNUFRb1hNSVNkZXBQR3lvUkVtWXM4dHhRelg2SzE4c0hURXd3WkNwUnhjVDZLeWYtai1wS2pXQ3ZjVzctVEY3NThaYlB0NGc4Z2M2TGVNbEFQbHpa?oc=5",
-   "datum": "2026-12-15T09:25:46+00:00",
+   "titel": "L’association Les Lorientales lance un appel à jury pour son prix littéraire",
+   "quelle": "Le Télégramme",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUENidEF1aFRwMW5GeFJwdVR2QU5QcEw5T25sR2RQTXpUamRiSXh1UjdLbEFmSFk1WHZaN20yNE9QU3IzX3MtV2c2bWYzYWtiSlRoNnpOLUdZMGY3cWZnUEVCSnB6MktlelVvVHdaQVI5cGY3dEx4QktNbmxqRDVGaU91RUxWTmVtZHMzVjgxNFdqYlMzVWhXazZhcll2N1NJQ3hUalJGaTZQd3dfam54WGI5dEhCYzgtWjFhV182MFdoRFlhdS1zMHVxOTNXTm9vSzJFSg?oc=5",
+   "datum": "2026-12-15T17:00:02+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "L’autrice belge Caroline Lamarche reçoit les insignes de chevalier des Arts et des Lettres",
-   "quelle": "RTBF",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeklOXzVMRlZwc2d1T2c2ekQyWGNfcUllZ2VtOFpodnBjNmJHLTQ2clE4NVRBRnpWaHJsXzZlc0pfQjRCQkFBMjROVC1lMENyYVVfb1dYVGgtc3UzWE5WcnlYTDZxTGEwRWxLT0JLZXo0QjJGUlkyZFRHNUljUndpWHdkQXhHbTl1LUhSdzU0akVSR1F1TWdQLTNxNmlYS01MSGwxN3dxbTFRYTEtTTNHZVRoQzgzUjR2VFFUcGhkWVZSLTg2ZXc?oc=5",
-   "datum": "2026-12-15T09:15:07+00:00",
+   "titel": "Rim Battal présente son nouveau roman le 12 janvier à la librairie Libre Ère",
+   "quelle": "Stéphane Larue News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZVVUUndxVUVXcUNiYzk5ZUtJNllNeXRwa2tfUnJWUkdXVFlNTEpWV2Q4ZnZnbWJwOGhjb2YxMTBITDA2amoxZVBtNVVjY1RrZUFsd1pZMnZWWi05dkE5YURXLTI4MUVYbWtwemNtUHdmMmJtazVIMW9haU0zbFZQaTFrS1lMbzRfa2FMX21oblM4OEdvVTlfeGZXUGEyZUpVV2MwaG5R?oc=5",
+   "datum": "2026-12-15T16:58:50+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Qui est Anne Carson, la poétesse canadienne fan de Rosalía et prix Nobel de littérature 2026",
-   "quelle": "Harper's BAZAAR France",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVBHRVhZTWFmZS1ad0NXZzRsYXdVMzFHUzFWek9IS2wtbk1nNi1sNTFMV3lDY1FoM2RVQV95bWQ5SElCZjVOT3lZQmtJUi1vbTBxdEZqOVV2ekd6cVl2aHdBd3hja0NMQV9aLWVfcDladE9LZVlzX01pU28tdDM2cHQ0T0t3WEdPZTYwUXNLOFQzUm84Z0NSdno4V2t0X1JwQkpQNE5YR3dGbmY1N2ZYRTlXSzRWR2JkMEQyTG1IbTF1TnRDWWFjYkNySmJxQQ?oc=5",
-   "datum": "2026-12-15T08:57:58+00:00",
+   "titel": "L’écrivain Michel Bussi, parrain de l’Armada 2027, lance un concours national de nouvelles ouvert aux jeunes et aux plus âgés",
+   "quelle": "Ouest-France",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNemNha3BOc3pNZjYtX09wVk5sQVdKZ0lvR2pMdmpteUI2OTZLY0xyekNVQjMyVVE1S3V0Q3d4amlONzVzSlk2Rnk1WWJmcUhKOVJtOS1pZW4xdmNHRzFCOVlvY1dfRjVpci1ETEx0NDQwa0dOMHJ4T0NkdFlvS0RBN2hVd05NQzlZSTRxUmNndk4xUk9WXzZEdm01OXZvVzkxWHl6T1VNUVI1d2trS1ZSVWZ0a3JobklzSVNXVDUwQ2hwT0Y0NHdmZW5nSnVuNlM1bU1xMUwtSEo2NGhXNTFuTktKU1lENWxlNE9CaWtYS0JhN0Q5WFhmZndJLUxzV1g1TWFGMGZ1ZXRURkRya3dOSWRfT0lKckhKbHdLaWRYUndmZTkwR1o4VUJ2bDRQTlU?oc=5",
+   "datum": "2026-12-15T16:26:13+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Charente-Maritime. À Rochefort : un cabaret drag entre littérature, théâtre et humour",
-   "quelle": "le-littoral.com",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQXU0NzI4Z1B0QWpIaXFVQ0RlVk5VTjBVY0ZMbFljS01LaEVaalNjdWRjWWlic2ZBVnlpQThjSzZUR21adzdLd2hMUjhIcXRObEoxaGxYZm1vc3oyUFg0a0VPQnpxZkNaY05oWUNmLUJoTG9sQVZmWmVRNkJZVlhpajFPUFJ4bEFWaWdkczRMMjhnVkZJRFFVd2UxYUhWNGlMczg0YUdYZUVOOVJOVUZ5cUZvV3NRRV9uRnljSVdiZDktbTA?oc=5",
-   "datum": "2026-12-15T08:30:00+00:00",
+   "titel": "Sophie Selliez explore les liens entre femmes dans son nouveau recueil de poémes",
+   "quelle": "Nord Littoral",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM1dxNkwyQzM1TFRnRU54bFFRbFQ3TGVGRnRhZFZjLV9TVmRmUVpFOGh0dWZUX2IwdVBoVDhoSXRUdUZXQ2xnMWIySHpWTVlOVmo0Sk03V2tyc3Y0UjZjOEs1QklNc0d2Sjc5ZUpmUDIwLTZKU2gyUlJjbTZ6WWRKQnhqbEFNYTJjSWdhTGM2SW9DZl9BdFFfTFgxc1NXdDlrM1RINm00TjM0Vl9BSzg5NjlNTVRwaHdLb2Rzc0RvUnVtQVpiQzhJQzVCR0lMUUZHM01iVVU5QW8tZw?oc=5",
+   "datum": "2026-12-15T13:48:40+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Beaune – Xavier Forneret, cet écrivain fantasque qui aurait dormi dans un cercueil : une étonnante découverte au passage Sainte-Hélène",
-   "quelle": "Info-Beaune.com",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWmVOM3B0dC1NN1N6blBMb0xSdV9CTVhiRFBoMkhPNmFUbkZRa1ktYjlLcTlyVGNZd0pMa3RiMUl2dnVzdFBneDZNRU9XQkppZU95OU5nUVFqazZVNzBGWmlvUER5MC1NcTZuZndndnFSZjUzbHIzRVI3aks0YzU1cUwtTjdJWjBOUDd4TjVrVzdOZkhxV2w3RnE4OVNKRWpCempJVW1FTnhzbXgwNDVHZGhTcVdGTFM3NHlMeG9pY2ZYeEJWMEJUU3Y3cHM0UWRtTHcxV01FanRyaGdvSnJBSHhnS09hM2RFcFpCWjVFVkJETXR5U0d1WkJ5M0NRdUV5NTVhNkN3NWdoT2FhV0ZLc0RB?oc=5",
-   "datum": "2026-12-15T08:07:00+00:00",
+   "titel": "Masashi Matsuie : un roman zen pour l’hiver",
+   "quelle": "l'Opinion",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MTUt4XzhnR014TzRkMlE0MEVZMTlfam9QSVplclpOdmVlSVpacThwQTR1c3FWaXdMNEEzN2UyNUdpQnBZOG1UZ3BKbkU5OWF2R0V3QjZWOUpzb2ZkbGlnaEp4d0FyQzRRTGlqbXVKNXBrV2w3bjEyYms3UmhYdw?oc=5",
+   "datum": "2026-12-15T13:47:00+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "L’écrivain James Brown sur les traces d’Abel Lafleur, sculpteur et médailliste né à Rodez",
-   "quelle": "Centre Presse Aveyron",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNT2NZYkdiZFV2bHU3eEwwSVRGOE40dkc5NjA4cG42WlFnU1B3M2swQkN0aHI5eVdIZlB1VFBKNlFBbUtWMmhJN25FVGZoNU51YU4xbDhDc194ZjF6UFd5Ri1JT0Zha1BoeEhfRmktSG1BMmhuc3FLU0NaM3BnNzRPOVAxWEh5QXdubHJOYUFnRlV3ZkhyMmw4Ny1QRndLNlRIa0ItZ1ZmUWlkcnBpZl80QU04Z2xZdWEwclFKbkJwaFVZWW9TamlfbnptZnRMcGI3d1ZPaEdwaEd4anRxV3c?oc=5",
-   "datum": "2026-12-15T08:01:00+00:00",
+   "titel": "Navour-sur-Grosne. Nicolas Tallandier signe un nouveau roman",
+   "quelle": "larenaissancehebdo.fr",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSE5yUzExSzlBU3RoekpFZUk4Mjk0RUhnZm53MVdnd1ZEZVdRZmx0djZfeUR1X2hjX01MVC05S3dIX3N4OTF6dmxiUGZQSl9rd2Y5NnlLMGJBbDhrTnJQbjdHWW9ocjZ6a1NvTE9MOWUzNmFzV3dDb3ZoMlhRRFJxcHNUTnpJOFI5TzNQR2VyMTVLSzIwWEJ0T2hjX09hNlluLWFUSk5pNkxhNE0ybGc?oc=5",
+   "datum": "2026-12-15T13:25:00+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Affaire Grégory : Christine Villemin en guerre contre une célèbre écrivaine française, des propos glaçants à l'origine d'un bras de fer judiciaire",
-   "quelle": "NextPlz",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOMnRtYVladmpvRTE5aG44WlBVSmYybVlzVXd2ZWwzenVTZWRnWGUzSE1MakVISWdkekNJc25XY3cxTzQ5ZWxxRTByR3ZNTy1jOE9lSVlsTUtBVHI2T0ZtbzFCbGg1UTEybVQxUjFOTmk1dUFRWkN3Y0ZJNzl3RGs0TFdpb2NibnFSNTlLd0lNSU85SWNsNGFpRjdBal9ORUc3clNhS0N1MzFocmp1Q185ZzhLRVpiTEk2ellmdGI1R21PZ2F5Q3F3MzE5RHJTbDUwck9NOXBLRmZjMnhncWpiVmJLZ0ZZXy1GNWJpSmtfVVBGMHdNYmo0ZTlVTlNIcy1ubjdYbUlzN0czRVE?oc=5",
-   "datum": "2026-12-15T08:00:00+00:00",
+   "titel": "Félix Moati, « La meilleure manière d'avoir mal » (Éditions de l'Observatoire)",
+   "quelle": "Livres Hebdo",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQmdOQjNyWndZeXpkQzJ4VDdtNFRCTEctcnZYbUxTSXJGRk9mbk56Z1B3dHE2TFhzM0ZXdkszT2xIeVVMT3poaTRnYXRlalBhZkZVRHpDekJTUzhKR1lVMkFWOEpGXzBTV2ZqVUQ5Z05fSVBfZVU5Ti1IeFFhR2Juc0xfZVpLcTlnYlBtM1UtOXdzLW5zSzlzSlprdHZ5YzQ4Vko1MkhwWQ?oc=5",
+   "datum": "2026-12-15T13:00:00+00:00",
    "land": "FR",
    "region": null,
    "international": false
   },
   {
-   "titel": "Literatura, arte y vino en la última cita del Aula de Cultura de Fundación Caja Rioja en Haro",
-   "quelle": "Haro Digital",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWUhTVHdwWUlMU1Z5Qy01UE4zSGI2ajFGSXdaZGNTc3ZEalk0LVhTaFlkUGtOZUo4WHV4ajRGMTc0OG5JdGJIZWpodGo2QWdpMUktVnpXZi1KQl80MDN2eWh6aVhsbjFnMDFIaW9CaUZ2V1ZIQUF1ZnpvdjZfUndWRWlfQlFSVXFUbjBvOUxhNm5OR1hlM3RMZF82VWktSjRpbkxqNlRYSE9IdWxGSTdULXFkLWY0aThHdW5sNDB4NzdtakphWnRPUVkxUVRFcWs?oc=5",
-   "datum": "2026-12-15T11:01:20+00:00",
+   "titel": "Isidro Cicero regresa a la literatura con ‘La vendedora de globos’",
+   "quelle": "Cantabria Económica",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdE9rejRScFViRVdpRy1JOTlxUVhSazRFcjZQTzJiYS1yNGx6VV9JTlFVTUh1UUhDeEtjMkdJOV9WYk9uMVBoMFl4ektkc3B3WGlXY0hHRjZRRko4U3V1eVVZYVU2bTZBdUUxSUNkMm9wRXlhcFlNV1NwdlF3ZDMxdVdiOXVHYkd4SkVzNEtBdUE2ZGZWRktTd1lCRmZnWHVDTjU4NHBWbVMyNDZpelE?oc=5",
+   "datum": "2026-12-15T17:19:39+00:00",
    "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "El Puerto recupera la historia de una amistad que marcó para siempre la literatura española del siglo XX",
-   "quelle": "Portal de Cádiz",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQLXpXR0lYSmdqWHA3MDVFaHh1WUxMUWVtZnIxYjloOHJhSjYtRmtZLXlLamczTmtRcjh3c3A5SHBnSXJnRDJRVmV2Q2VWOGYyRXA3TC1aaDE5MmRqRTF3bi1mM29FX0tiVk9xZU5wS2lxaUdSTnVhOXRkdi1uTlRrQllZX1BOM041c2d2NlcyQUZ0cTVBbWozdXpjYXZmYmhrVnpmMzdFaVJNX0NHV1RrdDU5U2tTRjRaSl8xU2dfTkc3SmtCdVVIeDBWVEZDeVRfNUhQYkVVUHZ3SXpUcXRFMlBhTFp5bGU3c3RveEIzcWgtbGRz?oc=5",
-   "datum": "2026-12-15T10:24:48+00:00",
+   "titel": "‘Hoy por Hoy’ entrega los Premios Brutal 2026 a referentes de la literatura española",
+   "quelle": "SER Comunicación",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3p0ZDhrWFhlNGdQd0dMV3ltWTcyRXhXR1IwUHBrQ0RvOXh0bE4yWkh4WDJLRE16VDdsRTN6WHlzUEJYeWQ3a0xvdVlHS2dieTNTSXZlV2NLSUk2QXVFLVJVa3JhZHlKZkVTUmt0OVRDLUFRNWRIUEI2YlJTdl9VU1R3U214Nnc5UzMwRF9TcmRLd3ZjcWZGVHVZWkxIUXo5ZHRhRlVYZ2gyNHJLd3VMX2hDd2lhQQ?oc=5",
+   "datum": "2026-12-15T16:52:45+00:00",
    "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "Un escritor español desafía la visión apocalíptica de la IA de Altman, Amodei y Musk",
+   "titel": "Una profesora de Burriana gana el premio literario de la SER y convierte su discurso en Madrid en un alegato por la escuela pública",
+   "quelle": "El Periódico Mediterráneo",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeTRVaWszajdqS2pBTDZNM0VtSGdYdXFoeXR3VGdFdU9DeE5lWHdUY1JWTEczeTFxeTFJUi1WUkZYX05LdmhFZXhQSm1idWVHaDdsYmpCNFpRN082TFBaWVJKZHhaM3did1QwdVBJRGx2YmJ3SUtNcU4zZlNjajBJTFQySjNhaHRlRVVtcFVLdzRNSm5wSWt5RzlrdThyNTVrNnVJSUVOLXRFNzg2S0tRTVpzY0FHUkNmOXhfQXkzS3AzcEx5WlJmWWxGa1U5ZWJtX0VDcHN3ek_SAd4BQVVfeXFMT0NsQUw0ZE9Ra1RobTRaYjlOMERWLXQ3cWVhR19NSkRFbzhNUng2bm9KN0VfM21Bb0VOcUw3SFJJRm9VZklMekZfNm5vTUZZa3dXYjM3OWFsbWY4dFdmZHNzWk5mZEwtVkc1RXlnX29GVmhuemJneGlrSlFrRXZsaF9tYUhRRUtkN1FwWWJ4T0p5a1JQMkRjdHM3WXBfMmVwM2NQa0FfRWtYeEtneHlyR0VqelpVNW1BZVVfWUI1M044cEJiVkRybFhZNGdCd1o1VXBnQXVRNmszbHBWaXRn?oc=5",
+   "datum": "2026-12-15T16:50:28+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Marilé Zaera debuta en la literatura infantil con 'Tom, el guardián de los mellizos', un relato de amor y memoria familiar",
+   "quelle": "El Economista",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPUmREQ1R1TFl1eEZjaGFOZ1RwUDVRSnVfclE0OFR5bjlhSW1xQUZaSjBkVTRycWI1ZDQ5a3NEVTN0R3lRci1QSmRmSzRyQVFhd0JRMFEzN0tUUE9TTmZTaXk5Q05GYVFjRFFMZk91b2NNOTZOdDUtZHlUaGo1cjdNZmhuam1LOUhYZHNQVDYxb3VLSGFvYXNVcXpTcTZydGRpS191YTV0a2dDT3hoU0ZTdzZzUVgzejNfS2xrUGt3S3Z4YWNHTjRxZHRiSF9FSWRqRVFGM25MWl9FVkctREhYSElJWHRYNlloMDNra21NdXMyQnZzenA1dURCS3FwcktRaTZIaUdBd3dUUnR2QTZnMdIB-wFBVV95cUxOdEdBcXRlOU0zdU5GRFBCUGVfcF9KWHpIeUVKaGNzT1FwZkh1WkxYZ3k3c0NIaERrNVk1cExxLXpCMHJUMUpKRmNxQnBma3k3OHJhOGhETHBXQUdGb1J0dUx6RHRCcE95eTdfM0d1VjBNdUFvS2lzTm16T2NtVEQ3TWNod2ZydDRGeFB1SGh6U3o4aGxWbDRYT1JPaER5S01sNWR1UTQybVYxTWY1SnhZZ0hBYjA2N09kbUJVUWtVMmlFbHBYRjIyMjIxTVZ3a2pQcWNnd05SVUFlVzVNdXpHcndybkZFNHdOUnQwUkt6WS1OaktCNHVkWDZYbw?oc=5",
+   "datum": "2026-12-15T16:41:26+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "El escritor británico Adrian Tchaikovsky regresará al Festival Celsius 232 en 2027, un año que será especialmente prolífico por el número de publicaciones suyas en nuestro idioma – Distópolis",
+   "quelle": "Distópolis",
+   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQWkRnWGhfTnVVOC1NRnRCQmNXTXlpSEVISWM3ZjBKVU9oRWlFTzZBVkU0bmhYSml4bkFUbEw5eUFPb190TTB0aFRsVXo0SUhBWTE4U0tMU1lta2xXWDRvUzdNMl9Ldm10bFdyeXBHeHA5eVlQaTV6SWcyTUM2WXAzMVQ4dmNLaGpWOFBzc1RFYmFfTWctNnVabk5WRVNnLTBaQ1k2eWlkeFNiek1fejd2dERpRDhWTHBicDlnczIwMC1tS3BPQmdIT0dnN1FQeUNDc0xsaHc0Q2NDR0FrSVpidkFJcW5uZkVaV3c1d1Y2RU1NTDl4NmttRzVRaXVQVnRYeDNybWZTZm1xRmpfRVlCUUsxSUJVNm52TV9yaVE1c01Cc0l4NExn?oc=5",
+   "datum": "2026-12-15T16:28:26+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Andalucía celebra la Generación del 27 con actividades de literatura, música y demás artes",
+   "quelle": "Las Provincias",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaVFudkVURjRkNVBWOW1qLWh1Tzl2ZUJqMktiWmlENHRYNHIzVkdoTG5HeUc3WEQxQUtRZGZjcTk0SkhldVQ3LWxNSmVyeWxVdjBuZVNzVGcxMmh4Wmg5eWtVNVhuUjFTcnRkWDhieDV5ZzVUcmhfRmpyS3ByblA1dGo5d3Q5cTVZeUdOcXQyN25oY2FPUUE3ekVBemdEeUtOZFZvUGdvRFFEeVJRazlCWXhSQXVvOGhuTVJES3l30gHDAUFVX3lxTE1hMEl2dGQ2TGJVcHJLTEhZeTNxd0N5U3BTbmR5X0N1WVpzakdXd1Y0UjBOcGlPNUtFdU1IaGdDTXFUWWlhX3pIamtTanBlaXBJQTZNRGd6Y25NdFlaX2ljQnl1eE5EdlpLM2ZVazl4SVVEV2JPRzlrdzRpY0xkWmNMYktqUEIwSTFQdkRmNHNPcE9tNV9obnVESUVZRlpLYmJBZjlEWlRDem5UcmhsS0tLakw5anNVTDlsZzMzQmdLdGJfdw?oc=5",
+   "datum": "2026-12-15T16:25:08+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Andalucía celebra la Generación del 27 con actividades de literatura, música, danza, teatro, flamenco y artes plásticas",
    "quelle": "Europa Press",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOYUpLMmxCNHBud0NWZnVURFFMLWkwcGs3bnVlT191RS1oRFoyY0ZYeUI2S3ZrVFJfeXNtX2FNNjMzTzZrTDlOUWs0LURsc3RfLU52ZlRyTzdKU0RMSEUwWE5tS21QU2lLNnliRWxsWGR5cXNBSHNaWm5lVnAzZ09xa1FJZ2NQNTJIUk5RcFBNQmN0aWdtX2Y2d2lJbjZRMUFTZVBrWGw5b2wwTUdlRWtqMGhVQ0tBeE1NY1FQZjFWcTdPMXNqTEJfR0VMcGJPS082M1BjT2hfUkF0UGJidEtLVnNDVEVHNURrYmQzU0RXSXk?oc=5",
-   "datum": "2026-12-15T10:13:45+00:00",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeE9YMDhlZnJzX21lX0dBVDJ0WGVidU9KQUhzRkZobnFDYVlCTkYxX0poeVZURjR1TlY2LUdxVDBUSG1ObEtSRjZ5WXdIYnBWWUlVa2JBR2Fvc3ZPTDExbWk4YzRTa29ra2dSMjVId3lYZ3Rwd1h1Qm9kVEx0SWJqa1FEYUhZTGEwYU9xNXBWVzF0bmtSbmJadENNdUhnY2VFZVRBRmhoWktMSlRoVUZIZzJ2Q3oyX3pvUWdlNFNTTjFNaDFiTGNveldHVHBMeHNYLVJkdUZSMVcwTlRuSjFBUjA2QlRiRkRaWTZHRTJqS0VLdHlBdi1QUS1wZDdaZkFqbDZlXw?oc=5",
+   "datum": "2026-12-15T16:18:36+00:00",
    "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "Barcelona defiende la beca a una escritora colombiana: las críticas «no le hacen ningún favor al catalán»",
-   "quelle": "El Debate",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQczdMSnoxSWo2OTM5RHpyMkxUWkRIZ0J4VjYtYWJLVFNGQzlkdXFlNTd1UWZGS2RHNnBOZnRaNlFza0FveDBoNlVsWFY5Y3dwMXkwTm11Skx2YnFqNmpzdjZjZTE2LVdZN2VVWkN4WXBKQWpiOGxwLW5Ybi13UjNOSTZYdXFfUVBqMGlyLUpUT3JGTWxqWlVGVkVrUjY1V1FESUpueVVYT2gtSG44cW5qbWUwQXRUQWRKTTRfNUh4ckd3SXRtYXlMQkItblpQaEtfaWJGLUhLbklhSURmU0FqLW5B0gHnAUFVX3lxTE5ZLWRDbkdlUzlReldYYXFCNFJPTEY5bFFreUgxVDhyeERxek52Q0NyR185MHFTUTZucjEwOV9DUFJqWVRBdmFuaHdiM0pHTl9LSW1TemxtYXFWU0pfR3VIS2tnanoxOURoV2VYekxqZTZsQWZnUllvdWZtMzBtZDVaTXk0YUp4OV9fT3NlSG5LaGdmX1pXYjRsdEtqaUxfd1JMTnBtVVllOEdRRG1Ydm9PZXZNY0tfSVB0cElmZTl4eWpjaW5Qb0poOVI5Z0hIUTlxVFNVRFpJd0FrRmE1WGtLWWp3cEdpMA?oc=5",
-   "datum": "2026-12-15T10:05:02+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Emilio Aragón reivindica el poder de la literatura en 'Una hora más entre libros': «La imaginación es gratis»",
+   "titel": "Emilio Aragón reivindica el poder de la literatura: «La imaginación es gratis»",
    "quelle": "Cadena SER",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaE4wU1VqcU4tS0tvVzBaazc5TDhadkpRRWZJc2JIYXQ4eUJFVks1NmxLdUx4OHpYZ1I2T1FORXNTVmJlbEstTHo1SE9lSTR1VmRlRjBlWVZxbVJydFFlUGUzcVBQWUluRFkydi1LaDBZRDJxTkRobUZfZTJYbW1KVnIzUHA4QzlBVjY5VUttY1Z4LWk0UG1pcG9HOUF5MDYxZXFmU1c2d3I5Q2U2NmgzUG1WZ1paZlNkM1JUcTZkWkhEYWRCTGNkNWxZY0JNWlFCcFU3cFhUXzBMV28wTDBGQVQ1MmFuQzJjLW5YSXAtY9IBgwJBVV95cUxNY0N2RnRxRlRaYzJPUmY0ako2M0tNWHloaXBsanMzc2hGeWtSR20tWFVBT0xDN004UXVNZjUzek80R09aSFBPRnZ2TmlUbl9zM195WnUzQ2ViLTFRMXNrR0dKdVJaTlc0Q0tFdzFXbC01c29qNDlRUVdGS1RJNjgxUlRmT2FJeVZHak14MnhTdmRIMlZlR01SaUVsSXJJZDE2ckhpOXd3blBzZzhWM2ZuaGstS0xOU0syVl9CajRBdU5LVzM4bVlBajNGTXAwVVE3eldZMzk4SHBFR09kMEpQZ3N5R0JxWjVNV2RiX0lyenFwbzlfcWhEUnhDcjd2RC1ydlBF?oc=5",
-   "datum": "2026-12-15T10:00:57+00:00",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRGd1eG1UOFo1TGtKcXQyeWFTUXBZb2F5VkdqakJ3Q3ZTOV9rNFQzZUJNNnBsb0Z5MTUtZkFCRUducWpvdGtiU0VfSUI5a2IxeVZvNlMyekRWbTZtbUdwUkhPT21CMk55X3Z6QnJIQ3hrbk5SNFNfVVFvcWFfc1FneVI2dUpBTTVqT2JmYTY3OEVEY0dJWmVyVjhMQ3FDMEdOYmpMZU1qcmRJV19KNVBCUGxGelZjc1lra3FCZGFoV2RfV2NjUjhES9IB3AFBVV95cUxONExBZWZSN3FvWHlMT0JyT3RCa3VDeUNvRUFHMzBxYXYtS1J3eEhOMlpBd2M4aGRaU2t3emVXNm5JWGgtSUlaMnNfa1hzcEptZUJuZTBUVlpKOWV2TWszSEIwZkdUWHc1SkV1YTV2LUFQN1k3OHNFdVJNSlRyWUUzcnhyRzNTYW1tSC1qQl9qMDZjMmY2N0Y2bWlmMExwQkdwVFRpU1JVbGNReFpOMkhqemktekpONVppVFcxV2F1b0lzRGxRMFJGV29qWkVmaUoyZ2l5d082bVBpQTdq?oc=5",
+   "datum": "2026-12-15T16:07:51+00:00",
    "land": "ES",
    "region": null,
    "international": false
   },
   {
-   "titel": "Del periodismo de salud a la literatura",
-   "quelle": "Gaceta Dental",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GTllxNEZvR1lGZ0FCQ2JkaEVVLW9fN0pfckZvTFU2andteVNfN0NmYnhGLXdtdl9MeDVIZVk3Zm1ySXVLVjFUZm02b3JibTJPUXZDbGdPZ1R4cTFIY0F3TE1RMElFR0oxRVlib1U2azN0WndFTElCcHU4SjV0dw?oc=5",
-   "datum": "2026-12-15T09:44:55+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "La creatividad escritora de la UC protagoniza el Festival de Lenguas de la alianza EUNICE",
-   "quelle": "Universidad de Cantabria Inicio",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsLVhYd3FNdWJhcWEyY2hJdFZVRDE0emJVZTQwSVJJWTFrRnFSUGVTOUxybThDTk5hV3NOY2V4ckJOVUVBNmZzdmxybldpUlBmN2F3ZFZ2Z2U3a3U2Z3hMSTdCcldnU2Y5ZXc?oc=5",
-   "datum": "2026-12-15T09:23:33+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "La Librería del Cabildo reúne a tres jóvenes voces de la literatura canaria en una nueva sesión de firma de libros",
-   "quelle": "Diario de Tenerife",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUFwNExwaklkaWhfSVh2U3ZDOXl3Ni1mTGppVmdlR1ZEZHlGb1JpOEhsNGF5ZTJHbWFZRUZkZGZTYzBCQW1zeWZwNEF2czJxX0lyd1VMbWdrV2oycHBuXzlDVlRQNTdOZkRDZmFGY2sxclJTQk00QlNmM00ycW05a082YnRNV28yeEdyaVJYbDVjWm9vSVZTZFdNX2kwTGJUVEM2eXlUVGsxZw?oc=5",
-   "datum": "2026-12-15T09:17:09+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "I norske hjem har det alltid vært «manneparkering»",
-   "quelle": "adressa.no",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeTBEcGdGTGxvRU1RMmRaRnNLbEQ1UFZvTmJEdXFWdU5NTWgtbTNNdVhTblRLSXgxaXFpdi1GMkZ1UU9LYWZYX2s4c2xyY29TZkpWYnBveFUyeF9qWjJ3ZUhaUmlMQUtXcm5JVGYxV1lVbGIzSnlneTgzZXIzSUlLQVBSUGxfT1hDZnZ5T1Q1OVJDbnM?oc=5",
-   "datum": "2026-12-15T08:42:12+00:00",
+   "titel": "Er ikkje julekalenderen «Skimmer» eigentleg den mest irriterande typen fantasy?",
+   "quelle": "Aftenposten",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMi0tdUlaUG5odDZJRmVQYThsWEluY00ycjRWd3oyMmJtdmNpdUE0TGNDX21JeEN5Mi1OUGhtR0JYV21qd0pmWTBHbkZiekUyVWNQMFUzRzdOUkU0Ujc5V0lvbmQxTXVUX3hUNnJxakowQ3dIeU5Obl9iajU4Z04xNzFNMllySVpWdldtOTNjc0lHaUwxMkRPR1R0d1k0enlvTG5IcC1UN3BXU29DMF9jUzExOU1OYW0zVnR3UWdDd09oMnBlV1MxdEhxeTE?oc=5",
+   "datum": "2026-12-15T16:59:35+00:00",
    "land": "DK",
    "region": null,
    "international": false
   },
   {
-   "titel": "Litteratur- og kunstforeningene i Can Tho City har fullført organiseringen av kongresser for sine ulike spesialiserte felt.",
+   "titel": "\"Litteratur, kunst og kultur hjelper oss å forstå at alt er komplisert\"",
+   "quelle": "Tara.no",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXy02RkNuekpQZ2lxMXI0c1d0THNEMTRwZVdmQXJHNjd3TTRJeTRyMDZnM2NSSHpsVHZIUHpEb0dMOUw4cEpmT21TOUY5aUVyenhUeGI5Q0JaQzdva21tMHN4TDFwYjlMSWtjWDVUWXdHdFd1R3JQNUtSeE9wMGh2dTBEYU0wSWxUZS1BM0hXUHcxU1FhNFloS21RS2NPVHBUa3V4Yw?oc=5",
+   "datum": "2026-12-15T16:18:45+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "– Enten er du en stor poet, eller ingenting",
+   "quelle": "Dagsavisen",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdy1DWm5ITHZvQ094d3FncWowX2dvSU16b25MOUwwVm9LMXFNb2xSRU5hY2hnOUlJNDVhQ1ZfajZJRzkzbTU0QlFvRnU2bjNNQ1V3YUxxNUNPRE1oWV9zeExQbmRDcm9ldVk1blFIdTNTOUphbnE2S3pvRF9pSXpOYjl0dzg0WW9XX3c?oc=5",
+   "datum": "2026-12-15T15:07:55+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Derfor redder ikke elektrifisering klimaet",
+   "quelle": "Teknisk Ukeblad",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSF96b2lxMUZTR2d2ZUR1ejlxZHVaZWRabi1SelROaUFBYlZEaXhLS1pqQTBoeXZYU3BhVDhXV0UxNDZGQmVNeVVPSk4zY2ZROWMtWGlremhsNElNQTJqczllcjRrcXpyOUF5djhjbl90N1liU2dhTGpfNzZjbnZiRg?oc=5",
+   "datum": "2026-12-15T13:45:00+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Når litteraturen må være ufarlig",
+   "quelle": "inyheter.no",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfUmNnY2xHV1pHMWxJbnIzVGlfdWlmR3NxTk94TVJNY2Y0ZWhqa1JCdUQ2WkJ6OVFrZkpGSHpVQ2tuNmtuYjJXOVItQU4yZXp6WGxPTl9oY0VzYnlKZWs2ejQ5bGUzZFl6d1pIV0s4OGJOQTQ?oc=5",
+   "datum": "2026-12-15T13:26:43+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Julen er også romaner. Dette er min klassiker",
+   "quelle": "Samtiden",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQczJBM3J1c2RIaDFEeWs1d1ZSeDZva0xUaVQtb0xDS0l0Q3lDVVdUZ2dHbjNicml0UDI3WmdUNERpODREbUU1cFUzVVpwMktuTnhXVk1lTmxya3B2YU9mMzZRMUtkekdNeUlscU9hcWdUN3hjSW9POWhaOUN6cTZKTlhxdDJXZndYVVE?oc=5",
+   "datum": "2026-12-15T12:44:30+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Ledende professor i integrert kretsdesign gir forslag til opplæring av chipingeniører i Vietnam.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOUhDZUdVOHF6Y0ZpSUlSVnBZckR5Ml9fTFAzdWNFOWZjN0VVNG9WMmNnT2lNdi1xY0stcHQ5VldoTm02OHl1czhRdjVyZmcwdlZMSEJFdE42TUVlZ3VzUG9oUksydlF6elJ0WEFLMzRHbDRURldJblZhQ2MzY1NDNG8yamtxM2w4MjNQajFLalA2clptOEdIa296OHRHWkhJeXozdWNSS3p3ekZzTEFmaVRMYVJCMVYz?oc=5",
-   "datum": "2026-12-15T04:42:12+00:00",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVC00eWdkYXhMcGZQZlBpdVl3d0ZYMVpVVXEweVhET0JHLUxxeTFSQVpRbHpEVmQxRDRUeVYta2dHNWY5ZDFyQzdvWmJDbktiMENTTUt6TDVsMTZqSjdfUkRkU2E2MUt6d2oyblFsNG82MER2R01jOXAtNlU0U3ZkbkNETExqQzJKMWMtckV5MEJxOXhsMk0zZEpkbmxEaTVMcENkYQ?oc=5",
+   "datum": "2026-12-15T12:42:22+00:00",
    "land": "DK",
    "region": null,
    "international": false
   },
   {
-   "titel": "Hanoi vil begynne å ta imot søknader til Ho Chi Minh-prisen og statsprisen fra 8. januar 2027.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmlMSzJWTU8xcS1SZTZfZktIcWNYUExPWkdvNU8zcXo3RjczRlFWWVZpNjF4Y3NnaDY1TDNnU2ZMSDUxYkhmVVNRczJ3RXg1Rm1CTS1Na1JSSjM0VFpDYkgxRlpEWDFlcFhpc3hzRTQwY0wwTTQyUUhxMm1DdnBQZ2RGN0Vsb0NpWjQxbXgyMG9ldmxNX0FkU2dVOHF5UndkQTdIZVc5WQ?oc=5",
-   "datum": "2026-12-15T04:33:59+00:00",
+   "titel": "Vitnesbyrd og litteratur om Holocaust: Hvilken plass har det i skolen?",
+   "quelle": "HL-senteret",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYk16MmQ3T2E1OHJoM2EtZW9idkFpRjFDX0ZyRGliTktJa1VRWTdhb2w4ZEVkckxfS3VJcG5kUmc0a1lVOHM3YnVYWlo4VzZfZnR1bXdONHpVZEFlZ0tfNHZscV9QeGRJNkdzYTljTkdMbWVrOTZzWDVtS1J3ZG41T0YzUnhxQUFhZC05VkdOT0lvekRLR1Y0a1dmeC12Umc?oc=5",
+   "datum": "2026-12-15T12:22:56+00:00",
    "land": "DK",
    "region": null,
    "international": false
   },
   {
-   "titel": "Nyhetenes dronning - kl. 21.00 tirsdag (15. desember) på HTV7",
+   "titel": "Undvik att sätta akademisk press på studenter.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UWHpHekNsOEN0c05aOTVMdDBuckFxVHlaR2Zzbk1sUlJiOVpSVUJMOEl4UW5wYXg3ZTBfM1lMR1RBTTE1QU96MGJfZDNzN1ZYOURaM2xjOXU1RUc4V2hrZVgtZlFEeVI1dmVTbENDc1RWbHBVckRLSA?oc=5",
-   "datum": "2026-12-15T04:14:00+00:00",
-   "land": "DK",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1Y3g3NnQ0VnkzNUJXbDZYaFo5THl2a00wc2hZb3pDUDItS2QwenRnbjBvYl9zdXczUHZSQlF2cWhCdDVfUzQwejRMOVdycHoxMDBKSzV3ZkVvTEpwQXA2MkJmWTE4QmMtRnZZ?oc=5",
+   "datum": "2026-12-15T16:26:08+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "Turister kjører bilene sine rett ned til Da Nang-stranden for å ta bilder.",
+   "titel": "Organiserar skrivarlägret \"Living Through Time\" i norra regionen",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa1g5ZTdldVp6SkI3bVRSZXhmNk5TaTdEUUVUYTdHV2NSZmhpaWpndk9xbE5TUG5yM05xSVpyYXBQaVRPejlQaGlSTkQ3TnE5d1N2eUVXODJDVnlMZWlDTjJYM3otNEFSbXVkMVFWbFJVS1U1eThLYXBHNVc1UjVRUmx5dzVMaUU?oc=5",
-   "datum": "2026-12-15T04:09:57+00:00",
-   "land": "DK",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkI3bDE3UEd5TER2RWctR1BBWTlZYmJnSGtKb2k0cTRoS0xZRzhWNHBtbjdXQU83V2pEd2Q0Ym96cnJSWnAzbnZQSkxlT0VGV1BoVzI3eVRNUXJnS2tLLTdlSXBVY1VjdFhwTnl2S1EzWGdJMDJCbi1fMVVucnlOX0wyMjhXOG1EbTM5ZVliUWU?oc=5",
+   "datum": "2026-12-15T13:59:11+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "Fokus på å implementere partiets politikk for kulturell utvikling.",
+   "titel": "Ledande professor i integrerad kretsdesign ger förslag på utbildning av chipingenjörer i Vietnam.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZjJLeVVyZ3pUNk5kOW81cXdzSGNmYlFsbU5fazNFYVpQMXpqZkM2MjI0R2dEelNyS0ZiemhCbkpBNUJQWGEwMDZZV2pFRUxfc3JRN0lCSVhrT1VPSjhSX19tZXRtdThlZHpIanlHU2tKR3V3bm4xNFdpRlJWV2tXbUQyR0QyZWFMMFZRU0d3angtMldHdjFB?oc=5",
-   "datum": "2026-12-15T03:59:57+00:00",
-   "land": "DK",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR2hZVC1KT19EYjItdFVneVJKWjlGeFIzYWI5eWFyeFYxVVJSODVWQlp5b3YtZzZXUHdfNjRKU182N1Q5a0x0TmdJWWtFeHdfNm4zR1hVcl9XWWZwc0RNNUxQbUdJOUZiampZMUVwQjByM1lpUzVuam5UZVR1SnU4bVhlb0J0enQ4NnNKN0RFaHFfTEJMR2pDeDRNb1lWWG5WVHAyaw?oc=5",
+   "datum": "2026-12-15T13:33:10+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "VTVgo utvider underholdningsopplevelsen med Harry Potter-serien.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQ1E4S05Ua0hadzhXWTdZRTVSTlZkdzU0dEVmY0w5VHh3cGFYQ0JpVkJRaTZpcWlVcGxCVFdNSDByVkpIVjlHY1RNUUxDMUhDUzVqamFOVGFkcUdkUDV5VkFOendvRzZkOEYyVE53UlJoWkFLaFZJUDkwcXpDejBCSWYtcTJ1Q0dKLW0xenYtU1k?oc=5",
-   "datum": "2026-12-15T03:59:48+00:00",
-   "land": "DK",
+   "titel": "Ingen läsmagi på biblioteken",
+   "quelle": "Biblioteksbladet",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbUNieXRXVDkxYk9jYWt1ZGRoemdpWVUtdDZsUzhKYTRLTktZRi1FRllneVo0MERxbW1XTUNUclZtbWYxeE4xclFjbHdpbWRwUVh2S0Z1V2tuOGExLWxBM21vNTlWRG9aenhRelJqMkRXNm5xZDVzcXBhdHJUc0phNERnQQ?oc=5",
+   "datum": "2026-12-15T13:29:59+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "Brigade 83 innvier sportskonkurransen.",
+   "titel": "'Han Mai's penna omgiven av hemliga agenter.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XWWttVGlEa2hKT2Q5RTBTRDh5eW9yMEhRVVUtLVQ1R1hiTHAxQ0dJakptVE9LLU15Vm9JWUlOSFlBaTh5WXd5VEx1UmozS0lqV0xSVjlocWoxOXQ5enpoNzdGUmlxRXZ0SUpmZ2tDUW01TVhqQkE?oc=5",
-   "datum": "2026-12-15T03:57:56+00:00",
-   "land": "DK",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sZFN2ZjRKSzRmU0wwQUV4SlA4Smh2RlNrRDdYNDIzRFBXZzVCUFNkczNrZUtia0tnWGJFMGdQWGRWV3FERVlNelphRHdzbWdma1JLRkRES0k1ZFdEXzd1eWJsS2x1eG1EeU5ZaXJfaHV0YjQ?oc=5",
+   "datum": "2026-12-15T13:27:40+00:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Årets bästa novellsamlingar",
+   "quelle": "Göteborgs Stad",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRmpNd2tNUlZQRTZ6UHNtLWlSY1NkY2VjYXd3ZGI4M2wxb3NrczlGTTFwMTFWN1lLVVBCel96dGNBSTZJRmhYa1FmSmxRVnR5RTVRSXlLMzFwMDU3ZE5RQ0V5UmRjNWV5X2E3dm1sSU11cVF6ZnQ4QlFGWEVIUXlKOXdSc0cyWTAtdUlOTDVWMnZ2eGlnb0FqWWxEbHo3eDNIaEFiampwN0FycWxlS2pmUjZicGZPUmcta09ycGYzejh6eUZmOU1VZUlmRzZqMUtabzQ2ZEZ0RGdEOVYzUnNlVE92aDRzNHlEVkVIUmxWcUxYNG9USU1CUDdlUzVRSE83aTNhUXNB?oc=5",
+   "datum": "2026-12-15T13:08:25+00:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Nationella motståndsdagen som den skildras i böcker för unga läsare.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWnByMHZteGtCci1Jc3BWUElxc0hOVDJ0WC0zQ3NtNTRadGVicXllejRyWjRhQmxSWVRaS1dvSkdfOER1dDhJNUF4TEpjSTJkN2dIOUI3SW53MFRnNEVGX01pOWtDQ2hUZkpPZlFIM3JrSldud2VFcGxsMm8tdGpRRjVHbC1ETVYxZExVZXlBQUJ0LXJkXzYwSm9n?oc=5",
+   "datum": "2026-12-15T12:08:35+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
@@ -372,74 +444,83 @@
    "international": false
   },
   {
-   "titel": "Hatiska och rädda röster från Ukraina",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5NGh4a2VvNjZxaG9OVUgtSEN6UEFad2thaUxvbmxaeFNlZFBQMHNNMjFiREE4NmlvdUlsd0VZYTZJQlVuMGYwalBSWG1FUEZxUk4wN3ZnT2dlOUN2MGIxcmdVOUEtSXZ5OGRkSkFqbVhOOUU?oc=5",
-   "datum": "2026-12-15T10:24:48+00:00",
-   "land": "SE",
+   "titel": "Christie mystery solved",
+   "quelle": "ODT",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fRXJKYnZ3amhjWWxodUNOSk1JLWhlZ3FZOWlmNkxDa2tjN0tnTWtYMHExM0laOFJ2aG9GdUlVOFNPX3huT2xYN0lWX3d4Q1NpZkgxWXgydi1QaC0wVFUwaW5NcUtiV2Q2dXJJ?oc=5",
+   "datum": "2026-12-15T16:31:29+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "Årets bästa novellsamlingar",
-   "quelle": "Göteborgs Stad",
-   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRmpNd2tNUlZQRTZ6UHNtLWlSY1NkY2VjYXd3ZGI4M2wxb3NrczlGTTFwMTFWN1lLVVBCel96dGNBSTZJRmhYa1FmSmxRVnR5RTVRSXlLMzFwMDU3ZE5RQ0V5UmRjNWV5X2E3dm1sSU11cVF6ZnQ4QlFGWEVIUXlKOXdSc0cyWTAtdUlOTDVWMnZ2eGlnb0FqWWxEbHo3eDNIaEFiampwN0FycWxlS2pmUjZicGZPUmcta09ycGYzejh6eUZmOU1VZUlmRzZqMUtabzQ2ZEZ0RGdEOVYzUnNlVE92aDRzNHlEVkVIUmxWcUxYNG9USU1CUDdlUzVRSE83aTNhUXNB?oc=5",
-   "datum": "2026-12-15T09:58:36+00:00",
-   "land": "SE",
+   "titel": "Guadalajara International Book Fair Surpasses One Million Visitors",
+   "quelle": "Publishers Weekly",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdnoxX244S3pRVlg0S21OdzF1T0JPSi14UkcxSW84WGpjdm5WY05IQ3lnS2dhWGpzTVdZWTRMdmZxakRGNXh0Ml9tUjF6aGRtX3FRYklZSnZNNlNnUU9XeFdCLVZSM1BnTEI3U0pwb29mNG5ISVBsUnJYanpEVnBadUJyazJvVlBYOXBDQktXX1BtTXhlTHRybDBIa0VTWUItSDJwMTJVaXYzaU1SX2lGZGFTZUZURFVRSXVWTTdHYU9UV0NqOEc1UDh1T0ZaanpOQW1LZjJ6OGNQLWtJS0ZTbUUzdnpPblJuSThIR2ZVVS1NUjg3RE5qTm9Ubzk4Zw?oc=5",
+   "datum": "2026-12-15T16:13:22+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "[INFOGRAFIK] Policy för stöd till gåvor för vissa grupper under det kinesiska nyåret i Can Tho City, perioden 2027-2030",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdzc4TVBRWEl1cEtSTjEzUnpNRTVZcVdCRGVoTjZNRU9tbzFicW5NNkZ1cTJBTGs1a0dyTVNSS2JVTjZMT3oxNXNkQ25lQTdJTTdVRHQ2STJmR3B6YnRDcXo2c0o0VjZvZG5ORjlhM0xuRUhva1JBRExCSWNZNlNwc0cybnBlQ3Q3Rm1nUXJ3T3VoVy10dEJILVVJWWdHaDA4T0V0VlA1cE5JczVjREVTWWdjb2RFZnQtYTNQWG45T0p1dk04bEJRT3Njc2ZYZDNNRWxOb2cxUWFZeVpQN05GaFNhcFI?oc=5",
-   "datum": "2026-12-15T09:10:04+00:00",
-   "land": "SE",
+   "titel": "Glen Echo author captures the real, messy complexity of family in new novel",
+   "quelle": "The Baltimore Banner",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNenBXWmM3NllvUUF0XzBHM3dfdG1Hc051VktBRWk2eHUzajdOM2JCVWRuVzctbXUwWFB4RDRYcnpZY0RHRndvamhWZW96d282RXpZaDlVX2oxRm44VVNTQ1hDNk54SnViYlgzdHZnZGJpaXA5WnNxdV9IMGJoZFpnYW5YczB1SkNjUlJYUHozTHZ5Y1JNQ0UxOHplaHFLaGxjNjJXZXVkaU4yOEg3MHlVN3lB?oc=5",
+   "datum": "2026-12-15T15:00:00+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "Författarskolor har varit kontroversiella i 30 år",
-   "quelle": "Aftonbladet",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFlVRVcwQUhCZ3gyWkdEMURtbjYtN25aRkZtQzZLRzZPTEY2b21DcWdZYTB2OXhWOTVYSGFIazdlV0NOX3A3MEx3QXAwbnQ5Y21LWlZzb25nRFBnOUlHc3JCUl9SYm90STZ0TktLbngzLWsyRW53dEV3U1dPT1VOb3lpbXJrRTg?oc=5",
-   "datum": "2026-12-15T08:46:30+00:00",
-   "land": "SE",
+   "titel": "Tampa Bay is lucky to call romance novelist Alicia Thompson a hometown hero",
+   "quelle": "Creative Loafing Tampa Bay",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdlEwYi1NUmJNZUFOeVJJQzJzTndEOGNRZm1DS1NaSHV1ZE1nYmtHRHpmakp1aGwwZTV0TVNrYWpUcmY3ZGtXMjNveF9tVU96UjFWQU05VWs0M24yWEtzM0lleHFBWWNHOUwxSGJOZkhzZWM1bGpuY0sxd3ZsbzRTZ1RINXZRN19lZzZUamFhU3VXcVkyT2Q2UGdjdV9kc2VEMDdBUUpMWmI?oc=5",
+   "datum": "2026-12-15T13:26:37+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "RECENSION: Tankeväckande nytolkning av en amerikansk klassiker",
-   "quelle": "Borås Tidning",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVzNyR05PUlRmczZLdTNKVFFtUHhoSk1VQlFGY3lWcnIxSE44MjczNkl1R0ZDOG9mYms3MmtKeHB2Z3FnU0pldm1wQjFfbHJ3R290MkUxb1ZzcTNXUnFFbXZGdVlyejBjRTk2M095QUw0R29fTEF5bWpsTVVpX2FtZjZXTk5UUmZHNWpWM3AwUkJSZC1YOTltZg?oc=5",
-   "datum": "2026-12-15T08:17:42+00:00",
-   "land": "SE",
+   "titel": "Frankenstein in Baghdad author Ahmed Saadawi on 2027 International Prize for Arabic Fiction longlist",
+   "quelle": "The National",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOeS1rR19oT1JRdnIyTG41ZERGUVhFX2FDaE5GQ0JSa1dLVzhHd2lPWGZjMHpadUh1ZS16aFZvdHdMalJMY2tTZHRaZE9qQVpvVlVobEttbFFCZ0hkdGFROVBBbDlMMDFaaEFJNVVYMUJJcEF5TFlQSC1menNlUzBBTmZEQ3hWUElJMkFmZUJuZ2lmQlVSb24xMkUzTzMxYV9mVTJGM0xGeVRoQ0NCVllLMnRIeGtwQWdwOGZwNVBYSnhUaElvVWlBR20tWE91ejFpMFh4QzRKT1ZyZTFlLW5xeWxfWVR2czhUR25ySEluSjc1UjlrX3c?oc=5",
+   "datum": "2026-12-15T13:03:31+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "Lansering av modellen \"O Mon Digital Market\".",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oc01DTGxhdUZXNERmSjY2SWVMMkR5aWRlSkdRSE9YRk9lNFdEdmhGeTlRVy0xM2R6bmYycF8zQ0VYSEdZODlobXBBMWZiRkUyTjlMaEJGUFNUMzVUbmx2WXhIWQ?oc=5",
-   "datum": "2026-12-15T07:31:38+00:00",
-   "land": "SE",
+   "titel": "Snapshots from the Iowan, Pulitzer-winner Daniel Kraus over the years",
+   "quelle": "The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPd2RUS3FiclRoNnVCUDZoLVo3YWZEWjdhQ21fYWFCckhVdXZuOUhjTzNJbS03Nm1kakxES0tqYllPNzVGNlBOb0tlR3Ata2VVM0JrY1ZZM241VEowdHl3VUd3RThBcG5JeXpJY2w2OUNCRnd0dm1iSGI2ZFRzSGJsbFNFcWFDM09wNkIxMGdCc0RxaEhnZWxuRlo2bFEwRnVJRy15aGlRaXFJallJZC1NZ29fUExoTEFrMWl6Q2FhRUk2cGRNSjViWVVQWlM1TE9SUFR6OGs1U2tCaG4yc2pIVlBHODBVZHdzRGlyUmpaQQ?oc=5",
+   "datum": "2026-12-15T12:02:00+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "Ulrika Hansson fick Svenska Yles litteraturpris",
-   "quelle": "Vasabladet",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVDNlLUo3QmtCTVZOT1JqdHJaZDd6ZWNzeTFrT2E3ZC1TYWNmQmNnX3lpQ1NUVWcza3BDSDFnMV9RZmllcXllQkpGWUFFTHFKTkh3ZTBnODhGLWQ5am11MGtJLXAtVE80U3p4N3FGNU0wSW82VURWVXljdGRPMm5BLXQ0djViWWlP?oc=5",
-   "datum": "2026-12-15T07:30:00+00:00",
-   "land": "SE",
+   "titel": "Microshare Ownership Turned Romance Novelist McClone’s Love of Horses Into a Racing Adventure",
+   "quelle": "America's Best Racing",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNlEyNm1ET0ZJcG5ibWVDV1NKWWwyQ2drOG4zYmR5RVowRTRMTVN3VzIyeWtLR3ZLdVlOdlMydTBuMG5ENkxET1pkbTRLa25sa3UxSFlGY0hubDRJbjlreTlDeDVMcVRGR2hCSUc2NVZlREJGVGhOR2FoQnV1MUtWQnFvUFFmMDhYUXB5YzFJWjdqUHlydENEdnl3TXYxcDFvVzd3OUNEYU4xNnZESU5IN214UWljbi1BMkUtV3Nwekd2VEh2Z2FyTGlSbU0?oc=5",
+   "datum": "2026-12-15T12:01:52+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
   {
    "titel": "Curating a Soundtrack for Growing Up: New Novel Series Pairs Every Book with a Playlist",
-   "quelle": "EIN News",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLU5nUlRsQS1JaGhKY3JWSEtMWEhtRkozc0otWnJkZllfV3BJYjU2RTZLZmJ5WHpzc2hnT2gxTHR2V2thcU8tS0oyNUxNMFphRU5zQnF2RkU3VF9La2lBX2NmSk12NnBXbUlHQWlGbExRVjYyWWpZQldJd3hxb05mR3IwVlQtUW4xT21YODYzZFA0TFZtVUQyRnlXZ3g3UWxhMWY5R3QwTFpxQWtSdWVDNWw0M0VRSnJraWFtWFNiNGtpZWJDc3g4?oc=5",
-   "datum": "2026-12-15T11:00:00+00:00",
+   "quelle": "The Courier-Journal",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQQkpfc3dQa1I4azJyYVJzQmNNU24tdWNtTnZkR3NHVGFxQXREUFZsUlpkcHlYTjlWQUZzQk81c19uSkd0SURyYWduekpfcDJwN3JlV1VKSXVEd0VNVF8waHo4RFlrUUVsV0tlZWNoMGtOdjlLQXVxLXFWR25ETDJ4bWtfVmMxdHdCWW54Ulo4WFo0OUtWalN2XzVNdFJoMnFkRVRnd204a0lidjRtNi04cnJhd25Ub05QOEIzd0p6b1k3a1NtRlAwSHJ6WDR0NzlTY3dIZTFVRlFYZUZuSEdR?oc=5",
+   "datum": "2026-12-15T11:52:54+00:00",
    "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Encouraging a love of reading: Ten years of the GDST Senior Book Award",
+   "quelle": "Girls' Day School Trust",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ0dUYmdRRndIazUxbVFIUmxHUTh1TlFuNm5kMWFTckJlTm5BVFc5a3BaTWNLdUhvanlxQmg0cHZpVjdVdUVYUlk5MEFnSXYtZW02R3JKbUFnSVRNVDRyVTdVS1VHQXI4bEJuUno4cGp0OFhNRWx4b3FHZmdQYWxoYjBoMk01NlNDZUplM1N1LWY1YWV0R29oak9BR3U?oc=5",
+   "datum": "2026-12-15T12:57:20+00:00",
+   "land": "US",
    "region": null,
    "international": false
   },
@@ -448,25 +529,16 @@
    "quelle": "John O'Groat Journal",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0o5blpFVFJsSVl6UV9Hd0M1dkFickVWX0RkV2dnaWhBZnR5M0pXZmJzNEx2eTB4dWRFTE9Wa3Q4NGh0SS1LSmJTU0ZSMlF3RzA3ZExfdlB1NUFvbThSLUlwRjMxSHg1NkFjY09jbEdiREl1bzdhWm1YeERaZXBTWmhmS09ESDNYaUNCSkYzUDdJcWxaNDZHdmNWNzJHN25YVDl6NTM0dEZLcWxlM3VR?oc=5",
    "datum": "2026-12-15T10:34:00+00:00",
-   "land": "GB",
+   "land": "US",
    "region": null,
    "international": false
   },
   {
-   "titel": "Pembrokeshire father and son reach national book prize final with debut novel",
-   "quelle": "The Pembrokeshire Herald",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaTJxa25xRUhJSV93MTdVbXBvcWJkb0Q5Ri13MV81ejViQk5xMEJ5SWZKVkhXa3U1blEtMnpXS3NUMHVrdVU5cmtXOTZhVHA0dTVOWHNqbmdKR2ZQd21JQmVWREtzR2NBM3dNREQ3Ui1xeDdyeWg4QWZrQzdmZ2VtcWdwNmhmNHBZLUZVc1g0TWU2bXlWZ2xlMVUtcEE0eGs1S1FkeVZfemJoLVBfT2loYjZ1SzRXc1ZZNEE?oc=5",
-   "datum": "2026-12-15T07:21:06+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Q&A: Coping with the end of life",
-   "quelle": "MIT News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQjMxNy1EQ0NfbUtyRGVzcjEyajJqMmZDWTZaNkdncmJKcEF6dGZRQU9yTHBOQVEtX0VieHB4dnh4Zk1DLWZLQnM1WUdTenVWQktySHBqdUJCU1JqYy15VlVyLWdmLW9jc283RWN1aWRTLTZGbHlpM1VhWnczSjZIVmJn?oc=5",
-   "datum": "2026-12-15T05:00:00+00:00",
-   "land": "GB",
+   "titel": "New Novel ‘Caleb & Bastet: Recognition’ Blends Seattle Conspiracy with Ancient Mythology",
+   "quelle": "citybuzz -",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU29odWloMGlDLVRHWDJoRGxSUVFMMTAzRERIbjE5MGd6T1d3NF9sem41bGNhcS1BSV9HQnNGaUxMc1dKLWRJOHFkbThsYmpLcDdQZTRQNktDNjVSZ2tPY1B3eEcya25MR3lKZHpvZWx4dS1RMXluaXhRU2Y3SFRmeXAzY3QyYlRUVlZBWjRtWmJvaVJEUGl2Nm1tb0RXQWozYlVBem1xelliQk5scnc0ZjBsak91cnJJUzJF?oc=5",
+   "datum": "2026-12-15T09:37:22+00:00",
+   "land": "US",
    "region": null,
    "international": false
   },
@@ -475,51 +547,6 @@
    "quelle": "Royal Examiner",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOHRFek0wdWhFTUN2ODZfVnFJRklhSy1zU3dQdFk5ekhsOFZXTnBvMHJJNXI2NERmWTRHV0pNSUxWYWhwRnNqalhHQlRtZ0JTSkh4NUY3U0pMNmU2RkNmd1JrVVZwdUhkS3pHSTFqTFh1QWZkalg2ZDB4TkdJdFczZGdrQWtYaTREaC0wd1hoQV9MblZ3WjNoMVNCVWtoeFMw?oc=5",
    "datum": "2026-12-15T03:30:48+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Robert J. Kowalski Explores Faith and Equality in New Novel",
-   "quelle": "The National Law Review",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdGN4VnRUUlI1aXNnRHlRMjdDZGRHaWlUMmUyNzJZTmlNNkdPVjNvVUFQV0FxWHFaUTZsNVFUaGU4QjJheW0xV2xEY3BqbkR3bGc5eENVSzN5cVNJVzA2UC1kOW1sZEdGaUZsRWE3WlZuRHdqdW1aMFRpb2o3X28tYjFhY3A2Q2ZTS1hOM1BEZ0VsSzBwSXpfVFl0WQ?oc=5",
-   "datum": "2026-12-15T00:23:04+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "From the archive: Novelist turns up in Harrogate",
-   "quelle": "The Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc19FZjNqUVQ1eDlMUFVpbzdHb1VKR05nUXI3bDRfVDlSbGJ5ajk0Q2gtX3lvTVpFbVh1Q2dyVHBDdUlFdGg2X1d4b2RiaWhrbk1ZbnlVWW9hTlNmRW84Q29reDFNUGdjdXZpM3hESFl1UGdya3ZpZnBTWUh3OEo3bGVXOVBzeXRXMm54VjF2dm8tMnUyWHJKNjZQTkxNR2NQZFliUlpaMFFfV3c?oc=5",
-   "datum": "2026-12-15T00:01:00+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Anuel AA - Real Hasta La Muerte II (Album) | MP3 Download",
-   "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMdGFDdk12WWlvVXpUWndHQTFnSzNXWW56SkFaR1VMZ0hFY0NLaTBLTGFJbUxoaTZ3ZGpfUzNMQzBMYklzcVRIam1iYjdBWmpIcWo0OFBnYXJ2SmVHWUwxOVh0bWhUTERBSUpTZWdYX2E0MExUTmVFRTU0ZEg?oc=5",
-   "datum": "2026-12-15T00:00:00+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "In Florida, Fiction is never too far from the truth, especially in this murder mystery from crusading editor and comic novelist Dennis Mitch Maley",
-   "quelle": "Creative Loafing Tampa Bay",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNDFfS2xyZUFObzl4VHVVZDBKdGtEM29pVHVxTFAwRFVZQnp1SFpCcWdoYkFKUTNrc01iWEwtdmRQdXphcmNXSDh1dG9neDNSX3ZQN1NTQlNRUEZ6TkhzbDZfdm8yYTE4OFd6aWl0UnYyYmd2SVVhOFBKTHNkaXd3bGlfVWE0YWlhcjZnV0kweDJuQ2ZQLXduNnkyR21nMFhYUUc2MzI1anNVaHBNeE9yRlRvN2Q2MkJlTUdyMVFLTTItem93djJtc1VSTkp5dHVIRkdNU0ZUdFhDeTJKdXVaWEpvM20wR0VKZGo4cTkwbldmT1ctNTRJenhiX1NZTnpoWTlKcQ?oc=5",
-   "datum": "2026-12-14T22:39:20+00:00",
-   "land": "US",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Hazell Thomas Wins 2026 NYC Big Book Award for \"Money Moves A Nation,\" Earns Acclaim Across Media and Digital Platforms",
-   "quelle": "The Tennessean",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYUUzOS1JbkhKSnhqWXM5YUFCRGpYX1dneGNsQXhhNU9Vd253U1NhaFVpLWVWM0IxZ3V4VU14ajdiMk1Ia0dqaE5EUGdDM1NyUGc0X2RoZmlPeWJwTnRoOWRETmhSb1h4dWdWNlVaQjN3dkdQUHctZVFMZG5PQ2R1S0pnX2VyajhOcS03MVJFYjhyWS1Jd2xrb1ZnX19KR0hjUEhqaUNyc2tCdnJfSDBmVlAxRms2MFRENWVLTExXd01YNEtmSm90SjktSE45NFB0X0dDdUE5VXZKVmJkbVFTUTZMdktJMUtWV25CdjhteE9CUFhIYlpVbU81VmJwLVhC?oc=5",
-   "datum": "2026-12-14T22:13:37+00:00",
    "land": "US",
    "region": null,
    "international": false
@@ -660,10 +687,28 @@
    "international": true
   },
   {
-   "titel": "Luke Bateman postpones book tour after ticket price backlash",
-   "quelle": "Daily Voice Of Asia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSjkzNHhNanlXWXg5bFRyMTNhS2dLbWRvX2E4Z1hzdTlXU1lOelFLR3djYzRranhSTjNNM1dPSk5jQ2dCODhoMXN2anRtTWFxd2YwVnNKWDhDdGRUXzQzUjZzWXhob2ZnU3NaNzFScDFqTGJpMVBqbm9Bal9td0FjOEpjVG91NGFDRVFsSDhSa2J2cFQ1ODExMC1rRjc?oc=5",
-   "datum": "2026-12-15T09:31:20+00:00",
+   "titel": "Safal expands Kiswahili literary awards across East Africa",
+   "quelle": "www.thecitizen.co.tz",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd2g0NzJiUnlvcGdOSUtQaTVmWmFGMDlRaFhqZkJNOWNlYTlxQVUwVDBVSTBNcDN6aWV5ZDRXdWR0SnB6TUNUQUFFeGJUNTFKSW5GSHctRlhSUUlNZEdobjlmcjg3VFdGNXNlVmtwazQtdlY1NF9fMlFOdWtVcGN5anlwbDluUS1SWEFrdm55b3d6MGxXTndLYkotOWRhOWVWTUJBMFlrZV96UHNmR2pPZ3pnUVBFeHlUbEZj?oc=5",
+   "datum": "2026-12-15T16:38:05+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "A novel translation",
+   "quelle": "The New Indian Express",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRTBFeDloc2FBUTR0U0F0Qk9JSl8wdVp3OUl2ZUtaVC1JLVVJTDhOdXd1U2o4bWFjU2gtOTl3amJGWEhHdlBzZ2dLUHJVMHp0cXZhak9lUGRBdUZfdUF1cmU0blJORFNnSGt0OVgtSUp1ZG9ScEpEYWNVdFVNMHROUUhNclJDbmxZ0gGWAUFVX3lxTFBid2JUOUJYTzV3Z0Jlc0pPY1kzNUxTZl9scFZqRjg3VDVnNkFhRGllMlNXU0lmalVnZFJXalA3VkxFOXRNLXVYczZJSU1yS0RCRV9rdnNRTUhQRXNBN1NYc00tdUVzazhVYkhpMTZSQ3d6MDQ4bW1ZbXZNamJfNXVPX0pXZDd4eTg3N3p3ZkpQbG11amtSZw?oc=5",
+   "datum": "2026-12-15T15:13:04+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
+   "titel": "Vietnamese translators honored at the Korean Translation Awards.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSXU5RDBOdmFldFpldENMRjdvM1ZidDcyd3VtTEJidlRYQXhyNnVBLVhPTWVIckVaOG5BNXJkMVdQMU43bDJyVjliZ2tZVUJTWWhVMnQtQTBLNEVnMVBGUmtsTTl2RTR3T2s1aXhZekgxLU1sTUNIb1RJWV9sbHBCMHdDOTBNWmxLcFlZUHNxVWtaSWJtdzd3dUNn?oc=5",
+   "datum": "2026-12-15T11:34:21+00:00",
    "land": null,
    "region": null,
    "international": true
@@ -705,31 +750,40 @@
    "international": true
   },
   {
-   "titel": "Arts prize winners & opportunities: December 2026",
-   "quelle": "ArtsHub UK",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObjV0SGdQYzdrajJGcWpzWk81R19OUFVVbng2Z0FjWTFTRWJsQzZ6VWFhTEdmYlJoNkpjZE51SFQ2RVpRMFc3X2JUbUxjUHdDZnlxbHZKZm15RHF0Y1hpblpBVkpHV0FaWmNLQnpLNlZHR3luLV9TNWJ6ekhXUDQ5WTJfdzM1MTJhbTNjWHBiS0VsNTl4ZERXT0JySQ?oc=5",
-   "datum": "2026-12-15T02:58:00+00:00",
-   "land": null,
-   "region": null,
-   "international": true
+   "titel": "Christine Lavant: Neue Kooperation mit dem Max Reinhardt Seminar und neuer Literaturbeirat",
+   "quelle": "News.at",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeDEtR292ZTFES3Z2UFdCTlhhdWwxYlItV05EWXdfOXFRVTB3OFNhZjdxMlpmTk5yRlFjOFBMSVJrcGJidzJUN2llNHE4aG1HQzJOeFRFbG0zZGZwS3h3UG1nRU9hMmxpYXFfMmtXUWlnbnNGb2lRMDExOUJCcTBFMGg4QTI1T3VESEJIWnd3?oc=5",
+   "datum": "2026-12-15T14:12:00+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
   },
   {
-   "titel": "MBIFL 2027 Preview | Geetanjali Shree: The author who put Hindi literature on the world map",
-   "quelle": "Mathrubhumi English",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR05FWm91LUU5Z0szbkRfcUJuakFSWkREaEdwZXl1TExfLVJSMVFJdXBLX3d5YjZsMnVFei1QTXhwNWRZUDlUUnJTYV8xMmhfdkpKNVl2NjVOU2xKMGZaWjFJQ1FSZWNNV0ROM3BUMWtERV9DcEZmTkVvbzFrU3Z2WHhGUUVmbHhIWW0yNUxFN1pUTXoxbkt4VV9UVTJMWVI4ZHd6blJ4WTJ3TGo2SHUzTU530gG3AUFVX3lxTE0zUmdPVm5YZVRCY3QtMVlNZlFndC1DSkFpb1dXcWtkUlB0TkxVMmo5UGJRZzZLNTZMejhySHhLcEswWm5wZFg5cjZMakowanJaQWM2Z0FSd3RfTjdfX0Q0MEoyS0pSSzc0bHFBelgya09MY3plcVVEUzFLZ3NkUl9tU2pid2ZkS0dpWnNnS2ZSYVFUYlVkS0J5UFF5QXFyZ1Y5MHFrV1JtNnpMVE1UZ2dBS04zdnVPQQ?oc=5",
-   "datum": "2026-12-15T02:30:00+00:00",
-   "land": null,
-   "region": null,
-   "international": true
+   "titel": "LESUNG mit Josef Schöchl \"Der Rabe und der schlechte Leumund\"",
+   "quelle": "MeinBezirk.at",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX0xBUm9BUGVlU3ZDc0NYZDN0TVlUNmZscHpQVXZvczNzel8zVnlZSXZiZ0I1MTh2ajBxWlZPVmZhLWZlMjlFNHpUVG9zcUtQWFZIWktXNWRERi05algwZmRRb1VBcjVMMGdvYjlrR2E5cUhfaERVMGNud2Y3RVJWSmd6QWg0T2dERGRGeWw0X2twTERIWk5oVElYX2NFVXRka2dvSHctXzlNQ1FxSlVUMXdFdEtxWGVyaFBRYld1Wllva0k?oc=5",
+   "datum": "2026-12-15T13:54:00+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
   },
   {
-   "titel": "Anne Carson turns Nobel lecture into a study of the word who",
-   "quelle": "Daily Voice Of Asia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVV5R01FbWh2RUY1TXF2MjBQN0tDZGVBTEZJUXk2NkV2VmhXNFVMY0xsb283SVFEYklQNTFfczN6TXpaVDY1M1dMWUlidHBFT0VZWjZibEdWRG5LWW5DSFMtcjhBeHVPZ2RlaFRyZHlGdTJoV19KY29yZldTb0hhQkgwbG5uU04xSkRsUmc4OXNYS25OV3BPMzNLTUg?oc=5",
-   "datum": "2026-12-15T00:33:22+00:00",
-   "land": null,
-   "region": null,
-   "international": true
+   "titel": "Anna Loos & Jan Josef Liefers – Eheberatung",
+   "quelle": "IN München",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVNtcDBvREdJQUg0c3lWTmVmRUNmQXBvUHlYYlFVcnlibWxtWklQaXk0ZHpDTlQ1ZDlWMmlhX0FrYVFlT1FkUWpVbm5oM09lanliTEdZZ1pNczBGWGdUVjV0VUJMTlhHcWVwM0F2TmNCLU0xSmxVQVdac3JPUjFvd3VQWnVydnlTTU84ampRc3ZGaWJWWXdDcjlxSQ?oc=5",
+   "datum": "2026-12-15T11:05:28+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
+  },
+  {
+   "titel": "Literatur LIVE und Thalia beenden Zusammenarbeit",
+   "quelle": "Börsenblatt",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNG1qT3hHQjF6WVpJYUtraU5DOTBUenpGdmNOR3FNV1lJdjRFdHNQZ0J4R2wyVnN5OXZKMWQ5M241M2drM3pOcnRxMmlGYjRYelF5RzdDamozSDh4OTQ5NW4xZWx0clViaU5mVUJ5YTZHRzViVTc3Mk9BdTI4WkhPbUdSWHdPOERnU2lsU1VQbm1TOHg3NTAwbWhUYkRMOERnQ3E2YzJmaw?oc=5",
+   "datum": "2026-12-15T08:47:01+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
   },
   {
    "titel": "Ein kleiner Kater, eine große Geschichte: Lesung in Bexbach ausverkauft",
@@ -741,73 +795,28 @@
    "international": false
   },
   {
-   "titel": "Lesung: Angela Steidele - Ins Dunkel",
-   "quelle": "www.cineplex.de",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXBsQTZ4WkpoQm1Ic3RaQ1VpNXdsWXZvV25CZ2UxOXVkRmNLZXkxNXNKV1ZtVkJYNTZKcmFlODlNNDNqb0lieWFfTTc2TE9NSXZHV3Vkc0dUbFpqN1NnNzhWX3pSTzJRWnBmU0JodnJoZkdSbkNhN3hpWlljTnhoTmxJZnBReC1GLVdkWk9mRGRkMEk?oc=5",
-   "datum": "2026-12-15T01:27:33+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "Literatur live: Klaus Meine – „Wind of Change“ und 60 Jahre Scorpions",
-   "quelle": "WDR",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXNjM1RpMElxejBCTGFSSWUydGg1RzF5RHNZRXRBYTRzTDVKOWg1dkRJMW9OYk5aMW1rMWJUY0NOQkhyX2hweEphZzVZTV9vRUtaaUFmMFotTHNDX3kxOUZURWlUajZGenNjRFJXTzJSSWw2VjFUQTNla3Y2TzNxVG5MMDlqUmtUY3NsWnNxZ3djazMtVXdjSFV1ZS1mV1YydTFXalo1d0sxY3psNlVIYnRn0gGwAUFVX3lxTE1qbHNrZGlldTU5T1FVZEROeWtxb0UxT0FZdE5nSVg5MEhBZ29nUEZYUkcyS1FBYXdoNmE1YlY3alMwYTkybnRKcS1ZNFQyWDdQT3c1d2tseldHNmpXbzNxU2wzWXJvMzV2ajBCN3hVVnRHc0VOcDFMZ054WFF5VHFjM0tCeHhSZFRzMDdkeGRENVc2Z09jOVJiRkM0TUo4bjhETDRMSXFVZ2Qxam5weFhB?oc=5",
-   "datum": "2026-12-14T21:02:01+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "Kultur-Ticker: Die aktuellsten News zur Ostschweizer Kulturszene",
-   "quelle": "St. Galler Tagblatt",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUkRoZjRuRzA3QlcxcGE1Tmt4Y0xUZ09GSGlQY2FvbU1wTWh2LVZhR1BDRHhiMEdteGxyVnI0Z0xnTXQxakRXQUN3d1RBTHJjdUhQXzlrdFZRc1lSa0U2d2NseU9HaWVZRmYzYThXXzlsOHVLTVF4bElTUkpmMkNCcDJfS2RfR0ZFWGl2dWdJZks0TEg2U0hySHFESENuNENtTWJrR3l0elZiZjZCN0ZnaUtaUmk?oc=5",
-   "datum": "2026-12-14T15:37:12+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "LESUNG: Stephan Roiss / MUSIK: Olgas Boris & Groovarova",
-   "quelle": "MeinBezirk.at",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdVBjSmJHMmVGcFBiTXZzaXQ0SjJfTDVBaENQOHJ6NUdJZjNXMDl5bTViM19DX3ZCSXAtZlRSNlFlWTloRDhBZ2Z0dWx1V214X1cwdnpHcVFyekNxcHdDenR2TVJtQTVwNHVaRDNZWV9OTEkxSV9mN2VYZThiTE5sT0txMGhFT3ZhOW9IamJ5UHd3WUlxNVdReHJaTVotdFYzLUtlcFJHazRtSVhNTjhKS3R0eV9panc?oc=5",
-   "datum": "2026-12-14T14:27:00+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "Pfeiffers gepfeffertes Bettgeflüster",
-   "quelle": "kompakt media",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTkF2VWc1OXhPRmJsUGVBQllzLTBleVVvWUdXOWF5YzRtTXRLejNhWU8zOFRKT0oyZHIwbDh1dk1qaEdXQ2lHMlVXSEI4X0Noa3pPaDhzWWUwZ3A2VTJoeFdDQTVWS2R6ajgxZFRkS3I0LWFyaXhfdXB1NE96OUdxbl9JMURsdkdMSFc5WE1DTVkyTDVIeUFhX3ozblY3a3c?oc=5",
-   "datum": "2026-12-14T13:42:38+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "Erste Lesung aus „Kaltes Kotelett“ begeistert Altlußheimer Publikum",
-   "quelle": "Schwetzinger Zeitung",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVXFjbTVsVTk1UXRrc2VFX29PRjZSdHliTFVxd0xZMlYwWFhfNzBKYUhqcW02VGRWRFZ2dmtGeDZZNEFremtpWHQzQmdCcDVfcHk4eHBiT2Uwa2pnNVpfLTBEdW13c1lLRFJTWDZtVjFvU0lrZ25LbXJfQ1lIRS01Y1FhbTBIejFSZkNDNDE3RVpteWhEbEpoejR4U3FFejZNaEtZUENXTF9WUHdTakRDbW5mWEl4VlktaWY0S0pwUjJiU3FHbmczLWdHSVEyc0lZY0xJSVUtZ0Z1Y1FCYUxzSFZ2SVdlWTB6LVV6akZ6QnQ?oc=5",
-   "datum": "2026-12-14T11:15:00+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
-   "titel": "Bestsellerautorin Elke Heidenreich verflucht nun doch das Altern",
-   "quelle": "Spiegel",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeTZnZmVxSDByZkhGQ0RFM3k4V18zVHd1elFWSVQwalhYSEFoMEtneWFhblRvZXVQN3dMQmhfNmpybFFreGMzNkF4V0lEWkxYMmJvWjFwS0M2VUl1eUh6V1FtVFJOV25JUFhmWG11UDdON2V0U2dlR2s5UHVrLXRnX0I3Ym5CanhTNmRNT3p5aFcwX0c0SkFSSmhINHhSYTctcW1sZjlkc3NhcWNSSi0tZnkzdHVEcW5sUUxfWHEtcXJVa0JxT2J3?oc=5",
-   "datum": "2026-12-13T17:23:00+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
    "titel": "Tony Tulathimutte: „Ich habe mittelschwere Depressionen. Ich gehe nicht viel aus dem Haus“",
    "quelle": "WELT",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOHMyT3B5ay1HUi1selJQZXFHaUlULTFJZ1V3eFN2alJsdlZGSm9LWklCb2FjZzNidGJiWnVibTFfd0stYkdGc3BHcS1CdGdUMTY1WG1Ua3lpRHgwU2xfTmEzdzYwdFBuTVk2WEQzSkNMOG5VUktyLUh6aGJCYTltaGNycTY1Z0w0MHZIY2NmYndKaFJxaFg3VE91YmtTQTljWlV6MUxJV1NWb1BNeXlVbzIwbE9XUVNJcW0zT0FlOGFvT3NITmdsNnU2NnliNFpGemhGdC1RYVZUejljQ0VfV3pYUjBsYWVOXzR0RDhreU42QnRXRWhZ?oc=5",
-   "datum": "2026-12-15T10:18:40+00:00",
+   "datum": "2026-12-15T13:19:09+00:00",
+   "land": "DE",
+   "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "Comic-Lesung & Vortrag: Lena Winkel - „Tiere richtig zeichnen“ am 15.01.2027 in Dortmund",
+   "quelle": "Rausgegangen",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd05iLUsxOWJNU1hCVDdRR1p6WmNxbGEwYi1DNFA1LW45bEZJeTVkdWs1SV8wOENjVndOSWVDeEJYaTkySTdFcjhPdG5NTjc2UWl1alhVZ0F4bzZwUS1MZzdsVjZpaURXV012NUwzdmhuaHhSVTc5VXh2ZGhVLW9MRWI4WDVjalVWUEpaM1JPSHZRZGc?oc=5",
+   "datum": "2026-12-15T11:21:11+00:00",
+   "land": "DE",
+   "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "Lesung von Manfred Schlüter: „Tanze nachts auf wilden Wellen“",
+   "quelle": "shz",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOM1BEUmpBMnoxSmtfeU1OYlZlRFE5OU8yekVVeDNIRzZhT0xIa2RhR1dMbWxZOFZ1S2psSmM0amU4WVpscVZqOEE5SEhhTFZZQ09UZFdFNGZ2aWRlbDdERzBhTEstM0wweU9MNUtIeTFKRC1TbTEzVV9fUTdZMmh0eXA5V3didlJpYUNrdVVnUGdzMzlWTlUtWW9nS19aN3BqM3VLbHlRUms0SHNteDd3S2pDbWx6cVQ5ejR0dE83ZGRZLUxt?oc=5",
+   "datum": "2026-12-15T10:05:00+00:00",
    "land": "DE",
    "region": "hamburg",
    "international": false
@@ -822,30 +831,66 @@
    "international": false
   },
   {
-   "titel": "Zauberhafte Fotos: Märchen im Michel bringen Weihnachtsstimmung nach Hamburg",
-   "quelle": "Hamburger Abendblatt",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZkViOUFMdXVJbm9RVFVNYWFHdkdUMUJ6R2VjSjBtRlBfMF92MU1QS2xWXzBWSHNYMnJmRUs1c0RybkVnNXVhdUNhY2FrVzctUHA3Q2pBYTktT3JnR2huNVBQTllwZFVwSVc3eG5TbjFWQ080NU5ZVkV4bThXUTd4emJzMEpiMTU2VmZZZE5kbUpReFpSVUFYSFV6eDRIZWptUlpqNnZla2hDZ1pDeko4ZTJrYWMzZWczM1pJQmlRbnJNY0RzZGJkUnhGT3FrLWpjRmQtQlNXbUREdzBNNlpZOXBISnpJNXZD?oc=5",
-   "datum": "2026-12-13T13:20:11+00:00",
-   "land": "DE",
-   "region": "hamburg",
-   "international": false
-  },
-  {
-   "titel": "Märchen im Michel: Weihnachtszauber und Botschaft der Hoffnung in Hamburg",
-   "quelle": "Hamburger Abendblatt",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSWhwTi1teUI5QTdMeXN4VVE4T0VMN3ZjNFhBaWp3SUFFVFZPVWpvTzJLdUZpNzNHNWNoaDVzNkxUZmt1b0QtN2F6YWlOQW81T1ZxZVFfbXlCdkt0T1dnZjVkQlZuTEhXY0hzVW9FMDRmR2hseEVYUVU4Wm9FVklCVU1aVWtyeHV1dUxnV1g1OWxUZ2Job3BwTmxyMnVOOUp1OFUtNzFIZm0tOExEUUpWbk5FbTh4c056bTE0Q1pINS1zczU3aWpZZGNpQW1CdHRyV1drV0Rjc09jcDF1UVJsUjlWY0s?oc=5",
-   "datum": "2026-12-13T13:15:00+00:00",
-   "land": "DE",
-   "region": "hamburg",
-   "international": false
-  },
-  {
-   "titel": "Bjarne Mädel und Fritzi Haberlandt in Göttingen – Lesung zwischen Komik und Tragik",
-   "quelle": "Eichsfelder Tageblatt",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQU1pVYVdXY21NWkNGaUNNS3JPUkI0YVVTMzRJQVdxbVlvU1VrcEZ0SEZJUTlKWDRMTzN1TlBlbE8zc2pXc0VXLTNNSlRDRE5MODQ3U3hqOEktakVGSUU2YzdicWRZb2FFQ01HMzdFMWdXc0FyQ1F0RGpPUHhVMFVPelYyc3h6WXB0ZGFGeVZ0RVlod2ZnUjJPYXhlNTI4eDMteDU3V0tHaFpXOGFRSG0za3NTbzd0SmNqQmJWdWtMbS1heExOREx2TVJUSG9wdjJwd015SjdJNXhxQ0J6VkxXc2tGSHo3T2loNXJfdnl2eDg4NmU3OFktNkxR?oc=5",
-   "datum": "2026-12-13T13:55:09+00:00",
+   "titel": "Lesung: Angela Steidele - Ins Dunkel",
+   "quelle": "www.cineplex.de",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeXBsQTZ4WkpoQm1Ic3RaQ1VpNXdsWXZvV25CZ2UxOXVkRmNLZXkxNXNKV1ZtVkJYNTZKcmFlODlNNDNqb0lieWFfTTc2TE9NSXZHV3Vkc0dUbFpqN1NnNzhWX3pSTzJRWnBmU0JodnJoZkdSbkNhN3hpWlljTnhoTmxJZnBReC1GLVdkWk9mRGRkMEk?oc=5",
+   "datum": "2026-12-15T01:27:33+00:00",
    "land": "DE",
    "region": "oldenburg",
+   "international": false
+  },
+  {
+   "titel": "Literatur live: Klaus Meine – „Wind of Change“ und 60 Jahre Scorpions",
+   "quelle": "WDR",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXNjM1RpMElxejBCTGFSSWUydGg1RzF5RHNZRXRBYTRzTDVKOWg1dkRJMW9OYk5aMW1rMWJUY0NOQkhyX2hweEphZzVZTV9vRUtaaUFmMFotTHNDX3kxOUZURWlUajZGenNjRFJXTzJSSWw2VjFUQTNla3Y2TzNxVG5MMDlqUmtUY3NsWnNxZ3djazMtVXdjSFV1ZS1mV1YydTFXalo1d0sxY3psNlVIYnRn0gGwAUFVX3lxTE1qbHNrZGlldTU5T1FVZEROeWtxb0UxT0FZdE5nSVg5MEhBZ29nUEZYUkcyS1FBYXdoNmE1YlY3alMwYTkybnRKcS1ZNFQyWDdQT3c1d2tseldHNmpXbzNxU2wzWXJvMzV2ajBCN3hVVnRHc0VOcDFMZ054WFF5VHFjM0tCeHhSZFRzMDdkeGRENVc2Z09jOVJiRkM0TUo4bjhETDRMSXFVZ2Qxam5weFhB?oc=5",
+   "datum": "2026-12-14T21:02:01+00:00",
+   "land": "DE",
+   "region": "oldenburg",
+   "international": false
+  },
+  {
+   "titel": "Valentina Vezzali : la mentalità vincente tra pedana e vita",
+   "quelle": "RaiNews",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOaTR6Smo0QU9UMXg5WEEtLWp2VXVzRy16bGZzclNzN1pHYnRKT3gwejdUYkpuYjNhODhvYTJJM1M0ZmF3ejBWS0Zzc2VPS29fRmJfZ0ZTcGVKaFdRTlN0NDR3am80SFlMcWxJcUI1aE9INlZyU3RpbDUwdHV5allnSnJMTHVJNzlhTmZzTzR2TGh3XzlpUkdqcVpOM1ZYc3dNOWxDZmd4RmRVOE1WM1BHWExUNE9CMzFYOHkzVTIzT2Q4ZHp1Y21weHNuSWktY0l0Y2dteVJDUjNnd1FkSTQ2S9IB5gFBVV95cUxOa1hkdHE2M1pEa3FzbWlVdndNbUdIMUNyMHNheksxc290RlVkZEpuakJ3QlBoNDc1d01Yem01ZW5oUlM4N0d0cllUY2luc1lZbVd6TVlRUHFpTi1NZ25XZE1tYlp3bFF5cUxSZ2UwVHpHUUNLcDU3UFphVkt0aTlVRldUWE5XNzRUQ01SSjU2eXdUQ2ZBdktDdEx2TzhPalozaWlOSVNZamdiaU14cXVkMlNaV19zRi1iamViR1NnU1dYZ1Y5Ujdta2dUeXEtWUZfRkEwemtUVWppOGk2VzlRTklpYThLZw?oc=5",
+   "datum": "2026-12-15T14:26:00+00:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  },
+  {
+   "titel": "Dantebus apre a Venezia una nuova galleria-libreria per artisti",
+   "quelle": "inITALY",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeG1CaHNZNWtMSVB0LXZ6MHI1Z1Q4R3lKcThnMk1FWlBSdUtLd0JMZ21DNy1jZXpjMHl5bmliMzBOck1oYVZqZlluRnRPSWYzdVJqQk9MeENCMXdRbWtCaGtkTDV4YkpRTFpXZF9BN0JadHF1el8zY2ZSelFDbm5pcFNTZGJCZnFQa3dTSHEtcm1CbEFZT2Y5SURvWXlJdzVoTl9BMmdn?oc=5",
+   "datum": "2026-12-15T14:09:40+00:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  },
+  {
+   "titel": "Dantebus inaugura a Venezia la sua terza galleria d’arte e libreria per artisti emergenti",
+   "quelle": "Eventi e News",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVTdMOTVTdUVDeGh0MFJ2MW9peFpncWZlcWE3UVM0bXNNclRWeE1wdmxNSFI5ek54d3dpM3lVVDJrbXBCUmVVNXR0LVZNTkZQNWVwRXVuRzFOVi1fdlgxb1RDRWZsR3dwSEozNWRBdkluVXJkV2liZDBPZnVxZndQZHYxQQ?oc=5",
+   "datum": "2026-12-15T13:25:00+00:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  },
+  {
+   "titel": "Hotel Gabrielli, omaggi e rimandi da Kafka al Km Veneto",
+   "quelle": "Quotidiano Nazionale",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNWg1WVRWRWo4NVgzTGE3WDlOWVdRQzFIWjVBUGNLVE5yRVkwNElOT0RQLTRaQ0RDdWo2NTVFR1BNTFBlSDNTVUpXN2pUYnJPcUpEeVZ2OHFsdENFSTNuV2pTOG9oRmtZdDBsb3plNmVPZ2hxbm1PMXZfTGhRLTI3bDZjRzd6dU1BOW1J?oc=5",
+   "datum": "2026-12-15T11:22:55+00:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  },
+  {
+   "titel": "\"In viaggio con Mary Shelley\": presentazione del libro a Villa Trossi",
+   "quelle": "Livorno Sera Notizie",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUkJSRWRnYmY2UWRfcmpndmJ2NWgxMmc5bFJkM1FLOUZEN08wNTNtRk8xQnNnTG1ydi1MdkRvRk92SHA4dDdzbE90alhEaER3b3MyZlZ2NEcyX2lLUWpNY2YtcVJvVkR6UmtKYnFpbjM5d3U2ZDl3NGRyQTA1SjRHSWJJcmdJQzhnNS1PMk9qWXZubWEzRmhQcUZXcGRwQQ?oc=5",
+   "datum": "2026-12-15T11:01:29+00:00",
+   "land": "IT",
+   "region": "venedig",
    "international": false
   },
   {
@@ -853,15 +898,6 @@
    "quelle": "RomaToday",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWW92TnJIdmJpOHVlZkpNVXBINUVLcmRPbTBuX3pSMnZFbXRXck1FTFMxdU9XWUt0TUdYdUlwa0p2c295Um14M0s5NkYxQkJlSmxqaDVDUVFNaF9NemxfRmhLUW5zQlE4cVVlb1hob0hYV19wMXVtRnZ4eUhpYUM1cjlTbThLaElpRkNzNXpRNy1kaUVwRzJNWmtNVThlQnhzUS1yaWFBdWxBalJQMnlUbQ?oc=5",
    "datum": "2026-12-15T09:46:05+00:00",
-   "land": "IT",
-   "region": "venedig",
-   "international": false
-  },
-  {
-   "titel": "\"In viaggio con Mary Shelley\", martedì 15 dicembre presentazione del libro di Kiki Franceschi a Villa Trossi",
-   "quelle": "LivornoToday",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNmplYlZsNWRlQWhCU19VSDRVY295NFJrMGctNHp5Nm9ycFVVb1RxYnRMS1BsX3hsVFhfZTZCcXdseTVYblpBLWtuSmlhZG5sWm8xa0ZrcDZHUWt1ZTNfR3ZROVQtSlAzSjhfb2ppanhzNmxnY0pZTGN2MXNxNkhtaDhLajIwdzRKeEFVaU9SekZ0MDQzVDJxZWVR?oc=5",
-   "datum": "2026-12-15T07:42:43+00:00",
    "land": "IT",
    "region": "venedig",
    "international": false
@@ -880,33 +916,6 @@
    "quelle": "Sugarpulp",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2VXYyalNIRk1tTUxMYUpPVmpfc1BJZm05YTkzY0JURk5fV0Z3dGNmSG1oc1lqbUlUdE45a0JST1ppc21kLXR1WGFDcFhHRHBfV25CbnNkNDFmUFRMUTRxXy1qTng2Rk1MejluY1ZjS0dDVDNQb2c?oc=5",
    "datum": "2026-12-14T17:25:44+00:00",
-   "land": "IT",
-   "region": "venedig",
-   "international": false
-  },
-  {
-   "titel": "ALLA BIBLIOTECA COMUNALE DI MONFALCONE LA PRESENTAZIONE DEL LIBRO “COMPASSIONI E DISPERAZIONI. PENSIERO GNOSTICO ED ERMENEUTICA IN GUIDO CERONETTI” DI MICHELE FELICE | NordestNews",
-   "quelle": "NordestNews |",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQNzJhazZKWVpXWjA3cjZBLWk4LTZRVGkxVE02ZVlqZElTSVJ6aTJJUHZZeUpsczVIaXpOX0Vfdy1ZY2tZZkdDNnZCcHZRYzNVOUFqRUp2dXdVdzF4dWJSdzloZ0VrUjFUUlIzUHZ2ZGpmZE1aX2ZrV1huNzYxQnJFaEV2M3NyZUJQS1lzVEtTS182VHI5U2hpRXRRRlAwdjNkV2Vrc0lTb0FSTFVLaGRtdXRITjJaUUpsT2pOM1FKdzIzRGEweWRodHVZT2I5d0RrdE4xVFpwTW1PaG5KYnF1dDdPenU0Wm5HMkh3YVVYOGR3Tlgzb0JSWjRMbW5PanE5QzB2VUh1R0I0a1dMZER5MFZVZGFiNWFGbHJ1ZXZiM3J3RE9sVTFSTA?oc=5",
-   "datum": "2026-12-14T14:35:26+00:00",
-   "land": "IT",
-   "region": "venedig",
-   "international": false
-  },
-  {
-   "titel": "Biblioteca di Monfalcone, un incontro sul pensiero di Guido Ceronetti",
-   "quelle": "GORIZIA.news",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWtIeldfWmttRTNzd2s1SC1aTHE3el9ZakRYUE4wXzdsbFpXOGZnQl9WUWJfa2lENl90TEdybVdLV193dHR0cEFLT19feHJ1bVpYdmhvUThUaE05TXp3Z29BRFZOczJ1UlV5aUxaNURBaS1wYjM3NDFlWmdxT0ZSMlo4VG1HT295aHhpbEhUQnduUUJGcS1hb0luN2RERGY0V3BUeVIzbEk?oc=5",
-   "datum": "2026-12-14T08:30:44+00:00",
-   "land": "IT",
-   "region": "venedig",
-   "international": false
-  },
-  {
-   "titel": "Alla d'Annunzio la presentazione del libro “Il mondo per gioco. Pedagogia del ludico tra realtà e possibilità” del professor Crivellari",
-   "quelle": "ChietiToday",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSEFucXRhTVo4ekUyMUs2ZkN0VmZiMk5ic25iVGxucThmalVVN3lURWRYOUdjZlhyQ1EyMGtxRTBCeDhvMlh4ZHBtcGhCSHlObjdSZTJtTnJMZmM3ekkzYzFjMFVfbEoydXFvTElabU03VTdQeUdRWFBNWGlSam1RLUs3NFduTVp6ZzdRSlRNRUZUQUdjX2ZHRk9QcXRxTVc2Rnp1ZFQ1Y0h1ZWRnTk9N?oc=5",
-   "datum": "2026-12-13T16:13:24+00:00",
    "land": "IT",
    "region": "venedig",
    "international": false
