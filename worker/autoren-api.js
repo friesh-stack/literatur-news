@@ -31,6 +31,11 @@
  *  - In der Testphase ist alles freigeschaltet. Danach Plus über Aktivierungscodes (Verwaltung → Codes erzeugen)
  *    oder in der Verwaltung von Hand („Plus bis“).
  *  - Optional: KI_URL (Standard: blue-lagune-proxy), KI_LIMIT (KI-Aufrufe je Konto und Tag, Standard 80).
+ *
+ * Kommentare und Sterne zu den Leser-Werken (werke.json):
+ *  - Jedes Werk ist ab dem ersten Erscheinen auf der Seite für KOMMENTAR_STUNDEN (Standard 48) zum Kommentieren offen,
+ *    danach schließt es sich von selbst. Kommentare erscheinen sofort; löschen über admin-autoren.html.
+ *  - Optional: WERKE_URL (Standard https://eu-b2r.com/werke.json).
  */
 
 const TEST_TAGE_STD = 30;
@@ -38,7 +43,7 @@ const MAX_SEITE = 300 * 1024;       // Seite als JSON
 const MAX_BILD = 800 * 1024;        // ein Bild
 const MAX_BILDER = 40;              // Bilder je Konto
 const RESERVIERT = new Set(["admin", "api", "app", "autor", "autoren", "neu", "test", "beispiel-lena-duenberg", "impressum", "datenschutz", "lesezeichen", "eu-b2r", "db2r", "hilfe", "login"]);
-const ERLAUBT = /^https?:\/\/(([a-z0-9-]+\.)*(eu-b2r\.com|db2r\.de|[a-z]{1,4}b2r\.[a-z]{2,3})|friesh-stack\.github\.io)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
+const ERLAUBT = /^https?:\/\/(([a-z0-9-]+\.)*(eu-b2r\.com|db2r\.de|[a-z-]{1,5}b2r\.[a-z]{2,3})|friesh-stack\.github\.io)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
 
 const tag = () => new Date().toISOString().slice(0, 10);
 const plusTage = (d, n) => new Date(Date.parse(d + "T00:00:00Z") + n * 864e5).toISOString().slice(0, 10);
@@ -296,6 +301,31 @@ async function taeglich(env) {
   return bericht;
 }
 
+/* ---------- Kommentare zu Leser-Werken ---------- */
+const werkId = w => (String(w.autor || "") + "-" + String(w.titel || "")).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+async function werkeListe(env) {
+  const cache = caches.default, key = new Request("https://cache.intern/werke");
+  let r = await cache.match(key);
+  if (!r) {
+    const f = await fetch(env.WERKE_URL || "https://eu-b2r.com/werke.json", { cf: { cacheTtl: 300 } }).catch(() => null);
+    const d = f && f.ok ? await f.json().catch(() => ({})) : {};
+    r = new Response(JSON.stringify((d.werke || []).map(werkId)), { headers: { "Cache-Control": "max-age=300" } });
+    await cache.put(key, r.clone());
+  }
+  return r.json();
+}
+async function werkFenster(env, id) {
+  const ids = await werkeListe(env);
+  if (!ids.includes(id)) return null;
+  let start = await env.AUTOREN.get("werkstart:" + id);
+  if (!start) { start = new Date().toISOString(); await env.AUTOREN.put("werkstart:" + id, start); }
+  const std = parseInt(env.KOMMENTAR_STUNDEN || "48", 10);
+  const bis = new Date(Date.parse(start) + std * 3600e3).toISOString();
+  return { start, bis, offen: Date.now() < Date.parse(bis) };
+}
+const komOeffentlich = l => l.map(k => ({ nr: k.nr, name: k.name, text: k.text, sterne: k.sterne || 0, datum: k.datum }));
+const komSchnitt = l => { const s = l.filter(k => k.sterne); return s.length ? { schnitt: Math.round(s.reduce((a, k) => a + k.sterne, 0) / s.length * 10) / 10, stimmen: s.length } : { schnitt: 0, stimmen: 0 }; };
+
 export default {
   async fetch(req, env) {
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
@@ -396,6 +426,40 @@ export default {
         return json(req, { ok: true });
       }
 
+      if (req.method === "GET" && p === "/kommentare") {
+        const ids = (url.searchParams.get("werke") || "").split(",").map(x => S(x, 80)).filter(x => /^[a-z0-9-]{3,80}$/.test(x)).slice(0, 40);
+        const out = {};
+        for (const id of ids) {
+          const f = await werkFenster(env, id);
+          if (!f) continue;
+          const l = (await env.AUTOREN.get("kom:" + id, "json")) || [];
+          out[id] = { offen: f.offen, bis: f.bis, kommentare: komOeffentlich(l), ...komSchnitt(l) };
+        }
+        return json(req, { werke: out }, 200, { "Cache-Control": "public, max-age=20" });
+      }
+
+      if (req.method === "POST" && p === "/kommentare") {
+        const b = await req.json().catch(() => ({}));
+        if (b.website) return json(req, { ok: true });
+        const id = S(b.werk, 80), name = S(b.name, 60), text = S(b.text, 800), sterne = Math.max(0, Math.min(5, parseInt(b.sterne, 10) || 0));
+        if (!/^[a-z0-9-]{3,80}$/.test(id)) return fehler(req, 400, "werk", "Werk unbekannt.");
+        if (!name) return fehler(req, 400, "name", "Name fehlt.");
+        if (text.length < 3 && !sterne) return fehler(req, 400, "text", "Kommentar fehlt.");
+        if (/https?:\/\/|www\./i.test(text)) return fehler(req, 400, "link", "Bitte keine Links in Kommentaren.");
+        const f = await werkFenster(env, id);
+        if (!f) return fehler(req, 404, "werk", "Werk unbekannt.");
+        if (!f.offen) return fehler(req, 403, "geschlossen", "Die Kommentare zu diesem Werk sind geschlossen.");
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "krl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + id;
+        const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= 3) return fehler(req, 429, "zu_oft", "Sie haben zu diesem Werk schon kommentiert.");
+        const l = (await env.AUTOREN.get("kom:" + id, "json")) || [];
+        if (l.length >= 300) return fehler(req, 429, "voll", "Zu viele Kommentare.");
+        l.push({ nr: (l.reduce((a, k) => Math.max(a, k.nr || 0), 0) + 1), name, text, sterne, datum: new Date().toISOString() });
+        await env.AUTOREN.put("kom:" + id, JSON.stringify(l));
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 72 });
+        return json(req, { ok: true, kommentare: komOeffentlich(l), ...komSchnitt(l), bis: f.bis }, 201);
+      }
+
       /* ----- mit Zugangsschlüssel ----- */
       if (["/konto", "/konto/einstellungen", "/konto/code", "/seite", "/bild", "/ki"].includes(p) || p.startsWith("/bild/")) {
         const k = await konto(req, env);
@@ -490,6 +554,20 @@ export default {
       /* ----- Verwaltung ----- */
       if (p.startsWith("/admin")) {
         if (!env.ADMIN_KEY || !gleich(req.headers.get("X-Admin-Key") || "", env.ADMIN_KEY)) return fehler(req, 401, "admin", "Kein Zugriff.");
+        if (req.method === "GET" && p === "/admin/kommentare") {
+          const out = [];
+          for (const key of (await env.AUTOREN.list({ prefix: "kom:" })).keys) {
+            const id = key.name.slice(4), l = (await env.AUTOREN.get(key.name, "json")) || [];
+            const start = await env.AUTOREN.get("werkstart:" + id);
+            out.push({ werk: id, start, kommentare: l });
+          }
+          return json(req, { werke: out });
+        }
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/kommentar\/([a-z0-9-]{3,80})\/(\d{1,5})$/))) {
+          const l = (await env.AUTOREN.get("kom:" + m[1], "json")) || [];
+          await env.AUTOREN.put("kom:" + m[1], JSON.stringify(l.filter(k => String(k.nr) !== m[2])));
+          return json(req, { ok: true });
+        }
         if (req.method === "GET" && p === "/admin/konten") {
           const out = [];
           let cursor;
