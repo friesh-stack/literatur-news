@@ -1,14 +1,14 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-17",
  "listen": {
   "belletristik": {
-   "name": "Skønlitteratur – romaner (1–10) og krimier (11–20)",
-   "quelle": "Din Boghandel, bedstsælgende bøger: top 10 Romaner og top 10 Krimier",
+   "name": "Skønlitteratur – romaner (1–9) og krimier (10–19)",
+   "quelle": "Din Boghandel, bedstsælgende bøger: Romaner (9 viste titler) og Krimier (top 10)",
    "link": "https://dinboghandel.dk/pages/bestseller-boger"
   },
   "sachbuch": {
-   "name": "Faglitteratur – biografier (1–10) og faglitteratur (11–20)",
-   "quelle": "Din Boghandel, bedstsælgende bøger: top 10 Biografier og top 10 Faglitteratur",
+   "name": "Faglitteratur – biografier (1–10) og faglitteratur (11–19)",
+   "quelle": "Din Boghandel, bedstsælgende bøger: Biografier (top 10) og Faglitteratur (9 viste titler)",
    "link": "https://dinboghandel.dk/pages/bestseller-boger"
   }
  },
@@ -178,24 +178,6 @@
   {
    "liste": "belletristik",
    "platz": 10,
-   "autor": "Solvej Balle",
-   "titel": "Om udregning af rumfang II",
-   "kat": "roman",
-   "info": "Roman, Om udregning af rumfang 2",
-   "kurz": {
-    "de": "Im zweiten Band von Solvej Balles auf sieben Teile angelegtem Romanprojekt erwacht die Antiquarin Tara Selter weiterhin jeden Morgen am 18. November, behält aber ihre Erinnerungen. Diesmal bleibt sie nicht an einem Ort: Sie besucht ihre Eltern in Brüssel und reist kreuz und quer durch Europa, in den Norden auf der Suche nach Schnee und in den Süden nach Wärme, um sich trotz der stehenden Zeit ein Jahr mit Jahreszeiten zu bauen. Der erste Band wurde mit dem Literaturpreis des Nordischen Rates ausgezeichnet. Ein stiller, philosophischer und ungewöhnlich fesselnder Roman für geduldige Leser.",
-    "en": "In the second volume of Solvej Balle's planned seven-part cycle, antiquarian book dealer Tara Selter still wakes every morning on 18 November, though she keeps her memories. This time she does not stay put: she visits her parents in Brussels and criss-crosses Europe, heading north in search of snow and south for warmth, in an attempt to build a year with seasons despite time standing still. The first volume won the Nordic Council Literature Prize. A quiet, philosophical and unusually absorbing novel for patient readers.",
-    "it": "Nel secondo volume del ciclo in sette parti di Solvej Balle, l'antiquaria Tara Selter si sveglia ancora ogni mattina il 18 novembre, pur conservando i suoi ricordi. Questa volta però non resta ferma: va a trovare i genitori a Bruxelles e attraversa l'Europa in lungo e in largo, verso nord in cerca di neve e verso sud in cerca di calore, per costruirsi un anno con le sue stagioni nonostante il tempo immobile. Il primo volume ha vinto il Premio letterario del Consiglio nordico. Un romanzo silenzioso, filosofico e insolitamente avvincente per lettori pazienti.",
-    "fr": "Dans le deuxième tome du cycle en sept volumes de Solvej Balle, la libraire antiquaire Tara Selter se réveille toujours chaque matin le 18 novembre, tout en gardant ses souvenirs. Cette fois, elle ne reste pas sur place : elle rend visite à ses parents à Bruxelles et sillonne l'Europe, vers le nord en quête de neige et vers le sud en quête de chaleur, pour se construire une année rythmée par les saisons malgré le temps figé. Le premier tome a reçu le prix de littérature du Conseil nordique. Un roman calme, philosophique et étonnamment captivant pour lecteurs patients.",
-    "es": "En el segundo volumen del ciclo de siete partes de Solvej Balle, la librera anticuaria Tara Selter sigue despertando cada mañana el 18 de noviembre, aunque conserva sus recuerdos. Esta vez no se queda quieta: visita a sus padres en Bruselas y recorre Europa de un lado a otro, hacia el norte en busca de nieve y hacia el sur en busca de calor, para construirse un año con estaciones pese a que el tiempo está detenido. El primer volumen ganó el Premio de Literatura del Consejo Nórdico. Una novela serena, filosófica e inusualmente absorbente para lectores pacientes.",
-    "da": "I andet bind af Solvej Balles romanværk i syv dele vågner antikvarboghandleren Tara Selter stadig hver morgen den 18. november, men bevarer sine erindringer. Denne gang bliver hun ikke på ét sted: Hun besøger sine forældre i Bruxelles og rejser på kryds og tværs af Europa, mod nord efter sne og mod syd efter varme, for at skabe sig et år med årstider, selvom tiden står stille. Første bind modtog Nordisk Råds Litteraturpris. En stille, filosofisk og usædvanligt fængslende roman for tålmodige læsere.",
-    "sv": "I andra delen av Solvej Balles romansvit i sju delar vaknar antikvariatsbokhandlaren Tara Selter fortfarande varje morgon den 18 november, men behåller sina minnen. Den här gången stannar hon inte på ett ställe: hon besöker sina föräldrar i Bryssel och reser kors och tvärs genom Europa, norrut efter snö och söderut efter värme, för att skapa sig ett år med årstider trots att tiden står still. Första delen belönades med Nordiska rådets litteraturpris. En stillsam, filosofisk och ovanligt fängslande roman för tålmodiga läsare.",
-    "no": "I andre bind av Solvej Balles romanverk i sju deler våkner antikvarbokhandleren Tara Selter fortsatt hver morgen den 18. november, men beholder minnene sine. Denne gangen blir hun ikke på ett sted: Hun besøker foreldrene i Brussel og reiser på kryss og tvers gjennom Europa, nordover etter snø og sørover etter varme, for å skape seg et år med årstider selv om tiden står stille. Første bind fikk Nordisk råds litteraturpris. En stillferdig, filosofisk og uvanlig fengslende roman for tålmodige lesere."
-   }
-  },
-  {
-   "liste": "belletristik",
-   "platz": 11,
    "autor": "Jussi Adler-Olsen, Stine Bolther & Line Holm",
    "titel": "Udyr iblandt os",
    "kat": "krimi",
@@ -213,7 +195,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 12,
+   "platz": 11,
    "autor": "Sara Blædel",
    "titel": "Drengen uden grav",
    "kat": "krimi",
@@ -231,7 +213,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 13,
+   "platz": 12,
    "autor": "Lars Kepler",
    "titel": "Medusa",
    "kat": "krimi",
@@ -249,7 +231,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 14,
+   "platz": 13,
    "autor": "Katrine Engberg",
    "titel": "Tandfeen",
    "kat": "krimi",
@@ -267,7 +249,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 15,
+   "platz": 14,
    "autor": "Jo Nesbø",
    "titel": "Nådeskud",
    "kat": "krimi",
@@ -285,7 +267,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 16,
+   "platz": 15,
    "autor": "Michael Katz Krefeld",
    "titel": "Mumien",
    "kat": "krimi",
@@ -303,7 +285,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 17,
+   "platz": 16,
    "autor": "Anna Grue",
    "titel": "Skyggen af et bedrag",
    "kat": "krimi",
@@ -321,7 +303,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 18,
+   "platz": 17,
    "autor": "Daniel Silva",
    "titel": "Løsepenge",
    "kat": "krimi",
@@ -339,7 +321,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 19,
+   "platz": 18,
    "autor": "John Grisham",
    "titel": "Den franske illusion",
    "kat": "krimi",
@@ -357,7 +339,7 @@
   },
   {
    "liste": "belletristik",
-   "platz": 20,
+   "platz": 19,
    "autor": "Kim Faber & Janni Pedersen",
    "titel": "Styx",
    "kat": "krimi",
@@ -574,24 +556,6 @@
   {
    "liste": "sachbuch",
    "platz": 12,
-   "autor": "Karsten Hvam Pedersen og Poul Holt Pedersen",
-   "titel": "Hemmelige historier inde fra Regan Vest",
-   "kat": "sachbuch",
-   "info": "Historie / Kold krig",
-   "kurz": {
-    "de": "Die Brüder Karsten Hvam Pedersen und Poul Holt Pedersen, die den geheimen Regierungsbunker REGAN VEST im Rold Skov in Nordjütland 1994 aufspürten, haben über dreißig Jahre lang Geschichten rund um die Anlage gesammelt. Ihr gut 400 Seiten starkes Buch rückt die Menschen in den Mittelpunkt: Handwerker aus der Region, die tief unter der Erde unter harten Bedingungen arbeiteten, die Familie des Maschinenmeisters am Eingang und Personal, das im Kriegsfall seine Angehörigen hätte zurücklassen müssen. Grundlage sind weit über tausend Interviews, Tagebücher und früher geheime Archive. Eine fesselnde Lektüre für alle, die sich für den Kalten Krieg und dänische Zeitgeschichte interessieren.",
-    "en": "Brothers Karsten Hvam Pedersen and Poul Holt Pedersen, who tracked down the secret government bunker REGAN VEST in Rold Forest in northern Jutland in 1994, have spent more than thirty years collecting stories about the site. Their book of over 400 pages puts the people at the centre: local craftsmen who worked deep underground in harsh conditions, the engine master's family living by the entrance, and staff who would have had to leave their loved ones behind if war broke out. It draws on well over a thousand interviews, diaries and once-classified archives. A gripping read for anyone interested in the Cold War and modern Danish history.",
-    "it": "I fratelli Karsten Hvam Pedersen e Poul Holt Pedersen, che nel 1994 scoprirono il bunker governativo segreto REGAN VEST nella foresta di Rold, nello Jutland settentrionale, hanno raccolto per oltre trent’anni storie legate a quel luogo. Il loro libro, di più di 400 pagine, mette al centro le persone: gli artigiani della zona che lavorarono sottoterra in condizioni durissime, la famiglia del capomacchinista che viveva all’ingresso e il personale che, in caso di guerra, avrebbe dovuto lasciare i propri cari. Si basa su ben oltre mille interviste, diari e archivi un tempo segreti. Una lettura avvincente per chi si interessa di Guerra fredda e storia danese recente.",
-    "fr": "Les frères Karsten Hvam Pedersen et Poul Holt Pedersen, qui ont localisé en 1994 le bunker gouvernemental secret REGAN VEST dans la forêt de Rold, au nord du Jutland, recueillent depuis plus de trente ans des récits liés à ce lieu. Leur livre de plus de 400 pages place les êtres humains au premier plan : artisans de la région ayant travaillé sous terre dans des conditions éprouvantes, famille du chef mécanicien installée à l’entrée, personnel qui aurait dû abandonner ses proches en cas de guerre. Il s’appuie sur bien plus d’un millier d’entretiens, des journaux intimes et des archives autrefois classées. Une lecture captivante pour tous les passionnés de guerre froide et d’histoire danoise contemporaine.",
-    "es": "Los hermanos Karsten Hvam Pedersen y Poul Holt Pedersen, que en 1994 localizaron el búnker gubernamental secreto REGAN VEST en el bosque de Rold, en el norte de Jutlandia, llevan más de treinta años reuniendo historias sobre el lugar. Su libro, de más de 400 páginas, pone el foco en las personas: artesanos de la zona que trabajaron bajo tierra en condiciones durísimas, la familia del jefe de máquinas que vivía junto a la entrada y el personal que, en caso de guerra, habría tenido que dejar atrás a los suyos. Se basa en más de mil entrevistas, diarios y archivos antes secretos. Una lectura apasionante para quien se interese por la Guerra Fría y la historia danesa reciente.",
-    "da": "Brødrene Karsten Hvam Pedersen og Poul Holt Pedersen, der i 1994 opsporede det hemmelige regeringsanlæg REGAN VEST i Rold Skov, har i over tredive år samlet historier om stedet. Deres bog på godt 400 sider sætter menneskene i centrum: lokale håndværkere, der arbejdede dybt under jorden under barske forhold, maskinmesterens familie ved indgangen og det personale, der i tilfælde af krig skulle have forladt deres nærmeste. Bogen bygger på langt over tusind interviews, dagbøger og tidligere hemmelige arkiver. Fængende læsning for alle med interesse for den kolde krig og nyere danmarkshistorie.",
-    "sv": "Bröderna Karsten Hvam Pedersen och Poul Holt Pedersen, som 1994 spårade upp den hemliga regeringsbunkern REGAN VEST i Rold Skov på norra Jylland, har i över trettio år samlat berättelser om platsen. Deras bok på drygt 400 sidor sätter människorna i centrum: lokala hantverkare som arbetade djupt under jord under hårda förhållanden, maskinmästarens familj vid ingången och personal som vid krig skulle ha tvingats lämna sina närmaste. Den bygger på långt över tusen intervjuer, dagböcker och tidigare hemliga arkiv. En fängslande läsning för alla som intresserar sig för kalla kriget och nutida dansk historia.",
-    "no": "Brødrene Karsten Hvam Pedersen og Poul Holt Pedersen, som i 1994 sporet opp den hemmelige regjeringsbunkeren REGAN VEST i Rold Skov på Nord-Jylland, har i over tretti år samlet historier om stedet. Boken deres på drøyt 400 sider setter menneskene i sentrum: lokale håndverkere som arbeidet dypt under jorden under harde forhold, maskinmesterens familie ved inngangen og personell som ved krig måtte ha forlatt sine nærmeste. Den bygger på langt over tusen intervjuer, dagbøker og tidligere hemmelige arkiver. Fengslende lesning for alle som er interessert i den kalde krigen og nyere dansk historie."
-   }
-  },
-  {
-   "liste": "sachbuch",
-   "platz": 13,
    "autor": "",
    "titel": "Svikmøllen 2026",
    "kat": "sachbuch",
@@ -609,7 +573,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 14,
+   "platz": 13,
    "autor": "Svend Brinkmann",
    "titel": "Som alle andre, som nogle andre, som ingen andre",
    "kat": "sachbuch",
@@ -627,7 +591,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 15,
+   "platz": 14,
    "autor": "Martin Riis Kastrup & Mads Vangsgaard Hyldig",
    "titel": "De sidste 9% - når bekymringer ikke skal slippes, men løses",
    "kat": "sachbuch",
@@ -645,7 +609,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 16,
+   "platz": 15,
    "autor": "Svend Brinkmann, Tor Nørretranders, Rane Willerslev og Frederik Lindhardt",
    "titel": "Vi har brug for at have brug for andre",
    "kat": "sachbuch",
@@ -663,7 +627,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 17,
+   "platz": 16,
    "autor": "Kathrine Lilleør",
    "titel": "Vi elsker, fordi han elskede os først - den største fortælling",
    "kat": "sachbuch",
@@ -681,7 +645,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 18,
+   "platz": 17,
    "autor": "Liv Martine og Simone Thorup Eriksen",
    "titel": "Børnenes bagebog",
    "kat": "sachbuch",
@@ -699,7 +663,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 19,
+   "platz": 18,
    "autor": "Maria Langbak",
    "titel": "Kvinde kend dig selv",
    "kat": "sachbuch",
@@ -717,7 +681,7 @@
   },
   {
    "liste": "sachbuch",
-   "platz": 20,
+   "platz": 19,
    "autor": "Steffen Kretz",
    "titel": "I orkanens øje",
    "kat": "sachbuch",
