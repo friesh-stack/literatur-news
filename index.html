@@ -642,7 +642,6 @@ function applyLang(){
   document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]});
   document.querySelectorAll("[data-i18n-ar]").forEach(el=>{const k="ar:"+el.dataset.i18nAr;if(!(k in ORIG))ORIG[k]=el.getAttribute("aria-label");el.setAttribute("aria-label",LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][el.dataset.i18nAr])??ORIG[k])});
   document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k="ph:"+el.dataset.i18nPh;if(!(k in ORIG))ORIG[k]=el.placeholder;el.placeholder=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][el.dataset.i18nPh])??ORIG[k]});
-  DN=null;
 }
 const FALLBACK={aktualisiert:null,beispiel:true,meldungen:[]};
 const $=s=>document.querySelector(s);
