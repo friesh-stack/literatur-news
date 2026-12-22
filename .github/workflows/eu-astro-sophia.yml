@@ -1,0 +1,47 @@
+name: EU-ASTRO Sophia zu Cloudflare hochladen
+# Lädt nur den Worker „eu-astro-sophia“ aus dem Repo friesh-stack/eu-astro hoch. Die Literaturseite bleibt unberührt.
+# Braucht zwei Repository-Secrets: CF_API_TOKEN (Workers Scripts: Edit) und CF_ACCOUNT_ID.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/eu-astro-sophia.yml"]
+permissions:
+  contents: read
+concurrency: sophia
+jobs:
+  hochladen:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: friesh-stack/eu-astro
+          persist-credentials: false
+      - name: Hochladen
+        run: |
+          if [ -z "$CF_API_TOKEN" ] || [ -z "$CF_ACCOUNT_ID" ]; then echo "::error::CF_API_TOKEN und CF_ACCOUNT_ID fehlen."; exit 1; fi
+          API="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/eu-astro-sophia"
+          alt=$(curl -s -o /dev/null -w '%{http_code}' "$API/settings" -H "Authorization: Bearer $CF_API_TOKEN")
+          ALT="$alt" python3 - <<'PY'
+          import json, os
+          m = {"main_module": "sophia.js", "compatibility_date": "2024-11-01", "bindings": [
+              {"type": "durable_object_namespace", "name": "ZAEHLER", "class_name": "Zaehler"},
+              {"type": "service", "name": "KI", "service": "blue-lagune-proxy"},
+              {"type": "plain_text", "name": "LIMIT_BESUCHER", "text": "10"},
+              {"type": "plain_text", "name": "LIMIT_GESAMT", "text": "200"}]}
+          if os.environ["ALT"] != "200":
+              m["migrations"] = {"new_tag": "v1", "new_sqlite_classes": ["Zaehler"]}
+          json.dump(m, open("/tmp/meta.json", "w"))
+          PY
+          pruefen() { python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('Erfolg:',d.get('success'));[print('Fehler:',e.get('code'),e.get('message')) for e in d.get('errors') or []];sys.exit(not d.get('success'))" "$1"; }
+          curl -s -o /tmp/a.json -X PUT "$API" -H "Authorization: Bearer $CF_API_TOKEN" -F "metadata=@/tmp/meta.json;type=application/json" -F "sophia.js=@worker/sophia.js;type=application/javascript+module"
+          pruefen /tmp/a.json
+          curl -s -o /tmp/b.json -X POST "$API/subdomain" -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" -d '{"enabled":true}'
+          pruefen /tmp/b.json
+      - name: Testfrage
+        run: |
+          sleep 15
+          curl -s --fail-with-body https://eu-astro-sophia.friesh.workers.dev/ -H "Origin: https://eu-astro.com" -H "Content-Type: application/json" -d '{"frage":"Wofür steht der Mond in der Astrologie?"}'
