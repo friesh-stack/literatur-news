@@ -1,0 +1,53 @@
+name: Besucherzaehler um Astro-Seiten erweitern
+# Ergänzt im Worker „pai-zaehler“ nur die Liste der erlaubten Seiten. Datenbank und Einstellungen bleiben. Die Literaturseite bleibt unberührt.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/pai-zaehler.yml"]
+permissions:
+  contents: read
+concurrency: pai-zaehler
+jobs:
+  erweitern:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      NEU: "eu-astro.com india-astro.com usa-astro.com"
+    steps:
+      - name: Liste ergänzen
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, urllib.request, urllib.error, uuid
+          from email import message_from_bytes
+          api = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/workers/scripts/pai-zaehler"
+          def ruf(pfad, daten=None, typ=None):
+              q = urllib.request.Request(api + pfad, data=daten, method="PUT" if daten else "GET", headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"], **({"Content-Type": typ} if typ else {})})
+              try:
+                  with urllib.request.urlopen(q) as a: return a.headers, a.read()
+              except urllib.error.HTTPError as f: raise SystemExit(f"::error::{pfad} {f.code} {f.read()[:300]}")
+          def bindung(): return sorted((b["type"], b["name"]) for b in json.loads(ruf("/settings")[1])["result"]["bindings"])
+          vor = bindung(); print("Bindungen vorher:", vor)
+          kopf, roh = ruf("/content/v2")
+          m = message_from_bytes(b"Content-Type: " + kopf["Content-Type"].encode() + b"\r\n\r\n" + roh)
+          teile = [t for t in m.walk() if not t.is_multipart()]
+          assert len(teile) == 1, len(teile)
+          name = teile[0].get_param("name", header="content-disposition"); alt = teile[0].get_payload(decode=True).decode()
+          t = re.search(r'const S = \[(.*?)\];', alt); assert t, "Liste nicht gefunden"
+          liste = json.loads("[" + t[1] + "]"); print("Seiten vorher:", len(liste))
+          neu = liste + [s for s in os.environ["NEU"].split() if s not in liste]
+          if neu == liste: print("schon vollständig"); raise SystemExit
+          code = alt[:t.start()] + "const S = " + json.dumps(neu) + ";" + alt[t.end():]
+          open("/tmp/neu.mjs", "w").write(code); subprocess.run(["node", "--check", "/tmp/neu.mjs"], check=True)
+          g = uuid.uuid4().hex
+          k = (f'--{g}\r\nContent-Disposition: form-data; name="metadata"\r\nContent-Type: application/json\r\n\r\n' + json.dumps({"main_module": name}) +
+               f'\r\n--{g}\r\nContent-Disposition: form-data; name="{name}"; filename="{name}"\r\nContent-Type: application/javascript+module\r\n\r\n{code}\r\n--{g}--\r\n').encode()
+          print("Erfolg:", json.loads(ruf("/content", k, f"multipart/form-data; boundary={g}")[1])["success"], "Seiten jetzt:", len(neu))
+          nach = bindung(); print("Bindungen nachher:", nach); assert nach == vor, "Bindung hat sich geändert"
+          PY
+      - name: Prüfen
+        run: |
+          sleep 15
+          curl -s --fail https://pai-zaehler.friesh.workers.dev/daten?tage=30 | python3 -c "import json,sys;d=json.load(sys.stdin);print('Seiten mit Daten:',len({x['seite'] for x in d['tage']}),'Aufrufe:',sum(x['a'] for x in d['tage']))"
+          for s in eu-astro.com nicht-erlaubt.example; do curl -s -o /dev/null -w "$s %{http_code}\n" https://pai-zaehler.friesh.workers.dev/ -H "Origin: https://$s" -A "Mozilla/5.0" -d "/|direkt"; done
