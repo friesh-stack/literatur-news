@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-22",
  "hinweis": "Große Buchmessen, Literaturfestivals und Aktionstage. status: bestaetigt = offizielles Datum; voraussichtlich = Monat aus dem jährlichen Rhythmus, Termin noch nicht veröffentlicht.",
  "termine": [
   {
@@ -120,10 +120,11 @@
    "lat": 53.545,
    "lon": 9.98,
    "art": "festival",
-   "monat": "2027-09",
-   "status": "voraussichtlich",
+   "von": "2027-09-17",
+   "bis": "2027-10-10",
+   "status": "bestaetigt",
    "link": "https://www.hamburg.de/kultur/festival/harbour-front-literaturfestival-381912",
-   "quelle": "hamburg.de (September/Oktober)"
+   "quelle": "hamburg.de"
   },
   {
    "id": "fbm-2027",
@@ -263,6 +264,20 @@
    "quelle": "esmadrid.com (Mai/Juni)"
   },
   {
+   "id": "santjordi-2027",
+   "name": "Sant Jordi – Diada del Llibre",
+   "land": "ES",
+   "stadt": "Barcelona",
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "art": "aktionstag",
+   "von": "2027-04-23",
+   "bis": "2027-04-23",
+   "status": "bestaetigt",
+   "link": "https://barcelona.cat/santjordi/en",
+   "quelle": "barcelona.cat (jährlich am 23. April)"
+  },
+  {
    "id": "bokmassan-2027",
    "name": "Bokmässan",
    "land": "SE",
@@ -330,6 +345,33 @@
    "status": "bestaetigt",
    "link": "https://www.hayfestival.com/wales/home",
    "quelle": "visitwales.com"
+  },
+  {
+   "id": "edbookfest-2027",
+   "name": "Edinburgh International Book Festival",
+   "land": "GB",
+   "stadt": "Edinburgh",
+   "lat": 55.9445,
+   "lon": -3.199,
+   "art": "festival",
+   "monat": "2027-08",
+   "status": "voraussichtlich",
+   "link": "https://www.edbookfest.co.uk",
+   "quelle": "edbookfest.co.uk (jährlich im August; Termin 2027 noch nicht veröffentlicht)"
+  },
+  {
+   "id": "cheltenham-2027",
+   "name": "Cheltenham Literature Festival",
+   "land": "GB",
+   "stadt": "Cheltenham",
+   "lat": 51.896,
+   "lon": -2.079,
+   "art": "festival",
+   "von": "2027-10-08",
+   "bis": "2027-10-17",
+   "status": "bestaetigt",
+   "link": "https://www.cheltenhamfestivals.org/literature",
+   "quelle": "cheltenhamfestivals.org"
   },
   {
    "id": "solothurn-2027",

@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15",
+ "stand": "2026-12-22",
  "hinweis": "Lesungen und Literaturrunden in Cafés. typ: lesung = Autorenlesungen, runde = Lesekreis, Buchclub oder Lesetreff. termine = feste Daten; regel = wiederkehrend (n = n-ter Wochentag im Monat, wd = Wochentag 0 So … 6 Sa); rhythmus = Text, wenn kein Datum bekannt ist. lat/lon füllt scripts/cafes_geo.py aus 'geo'.",
  "orte": [
   {
@@ -198,13 +198,7 @@
     "de": "Literarische Nachmittage mit Gedichten und Kurzprosa, Eintritt frei.",
     "en": "Literary afternoons with poems and short prose, free entry."
    },
-   "termine": [
-    {
-     "datum": "2026-12-15",
-     "zeit": "15:00",
-     "titel": "Literarischer Nachmittag – Franziska Bauer liest Gedichte"
-    }
-   ],
+   "termine": [],
    "link": "https://www.wien.gv.at/veranstaltungen/literarischer-nachmittag",
    "quelle": "wien.gv.at",
    "osm": "30, Tivoligasse, Obermeidling, Katastralgemeinde Meidling, Meidling, Wien, 1120, Österreich"
@@ -302,7 +296,12 @@
    "termine": [
     {
      "datum": "2027-01-16",
-     "zeit": null,
+     "zeit": "15:30",
+     "titel": "Café littéraire – Club des Couronnes"
+    },
+    {
+     "datum": "2027-02-06",
+     "zeit": "15:30",
      "titel": "Café littéraire – Club des Couronnes"
     }
    ],
