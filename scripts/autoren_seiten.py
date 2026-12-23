@@ -16,6 +16,8 @@ import shutil
 import sys
 import urllib.request
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import statisch
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ZIEL = os.path.join(BASIS, "autor")
 HAUPT = "https://eu-b2r.com"
@@ -122,6 +124,10 @@ def main():
     except Exception as ex:
         print("Dienst nicht erreichbar, nichts geändert:", ex); return 0
     vorlage = open(os.path.join(BASIS, "autor.html"), encoding="utf-8").read()
+    # autor.html ist für die Europaseite englisch gefüllt; die Autorenseiten sind deutsch und haben eigene Kopfdaten
+    vorlage = re.sub(r"<!--suche-->.*?<!--/suche-->\n?", "", vorlage, flags=re.S)
+    vorlage = re.sub(r'<html[^>]*>', '<html lang="de">', vorlage, count=1)
+    vorlage = statisch.texte(vorlage, statisch.lade(BASIS, "i18n.json", {}).get("de", {}))
     os.makedirs(ZIEL, exist_ok=True)
     gueltig = set()
     for a in liste:

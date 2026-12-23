@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head><script src="stufen.js"></script>
 <script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Autoren-App – Lesezeichen</title>
-<meta name="description" content="Autoren-App von Lesezeichen: eigene Autorenseite automatisch einrichten und füllen, Handschrift per Foto in Text verwandeln, Beiträge und Lesungen veröffentlichen, Nachrichten aus der eigenen Region.">
+<title>Author app: set up your own author page | Lesezeichen</title>
+<meta name="description" content="The Lesezeichen author app: set up and fill your own author page, turn handwriting into text with a photo, publish posts and readings.">
 <script>(function(){var L=["de","en","it","fr","es","da","sv","no"],l=null;try{l=JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){}if(L.indexOf(l)<0){var m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};l=m&&T[m[2]]||"en"}document.write('<link rel="manifest" id="mf" href="autoren-app.'+l+'.webmanifest">')})()</script><noscript><link rel="manifest" href="autoren-app.webmanifest"></noscript>
 <meta name="theme-color" content="#17423b">
 <link rel="apple-touch-icon" href="bilder/app-192.png">
@@ -79,64 +79,65 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 .pk{margin:14px 0;padding:12px 14px;border-radius:14px;background:var(--paper,#f3f1ea)}.pk p{margin:0 0 6px}
 </style>
 <style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
-<script defer src="/zaehler.js"></script></head>
+<script defer src="/zaehler.js"></script><!--suche--><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-180.png"><link rel="canonical" href="https://eu-b2r.com/autoren-app.html"><link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/autoren-app.html"><link rel="alternate" hreflang="de" href="https://db2r.de/autoren-app.html"><link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/autoren-app.html"><link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/autoren-app.html"><link rel="alternate" hreflang="da" href="https://dk-b2r.dk/autoren-app.html"><link rel="alternate" hreflang="sv" href="https://se-b2r.com/autoren-app.html"><link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/autoren-app.html"><link rel="alternate" hreflang="en-US" href="https://us-b2r.com/autoren-app.html"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1"><meta property="og:type" content="website"><meta property="og:site_name" content="Lesezeichen"><meta property="og:title" content="Author app: set up your own author page | Lesezeichen"><meta property="og:description" content="The Lesezeichen author app: set up and fill your own author page, turn handwriting into text with a photo, publish posts and readings."><meta property="og:url" content="https://eu-b2r.com/autoren-app.html"><meta property="og:image" content="https://eu-b2r.com/bilder/bibliothek-1000.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-b2r.com/#anbieter","name":"Lesezeichen","url":"https://eu-b2r.com/","logo":"https://eu-b2r.com/icon-192.png"},{"@type":"WebSite","@id":"https://eu-b2r.com/#website","url":"https://eu-b2r.com/","name":"Lesezeichen","inLanguage":"en","publisher":{"@id":"https://eu-b2r.com/#anbieter"}},{"@type":"WebPage","@id":"https://eu-b2r.com/autoren-app.html#seite","url":"https://eu-b2r.com/autoren-app.html","name":"Author app: set up your own author page | Lesezeichen","inLanguage":"en","isPartOf":{"@id":"https://eu-b2r.com/#website"},"publisher":{"@id":"https://eu-b2r.com/#anbieter"},"description":"The Lesezeichen author app: set up and fill your own author page, turn handwriting into text with a photo, publish posts and readings.","primaryImageOfPage":"https://eu-b2r.com/bilder/bibliothek-1000.jpg","about":"Literature"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lesezeichen","item":"https://eu-b2r.com/"},{"@type":"ListItem","position":2,"name":"Author app: set up your own author page | Lesezeichen","item":"https://eu-b2r.com/autoren-app.html"}]}]}</script><!--/suche-->
+</head>
 <body>
 <header class="top">
   <nav class="nav">
-    <a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="aa_title">Autoren-App</span></small></span></a>
+    <a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small><span data-i18n="aa_title">Author app</span></small></span></a>
     <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select>
   </nav>
-  <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe2">Private Angaben, Verträge und Einnahmen bleiben nur auf Ihrem Gerät. Auf Ihre Autorenseite kommt nur, was als öffentlich markiert ist.</span></p>
-  <div class="inst" id="instBar" hidden><button class="btn gold" type="button" id="instBtn">⬇ <span data-i18n="aa_install">App auf dem Handy installieren</span></button></div>
+  <p class="safe"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z" fill="#e9a42a"/><path d="M8 12l3 3 5-6" fill="none" stroke="#17423b" stroke-width="2.4"/></svg><span data-i18n="aa_safe2">Private details, contracts and income stay on your device only. Only what is marked public goes on your author page.</span></p>
+  <div class="inst" id="instBar" hidden><button class="btn gold" type="button" id="instBtn">⬇ <span data-i18n="aa_install">Install the app on your phone</span></button></div>
   <div class="tabs" role="tablist" id="tabs">
-    <button role="tab" data-p="seite" aria-selected="true"><span data-i18n="aa_t_seite">Meine Seite</span></button>
-    <button role="tab" data-p="profil" aria-selected="false"><span data-i18n="aa_t_profil">Profil</span></button>
-    <button role="tab" data-p="werke" aria-selected="false"><span data-i18n="aa_t_werke">Werke</span></button>
-    <button role="tab" data-p="hand" aria-selected="false">✍️ <span data-i18n="aa_t_hand">Handschrift</span></button>
-    <button role="tab" data-p="beitr" aria-selected="false"><span data-i18n="aa_t_beitr">Beiträge & Lesungen</span></button>
-    <button role="tab" data-p="news" aria-selected="false"><span data-i18n="aa_t_news">Nachrichten</span><span class="cnt" id="newsCnt" hidden></span></button>
-    <button role="tab" data-p="privat" aria-selected="false"><span data-i18n="aa_t_privat">Privat & Verträge</span></button>
-    <button role="tab" data-p="geld" aria-selected="false"><span data-i18n="aa_t_geld">Einnahmen</span></button>
-    <button role="tab" data-p="nachweis" aria-selected="false"><span data-i18n="aa_t_nachweis">Werknachweis</span></button>
-    <button role="tab" data-p="sichern" aria-selected="false"><span data-i18n="aa_t_sichern">Sichern</span></button>
+    <button role="tab" data-p="seite" aria-selected="true"><span data-i18n="aa_t_seite">My page</span></button>
+    <button role="tab" data-p="profil" aria-selected="false"><span data-i18n="aa_t_profil">Profile</span></button>
+    <button role="tab" data-p="werke" aria-selected="false"><span data-i18n="aa_t_werke">Works</span></button>
+    <button role="tab" data-p="hand" aria-selected="false">✍️ <span data-i18n="aa_t_hand">Handwriting</span></button>
+    <button role="tab" data-p="beitr" aria-selected="false"><span data-i18n="aa_t_beitr">Posts & readings</span></button>
+    <button role="tab" data-p="news" aria-selected="false"><span data-i18n="aa_t_news">News</span><span class="cnt" id="newsCnt" hidden></span></button>
+    <button role="tab" data-p="privat" aria-selected="false"><span data-i18n="aa_t_privat">Private & contracts</span></button>
+    <button role="tab" data-p="geld" aria-selected="false"><span data-i18n="aa_t_geld">Income</span></button>
+    <button role="tab" data-p="nachweis" aria-selected="false"><span data-i18n="aa_t_nachweis">Proof of authorship</span></button>
+    <button role="tab" data-p="sichern" aria-selected="false"><span data-i18n="aa_t_sichern">Backup</span></button>
   </div>
 </header>
 <main>
 
 <section class="panel on" id="p-seite">
   <div class="box" id="sSetup">
-    <h2><span data-i18n="aa_ms_h">Ihre eigene Autorenseite</span></h2>
-    <p class="small"><span data-i18n="aa_ms_p">In zwei Minuten eingerichtet: Die App legt Ihre Seite unter unserer Domain an und füllt sie automatisch mit Ihrem Profil, Ihren Büchern, Beiträgen und Lesungen.</span></p>
+    <h2><span data-i18n="aa_ms_h">Your own author page</span></h2>
+    <p class="small"><span data-i18n="aa_ms_p">Set up in two minutes: the app creates your page on our domain and fills it automatically with your profile, books, posts and readings.</span></p>
     <div class="plan"><div><b id="msTestTxt"></b></div><div class="small" id="msPreisTxt"></div></div>
     <div class="two">
-      <label class="f"><span data-i18n="aa_name">Name oder Pseudonym</span><input id="rName" autocomplete="name"></label>
-      <label class="f"><span data-i18n="aa_mail">E-Mail</span><input id="rMail" type="email" autocomplete="email"></label>
+      <label class="f"><span data-i18n="aa_name">Name or pen name</span><input id="rName" autocomplete="name"></label>
+      <label class="f"><span data-i18n="aa_mail">Email</span><input id="rMail" type="email" autocomplete="email"></label>
     </div>
-    <label class="f"><span data-i18n="aa_ms_slug">Ihre Adresse</span><input id="rSlug" autocapitalize="off" spellcheck="false" maxlength="40"></label>
+    <label class="f"><span data-i18n="aa_ms_slug">Your address</span><input id="rSlug" autocapitalize="off" spellcheck="false" maxlength="40"></label>
     <p class="small muted" id="rSlugInfo"></p>
-    <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_agb">Ich akzeptiere die Nutzungsbedingungen und habe die Datenschutzhinweise gelesen.</span> (<a href="rechtliches.html#nutzung" target="_blank"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a>, <a href="rechtliches.html#datenschutz" target="_blank"><span data-i18n="leg_ds">Datenschutz</span></a>) <span data-i18n="aa_ms_ok">Ich bin Urheberin bzw. Urheber der Texte oder habe die Rechte daran. Ich weiß: Nach der kostenlosen Testphase bleibt die Seite nur mit bezahltem Abo sichtbar, sonst wird sie pausiert.</span></span></label>
-    <div class="acts"><button class="btn gold" type="button" id="rGo"><span data-i18n="aa_ms_go">Meine Seite jetzt einrichten</span></button></div>
+    <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_agb">I accept the terms of use and have read the privacy notice.</span> (<a href="rechtliches.html#nutzung" target="_blank"><span data-i18n="leg_nb">Terms</span></a>, <a href="rechtliches.html#datenschutz" target="_blank"><span data-i18n="leg_ds">Privacy</span></a>) <span data-i18n="aa_ms_ok">I am the author of the texts or hold the rights. I understand: after the free trial the page stays visible only with a paid subscription, otherwise it is paused.</span></span></label>
+    <div class="acts"><button class="btn gold" type="button" id="rGo"><span data-i18n="aa_ms_go">Set up my page now</span></button></div>
     <p class="msg" id="rMsg" role="status"></p>
-    <details style="margin-top:18px"><summary class="small"><span data-i18n="aa_ms_have">Ich habe schon einen Zugangsschlüssel (anderes Gerät)</span></summary>
-      <label class="f"><span data-i18n="aa_ms_key">Zugangsschlüssel</span><input id="kIn" autocapitalize="off" spellcheck="false"></label>
-      <div class="acts"><button class="btn" type="button" id="kGo"><span data-i18n="aa_ms_link">Verbinden</span></button></div>
+    <details style="margin-top:18px"><summary class="small"><span data-i18n="aa_ms_have">I already have an access key (other device)</span></summary>
+      <label class="f"><span data-i18n="aa_ms_key">Access key</span><input id="kIn" autocapitalize="off" spellcheck="false"></label>
+      <div class="acts"><button class="btn" type="button" id="kGo"><span data-i18n="aa_ms_link">Connect</span></button></div>
     </details>
   </div>
   <div class="box" id="sKonto" hidden>
-    <h2><span data-i18n="aa_ms_h">Ihre eigene Autorenseite</span> <span class="badge" id="kBadge"></span></h2>
+    <h2><span data-i18n="aa_ms_h">Your own author page</span> <span class="badge" id="kBadge"></span></h2>
     <p class="small"><a id="kLink" href="#" target="_blank" rel="noopener"></a></p>
     <div id="kWarn"></div>
     <div class="stat" id="kStat"></div>
     <div class="pk" id="pkBox">
-      <p><b><span data-i18n="aa_pk_h">Ihr Paket</span>:</b> <span id="pkTxt"></span></p>
-      <p class="small muted"><span data-i18n="aa_pk_info">Plus enthält zusätzlich: Handschrift-Erkennung, KI-Textvorschläge und Nachrichten per E-Mail.</span></p>
-      <div class="row"><div class="f" style="flex:1;min-width:150px;margin:0"><input type="text" id="pkCode" placeholder="LZ-XXXX-XXXX" autocomplete="off" autocapitalize="characters" aria-label="Code"></div><button class="btn" type="button" id="pkGo"><span data-i18n="aa_pk_go">Code einlösen</span></button><a class="btn" id="pkReq" href="#"><span data-i18n="aa_pk_req">Code anfordern</span></a></div>
+      <p><b><span data-i18n="aa_pk_h">Your plan</span>:</b> <span id="pkTxt"></span></p>
+      <p class="small muted"><span data-i18n="aa_pk_info">Plus also includes: handwriting recognition, AI text suggestions and news by e-mail.</span></p>
+      <div class="row"><div class="f" style="flex:1;min-width:150px;margin:0"><input type="text" id="pkCode" placeholder="LZ-XXXX-XXXX" autocomplete="off" autocapitalize="characters" aria-label="Code"></div><button class="btn" type="button" id="pkGo"><span data-i18n="aa_pk_go">Redeem code</span></button><a class="btn" id="pkReq" href="#"><span data-i18n="aa_pk_req">Request a code</span></a></div>
       <p class="msg" id="pkMsg" role="status"></p>
     </div>
-    <label class="ck"><input type="checkbox" id="autoPub"><span><span data-i18n="aa_ms_auto">Änderungen automatisch veröffentlichen</span> <small class="muted" data-i18n="aa_ms_auto_s">(sonst nur mit dem Knopf)</small></span></label>
+    <label class="ck"><input type="checkbox" id="autoPub"><span><span data-i18n="aa_ms_auto">Publish changes automatically</span> <small class="muted" data-i18n="aa_ms_auto_s">(otherwise only with the button)</small></span></label>
     <div class="acts">
-      <button class="btn gold" type="button" id="pubNow"><span data-i18n="aa_ms_pub">Jetzt veröffentlichen</span></button>
-      <a class="btn" id="kView" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_view">Seite ansehen</span></a>
+      <button class="btn gold" type="button" id="pubNow"><span data-i18n="aa_ms_pub">Publish now</span></button>
+      <a class="btn" id="kView" href="#" target="_blank" rel="noopener"><span data-i18n="aa_ms_view">View page</span></a>
       <a class="btn" id="kWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
       <button class="btn" type="button" id="kQr">QR-Code</button>
       <a class="btn" id="kPay" href="#" target="_blank" rel="noopener"><span id="kPayT">Abo bezahlen</span></a>
@@ -144,21 +145,21 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     </div>
     <p class="msg" id="pubMsg" role="status"></p>
     <div id="qr" hidden></div>
-    <details style="margin-top:16px"><summary class="small"><span data-i18n="aa_ms_keyh">Zugangsschlüssel und Gerät</span></summary>
-      <p class="small"><span data-i18n="aa_ms_keyp">Mit diesem Schlüssel verbinden Sie weitere Geräte. Bewahren Sie ihn sicher auf – er steckt auch in Ihrer Sicherungsdatei.</span></p>
+    <details style="margin-top:16px"><summary class="small"><span data-i18n="aa_ms_keyh">Access key and device</span></summary>
+      <p class="small"><span data-i18n="aa_ms_keyp">Use this key to connect other devices. Keep it safe – it is also in your backup file.</span></p>
       <div class="keybox" id="kKey"></div>
-      <div class="acts"><button class="btn" type="button" id="kCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button><button class="btn red" type="button" id="kOut"><span data-i18n="aa_ms_out">Dieses Gerät abmelden</span></button></div>
+      <div class="acts"><button class="btn" type="button" id="kCopy"><span data-i18n="aa_v_copy">Copy text</span></button><button class="btn red" type="button" id="kOut"><span data-i18n="aa_ms_out">Sign this device out</span></button></div>
     </details>
   </div>
   <div class="box" id="sFallback" hidden>
-    <h3><span data-i18n="aa_ms_off_h">Der Seiten-Dienst ist gerade nicht erreichbar</span></h3>
-    <p class="small"><span data-i18n="aa_ms_off_p">Sie können Ihre Angaben trotzdem einreichen – wir stellen die Seite dann für Sie ein.</span></p>
+    <h3><span data-i18n="aa_ms_off_h">The page service is not reachable right now</span></h3>
+    <p class="small"><span data-i18n="aa_ms_off_p">You can still submit your details – we will set up the page for you.</span></p>
     <pre id="vPre"></pre>
-    <label class="ck"><input id="vOk" type="checkbox"><span data-i18n="aa_v_ok">Ich bin die Urheberin bzw. der Urheber oder habe die Rechte an allen Texten und bin mit der Veröffentlichung einverstanden.</span></label>
+    <label class="ck"><input id="vOk" type="checkbox"><span data-i18n="aa_v_ok">I am the author or hold the rights to all texts, and I agree to their publication.</span></label>
     <div class="acts">
-      <a class="btn gold" id="vMail" href="#"><span data-i18n="aa_v_mail">Per E-Mail senden</span></a>
-      <a class="btn" id="vGh" href="#" target="_blank" rel="noopener"><span data-i18n="aa_v_gh">Über GitHub einreichen</span></a>
-      <button class="btn" type="button" id="vCopy"><span data-i18n="aa_v_copy">Text kopieren</span></button>
+      <a class="btn gold" id="vMail" href="#"><span data-i18n="aa_v_mail">Send by email</span></a>
+      <a class="btn" id="vGh" href="#" target="_blank" rel="noopener"><span data-i18n="aa_v_gh">Submit via GitHub</span></a>
+      <button class="btn" type="button" id="vCopy"><span data-i18n="aa_v_copy">Copy text</span></button>
     </div>
     <p class="msg" id="vMsg" role="status"></p>
   </div>
@@ -166,160 +167,160 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 
 <section class="panel" id="p-profil">
   <div class="box">
-    <h2><span data-i18n="aa_profil_h">Ihr öffentliches Profil</span></h2>
-    <p class="muted small"><span class="pub" data-i18n="aa_public">öffentlich</span> <span data-i18n="aa_profil_p">Diese Angaben erscheinen auf Ihrer Autorenseite, sobald Sie sie veröffentlichen.</span></p>
+    <h2><span data-i18n="aa_profil_h">Your public profile</span></h2>
+    <p class="muted small"><span class="pub" data-i18n="aa_public">public</span> <span data-i18n="aa_profil_p">These details appear on your author page once you publish them.</span></p>
     <div class="two">
-      <label class="f"><span data-i18n="aa_name">Name oder Pseudonym</span><input data-k="name" autocomplete="name"></label>
-      <label class="f"><span data-i18n="aa_ort">Ort / Region</span><input data-k="ort"></label>
+      <label class="f"><span data-i18n="aa_name">Name or pen name</span><input data-k="name" autocomplete="name"></label>
+      <label class="f"><span data-i18n="aa_ort">Place / region</span><input data-k="ort"></label>
     </div>
-    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Mit unserer KI formulieren</span></h3><label class="f"><span data-i18n="aa_ki_p_lbl">Stichworte zu Ihnen (Herkunft, Beruf, Themen, bisherige Bücher)</span><textarea id="kiP" maxlength="1500"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiPBtn">✨ <span data-i18n="aa_ki_go">Texte vorschlagen</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Nur diese Stichworte werden an unsere KI geschickt. Die Vorschläge landen in den Feldern unten – prüfen und ändern Sie sie bitte.</span></p><p class="msg" id="kiPMsg" role="status"></p></div>
-    <label class="f"><span data-i18n="aa_kurz">Ein Satz über Sie</span><input data-k="kurz" maxlength="200"></label>
-    <label class="f"><span data-i18n="aa_bio">Kurzvorstellung</span><textarea data-k="bio" maxlength="1500"></textarea></label>
+    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Write it with our AI</span></h3><label class="f"><span data-i18n="aa_ki_p_lbl">Keywords about you (background, job, themes, previous books)</span><textarea id="kiP" maxlength="1500"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiPBtn">✨ <span data-i18n="aa_ki_go">Suggest texts</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Only these keywords are sent to our AI. The suggestions go into the fields below – please check and edit them.</span></p><p class="msg" id="kiPMsg" role="status"></p></div>
+    <label class="f"><span data-i18n="aa_kurz">One sentence about you</span><input data-k="kurz" maxlength="200"></label>
+    <label class="f"><span data-i18n="aa_bio">Short bio</span><textarea data-k="bio" maxlength="1500"></textarea></label>
     <label class="f"><span data-i18n="aa_web">Website (optional)</span><input data-k="web" type="url" inputmode="url" placeholder="https://"></label>
-    <label class="f"><span data-i18n="aa_foto">Autorenfoto (optional)</span><input data-k="foto" type="url" placeholder="https://"></label>
-    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="foto" hidden>📷 <span data-i18n="aa_up">Bild hochladen</span></label></div>
+    <label class="f"><span data-i18n="aa_foto">Author photo (optional)</span><input data-k="foto" type="url" placeholder="https://"></label>
+    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="foto" hidden>📷 <span data-i18n="aa_up">Upload image</span></label></div>
     <p class="msg" data-upmsg="foto" role="status"></p>
   </div>
   <div class="box tip">
-    <h3><span data-i18n="aa_tip_h">Ihre Rechte schützen – unsere Empfehlung</span></h3>
+    <h3><span data-i18n="aa_tip_h">Protect your rights – our advice</span></h3>
     <ul class="small" id="tipList">
-      <li><span data-i18n="aa_tip1">Das Urheberrecht entsteht automatisch mit dem Schreiben. Wichtig ist, dass Sie Ihre Urheberschaft belegen können – dafür gibt es hier den Werknachweis.</span></li>
+      <li><span data-i18n="aa_tip1">Copyright arises automatically when you write. What matters is that you can prove your authorship – that is what the proof of authorship here is for.</span></li>
       <li id="tipCms"></li>
-      <li><span data-i18n="aa_tip3">Selfpublisher-Verband oder Schriftstellerverband: Beratung zu Verträgen, Recht und Vermarktung sowie ein Netzwerk.</span> <a href="https://www.selfpublisher-verband.de" target="_blank" rel="noopener">selfpublisher-verband.de</a></li>
-      <li><span data-i18n="aa_tip4">Bei konkreten Rechtsverletzungen eine Fachanwältin oder einen Fachanwalt für Urheberrecht fragen. Diese App ersetzt keine Rechtsberatung.</span></li>
+      <li><span data-i18n="aa_tip3">An authors’ or self-publishers’ association: advice on contracts, law and marketing, plus a network.</span> <a href="https://www.selfpublisher-verband.de" target="_blank" rel="noopener">selfpublisher-verband.de</a></li>
+      <li><span data-i18n="aa_tip4">For actual infringements, ask a lawyer specialising in copyright. This app is not legal advice.</span></li>
     </ul>
   </div>
 </section>
 
 <section class="panel" id="p-werke">
   <div class="box">
-    <h2><span data-i18n="aa_werke_h">Ihre Werke</span></h2>
-    <p class="muted small"><span data-i18n="aa_werke_p">Öffentliche Angaben erscheinen auf Ihrer Autorenseite, private (rot markiert) bleiben nur hier.</span></p>
+    <h2><span data-i18n="aa_werke_h">Your works</span></h2>
+    <p class="muted small"><span data-i18n="aa_werke_p">Public details appear on your author page; private ones (marked red) stay here only.</span></p>
     <div class="list" id="wList"></div>
-    <div class="acts"><button class="btn gold" type="button" id="wNew"><span data-i18n="aa_w_new">Neues Werk</span></button></div>
+    <div class="acts"><button class="btn gold" type="button" id="wNew"><span data-i18n="aa_w_new">New work</span></button></div>
   </div>
   <div class="box" id="wEdit" hidden>
     <h3 id="wEditH"></h3>
     <div class="two">
-      <label class="f"><span data-i18n="aa_w_titel">Titel</span> <input data-w="titel"></label>
-      <label class="f"><span data-i18n="aa_w_art">Gattung</span> <input data-w="art" placeholder="Roman, Lyrik, Sachbuch …"></label>
-      <label class="f"><span data-i18n="aa_w_jahr">Erscheinungsjahr</span> <input data-w="jahr" inputmode="numeric"></label>
+      <label class="f"><span data-i18n="aa_w_titel">Title</span> <input data-w="titel"></label>
+      <label class="f"><span data-i18n="aa_w_art">Genre</span> <input data-w="art" placeholder="Roman, Lyrik, Sachbuch …"></label>
+      <label class="f"><span data-i18n="aa_w_jahr">Year published</span> <input data-w="jahr" inputmode="numeric"></label>
       <label class="f">ISBN <input data-w="isbn"></label>
     </div>
     <div class="two">
-      <label class="f"><span data-i18n="aa_w_unter">Untertitel</span> <input data-w="untertitel" maxlength="140"></label>
-      <label class="f"><span data-i18n="aa_w_status">Status (z. B. „erscheint 2027“)</span> <input data-w="status" maxlength="60"></label>
-      <label class="f"><span data-i18n="aa_w_seiten">Seitenzahl</span> <input data-w="seiten" inputmode="numeric"></label>
-      <label class="f"><span data-i18n="aa_w_cover">Link zum Coverbild (optional)</span> <input data-w="cover" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_w_unter">Subtitle</span> <input data-w="untertitel" maxlength="140"></label>
+      <label class="f"><span data-i18n="aa_w_status">Status (e.g. “out in 2027”)</span> <input data-w="status" maxlength="60"></label>
+      <label class="f"><span data-i18n="aa_w_seiten">Pages</span> <input data-w="seiten" inputmode="numeric"></label>
+      <label class="f"><span data-i18n="aa_w_cover">Link to cover image (optional)</span> <input data-w="cover" type="url" placeholder="https://"></label>
     </div>
-    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Cover hochladen</span></label></div>
+    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Upload cover</span></label></div>
     <p class="msg" data-upmsg="cover" role="status"></p>
-    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Mit unserer KI formulieren</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Stichworte zum Buch (Handlung, Figuren, Ort, Stimmung, Zielgruppe)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Texte vorschlagen</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Nur diese Stichworte werden an unsere KI geschickt. Die Vorschläge landen in den Feldern unten – prüfen und ändern Sie sie bitte.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
-    <label class="f"><span data-i18n="aa_w_text">Kurzbeschreibung</span> <textarea data-w="text" maxlength="800"></textarea></label>
-    <label class="f"><span data-i18n="aa_w_besch">Ausführliche Beschreibung</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
-    <label class="f"><span data-i18n="aa_w_satz">Lieblingssatz</span> <input data-w="satz" maxlength="240"></label>
-    <label class="f"><span data-i18n="aa_w_probe2">Leseprobe (max. 12 000 Zeichen)</span> <textarea data-w="leseprobe" maxlength="12000"></textarea></label>
-    <h3 style="margin-top:16px">📖 <span data-i18n="aa_st_h">„Weiterlesen“-Knöpfe</span></h3>
-    <p class="muted small"><span data-i18n="aa_st_p">Leserinnen und Leser sehen zuerst den Anfang Ihrer Leseprobe und öffnen den Rest Schritt für Schritt. Legen Sie fest, wann der Knopf „Weiterlesen“ erscheint – und ob der letzte Teil frei oder gegen einen Betrag zu lesen ist.</span></p>
+    <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Write it with our AI</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Keywords about the book (plot, characters, setting, mood, audience)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Suggest texts</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Only these keywords are sent to our AI. The suggestions go into the fields below – please check and edit them.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
+    <label class="f"><span data-i18n="aa_w_text">Short description</span> <textarea data-w="text" maxlength="800"></textarea></label>
+    <label class="f"><span data-i18n="aa_w_besch">Full description</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
+    <label class="f"><span data-i18n="aa_w_satz">Favourite sentence</span> <input data-w="satz" maxlength="240"></label>
+    <label class="f"><span data-i18n="aa_w_probe2">Reading sample (max. 12,000 characters)</span> <textarea data-w="leseprobe" maxlength="12000"></textarea></label>
+    <h3 style="margin-top:16px">📖 <span data-i18n="aa_st_h">“Read more” buttons</span></h3>
+    <p class="muted small"><span data-i18n="aa_st_p">Readers first see the beginning of your sample and open the rest step by step. Choose when the “Read more” button appears – and whether the last part is free or paid.</span></p>
     <div class="two">
-      <label class="f"><span data-i18n="aa_st_1">Erster Knopf nach</span> <select data-w="st1"><option value="">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
-      <label class="f"><span data-i18n="aa_st_2">Zweiter Knopf nach</span> <select data-w="st2"><option value="">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">kein zweiter Knopf</option></select></label>
-      <label class="f"><span data-i18n="aa_st_rest">Der letzte Teil ist</span> <select data-w="restArt"><option value="" data-i18n="aa_st_frei">frei lesbar</option><option value="bezahlt" data-i18n="aa_st_bez">gegen Betrag lesbar</option></select></label>
-      <label class="f"><span data-i18n="aa_w_preis">Preis</span> <input data-w="restPreis" placeholder="1,99 €"></label>
+      <label class="f"><span data-i18n="aa_st_1">First button after</span> <select data-w="st1"><option value="">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
+      <label class="f"><span data-i18n="aa_st_2">Second button after</span> <select data-w="st2"><option value="">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">no second button</option></select></label>
+      <label class="f"><span data-i18n="aa_st_rest">The last part is</span> <select data-w="restArt"><option value="" data-i18n="aa_st_frei">free to read</option><option value="bezahlt" data-i18n="aa_st_bez">paid</option></select></label>
+      <label class="f"><span data-i18n="aa_w_preis">Price</span> <input data-w="restPreis" placeholder="1,99 €"></label>
     </div>
-    <label class="f"><span data-i18n="aa_st_url">Link zum Weiterlesen gegen Betrag (Ihr Bezahl- oder Shop-Link, z. B. Payhip, Gumroad, PayPal)</span> <input data-w="restUrl" type="url" placeholder="https://"></label>
-    <p class="muted small"><span data-i18n="aa_st_hint">Ist der letzte Teil kostenpflichtig, veröffentlichen wir nur den Text bis zum zweiten Knopf. Der Rest bleibt bei Ihnen.</span></p>
-    <h3 style="margin-top:16px">🎬 <span data-i18n="aa_vid_h">Kurzvideo (optional)</span></h3>
-    <label class="f"><span data-i18n="aa_vid_l">Link zu Ihrem Video oder Short auf YouTube oder Vimeo</span> <input data-w="video" type="url" placeholder="https://youtube.com/shorts/…"></label>
-    <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Bestell-Links</span></h3>
+    <label class="f"><span data-i18n="aa_st_url">Link for paid reading (your payment or shop link, e.g. Payhip, Gumroad, PayPal)</span> <input data-w="restUrl" type="url" placeholder="https://"></label>
+    <p class="muted small"><span data-i18n="aa_st_hint">If the last part is paid, we only publish the text up to the second button. The rest stays with you.</span></p>
+    <h3 style="margin-top:16px">🎬 <span data-i18n="aa_vid_h">Short video (optional)</span></h3>
+    <label class="f"><span data-i18n="aa_vid_l">Link to your video or short on YouTube or Vimeo</span> <input data-w="video" type="url" placeholder="https://youtube.com/shorts/…"></label>
+    <h3 style="margin-top:16px"><span data-i18n="aa_w_shops">Order links</span></h3>
     <div class="two">
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s1n" placeholder="Amazon"></label><label class="f">Link <input data-w="s1u" type="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s2n" placeholder="Thalia, Hugendubel, genialokal …"></label><label class="f">Link <input data-w="s2u" type="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s3n" placeholder="Tolino, Kobo, Apple Books …"></label><label class="f">Link <input data-w="s3u" type="url" placeholder="https://"></label>
     </div>
-    <h3 style="margin-top:16px"><span data-i18n="aa_w_ebook">E-Book direkt verkaufen</span></h3>
-    <p class="muted small"><span data-i18n="aa_w_ebook_p">Lesezeichen wickelt keine Zahlungen ab. Tragen Sie den Link zu Ihrem Bezahl- oder Download-Shop ein, z. B. Ihr eigener Shop, Payhip, Gumroad oder Ihr Vertrieb.</span></p>
+    <h3 style="margin-top:16px"><span data-i18n="aa_w_ebook">Sell the e-book directly</span></h3>
+    <p class="muted small"><span data-i18n="aa_w_ebook_p">Lesezeichen does not handle payments. Enter the link to your payment or download shop, e.g. your own shop, Payhip, Gumroad or your distributor.</span></p>
     <div class="two">
-      <label class="f"><span data-i18n="aa_w_preis">Preis</span> <input data-w="ebPreis" placeholder="4,99 €"></label>
-      <label class="f"><span data-i18n="aa_w_eblink">Link zum Kauf</span> <input data-w="ebUrl" type="url" placeholder="https://"></label>
-      <label class="f"><span data-i18n="aa_w_formate">Formate</span> <input data-w="ebFormate" placeholder="EPUB · PDF"></label>
+      <label class="f"><span data-i18n="aa_w_preis">Price</span> <input data-w="ebPreis" placeholder="4,99 €"></label>
+      <label class="f"><span data-i18n="aa_w_eblink">Purchase link</span> <input data-w="ebUrl" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_w_formate">Formats</span> <input data-w="ebFormate" placeholder="EPUB · PDF"></label>
     </div>
-    <h3 style="margin-top:16px"><span class="priv" data-i18n="aa_private">privat</span></h3>
+    <h3 style="margin-top:16px"><span class="priv" data-i18n="aa_private">private</span></h3>
     <div class="two">
-      <label class="f"><span data-i18n="aa_w_vg">VG-Wort-Zählmarke / Meldenummer</span> <input data-w="vg"></label>
-      <label class="f"><span data-i18n="aa_w_verlag">Verlag / Vertrieb</span> <input data-w="verlag"></label>
+      <label class="f"><span data-i18n="aa_w_vg">Collecting society number</span> <input data-w="vg"></label>
+      <label class="f"><span data-i18n="aa_w_verlag">Publisher / distributor</span> <input data-w="verlag"></label>
     </div>
-    <label class="f"><span data-i18n="aa_w_notiz">Notizen</span> <textarea data-w="notiz"></textarea></label>
-    <div class="acts"><button class="btn gold" type="button" id="wSave"><span data-i18n="aa_save">Speichern</span></button><button class="btn" type="button" id="wCancel"><span data-i18n="aa_cancel">Abbrechen</span></button><button class="btn red" type="button" id="wDel"><span data-i18n="aa_del">Löschen</span></button></div>
+    <label class="f"><span data-i18n="aa_w_notiz">Notes</span> <textarea data-w="notiz"></textarea></label>
+    <div class="acts"><button class="btn gold" type="button" id="wSave"><span data-i18n="aa_save">Save</span></button><button class="btn" type="button" id="wCancel"><span data-i18n="aa_cancel">Cancel</span></button><button class="btn red" type="button" id="wDel"><span data-i18n="aa_del">Delete</span></button></div>
   </div>
 </section>
 
 <section class="panel" id="p-hand">
   <div class="box">
-    <h2>✍️ <span data-i18n="aa_hw_h">Handschrift in Text verwandeln</span> <span class="badge b-test">Plus</span></h2>
-    <p class="warn plushint" hidden><span data-i18n="aa_plus_noetig">Diese Funktion gehört zum Plus-Paket. Den Aktivierungscode lösen Sie unter „Meine Seite“ ein.</span></p>
-    <p class="small"><span data-i18n="aa_hw_p">Fotografieren Sie Ihre handschriftlichen Seiten – Notizbuch, Manuskript, Gedicht. Die KI liest die Schrift und macht daraus Text, den Sie prüfen, ändern und mit einem Fingertipp auf Ihre Seite stellen.</span></p>
+    <h2>✍️ <span data-i18n="aa_hw_h">Turn handwriting into text</span> <span class="badge b-test">Plus</span></h2>
+    <p class="warn plushint" hidden><span data-i18n="aa_plus_noetig">This feature is part of the Plus plan. Redeem your activation code under “My page”.</span></p>
+    <p class="small"><span data-i18n="aa_hw_p">Photograph your handwritten pages – notebook, manuscript, poem. The AI reads the writing and turns it into text you can check, edit and put on your page with one tap.</span></p>
     <div class="acts">
-      <label class="btn gold"><input type="file" accept="image/*" capture="environment" id="hwCam" hidden>📷 <span data-i18n="aa_hw_cam">Seite fotografieren</span></label>
-      <label class="btn"><input type="file" accept="image/*" multiple id="hwFiles" hidden>🖼 <span data-i18n="aa_hw_files">Bilder auswählen</span></label>
+      <label class="btn gold"><input type="file" accept="image/*" capture="environment" id="hwCam" hidden>📷 <span data-i18n="aa_hw_cam">Photograph a page</span></label>
+      <label class="btn"><input type="file" accept="image/*" multiple id="hwFiles" hidden>🖼 <span data-i18n="aa_hw_files">Choose images</span></label>
     </div>
     <div class="thumbs" id="hwThumbs"></div>
-    <label class="ck"><input type="checkbox" id="hwFix"><span data-i18n="aa_hw_fix">Offensichtliche Rechtschreibfehler behutsam korrigieren (Stil und Wortwahl bleiben)</span></label>
-    <label class="ck"><input type="checkbox" id="hwAuto"><span data-i18n="aa_hw_auto">Nach dem Erkennen automatisch übernehmen und veröffentlichen</span></label>
-    <div class="acts"><button class="btn gold" type="button" id="hwGo"><span data-i18n="aa_hw_go">Text erkennen</span></button></div>
+    <label class="ck"><input type="checkbox" id="hwFix"><span data-i18n="aa_hw_fix">Gently fix obvious spelling mistakes (style and wording stay)</span></label>
+    <label class="ck"><input type="checkbox" id="hwAuto"><span data-i18n="aa_hw_auto">Automatically add and publish after recognition</span></label>
+    <div class="acts"><button class="btn gold" type="button" id="hwGo"><span data-i18n="aa_hw_go">Recognise text</span></button></div>
     <p class="msg" id="hwMsg" role="status"></p>
-    <label class="f"><span data-i18n="aa_hw_text">Erkannter Text (bitte prüfen)</span><textarea id="hwText" style="min-height:220px"></textarea></label>
+    <label class="f"><span data-i18n="aa_hw_text">Recognised text (please check)</span><textarea id="hwText" style="min-height:220px"></textarea></label>
     <div class="two">
-      <label class="f"><span data-i18n="aa_hw_ziel">Wohin damit?</span><select id="hwZiel"></select></label>
-      <label class="f" id="hwTitelL"><span data-i18n="aa_b_titel">Titel</span><input id="hwTitel"></label>
+      <label class="f"><span data-i18n="aa_hw_ziel">Where should it go?</span><select id="hwZiel"></select></label>
+      <label class="f" id="hwTitelL"><span data-i18n="aa_b_titel">Title</span><input id="hwTitel"></label>
     </div>
-    <label class="ck"><input type="checkbox" id="hwBild"><span data-i18n="aa_hw_bild">Foto der ersten Seite mit veröffentlichen (schön bei Gedichten und Notizen)</span></label>
-    <div class="acts"><button class="btn" type="button" id="hwTake"><span data-i18n="aa_hw_take">Übernehmen</span></button><button class="btn gold" type="button" id="hwTakePub"><span data-i18n="aa_hw_takepub">Übernehmen & veröffentlichen</span></button></div>
+    <label class="ck"><input type="checkbox" id="hwBild"><span data-i18n="aa_hw_bild">Also publish the photo of the first page (nice for poems and notes)</span></label>
+    <div class="acts"><button class="btn" type="button" id="hwTake"><span data-i18n="aa_hw_take">Add</span></button><button class="btn gold" type="button" id="hwTakePub"><span data-i18n="aa_hw_takepub">Add & publish</span></button></div>
     <p class="msg" id="hwMsg2" role="status"></p>
   </div>
 </section>
 
 <section class="panel" id="p-beitr">
   <div class="box">
-    <h2><span data-i18n="aa_b_h">Beiträge</span></h2>
-    <p class="muted small"><span data-i18n="aa_b_p">Neuigkeiten, Gedichte, Einblicke in die Schreibwerkstatt – erscheinen auf Ihrer Seite, das Neueste zuerst.</span></p>
+    <h2><span data-i18n="aa_b_h">Posts</span></h2>
+    <p class="muted small"><span data-i18n="aa_b_p">News, poems, glimpses into your writing – shown on your page, newest first.</span></p>
     <div class="list" id="bList"></div>
-    <div class="acts"><button class="btn gold" type="button" id="bNew"><span data-i18n="aa_b_new">Neuer Beitrag</span></button></div>
+    <div class="acts"><button class="btn gold" type="button" id="bNew"><span data-i18n="aa_b_new">New post</span></button></div>
   </div>
   <div class="box" id="bEdit" hidden>
-    <div class="two"><label class="f"><span data-i18n="aa_b_titel">Titel</span><input id="bTitel"></label><label class="f"><span data-i18n="aa_g_datum">Datum</span><input id="bDatum" type="date"></label></div>
+    <div class="two"><label class="f"><span data-i18n="aa_b_titel">Title</span><input id="bTitel"></label><label class="f"><span data-i18n="aa_g_datum">Date</span><input id="bDatum" type="date"></label></div>
     <label class="f"><span data-i18n="aa_b_text">Text</span><textarea id="bText" style="min-height:200px"></textarea></label>
-    <div class="acts"><button class="btn" type="button" id="bDict">🎤 <span data-i18n="aa_b_dict">Diktieren</span></button><label class="btn"><input type="file" accept="image/*" id="bImg" hidden>📷 <span data-i18n="aa_up">Bild hochladen</span></label></div>
+    <div class="acts"><button class="btn" type="button" id="bDict">🎤 <span data-i18n="aa_b_dict">Dictate</span></button><label class="btn"><input type="file" accept="image/*" id="bImg" hidden>📷 <span data-i18n="aa_up">Upload image</span></label></div>
     <p class="small muted" id="bImgInfo"></p>
-    <div class="acts"><button class="btn gold" type="button" id="bSave"><span data-i18n="aa_save">Speichern</span></button><button class="btn" type="button" id="bCancel"><span data-i18n="aa_cancel">Abbrechen</span></button><button class="btn red" type="button" id="bDel"><span data-i18n="aa_del">Löschen</span></button></div>
+    <div class="acts"><button class="btn gold" type="button" id="bSave"><span data-i18n="aa_save">Save</span></button><button class="btn" type="button" id="bCancel"><span data-i18n="aa_cancel">Cancel</span></button><button class="btn red" type="button" id="bDel"><span data-i18n="aa_del">Delete</span></button></div>
     <p class="msg" id="bMsg" role="status"></p>
   </div>
   <div class="box">
-    <h2><span data-i18n="aa_l_h">Lesungen & Termine</span></h2>
+    <h2><span data-i18n="aa_l_h">Readings & events</span></h2>
     <div class="two">
-      <label class="f"><span data-i18n="aa_l_datum">Datum und Uhrzeit</span><input id="lDatum" type="datetime-local"></label>
-      <label class="f"><span data-i18n="aa_l_ort">Ort (Buchhandlung, Stadt)</span><input id="lOrt"></label>
-      <label class="f"><span data-i18n="aa_b_titel">Titel</span><input id="lTitel"></label>
-      <label class="f"><span data-i18n="aa_l_link">Link zu Tickets / Infos (optional)</span><input id="lLink" type="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="aa_l_datum">Date and time</span><input id="lDatum" type="datetime-local"></label>
+      <label class="f"><span data-i18n="aa_l_ort">Place (bookshop, town)</span><input id="lOrt"></label>
+      <label class="f"><span data-i18n="aa_b_titel">Title</span><input id="lTitel"></label>
+      <label class="f"><span data-i18n="aa_l_link">Link to tickets / info (optional)</span><input id="lLink" type="url" placeholder="https://"></label>
     </div>
-    <div class="acts"><button class="btn gold" type="button" id="lAdd"><span data-i18n="aa_g_add">Eintragen</span></button></div>
+    <div class="acts"><button class="btn gold" type="button" id="lAdd"><span data-i18n="aa_g_add">Add</span></button></div>
     <div class="list" id="lList"></div>
   </div>
 </section>
 
 <section class="panel" id="p-news">
   <div class="box">
-    <h2><span data-i18n="aa_n2_h">Nachrichten für Sie</span></h2>
-    <p class="small muted"><span data-i18n="aa_n2_p">Wählen Sie Länder, Themen oder Orte – die App sammelt passende Literatur-Nachrichten und Termine und zeigt sie Ihnen täglich oder wöchentlich.</span></p>
-    <h3 style="font-size:16px;margin-top:12px"><span data-i18n="aa_n2_laender">Regionen</span></h3>
+    <h2><span data-i18n="aa_n2_h">News for you</span></h2>
+    <p class="small muted"><span data-i18n="aa_n2_p">Choose countries, topics or places – the app collects matching literary news and events and shows them daily or weekly.</span></p>
+    <h3 style="font-size:16px;margin-top:12px"><span data-i18n="aa_n2_laender">Regions</span></h3>
     <div class="chips" id="nLaender"></div>
-    <label class="f"><span data-i18n="aa_n2_stich">Themen, Orte oder Namen (mit Komma trennen)</span><input id="nStich" placeholder="Hamburg, Krimi, Lyrik, Buchpreis"></label>
+    <label class="f"><span data-i18n="aa_n2_stich">Topics, places or names (separated by commas)</span><input id="nStich" placeholder="Hamburg, Krimi, Lyrik, Buchpreis"></label>
     <div class="two">
-      <label class="f"><span data-i18n="aa_n2_freq">Wie oft?</span><select id="nFreq"><option value="taeglich"></option><option value="woechentlich"></option></select></label>
+      <label class="f"><span data-i18n="aa_n2_freq">How often?</span><select id="nFreq"><option value="taeglich"></option><option value="woechentlich"></option></select></label>
       <div>
-        <label class="ck"><input type="checkbox" id="nTerm"><span data-i18n="aa_n2_term">Buchmessen und Festivals einbeziehen</span></label>
-        <label class="ck"><input type="checkbox" id="nPush"><span data-i18n="aa_n2_push">Benachrichtigung auf dem Gerät</span></label>
-        <label class="ck"><input type="checkbox" id="nMail"><span><span data-i18n="aa_n2_mail">Zusammenfassung auch per E-Mail</span> <span class="badge b-test">Plus</span></span></label>
+        <label class="ck"><input type="checkbox" id="nTerm"><span data-i18n="aa_n2_term">Include book fairs and festivals</span></label>
+        <label class="ck"><input type="checkbox" id="nPush"><span data-i18n="aa_n2_push">Notification on this device</span></label>
+        <label class="ck"><input type="checkbox" id="nMail"><span><span data-i18n="aa_n2_mail">Summary by e-mail too</span> <span class="badge b-test">Plus</span></span></label>
       </div>
     </div>
     <p class="msg" id="nMsg2" role="status"></p>
@@ -327,38 +328,38 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
   <div class="box">
     <h2 id="nFeedH"></h2>
     <div id="nFeed"></div>
-    <div class="acts"><button class="btn" type="button" id="nRead"><span data-i18n="aa_n2_read">Alle als gelesen markieren</span></button></div>
+    <div class="acts"><button class="btn" type="button" id="nRead"><span data-i18n="aa_n2_read">Mark all as read</span></button></div>
   </div>
 </section>
 
 <section class="panel" id="p-privat">
   <div class="box">
-    <h2><span data-i18n="aa_privat_h">Private Angaben</span> <span class="priv" data-i18n="aa_private">privat</span></h2>
-    <p class="muted small"><span data-i18n="aa_privat_p">Nur für Sie: für Verträge, Rechnungen und Meldungen. Diese Angaben werden nie veröffentlicht.</span></p>
+    <h2><span data-i18n="aa_privat_h">Private details</span> <span class="priv" data-i18n="aa_private">private</span></h2>
+    <p class="muted small"><span data-i18n="aa_privat_p">For you only: for contracts, invoices and registrations. These details are never published.</span></p>
     <div class="two">
-      <label class="f"><span data-i18n="aa_realname">Bürgerlicher Name</span><input data-k="realname"></label>
-      <label class="f"><span data-i18n="aa_mail">E-Mail</span><input data-k="mail" type="email"></label>
+      <label class="f"><span data-i18n="aa_realname">Legal name</span><input data-k="realname"></label>
+      <label class="f"><span data-i18n="aa_mail">Email</span><input data-k="mail" type="email"></label>
     </div>
-    <label class="f"><span data-i18n="aa_adresse">Anschrift</span><textarea data-k="adresse" style="min-height:70px"></textarea></label>
+    <label class="f"><span data-i18n="aa_adresse">Address</span><textarea data-k="adresse" style="min-height:70px"></textarea></label>
     <div class="two">
-      <label class="f"><span data-i18n="aa_steuer">Steuernummer / USt-IdNr.</span><input data-k="steuer"></label>
-      <label class="f"><span data-i18n="aa_vgnr">VG-Wort-Karteinummer</span><input data-k="vgnr"></label>
+      <label class="f"><span data-i18n="aa_steuer">Tax / VAT number</span><input data-k="steuer"></label>
+      <label class="f"><span data-i18n="aa_vgnr">Collecting society membership number</span><input data-k="vgnr"></label>
     </div>
-    <label class="f"><span data-i18n="aa_vertraege">Verträge & Absprachen (Verlag, Lektorat, Cover, Übersetzung)</span><textarea data-k="vertraege" style="min-height:140px"></textarea></label>
+    <label class="f"><span data-i18n="aa_vertraege">Contracts & agreements (publisher, editing, cover, translation)</span><textarea data-k="vertraege" style="min-height:140px"></textarea></label>
   </div>
 </section>
 
 <section class="panel" id="p-geld">
   <div class="box">
-    <h2><span data-i18n="aa_geld_h">Einnahmen & Tantiemen</span> <span class="priv" data-i18n="aa_private">privat</span></h2>
+    <h2><span data-i18n="aa_geld_h">Income & royalties</span> <span class="priv" data-i18n="aa_private">private</span></h2>
     <div class="two">
-      <label class="f"><span data-i18n="aa_g_datum">Datum</span><input id="gD" type="date"></label>
-      <label class="f"><span data-i18n="aa_g_quelle">Quelle</span><input id="gQ" placeholder="Amazon KDP, VG Wort, Lesung …"></label>
-      <label class="f"><span data-i18n="aa_g_werk">Werk</span><input id="gW" list="wDl"></label>
-      <label class="f"><span data-i18n="aa_g_betrag">Betrag (€)</span><input id="gB" inputmode="decimal" placeholder="0,00"></label>
+      <label class="f"><span data-i18n="aa_g_datum">Date</span><input id="gD" type="date"></label>
+      <label class="f"><span data-i18n="aa_g_quelle">Source</span><input id="gQ" placeholder="Amazon KDP, VG Wort, Lesung …"></label>
+      <label class="f"><span data-i18n="aa_g_werk">Work</span><input id="gW" list="wDl"></label>
+      <label class="f"><span data-i18n="aa_g_betrag">Amount (€)</span><input id="gB" inputmode="decimal" placeholder="0,00"></label>
     </div>
     <datalist id="wDl"></datalist>
-    <div class="acts"><button class="btn gold" type="button" id="gAdd"><span data-i18n="aa_g_add">Eintragen</span></button></div>
+    <div class="acts"><button class="btn gold" type="button" id="gAdd"><span data-i18n="aa_g_add">Add</span></button></div>
     <div class="scroll" style="overflow-x:auto;margin-top:14px"><table id="gTab"></table></div>
     <p class="sum" id="gSum"></p>
   </div>
@@ -366,9 +367,9 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 
 <section class="panel" id="p-nachweis">
   <div class="box">
-    <h2><span data-i18n="aa_n_h">Werknachweis</span></h2>
-    <p class="small"><span data-i18n="aa_n_p">Wählen Sie Ihre Manuskript-Datei. Die App berechnet einen digitalen Fingerabdruck (SHA-256) mit Datum. Die Datei selbst verlässt Ihr Gerät nicht. Senden Sie den Fingerabdruck per E-Mail an sich selbst oder hinterlegen Sie ihn bei einer Anwältin oder einem Notar – so können Sie später belegen, dass Sie diese Fassung zu diesem Zeitpunkt besaßen.</span></p>
-    <label class="f"><span data-i18n="aa_n_file">Manuskript-Datei</span><input type="file" id="nFile"></label>
+    <h2><span data-i18n="aa_n_h">Proof of authorship</span></h2>
+    <p class="small"><span data-i18n="aa_n_p">Choose your manuscript file. The app calculates a digital fingerprint (SHA-256) with the date. The file itself never leaves your device. Email the fingerprint to yourself or deposit it with a lawyer or notary – so you can later prove you held this version at this time.</span></p>
+    <label class="f"><span data-i18n="aa_n_file">Manuscript file</span><input type="file" id="nFile"></label>
     <p class="msg" id="nMsg" role="status"></p>
     <div class="list" id="nList"></div>
   </div>
@@ -376,13 +377,13 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
 
 <section class="panel" id="p-sichern">
   <div class="box">
-    <h2><span data-i18n="aa_s_h">Sicherung</span></h2>
-    <p class="small"><span data-i18n="aa_s_p">Ihre Daten liegen nur in diesem Browser. Wenn Sie den Browser-Speicher löschen oder das Gerät wechseln, sind sie weg. Speichern Sie deshalb regelmäßig eine Sicherungsdatei – am besten mit Passwort verschlüsselt.</span></p>
-    <label class="f"><span data-i18n="aa_s_pw">Passwort für die Sicherung (empfohlen)</span><input type="password" id="sPw" autocomplete="new-password"></label>
-    <div class="acts"><button class="btn gold" type="button" id="sExp"><span data-i18n="aa_s_exp">Sicherungsdatei speichern</span></button></div>
-    <label class="f" style="margin-top:22px"><span data-i18n="aa_s_imp">Sicherung wiederherstellen</span><input type="file" id="sImp" accept=".json,application/json"></label>
+    <h2><span data-i18n="aa_s_h">Backup</span></h2>
+    <p class="small"><span data-i18n="aa_s_p">Your data is only in this browser. If you clear the browser storage or change device, it is gone. So save a backup file regularly – ideally encrypted with a password.</span></p>
+    <label class="f"><span data-i18n="aa_s_pw">Password for the backup (recommended)</span><input type="password" id="sPw" autocomplete="new-password"></label>
+    <div class="acts"><button class="btn gold" type="button" id="sExp"><span data-i18n="aa_s_exp">Save backup file</span></button></div>
+    <label class="f" style="margin-top:22px"><span data-i18n="aa_s_imp">Restore backup</span><input type="file" id="sImp" accept=".json,application/json"></label>
     <p class="msg" id="sMsg" role="status"></p>
-    <div class="acts"><button class="btn red" type="button" id="sWipe"><span data-i18n="aa_s_wipe">Alle Daten auf diesem Gerät löschen</span></button></div>
+    <div class="acts"><button class="btn red" type="button" id="sWipe"><span data-i18n="aa_s_wipe">Delete all data on this device</span></button></div>
   </div>
 </section>
 
@@ -399,7 +400,7 @@ const LOCN={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv
 const CMS={de:["VG Wort","https://www.vgwort.de"],at:["Literar-Mechana","https://www.literar.at"],ch:["ProLitteris","https://www.prolitteris.ch"],en:["ALCS","https://www.alcs.co.uk"],it:["SIAE","https://www.siae.it"],fr:["SOFIA","https://www.la-sofia.org"],es:["CEDRO","https://www.cedro.org"],da:["Copydan Tekst & Node","https://www.tekstognode.dk"],sv:["ALIS","https://www.alis.se"],no:["Kopinor","https://www.kopinor.no"]};
 let I18N={},LANG="de";const ORIG={};
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
-function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+function applyLang(){document.documentElement.lang=LANG;$$("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??ORIG[k]})}
 const blank=()=>({v:2,p:{},werke:[],geld:[],nachweis:[],konto:null,beitraege:[],lesungen:[],auto:true,hwAuto:false,news:{laender:[],international:true,stichworte:[],termine:true,haeufigkeit:"taeglich",push:false,email:false,gelesen:0,gemeldet:0}});
 let D=blank(),storeOk=true;
 function load(){try{const x=JSON.parse(localStorage.getItem(KEY)||"null");if(x&&typeof x==="object"){const b=blank();D={...b,...x,news:{...b.news,...(x.news||{})}}}}catch(e){storeOk=false}}
@@ -705,7 +706,7 @@ if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceW
 
 }
 </script>
-<p style="text-align:center;font-size:14px;opacity:.8;margin:24px 12px 32px"><a href="./">Lesezeichen</a> · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a></p>
+<p style="text-align:center;font-size:14px;opacity:.8;margin:24px 12px 32px"><a href="./">Lesezeichen</a> · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Legal notice</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Privacy</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Terms</span></a></p>
 <script>(function(){var h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),d=document.getElementById("dm");if(!d)return;var F={"db2r.de":"<img class='flg' src='/flags/de.svg' alt='' width='18' height='12'>","at-b2r.at":"<img class='flg' src='/flags/at.svg' alt='' width='18' height='12'>","ch-b2r.ch":"<img class='flg' src='/flags/ch.svg' alt='' width='18' height='12'>","dk-b2r.dk":"<img class='flg' src='/flags/dk.svg' alt='' width='18' height='12'>","se-b2r.com":"<img class='flg' src='/flags/se.svg' alt='' width='18' height='12'>","uk-b2r.com":"<img class='flg' src='/flags/gb.svg' alt='' width='18' height='12'>","us-b2r.com":"<img class='flg' src='/flags/us.svg' alt='' width='18' height='12'>"};if(m)d.innerHTML="<b>"+m[1]+"</b>b2r<b>."+m[2]+"</b>";d.insertAdjacentHTML("beforeend",' <span class="fl" aria-hidden="true">'+(F[h]||"<img class='flg' src='/flags/eu.svg' alt='' width='18' height='12'>")+"</span>")})()</script>
 <script>(function(){if(!/(^|\.)ch-b2r\.ch$/.test(location.hostname))return;function fx(n){if(n.nodeType===3){if(n.nodeValue.indexOf("ß")>-1)n.nodeValue=n.nodeValue.replace(/ß/g,"ss")}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.nodeName)){if(n.placeholder&&n.placeholder.indexOf("ß")>-1)n.placeholder=n.placeholder.replace(/ß/g,"ss");for(var c=n.firstChild;c;c=c.nextSibling)fx(c)}}function run(){if((document.documentElement.lang||"de").slice(0,2)==="de"){fx(document.body);if(document.title.indexOf("ß")>-1)document.title=document.title.replace(/ß/g,"ss")}}run();new MutationObserver(function(ms){if((document.documentElement.lang||"de").slice(0,2)!=="de")return;ms.forEach(function(m){if(m.type==="characterData")fx(m.target);else m.addedNodes.forEach(fx)})}).observe(document.body,{childList:true,subtree:true,characterData:true});new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script>
 <script src="preise.js"></script>

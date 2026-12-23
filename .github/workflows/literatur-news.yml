@@ -35,12 +35,14 @@ jobs:
         run: python scripts/feed.py || true
       - name: Texte in alle Sprachen übersetzen
         run: python scripts/uebersetzen.py || true
+      - name: Texte, Schlagzeilen und Bestseller fest ins HTML schreiben (Google, KI-Suche)
+        run: python scripts/statisch.py || git checkout -- "*.html"
       - name: Sitemap für Suchmaschinen
         run: python scripts/sitemap.py || true
       - name: Speichern, falls sich etwas geaendert hat
         run: |
           git config user.name "lesezeichen-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add news.json werke.json autoren.json buecher.json feed.xml sitemap.xml uebersetzung.json
+          git add news.json werke.json autoren.json buecher.json feed.xml sitemap.xml uebersetzung.json index.html wochenbrief.html autor.html plagiat.html rechte-check.html autoren-app.html rechtliches.html
           git diff --cached --quiet || git commit -m "Literatur-News $(date +%F)"
           git push
