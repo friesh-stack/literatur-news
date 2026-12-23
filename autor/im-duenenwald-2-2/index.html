@@ -106,9 +106,9 @@ const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const safeUrl=u=>/^https:\/\//i.test(u||"")?u:"";
 const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lz_"+k,JSON.stringify(v))}catch(e){}}};
 const LOC={de:1,en:1,it:1,fr:1,es:1,da:1,sv:1,no:1};
-let I18N={},LANG="de",DATA={autoren:[]};const ORIG={},TITLE0=document.title;
+let I18N={},LANG="de",DATA={autoren:[]};const ORIG={},TITLE0=document.title,LANG0=(document.documentElement.lang||"de").slice(0,2);
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
-function applyLang(){document.documentElement.lang=LANG;if(/^Autorinnen und Autoren/.test(document.title)||document.title===TITLE0)document.title=t("ap_list_title");document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=LANG==="de"?ORIG[k]:(I18N[LANG]&&I18N[LANG][k])??ORIG[k]})}
+function applyLang(){document.documentElement.lang=LANG;if(document.title===TITLE0&&!window.AUTOR_ID&&I18N.de&&LANG!==LANG0)document.title=t("ap_list_title");document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??ORIG[k]})}
 async function load(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
 const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);const L={de:"de",at:"de",ch:"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};if(m&&L[m[2]])return{pre:m[1],tld:"."+m[2],lang:L[m[2]]};if(m&&{"uk-":1,"us-":1,"se-":1}[m[1]])return{pre:m[1],tld:"."+m[2],lang:{"se-":"sv"}[m[1]]||"en"};return{pre:"eu-",tld:".com",lang:null}})();
 $("#dm").innerHTML=`<b>${esc(SITE.pre)}</b>b2r<b>${esc(SITE.tld)}</b>`;
