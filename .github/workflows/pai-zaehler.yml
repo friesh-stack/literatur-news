@@ -14,7 +14,7 @@ jobs:
     env:
       CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
       CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-      NEU: "eu-astro.com india-astro.com usa-astro.com"
+      NEU: "eu-astro.com india-astro.com usa-astro.com xn--ostseebad-mnchgut-9zb.de ruegenwebdesign.de"
     steps:
       - name: Liste ergänzen
         run: |
@@ -50,4 +50,4 @@ jobs:
         run: |
           sleep 15
           curl -s --fail https://pai-zaehler.friesh.workers.dev/daten?tage=30 | python3 -c "import json,sys;d=json.load(sys.stdin);print('Seiten mit Daten:',len({x['seite'] for x in d['tage']}),'Aufrufe:',sum(x['a'] for x in d['tage']))"
-          for s in eu-astro.com nicht-erlaubt.example; do curl -s -o /dev/null -w "$s %{http_code}\n" https://pai-zaehler.friesh.workers.dev/ -H "Origin: https://$s" -A "Mozilla/5.0" -d "/|direkt"; done
+          for s in eu-astro.com xn--ostseebad-mnchgut-9zb.de nicht-erlaubt.example; do curl -s -o /dev/null -w "$s %{http_code}\n" https://pai-zaehler.friesh.workers.dev/ -H "Origin: https://$s" -A "Mozilla/5.0" -d "/|direkt"; done
