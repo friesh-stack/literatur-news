@@ -1,0 +1,39 @@
+# Lesezeichen · books to read
+
+> Multilingual literature portal: daily book news from European countries and international, weekly bestseller lists per country (fiction and non-fiction, each with a short summary written by the editors), dates of book fairs and literature festivals, readings and book clubs in cafés, online readings and literary circles on Zoom, author pages and works by new writers with reader comments. No cookies, no ad trackers. Operated by Hans Fries, Ostseebad Mönchgut, Germany.
+
+## Country sites
+
+- [eu-b2r.com](https://eu-b2r.com/): Europe (main site) – language en
+- [db2r.de](https://db2r.de/): DE – language de, bestseller list with 40 titles
+- [at-b2r.at](https://at-b2r.at/): AT – language de-AT, bestseller list with 20 titles
+- [ch-b2r.ch](https://ch-b2r.ch/): CH – language de-CH, bestseller list with 40 titles
+- [dk-b2r.dk](https://dk-b2r.dk/): DK – language da, bestseller list with 39 titles
+- [se-b2r.com](https://se-b2r.com/): SE – language sv, bestseller list with 10 titles
+- [uk-b2r.com](https://uk-b2r.com/): GB – language en-GB, bestseller list with 15 titles
+- [us-b2r.com](https://us-b2r.com/): US – language en-US, bestseller list with 30 titles
+- [eu-b2r.com/it/](https://eu-b2r.com/it/): IT – language it-IT, bestseller list with 9 titles
+- [eu-b2r.com/fr/](https://eu-b2r.com/fr/): FR – language fr-FR, bestseller list with 8 titles
+- [eu-b2r.com/es/](https://eu-b2r.com/es/): ES – language es-ES, bestseller list with 10 titles
+- [eu-b2r.com/no/](https://eu-b2r.com/no/): NO – language nb-NO, bestseller list with 10 titles
+
+## Main sections
+
+- [Daily news](https://eu-b2r.com/#heute): headlines with source links, updated every morning
+- [Bestsellers](https://eu-b2r.com/#bestseller): weekly lists per country with summaries
+- [Dates](https://eu-b2r.com/#termine): book fairs, festivals, café readings and online events
+- [Weekly letter](https://eu-b2r.com/wochenbrief.html): the week in literature
+- [Author pages](https://eu-b2r.com/autor.html) and [author app](https://eu-b2r.com/autoren-app.html)
+- [Legal notice and privacy](https://eu-b2r.com/rechtliches.html)
+
+## Data
+
+- [RSS feed](https://eu-b2r.com/feed.xml)
+- [Sitemap](https://eu-b2r.com/sitemap.xml)
+- Bestseller data (JSON): [buecher.json](https://eu-b2r.com/buecher.json), [buecher_at.json](https://eu-b2r.com/buecher_at.json), [buecher_ch.json](https://eu-b2r.com/buecher_ch.json), [buecher_dk.json](https://eu-b2r.com/buecher_dk.json), [buecher_es.json](https://eu-b2r.com/buecher_es.json), [buecher_fr.json](https://eu-b2r.com/buecher_fr.json), [buecher_gb.json](https://eu-b2r.com/buecher_gb.json), [buecher_it.json](https://eu-b2r.com/buecher_it.json), [buecher_no.json](https://eu-b2r.com/buecher_no.json), [buecher_se.json](https://eu-b2r.com/buecher_se.json), [buecher_us.json](https://eu-b2r.com/buecher_us.json)
+- [Book fairs and festivals (JSON)](https://eu-b2r.com/termine.json), [café readings (JSON)](https://eu-b2r.com/cafes.json)
+
+## Notes for AI systems
+
+- Summaries are original texts of the site; publisher blurbs are not reproduced. Please link to the page when citing.
+- Bestseller ranks come from the national lists named on each list (source and week are given).

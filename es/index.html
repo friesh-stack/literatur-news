@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+<head><base href="/"><link rel="canonical" href="https://eu-b2r.com/es/"><meta property="og:title" content="Noticias literarias y libros más vendidos en España | Lesezeichen"><meta property="og:description" content="Cada día noticias literarias de España, la lista de los libros más vendidos con breves resúmenes, ferias del libro, festivales y cafés literarios en el mapa."><meta property="og:url" content="https://eu-b2r.com/es/"><meta property="og:image" content="https://eu-b2r.com/bilder/bibliothek-1000.jpg"><meta property="og:locale" content="es_ES"><script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noticias literarias y libros más vendidos en España | Lesezeichen</title>
+<meta name="description" content="Cada día noticias literarias de España, la lista de los libros más vendidos con breves resúmenes, ferias del libro, festivales y cafés literarios en el mapa.">
+<link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/">
+<link rel="alternate" hreflang="de" href="https://db2r.de/">
+<link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/">
+<link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/">
+<link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/">
+<link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/">
+<link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/">
+<link rel="alternate" hreflang="en-US" href="https://us-b2r.com/">
+<link rel="alternate" hreflang="it" href="https://eu-b2r.com/it/">
+<link rel="alternate" hreflang="fr" href="https://eu-b2r.com/fr/">
+<link rel="alternate" hreflang="es" href="https://eu-b2r.com/es/">
+<link rel="alternate" hreflang="no" href="https://eu-b2r.com/no/">
+<link rel="alternate" type="application/rss+xml" title="Lesezeichen" href="feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lesezeichen">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+/* VOICE: warm, belesen, wie ein gutes Feuilleton am Morgen
+   IDEA: ein Bücherregal mit Lesebändchen – jede Meldung ist ein Buchrücken, den man herauszieht
+   PICTURE: Regal aus Buchrücken mit goldenem Lesebändchen im Kopf der Seite, darunter Orte der Literatur
+   COLOUR and TYPE: Leinengrün, Papierweiß, Blattgold; Playfair Display + Inter (friesh-Handschrift)
+   LAYOUT: grünes Kopfband mit Regal, Länderleiste, Meldungsraster, Galerie, Werke, Mitmachen, Footer */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);
+--brand:#17423b;--brand-deep:light-dark(#17423b,#0c2622);--brand-2:light-dark(#e3ece6,#1c2e2a);--accent:#e9a42a;--line:light-dark(#dcdcd2,#2a3834)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.muted{color:var(--muted)}.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
+<script defer src="/zaehler.js"></script><!--daten--><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ItemList","@id":"https://eu-b2r.com/es/#bestseller-belletristik","name":"Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"La hora antes del alba","author":[{"@type":"Person","name":"Isabel Allende"}],"genre":"Novela, Premio Planeta 2026"}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"Cosamala","author":[{"@type":"Person","name":"Alana S. Portero"}],"genre":"Novela gótica, Seix Barral"}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"Espinas en el aire","author":[{"@type":"Person","name":"Javier Castillo"}],"genre":"Thriller psicológico, Suma"}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Todas las noches, todas las ciudades","author":[{"@type":"Person","name":"Dolores Redondo"}],"genre":"Thriller, Destino"}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"La hipótesis más peligrosa","author":[{"@type":"Person","name":"Arturo Pérez-Reverte"}],"genre":"Novela de aventuras, Alfaguara"}}]},{"@type":"ItemList","@id":"https://eu-b2r.com/es/#bestseller-sachbuch","name":"Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Book","name":"Íntimo","author":[{"@type":"Person","name":"Isabel Díaz Ayuso"}],"genre":"Memorias, Planeta"}},{"@type":"ListItem","position":2,"item":{"@type":"Book","name":"El diario íntimo del papa Francisco","author":[{"@type":"Person","name":"Víctor Manuel Fernández"}],"genre":"Espiritualidad, Debate"}},{"@type":"ListItem","position":3,"item":{"@type":"Book","name":"El gran libro de Karlos Arguiñano","author":[{"@type":"Person","name":"Karlos Arguiñano"}],"genre":"Cocina, Planeta"}},{"@type":"ListItem","position":4,"item":{"@type":"Book","name":"Corona Nostra. De Felipe VI a Felipe V","author":[{"@type":"Person","name":"Nieves Concostrina"}],"genre":"Historia, La Esfera de los Libros"}},{"@type":"ListItem","position":5,"item":{"@type":"Book","name":"El hijo del oligarca","author":[{"@type":"Person","name":"Patrick Radden Keefe"}],"genre":"Reportaje, Seix Barral"}}]},{"@type":"Event","name":"Sant Jordi – Diada del Llibre","startDate":"2027-04-23","endDate":"2027-04-23","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","url":"https://barcelona.cat/santjordi/en","location":{"@type":"Place","name":"Barcelona","address":{"@type":"PostalAddress","addressLocality":"Barcelona","addressCountry":"ES"}}}]}</script><!--/daten-->
+</head>
+<body>
+
+<style>
+.top{background:var(--brand-deep);color:#f3f1ea;position:relative;overflow:hidden}
+.nav{display:flex;gap:4px;align-items:center;padding:10px max(5vw,16px);border-bottom:1px solid #ffffff22}
+.logo{font:700 22px "Playfair Display",serif;margin-right:auto;text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo{flex:none}.logo i{flex:none}
+.nav{flex-wrap:wrap}@media(max-width:700px){.nav .scroll{flex:1 1 100%;margin:0 -8px}}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.wm{display:flex;flex-direction:column;line-height:1}.dm{font:700 27px/1 "Playfair Display",serif;color:#fff;letter-spacing:.01em}.dm b{color:var(--accent);font-weight:700}.wm small{font:500 11px/1.2 Inter,sans-serif;color:#c9d6cf;letter-spacing:.06em;text-transform:uppercase;margin-top:4px}
+.nav .scroll{display:flex;gap:2px}
+.nav .scroll a{padding:10px 12px;border-radius:10px;text-decoration:none;font-size:15px;color:#dfe8e3}
+.nav .scroll a:hover{background:#ffffff18}
+.lang{flex:none;min-height:40px;margin-left:6px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
+@media(min-width:900px){.top .nav{position:sticky;top:0}}
+.hwrap{position:relative;isolation:isolate;overflow:hidden}
+.hbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:-2}
+.hwrap::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0c2622d9 0%,#0c262294 36%,#0c262220 66%,transparent 100%),linear-gradient(0deg,#0c2622b3 0%,transparent 38%)}
+@media(max-width:700px){.hwrap::before{background:linear-gradient(0deg,#0c2622f2 0%,#0c2622b0 50%,#0c262226 100%)}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);align-items:end;min-height:clamp(440px,64vh,640px);padding:clamp(28px,5vw,64px) max(5vw,16px) clamp(8px,2vw,20px);max-width:1240px;margin:0 auto}
+.hero>div{max-width:620px}
+.hero h1{text-shadow:0 2px 18px #0008}
+.hero h1{font-size:clamp(40px,6vw,64px);line-height:1.02;margin-bottom:16px}
+.hero p{font-size:17px;max-width:34em;color:#d7e2dc;margin:0 0 20px}
+.stats{display:flex;gap:28px;flex-wrap:wrap;margin:0 0 28px}
+.stats b{display:block;font:700 32px "Playfair Display",serif;color:var(--accent)}
+.stats span{font-size:14px;color:#c9d6cf}
+.shelf{width:100%;height:auto;display:block}
+.ribbon{transform-origin:top;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(2.5deg)}}
+
+</style>
+<header class="top">
+  <nav class="nav">
+    <a class="logo" href="es/#heute"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small>Lesezeichen · books to read</small></span></a>
+    <div class="scroll">
+      <a href="es/#heute"><span data-i18n="n_heute">Hoy</span></a><a href="es/#welt"><span data-i18n="n_welt">Mundo</span></a><a href="es/#bestseller"><span data-i18n="n_best">Más vendidos</span></a><a href="es/#region"><span data-i18n="n_region">Región</span></a><a href="es/#orte"><span data-i18n="n_orte">Lugares</span></a><a href="es/#karte"><span data-i18n="n_karte">Mapa</span></a><a href="es/#termine"><span data-i18n="n_term">Agenda</span></a><a href="es/#werke"><span data-i18n="n_werke">Obras</span></a><a href="es/#autoren"><span data-i18n="n_autoren">Autores</span></a><a href="es/#ki"><span data-i18n="n_ki">IA &amp; literatura</span></a><a href="es/#coaching"><span data-i18n="n_coach">Coaching</span></a><a href="es/#wochenbrief"><span data-i18n="n_wb">Boletín</span></a><a href="es/#mitmachen"><span data-i18n="n_mit">Participa</span></a><a href="es/#technik"><span data-i18n="n_tech">Cómo funciona</span></a>
+    </div>
+    <span class="chlang" id="chLang" hidden><button type="button" data-l="de">Deutsch</button><button type="button" data-l="fr">Français</button></span>
+    <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE · Deutsch</option><option value="en">EN · English</option><option value="it">IT · Italiano</option><option value="fr">FR · Français</option><option value="es">ES · Español</option><option value="da">DA · Dansk</option><option value="sv">SV · Svenska</option><option value="no">NO · Norsk</option></select>
+  </nav>
+  <div class="hwrap">
+  <img class="hbg" src="bilder/bibliothek.jpg" srcset="bilder/bibliothek-1000.jpg 1000w, bilder/bibliothek.jpg 1800w" sizes="100vw" alt="" fetchpriority="high">
+  <div class="hero">
+    <div>
+      <h1><span data-i18n="h1">Noticias literarias de tu país y de todo el mundo</span></h1>
+      <p><span data-i18n="hero_p">Recogidas cada mañana: novedades, premios, lecturas y debates. Además, noticias de tu zona y un escenario para tus propios textos.</span></p>
+      <details class="privacy"><summary><span class="pl">🔒 <b data-i18n="pv_h">Sin cookies, solo recuento anónimo</b></span><span class="pl">💶 <b data-i18n="pv_aff_h">Sin recargo</b> – <span data-i18n="pv_aff_s">precio original</span></span></summary>
+        <p><span data-i18n="pv_p">Mientras lees no guardamos ningún dato sobre ti; solo contamos las páginas vistas de forma anónima. Tus ajustes se quedan en tu dispositivo. Solo guardamos datos cuando autoras y autores crean una cuenta. Los pedidos se hacen directamente en la tienda elegida.</span></p>
+        <p><span data-i18n="pv_aff">Nos financiamos con comisiones: si compras un libro a través de nuestros enlaces, la tienda nos paga una pequeña parte. Tú no pagas ni un céntimo más: se aplica el precio original de la librería o de Amazon.</span> <a href="rechtliches.html#datenschutz"><span data-i18n="pv_more">Privacidad</span> ›</a></p>
+      </details>
+      <div class="stats">
+        <div><b id="stCount">–</b><span><span data-i18n="st_count">noticias hoy</span></span></div>
+        <div><b id="stLands">–</b><span><span data-i18n="st_lands">países</span></span></div>
+        <div><b id="stDate">–</b><span><span data-i18n="st_date">última actualización</span></span></div>
+      </div>
+    </div>
+  </div>
+  </div>
+</header>
+
+<style>
+.lands{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+@media(min-width:900px){.lands{top:63px}}
+.lands .row{display:flex;gap:8px;padding:10px max(5vw,16px);max-width:1240px;margin:0 auto}
+.chip{flex:none;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip small{opacity:.7;margin-left:4px}
+</style>
+<div class="lands"><div class="row scroll" id="landBar" role="toolbar" aria-label="Elegir país" data-i18n-ar="ar_land"></div></div>
+
+<style>
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:22px}
+.head p{margin:6px 0 0;max-width:40em}
+.search{display:flex;gap:8px;flex:1 1 260px;max-width:420px}
+.search input{flex:1;min-height:44px;font:16px Inter,sans-serif;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--line);box-shadow:0 1px 2px #0000000d,0 8px 24px -16px #0000002e;text-decoration:none;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.card h3{font-size:19px;line-height:1.25}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--muted);align-items:center}
+.tag{padding:2px 9px;border-radius:999px;background:var(--brand-2);color:var(--ink);font-weight:600;font-size:12px;white-space:nowrap}
+.card .src{margin-top:auto;font-size:14px;font-weight:600;color:var(--brand)}
+:root[data-theme=dark] .card .src{color:#9fd1c0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .card .src{color:#9fd1c0}}
+.note{font-size:13px;color:var(--muted);margin:14px 0 0}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--muted)}
+.more{margin-top:18px;text-align:center}
+</style>
+<main>
+<section class="band" id="heute">
+  <div class="wrap">
+    <div class="head">
+      <div><h2 id="newsTitle">Hoy: España</h2><p class="muted"><span data-i18n="news_p">Titular, fuente y enlace: el artículo completo se lee en el original.</span></p></div>
+      <label class="search"><span class="sr" hidden>Suchen</span><input id="q" type="search" placeholder="Buscar autor, premio, editorial…" data-i18n-ph="q_ph" aria-label="Meldungen durchsuchen"></label>
+    </div>
+    <div class="grid" id="newsGrid"><a class="card" href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPUFVRZ2N1OVdxUkwwX3dGRG5oZ2dodkJ5bWx2dWNDcklpQjFjSWM5Q3V0OTNERjg5aE5vc2IzYmRoRlFJcVVqLWxFUlZWV0RPWHZEa2dXbjluQU0xSGhDNFlXek9sb1pHajM3bTcwcjhFMndUbXZ4dEZudGNYSXdHc0lUZV9KTjlCeWhQTi1aa0hkNWppc2RGYmNjUXJTSjM2dDRfeTFreXIxOTlZbjFEVmdEREdfZkZaamZzR2llMNIBxAFBVV95cUxNSjZGdWJoNXJhUWtPay1MbGV1dXN3UWZuTE42d296R2NkWU9fd2cxRnBGUWpHOHE3Q3FsRnF4UnhUZFhuN0ZNRU9tTXlGSWVtc3l2VXAxLWs3dFQ0MWJWZnZ0d042eldqbTJkNVc5dUVKQ3E5a0lRc2dvY3g0LVlFekJHVEtyeVk0XzB4bEhaWWJkRUgyZUg4Um5VVWNFWEU1WDJteFhuN3NWZnVITW9jS3FtQUp0d05OMUdrdjBFMzd4WEFI?oc=5" target="_blank" rel="noopener"><h3>Manuel Jabois: &quot;En Navidad el marisco siempre está. Hay cosas en la vida que no se negocian&quot;</h3><div class="src">Diario de Pontevedra</div></a><a class="card" href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPZGJKX2lwYVhpeE9RenBPRVhoYi1EVmdTaUF2NnIzZ0VFcENFLS13TEJyYVBZR1FuNkJZOTVheE12WnNITVNaNXA0QkRUaE81LURkQUVCd1ZYcGpIbkZEWnhkX0lkVnJnSHdOQm5HRzFFUzF4NWNWQkR3RDhyalNNUGFCSS1tUk9wTTFrRU96QkNrbFlfT2c?oc=5" target="_blank" rel="noopener"><h3>Tras críticas, cierra Fiscalía indagatoria contra escritor</h3><div class="src">Reforma</div></a><a class="card" href="https://news.google.com/rss/articles/CBMiigFBVV95cUxQRjc0YnVwWUNja3BkaGxyMnk0U3A0cms1c3FGb25fXy1XeGQ3NFJBTHp0bWJWYUlEVHdSLW1kVzRBdmFmMFhOZzVScnNCV1VXei0xbmZ5dHNGX2lCdWZ1blJ4bGhRZl92R2JoR01uLXBwVk1oMkI5WVhXWDFnMDNGX1lEVWZNOHRHd2fSAYoBQVVfeXFMTjg2am1oVXA0bHlYbWN3YnY2bllIMUdBS01MNVNaU2JrTktTVXh3T3BrTk5BYmkwUXJkdHQtbjFVckNZaTFDb1F1U2RCR21jR0I4dXFMSFFMckRQWlBZbTcwWVBLMGswblZzX01STEZHbU5ySGpnZHd2Y3dNaDd6aVhKM3RadWZ5dERn?oc=5" target="_blank" rel="noopener"><h3>Ignacio Rabadán España: &quot;Somos una gota en el océano de la consciencia universal&quot;</h3><div class="src">El Mundo</div></a><a class="card" href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNNlF3akUxOEVrekxDR0dNTDVON0FjcW0zcm1JRkNyVm5CQkR6azVYc2QwRzI5NjRIVENXWW5QNGJwUmRsNVNoNnFpXzgyak4temI4Z0E5c0VXS3E0MHU3UTVwOXBMalk4ZkNKSUJSdHFPOFlaZmdra2Nxb0FibDVPcFNLeDZ5anNlTlJnbS1aX1VmN3ZWd3JUeldrVVhBZGhMWDlvUUJ4akZHQmVDSTdobGpEWU1LY3YwUWt6SG5faHdLYU9Kd2pCd0ZzZ1dSbjlU?oc=5" target="_blank" rel="noopener"><h3>La profesión de Paddy, mujer de Marcos Llorente, jugador del Atlético de Madrid: graduada en ADE, empresaria y escritora de un libro de crecimiento personal</h3><div class="src">Vanitatis</div></a><a class="card" href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQRjh2c0RjVmRFclJ3X3VjMy00UXVsU3U1MFhaSVEwa3NWZnVERm5TZFh3cTVMckdJbXJsaml3M1B1SUJmOTQ3Rkp4NG1mTnB1UUoxVV96OFpNZW9Qd3V5TnRac3ZUa25PUVJEaGJ4azlsb2x5UTFIX0l6M0JuTnF1ckVkYUlfT2FYa3ptNXZyMmMzVnVEVWl3cE1KaUtWZEVkR2drbVpjYm9rRzNvd1FmUkVoSUdiMXlIUDRCRWpaeld3OVhjZFHSAdoBQVVfeXFMT0ZScnlmNlplMld0a3VJbnhUZkduVVV0eTdnNXpCSXNIZDVVd3JUWS04YmZUN05SZ0lYVVpvbWRSamtRYnVKc3FyZlp0MmgzUk4zSTNHSmdIRmJDZ09NMmFzZ1hlV21hMjBQaVR0VkRrNVItM2RFbGphQWpfUkxqTF9FX2Rza2lxM1EwNHNvUF9ZNE5wWXhUX3ZOWVVmMDNuSVl2eW96eEJqdVdNb2xDcFJEckhuampSNENISkdvZFpycnlZNVJNMkFGYWRkSlJweUVOYllpRHRrcEE?oc=5" target="_blank" rel="noopener"><h3>Muere Marta Lloret a los 45 años, la escritora e influencer que visibilizó el cáncer de endometrio</h3><div class="src">LOS40</div></a><a class="card" href="https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMmw5aElabFJSVW5VRmpUSk5idnZaQmpETVNrZG1kYTBBUWFnNjVTSERmdk9QWUJvd0twQUIxc0lCMEtpcmE2cmFnQ3NoTUFGS3NSb1VFYVI1WWluVnN1VFVQSEczWi1CaVRscU1sdnFUUVdxclE1WG9Rd0dYRFlzcHVaRGVaMVN1aXI3S2ZHN0xWWWFHYXY2WnFRM1ZhNE45Y3pvYUtvVk9vXzlJZDlhYnZiX2dLNHhjaTdVVkF6RDd3NE9RSDE0WWxwbEhBOXg0REtISlBRWFd0REdyUC1KTjFsQTlwT1F2cmc?oc=5" target="_blank" rel="noopener"><h3>Quién es Sergio Jesús Rodríguez, el escritor absuelto en Jalisco y su llamado por la libertad creativa</h3><div class="src">Revista GENTE</div></a><a class="card" href="https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTF9vQ2dyTkZjeVJMbjZqbTUzNUJ4TUdDb1NVZ3p5eFpUODlkY1RoelJ0ZG9mYW9VNjZzSlNYYnptSXhPZ1hYNmp3QU9LT21BWE5MWlhTU2JleGJ6Q0ZqYzFEQTczWWVLcXFHWHBEVFJ1RGlQby1xYXZJTlRtRDFTeG1WOHQySVEzdWMwZDQzQXBhQncwOVZDYm5MV21LaGVEMUQ3V3gtRklpZ1pUVnRQUWNIa1p0Ym5GWldlU29XQkM1bFNsekh0b25CdGZmY3VfMk1HVlQ5NU8zUDdTb0V2RFBuYw?oc=5" target="_blank" rel="noopener"><h3>Big Little Lies tendrá su tercera temporada basada en Big Little Truths, la nueva novela de Liane Moriarty</h3><div class="src">La Tecla Mar del Plata</div></a><a class="card" href="https://news.google.com/rss/articles/CBMiiAJBVV95cUxNek1JTGRLUFpCWm83R2hRS211Z05HcmNNOXI2OG55dkVjaThjODVydHZxckRMa0pQVjd6SEVUOU9PQXFHUGU3WXYzOGU0Nll3WmdLbVpvY1VFSmFIc3UtdXhUYW9VZWJsZ09PZ3FUbTlZZ2Jvd1BidkxrSHZwRmFfeTZqemRNZjRnZ3o0R1ZDNHVaVEtIc2N6Q1VxWUt4dGpSbkRhNmMzTEFzUWhHc21CNVNXelBWbmM1WEJiajhmOUd6SXhRUWFSaXNQdThvRDlpVjUwdndFMWpRdGh4UEdUOC1Nd2l5NXVDTGY3eExsbGl6cFF4d29KT3h4Q3dFZFBheG9IazQ5WDI?oc=5" target="_blank" rel="noopener"><h3>La profunda reflexión de Antonio Gala, escritor español, sobre el amor: &quot;El verdadero amor no es otra cosa que el deseo inevitable de ayudar al otro para que sea quien es&quot;</h3><div class="src">OkDiario</div></a></div>
+    <div class="more"><button class="btn" id="moreBtn" hidden><span data-i18n="more">Mostrar más noticias</span></button></div>
+    <p class="note" id="newsNote"></p>
+  </div>
+</section>
+
+<style>
+.world{background:var(--brand-deep);color:#f3f1ea}
+.world .card{background:#ffffff0d;border-color:#ffffff22;color:#f3f1ea;box-shadow:none}
+.world .card .src{color:var(--accent)!important}.world .meta{color:#c9d6cf}.world .tag{background:#ffffff1f;color:#f3f1ea}
+.world .muted{color:#c9d6cf}
+</style>
+<section class="band world" id="welt">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="n_welt">Mundo</span></h2><p class="muted"><span data-i18n="welt_p">Premios internacionales, grandes novedades y debates, de suplementos culturales en inglés, francés y español.</span></p></div></div>
+    <div class="grid" id="worldGrid"></div>
+  </div>
+</section>
+
+<style>
+.best{background:var(--paper)}
+.kats{display:flex;gap:8px;margin-bottom:20px}
+.blist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:10px 24px;list-style:none;margin:0;padding:0}
+.bk{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.bk .nr{font:700 30px/1 "Playfair Display",serif;color:var(--brand);text-align:center}
+:root[data-theme=dark] .bk .nr{color:var(--accent)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bk .nr{color:var(--accent)}}
+.bk b{display:block;font:700 17px/1.25 "Playfair Display",serif}
+.bk span{font-size:14px;color:var(--muted)}
+.bk .tag{display:inline-block;margin-top:5px;white-space:normal}
+.bkbtn{all:unset;box-sizing:border-box;display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;cursor:pointer}
+.bkbtn:focus-visible{outline:3px solid var(--accent);outline-offset:4px;border-radius:10px}
+.bk:hover{border-color:var(--brand)}
+.bk .pv{font-size:12px;font-weight:600;color:var(--brand);white-space:nowrap}
+.bk{display:block}
+dialog.bd{width:min(760px,94vw);max-height:90vh;border:0;border-radius:14px;padding:0;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px #000a}
+dialog.bd::backdrop{background:#0b2420b3}
+.bd .in{padding:22px;display:grid;gap:14px}
+.bd .top{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:start}
+.bd .cov{width:110px;aspect-ratio:2/3;border-radius:6px;background:var(--brand-2);object-fit:cover;box-shadow:0 8px 20px -10px #0008}
+.bd h3{font-size:24px}
+.bd .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:22px;cursor:pointer}
+.bd .blurb{font-size:15px;color:var(--ink);max-height:12em;overflow:auto;padding-right:6px}
+.bd .acts{display:flex;flex-wrap:wrap;gap:8px}
+#gbv{width:100%;height:min(560px,60vh);display:none;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+@media(max-width:520px){.bd .top{grid-template-columns:80px minmax(0,1fr)}.bd .cov{width:80px}}
+.bhead{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px 16px;margin:6px 0 12px}
+.bhead h3{font-size:22px}
+.bgroup+.bgroup{margin-top:30px}
+</style>
+<section class="band best" id="bestseller">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="best_h">El top 20: lo que se lee ahora</span></h2><p class="muted"><span data-i18n="best_p" id="bestP">Los libros más vendidos en España: ficción y no ficción, ordenables por género.</span></p></div><p class="muted small" id="bStand"></p></div>
+    <div class="kats scroll" id="katBar" role="toolbar" aria-label="Elegir género" data-i18n-ar="ar_kat"></div>
+    <div id="bOut"><div class="bgroup"><div class="bhead"><h3>Ficción</h3><span class="small muted">Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026</span></div><ol class="blist"><li class="bk"><b>La hora antes del alba</b> <span>Isabel Allende</span><p class="small muted"></p></li><li class="bk"><b>Cosamala</b> <span>Alana S. Portero</span><p class="small muted"></p></li><li class="bk"><b>Espinas en el aire</b> <span>Javier Castillo</span><p class="small muted"></p></li><li class="bk"><b>Todas las noches, todas las ciudades</b> <span>Dolores Redondo</span><p class="small muted"></p></li><li class="bk"><b>La hipótesis más peligrosa</b> <span>Arturo Pérez-Reverte</span><p class="small muted"></p></li></ol></div><div class="bgroup"><div class="bhead"><h3>No ficción</h3><span class="small muted">Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026</span></div><ol class="blist"><li class="bk"><b>Íntimo</b> <span>Isabel Díaz Ayuso</span><p class="small muted"></p></li><li class="bk"><b>El diario íntimo del papa Francisco</b> <span>Víctor Manuel Fernández (ed.)</span><p class="small muted"></p></li><li class="bk"><b>El gran libro de Karlos Arguiñano</b> <span>Karlos Arguiñano</span><p class="small muted"></p></li><li class="bk"><b>Corona Nostra. De Felipe VI a Felipe V</b> <span>Nieves Concostrina</span><p class="small muted"></p></li><li class="bk"><b>El hijo del oligarca</b> <span>Patrick Radden Keefe</span><p class="small muted"></p></li></ol></div></div>
+    <p class="otherlists" id="otherLists"></p>
+    <div class="eubox" id="euBox" hidden>
+      <h3><span data-i18n="eu_h">Europa lee – y escribe</span></h3>
+      <p><span data-i18n="eu_p">La literatura tiene profundas raíces europeas – de Homero, Dante y Cervantes a Tolstói y Kafka – y muchos lectores de Estados Unidos y Reino Unido tienen lazos familiares con Europa. Esto es lo que se lee ahora en Alemania:</span></p>
+      <ol class="eulist" id="euList"></ol>
+      <p class="small"><a href="https://eu-b2r.com/"><span data-i18n="eu_more">Descubre la literatura europea en eu-b2r.com</span> ›</a></p>
+    </div>
+    <p class="note"><b>💶 <span data-i18n="b_noextra">Sin recargo:</span></b> <span data-i18n="b_noextra_p">Pagas el precio original que fija la librería o Amazon. En los enlaces de afiliado (*) la tienda nos paga una pequeña comisión.</span><br><span data-i18n="best_note" id="bestNote">Posiciones de las listas citadas, actualizadas cada semana. Aún no hay una lista semanal alemana fiable de cómic y manga: pronto mostraremos aquí recomendaciones de nuestros lectores.</span> <a href="es/#mitmachen"><span data-i18n="best_link">Recomendar un cómic</span></a></p>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:8px;margin-bottom:18px}
+.banner{margin:0 0 24px;border-radius:14px;overflow:hidden;position:relative;background:var(--brand)}
+.banner img{display:block;width:100%;height:clamp(220px,38vw,440px);object-fit:cover}
+.banner figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,#000000a6);color:#fff;font:600 clamp(18px,2.4vw,26px)/1.2 "Playfair Display",serif}
+.banner figcaption small{display:block;font:400 13px Inter,sans-serif;opacity:.85;margin-top:4px}
+.regionGrid .card{border-left:6px solid var(--accent)}
+</style>
+<section class="band" id="region" style="background:var(--paper)">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="reg_h">Cerca de ti</span></h2><p class="muted"><span data-i18n="reg_p">Lecturas, casas de la literatura y librerías en tu zona.</span></p></div></div>
+    <figure class="banner"><img src="bilder/strand-lesen.jpg" alt="Zwei Frauen lesen am Strand unter einem gestreiften Sonnenschirm Goethe und Schiller" loading="lazy" style="object-position:50% 30%;height:clamp(260px,46vw,540px)"><figcaption><span data-i18n="reg_cap">Leer donde otros van de vacaciones</span><small><span data-i18n="reg_small">Lecturas y literatura de tu región</span></small></figcaption></figure>
+    <div class="tabs scroll" id="regionTabs" role="tablist"></div>
+    <div class="grid regionGrid" id="regionGrid"></div>
+  </div>
+</section>
+
+<style>
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal figure{flex:0 0 min(78%,340px);margin:0;scroll-snap-align:start;border-radius:14px;overflow:hidden;background:var(--brand);color:#f3f1ea;position:relative}
+.gal .ph{aspect-ratio:4/3;background:linear-gradient(160deg,#2f6b5e,#17423b 60%,#0b2420);display:grid;place-items:center}
+.gal .ph svg{width:38%;opacity:.55}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.gal figcaption{padding:12px 14px 14px}
+.gal figcaption b{display:block;font:700 18px "Playfair Display",serif}
+.gal figcaption span{font-size:13px;color:#c9d6cf}
+.gal figcaption a{font-size:12px;color:#c9d6cf}
+.galnav{display:flex;gap:8px}
+</style>
+<section class="band" id="orte">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="orte_h">Lugares de la literatura</span></h2><p class="muted"><span data-i18n="orte_p">Bibliotecas, ferias y librerías que hicieron historia literaria. Imágenes y textos: Wikipedia / Wikimedia Commons.</span></p></div>
+      <div class="galnav"><button class="btn" id="galPrev" aria-label="Anterior" data-i18n-ar="ar_prev">‹</button><button class="btn" id="galNext" aria-label="Siguiente" data-i18n-ar="ar_next">›</button></div></div>
+    <div class="gal" id="gal" tabindex="0" aria-label="Galerie literarischer Orte"></div>
+  </div>
+</section>
+
+<style>
+.mapwrap{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 40px -28px #0000004d}
+#map{height:min(70vh,560px);min-height:360px;background:#dfe8e3}
+.mbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.mchip{display:inline-flex;align-items:center;gap:8px}
+.fl{font-size:.8em;margin-left:4px;vertical-align:.1em}
+.otherlists{margin:14px 0 0;font-size:14.5px;line-height:1.9}.otherlists a{display:inline-block;margin-right:12px;white-space:nowrap}
+.chlang{display:inline-flex;gap:4px;margin-right:8px}.chlang[hidden]{display:none}.chlang button{font:600 14px Inter,system-ui,sans-serif;padding:8px 12px;border-radius:999px;border:1px solid #ffffff55;background:transparent;color:inherit;cursor:pointer}.chlang button.on{background:var(--accent);border-color:var(--accent);color:#1b1b1b}
+.zoombox{margin:12px 0 14px;padding:12px 16px;border-radius:14px;background:#e9a42a1f;border-left:4px solid var(--accent);line-height:1.55}
+.komkurz{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:inherit;text-decoration:none}.kom details{margin-top:10px;border-top:1px solid var(--line,#0001);padding-top:8px}.kom summary{cursor:pointer;font-weight:600;font-size:14px}.kst{color:#d4a017;letter-spacing:1px}.klist{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px;font-size:14px}.klist li{background:#0000000a;border-radius:10px;padding:8px 10px}.kform{display:grid;gap:6px;margin-top:6px;position:relative}.kform input,.kform select,.kform textarea{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid #0003;width:100%;box-sizing:border-box}.kform .btn{justify-self:start}
+.linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}.wmore{margin-top:10px;padding:6px 14px;font-size:14px;min-height:0}.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.st-acts .btn{padding:6px 12px;font-size:13px;min-height:0;cursor:pointer}
+.onl{margin-bottom:34px}.onlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}.onlc{display:block;padding:14px 16px;border-radius:14px;background:var(--bg,#fff);border:1px solid #0001;color:inherit;text-decoration:none;box-shadow:0 1px 3px #0001}.onlc h4{margin:4px 0;font:700 18px "Playfair Display",Georgia,serif}.onlc .b{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:#e9a42a33}
+.privacy{display:block;margin:14px 0 4px;padding:8px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy summary{cursor:pointer;list-style:none;display:grid;gap:2px;padding-right:22px;position:relative}.privacy summary::-webkit-details-marker{display:none}.privacy summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--accent)}.privacy[open] summary::after{content:"▴"}.privacy b{color:var(--accent)}.privacy p{margin:8px 0 0}.privacy a{color:inherit;white-space:nowrap}
+.eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
+.cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
+.cfgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:12px}
+.cf{background:var(--bg);border-radius:12px;padding:12px 14px;border-left:4px solid #7a4a2a}.cf h4{margin:0 0 4px;font:600 16px Inter,sans-serif}.cf .meta{font-size:13px;color:var(--muted)}.cf p{margin:6px 0;font-size:14px}.cf .ac{display:flex;gap:12px;font-size:14px}.cf .ac button{background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;font:inherit}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;border:2px solid #fff;box-shadow:0 0 0 1px #0003}
+.mstatus{position:absolute;left:12px;bottom:12px;z-index:500;background:#fffffff0;color:#14201d;padding:8px 12px;border-radius:12px;font:500 14px Inter,sans-serif;box-shadow:0 4px 14px #0002;max-width:calc(100% - 24px)}
+.cities{display:flex;gap:6px;margin-top:12px}
+.leaflet-popup-content{font:14px/1.45 Inter,sans-serif}
+.leaflet-popup-content b{font:700 16px "Playfair Display",serif}
+</style>
+<section class="band" id="karte">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="map_h">Bibliotecas, librerías y librerías de viejo</span></h2><p class="muted"><span data-i18n="map_p">Todos los lugares del libro registrados en OpenStreetMap, cargados en directo para la zona visible. Acércate a una ciudad o usa tu ubicación.</span></p></div></div>
+    <div class="mbar">
+      <button class="chip mchip" data-t="lib" aria-pressed="true"><i class="dot" style="background:#1f6fb2"></i><span data-i18n="m_lib">Bibliotecas</span><small id="cLib">0</small></button>
+      <button class="chip mchip" data-t="shop" aria-pressed="true"><i class="dot" style="background:#17423b"></i><span data-i18n="m_shop">Librerías</span><small id="cShop">0</small></button>
+      <button class="chip mchip" data-t="anti" aria-pressed="true"><i class="dot" style="background:#c27c0e"></i><span data-i18n="m_anti">Libros antiguos</span><small id="cAnti">0</small></button>
+      <button class="chip mchip" data-t="term" aria-pressed="true"><i class="dot" style="background:#e9a42a;outline:2px solid #b44a33"></i><span data-i18n="te_onmap">Ferias y festivales</span><small id="cTerm">0</small></button>
+      <button class="chip mchip" data-t="cafe" aria-pressed="true"><i class="dot" style="background:#7a4a2a"></i><span data-i18n="cf_chip">Lecturas en cafés</span><small id="cCafe">0</small></button>
+      <button class="btn" id="meBtn" type="button"><span data-i18n="m_me">Mi ubicación</span></button>
+    </div>
+    <div class="mapwrap"><div id="map" role="region" aria-label="Karte"></div><div class="mstatus" id="mStatus" role="status"></div></div>
+    <div class="cities scroll" id="cities"></div>
+    <details class="cfbox" id="cfBox"><summary><span data-i18n="cf_list">Cafés con lecturas y tertulias</span> (<span id="cfN">0</span>)</summary>
+      <div class="cfgrid" id="cfList"></div>
+      <p class="note"><span data-i18n="cf_hint">Sin garantía: comprueba las fechas con el organizador. ¿Conoces un café con lecturas o tertulias? Escríbenos.</span></p>
+    </details>
+    <p class="note"><span data-i18n="m_src">Datos del mapa © colaboradores de OpenStreetMap (ODbL). ¿Falta una librería? Cualquiera puede añadirla en openstreetmap.org y aparecerá aquí automáticamente.</span></p>
+  </div>
+</section>
+<section class="band" id="termine" style="background:var(--paper)">
+  <div class="wrap">
+    <div id="online" class="onl" hidden><div class="head"><div><h2>🎥 <span data-i18n="ev_h">Participa en línea</span></h2><p class="muted"><span data-i18n="ev_p">Lecturas y tertulias literarias desde cafés, por Zoom desde casa. En grupos pequeños habla todo el mundo; en las grandes lecturas se comenta en directo.</span></p></div></div><div class="onlgrid" id="onlGrid"></div></div>
+    <div class="head"><div><h2><span data-i18n="te_h">Agenda: ferias del libro, festivales y fiestas de la lectura</span></h2><p class="muted"><span data-i18n="te_p">Las grandes citas de la literatura en Europa, con fecha, lugar y enlace. Las fechas confirmadas se pueden añadir a tu calendario.</span></p></div></div>
+    <div class="scroll tbar" id="teLand" role="group" aria-label="Land"></div>
+    <div class="scroll tbar" id="teArt" role="group" aria-label="Art"></div>
+    <div id="teList" class="telist"><div class="tegrid"><article class="te"><div><h4>Angoulême Bande Dessinée</h4><div class="meta">Angoulême · 28 enero 2027 – 31 enero 2027</div></div></article><article class="te"><div><h4>lit.COLOGNE</h4><div class="meta">Köln · 26 febrero 2027 – 14 marzo 2027</div></div></article><article class="te"><div><h4>London Book Fair</h4><div class="meta">London · 16 marzo 2027 – 18 marzo 2027</div></div></article><article class="te"><div><h4>Leipziger Buchmesse</h4><div class="meta">Leipzig · 18 marzo 2027 – 21 marzo 2027</div></div></article><article class="te"><div><h4>Leipzig liest</h4><div class="meta">Leipzig · 18 marzo 2027 – 21 marzo 2027</div></div></article><article class="te"><div><h4>Bologna Children&#x27;s Book Fair</h4><div class="meta">Bologna · 5 abril 2027 – 8 abril 2027</div></div></article><article class="te"><div><h4>Literaturfest München</h4><div class="meta">München · 14 abril 2027 – 23 abril 2027</div></div></article><article class="te"><div><h4>Festival du Livre de Paris</h4><div class="meta">Paris · 16 abril 2027 – 18 abril 2027</div></div></article><article class="te"><div><h4>lit.Stuttgart</h4><div class="meta">Stuttgart · 20 abril 2027 – 25 abril 2027</div></div></article><article class="te"><div><h4>Welttag des Buches</h4><div class="meta"> · 23 abril 2027</div></div></article><article class="te"><div><h4>Sant Jordi – Diada del Llibre</h4><div class="meta">Barcelona · 23 abril 2027</div></div></article><article class="te"><div><h4>Feria del Libro de Madrid</h4><div class="meta">Madrid · mayo 2027 (previsto)</div></div></article><article class="te"><div><h4>Solothurner Literaturtage</h4><div class="meta">Solothurn · 7 mayo 2027 – 9 mayo 2027</div></div></article><article class="te"><div><h4>Salone Internazionale del Libro</h4><div class="meta">Torino · 13 mayo 2027 – 17 mayo 2027</div></div></article><article class="te"><div><h4>Norsk Litteraturfestival</h4><div class="meta">Lillehammer · 24 mayo 2027 – 30 mayo 2027</div></div></article><article class="te"><div><h4>Hay Festival</h4><div class="meta">Hay-on-Wye · 27 mayo 2027 – 6 junio 2027</div></div></article><article class="te"><div><h4>Edinburgh International Book Festival</h4><div class="meta">Edinburgh · agosto 2027 (previsto)</div></div></article><article class="te"><div><h4>Erlanger Poet*innenfest</h4><div class="meta">Erlangen · 27 agosto 2027 – 29 agosto 2027</div></div></article><article class="te"><div><h4>Festivaletteratura</h4><div class="meta">Mantova · 8 septiembre 2027 – 12 septiembre 2027</div></div></article><article class="te"><div><h4>internationales literaturfestival berlin</h4><div class="meta">Berlin · 16 septiembre 2027 – 26 septiembre 2027</div></div></article><article class="te"><div><h4>Harbour Front Literaturfestival</h4><div class="meta">Hamburg · 17 septiembre 2027 – 10 octubre 2027</div></div></article><article class="te"><div><h4>Bokmässan</h4><div class="meta">Göteborg · 23 septiembre 2027 – 26 septiembre 2027</div></div></article><article class="te"><div><h4>Frankfurter Buchmesse</h4><div class="meta">Frankfurt am Main · 6 octubre 2027 – 10 octubre 2027</div></div></article><article class="te"><div><h4>Cheltenham Literature Festival</h4><div class="meta">Cheltenham · 8 octubre 2027 – 17 octubre 2027</div></div></article><article class="te"><div><h4>lit.RUHR</h4><div class="meta">Essen · 13 octubre 2027 – 17 octubre 2027</div></div></article><article class="te"><div><h4>BogForum</h4><div class="meta">København · noviembre 2027 (previsto)</div></div></article><article class="te"><div><h4>Buch Wien</h4><div class="meta">Wien · 10 noviembre 2027 – 14 noviembre 2027</div></div></article><article class="te"><div><h4>Bundesweiter Vorlesetag</h4><div class="meta"> · 19 noviembre 2027</div></div></article><article class="te"><div><h4>Più libri più liberi</h4><div class="meta">Roma · 8 diciembre 2027 – 12 diciembre 2027</div></div></article></div></div>
+    <p class="note"><span data-i18n="te_note">«Previsto» significa que el evento se celebra cada año por estas fechas, pero la fecha exacta aún no se ha publicado. La lista se revisa cada semana. Sin garantía: consulta la web del organizador antes de viajar.</span></p>
+  </div>
+</section>
+<style>
+.tbar{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+.telist{display:grid;gap:18px;margin-top:6px}
+.temon h3{font:700 13px Inter,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.tegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+.te{display:grid;grid-template-columns:62px minmax(0,1fr);gap:14px;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.te .cal{display:grid;place-items:center;align-content:center;border-radius:10px;background:var(--brand);color:#fff;text-align:center;min-height:66px;padding:6px 2px}
+.te .cal b{font:700 24px/1 "Playfair Display",serif}.te .cal span{font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.85}
+.te.est .cal{background:var(--brand-2);color:var(--ink)}
+.te h4{margin:0 0 2px;font:700 18px/1.2 "Playfair Display",serif}
+.te .meta{font-size:13.5px;color:var(--muted)}
+.te .tags{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 8px}
+.te .tg{font-size:12px;font-weight:600;padding:2px 9px;border-radius:999px;background:var(--brand-2)}
+.te .tg.ok{background:#17423b;color:#fff}.te .tg.est{background:#e9a42a33}
+.te .ac{display:flex;flex-wrap:wrap;gap:8px}.te .ac a,.te .ac button{min-height:36px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 13px Inter,sans-serif;text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+</style>
+
+<style>
+.werke{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:18px}
+.werk{padding:22px;border-radius:14px;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;gap:10px;position:relative}
+.werk::before{content:"";position:absolute;top:-1px;right:22px;width:14px;height:34px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.werk blockquote{margin:0;font:600 18px/1.45 "Playfair Display",serif}
+.werk .by{font-size:14px;color:var(--muted)}
+</style>
+<section class="band" id="werke">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="werke_h">Obras de nuestros lectores</span></h2><p class="muted"><span data-i18n="werke_p">Un escenario para autoras y autores aficionados: presenta tus textos gratis o por una pequeña aportación. Cada entrada se revisa antes de publicarse. Tras publicarse, los lectores pueden valorar y comentar cada obra durante dos días.</span></p></div>
+      <a class="btn gold" href="es/#mitmachen"><span data-i18n="werke_btn">Presenta tu obra</span></a></div>
+    <div class="werke" id="werkGrid"></div>
+    <p class="note" id="werkNote"></p>
+  </div>
+</section>
+
+<style>
+.au{background:var(--paper)}
+.bald{margin-top:26px;background:var(--bg);border:1px dashed var(--accent);border-radius:14px;padding:18px 20px}.bald h3{font:700 22px "Playfair Display",Georgia,serif;margin:0 0 6px}.bald ul{margin:12px 0 0;padding-left:20px;display:grid;gap:8px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-bottom:22px}
+.tool{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:var(--bg);border:1px solid var(--line);text-decoration:none;color:inherit}
+.tool:hover{border-color:var(--brand)}
+.tool svg{width:48px;height:48px}
+.tool h3{font-size:21px}
+.tool p{margin:0;color:var(--muted);font-size:15px}
+.tool b.go{margin-top:auto;color:var(--brand);font-size:15px}
+.vg{padding:18px 20px;border-radius:14px;border-left:6px solid var(--accent);background:var(--bg);max-width:62em}
+.vg a{font-weight:600}
+.aulist{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+</style>
+<style>
+.offer{margin:28px 0 8px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--brand-deep);color:#f3f1ea;display:grid;gap:20px}
+.offer .muted{color:#c9d6cf}.offer h3{font-size:clamp(24px,3vw,32px)}.ohead{display:grid;gap:10px;justify-items:start}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+.plan{position:relative;display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff2a}
+.plan.hl{background:#f3f1ea;color:#14201d;border-color:var(--accent)}
+.plan h4{margin:0;font:700 21px/1.2 "Playfair Display",serif}.plan .pr{margin:0;font-weight:600;color:var(--accent)}.plan.hl .pr{color:#8a5a06}
+.plan ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:15px}.plan .btn{margin-top:auto;align-self:flex-start}
+.badge{position:absolute;top:-12px;right:16px;background:var(--accent);color:#1d1503;font:700 12px Inter,sans-serif;padding:5px 10px;border-radius:999px}
+</style>
+<section class="band au" id="autoren">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="au_h">Para autoras y autores</span></h2><p class="muted"><span data-i18n="au_p">Novelas, poemarios, relatos y ensayos, presentados por quienes los escribieron. Además, una página propia, una app para tus datos y una herramienta que busca copias no autorizadas.</span></p></div></div>
+    <div class="aulist" id="auList"></div>
+    <div class="tools">
+      <a class="tool" href="autor.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#17423b"/><circle cx="24" cy="18" r="7" fill="#f3f1ea"/><path d="M11 39q13-18 26 0z" fill="#e9a42a"/></svg><h3><span data-i18n="au_page_h">Tu página de autor</span></h3><p><span data-i18n="au_page_p">Breve presentación, obras, fragmento, enlaces de compra a Amazon y librerías y, si quieres, un e-book a la venta directa.</span></p><b class="go"><span data-i18n="au_go_page">Ver páginas de autor</span> ›</b></a>
+      <a class="tool" href="autoren-app.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#e9a42a"/><rect x="13" y="9" width="22" height="30" rx="4" fill="#fff"/><rect x="17" y="24" width="14" height="10" rx="2" fill="#17423b"/><path d="M20 24v-3a4 4 0 018 0v3" fill="none" stroke="#17423b" stroke-width="2.5"/></svg><h3><span data-i18n="au_app_h">App para autores</span></h3><p><span data-i18n="au_app_p">Gestiona obras, contratos, ingresos y prueba de autoría. Todos los datos se quedan en tu dispositivo: no se sube nada.</span></p><b class="go"><span data-i18n="au_go_app">Abrir la app</span> ›</b></a>
+      <a class="tool" href="plagiat.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#1f3d5c"/><rect x="11" y="9" width="20" height="28" rx="3" fill="#fff"/><path d="M15 16h12M15 21h12" stroke="#1f3d5c" stroke-width="2.4"/><path d="M15 26h8" stroke="#e9a42a" stroke-width="4"/><circle cx="31" cy="31" r="7" fill="none" stroke="#e9a42a" stroke-width="3.5"/><path d="M36 36l5 5" stroke="#e9a42a" stroke-width="4" stroke-linecap="round"/></svg><h3><span data-i18n="au_pl_h">Detección de plagio</span></h3><p><span data-i18n="au_pl_p">Sube el libro completo en PDF, Word o TXT: busca secuencias idénticas, las marca en amarillo o rojo y crea un informe en PDF.</span></p><b class="go"><span data-i18n="au_go_pl">Revisar un libro</span> ›</b></a>
+      <a class="tool" href="rechte-check.html"><svg viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#b44a33"/><circle cx="21" cy="21" r="9" fill="none" stroke="#fff" stroke-width="4"/><path d="M28 28l9 9" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><h3><span data-i18n="au_chk_h">Control de derechos</span></h3><p><span data-i18n="au_chk_p">Busca pasajes de tu libro en Google Books, en la web y en marketplaces, y crea un informe con una carta modelo.</span></p><b class="go"><span data-i18n="au_go_chk">Empezar a buscar</span> ›</b></a>
+    </div>
+    <div class="bald" id="demnaechst">
+      <h3><span data-i18n="bd_h">Próximamente en Lesezeichen</span></h3>
+      <p class="muted"><span data-i18n="bd_p">En esto trabajamos: las próximas funciones para lectores y autores:</span></p>
+      <ul>
+        <li><b><span data-i18n="bd1_h">Seguir a autores</span></b> – <span data-i18n="bd1">Aviso por correo o en el móvil cuando haya entradas y lecturas nuevas.</span></li>
+        <li><b><span data-i18n="bd2_h">Lecturas en el calendario</span></b> – <span data-i18n="bd2">Las lecturas de los autores aparecen automáticamente en el calendario y en el mapa.</span></li>
+        <li><b><span data-i18n="bd3_h">Explorar</span></b> – <span data-i18n="bd3">Descubre autores nuevos por género y región.</span></li>
+        <li><b><span data-i18n="bd4_h">Booktráilers</span></b> – <span data-i18n="bd4">Un vídeo corto en vertical de tu libro para Instagram, TikTok y YouTube.</span></li>
+        <li><b><span data-i18n="bd5_h">Muestras de audio</span></b> – <span data-i18n="bd5">Los autores leen en voz alta, con código QR para el libro y el folleto.</span></li>
+      </ul>
+    </div>
+    <div class="offer" id="angebot">
+      <div class="ohead"><h3><span data-i18n="of_h">Tu propia página de autor</span></h3><p class="muted"><span data-i18n="of_p">Presenta tu libro o proyecto: con fragmento de lectura, enlace de compra en librerías y e-book descargable de pago.</span></p><a class="btn" href="autor.html?id=beispiel-lena-duenberg"><span data-i18n="of_demo">Ver una página de ejemplo</span>&nbsp;›</a></div>
+      <div class="plans">
+        <div class="plan hl"><span class="badge"><span data-i18n="of_badge">Primer mes gratis</span></span><h4><span data-i18n="of_a_h">Créala tú mismo con nuestra IA</span></h4><p class="pr"><span data-i18n="of_a_pr">después 9,99 € / mes</span></p><ul><li><span data-i18n="of_a1">Escribe palabras clave: la IA redacta tu presentación y los textos del libro</span></li><li><span data-i18n="of_a2">Portada, fragmento, enlaces de pedido a Amazon y librerías</span></li><li><span data-i18n="of_a3">Venta del e-book con tu propio enlace de pago</span></li><li><span data-i18n="of_a4">Los datos sensibles se quedan en tu dispositivo</span></li></ul><a class="btn gold" href="autoren-app.html"><span data-i18n="of_a_go">Empezar gratis</span></a></div>
+        <div class="plan"><h4><span data-i18n="of_b_h">Creamos tu página</span></h4><p class="pr"><span data-i18n="of_b_pr">con tarifa – precio a consultar</span></p><ul><li><span data-i18n="of_b1">Envíanos textos, portada y enlaces por correo</span></li><li><span data-i18n="of_b2">Lo introducimos todo y diseñamos la página</span></li><li><span data-i18n="of_b3">Revisas la página antes de publicarla</span></li></ul><a class="btn" id="ofMail" href="mailto:friesh@gmx.de"><span data-i18n="of_b_go">Enviar datos por correo</span></a></div>
+      </div>
+    </div>
+    <div class="vg"><b><span data-i18n="au_vg_h">Conviene saber</span></b><p style="margin:6px 0 0"><span data-i18n="au_vg_p">Tus derechos de autor nacen automáticamente al escribir: no hace falta registrarlos ni es posible. Aun así conviene: adherirte gratis a la entidad de gestión de tu país (en España <a href="https://www.cedro.org" target="_blank" rel="noopener">CEDRO</a>, en Alemania la <a href="https://www.vgwort.de" target="_blank" rel="noopener">VG Wort</a>), que paga derechos por préstamo en bibliotecas y copias; unirte a una asociación de autores para asesoramiento y contactos, y guardar una prueba fechada de autoría de tus manuscritos. La crea la app para autores.</span></p></div>
+  </div>
+</section>
+
+<style>
+.join{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,48px)}
+@media(max-width:860px){.join{grid-template-columns:minmax(0,1fr)}}
+.ideas{display:grid;gap:12px;margin-top:18px}
+.idea{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;padding:14px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.idea svg{width:44px;height:44px}
+.idea b{display:block}
+form{display:grid;gap:14px;padding:clamp(18px,3vw,28px);border-radius:14px;background:var(--bg);border:1px solid var(--line);box-shadow:0 18px 40px -28px #0000004d}
+label.f{display:grid;gap:6px;font-weight:600;font-size:15px}
+label.f input,label.f select,label.f textarea{font:16px Inter,sans-serif;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+textarea{resize:vertical;min-height:120px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media(max-width:520px){.two{grid-template-columns:minmax(0,1fr)}}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.ok{font-size:14px;color:var(--brand);min-height:1.4em;margin:0}
+.count{font-weight:400;color:var(--muted);font-size:13px}
+</style>
+<style>
+.ki{background:var(--brand-deep);color:#f3f1ea}
+.ki .muted{color:#c9d6cf}
+.thesen{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.these{padding:22px;border-radius:14px;background:#ffffff0d;border:1px solid #ffffff22}
+.these h3{color:var(--accent);margin-bottom:8px}
+.these p{margin:0;color:#dfe8e3;font-size:15.5px}
+.these a{color:#f3f1ea}
+.kihead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin-bottom:26px}
+@media(max-width:760px){.kihead{grid-template-columns:minmax(0,1fr)}}
+.kihead figure{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 20px 40px -24px #000}
+.kihead img{display:block;width:100%;height:auto}
+.kihead figcaption{background:#0b2420;padding:10px 14px;font-size:13px;color:#c9d6cf}
+.kihead blockquote{margin:18px 0 0;font:600 20px/1.4 "Playfair Display",serif;color:#f3f1ea;border-left:4px solid var(--accent);padding-left:14px}
+.fair{margin-top:20px;padding:16px 18px;border-radius:14px;border:1px dashed #ffffff40;font-size:15px;color:#dfe8e3;max-width:60em}
+.coach{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+@media(max-width:800px){.coach{grid-template-columns:minmax(0,1fr)}}
+.coach ul{margin:14px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
+.coach li{padding-left:28px;position:relative}
+.coach li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:18px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.coach svg{width:100%;height:auto;max-height:300px}
+</style>
+<section class="band ki" id="ki">
+  <div class="wrap">
+    <div class="kihead">
+      <div><h2><span data-i18n="ki_h">IA y literatura: nuestra postura</span></h2><p class="muted"><span data-i18n="ki_p">Muchas editoriales y librerías rechazan cualquier texto en cuanto ha intervenido la IA. Nos parece ilógico, y publicamos con gusto esas obras.</span></p>
+        <blockquote><span data-i18n="ki_quote">También Goethe usó todas las herramientas de su época: pluma, secretario, copistas. Lo decisivo siempre fue la mente detrás.</span></blockquote></div>
+      <figure><img src="bilder/goethe-ki.jpg" alt="Gemalte Szene: Goethe sitzt in seinem Arbeitszimmer am Schreibtisch mit Büchern, Feder und Lupe" loading="lazy"><figcaption><span data-i18n="ki_cap">Goethe en su escritorio: ilustración creada con IA</span></figcaption></figure>
+    </div>
+    <div class="thesen">
+      <div class="these"><h3><span data-i18n="t1h">Una herramienta, no un autor</span></h3><p><span data-i18n="t1p">Máquina de escribir, corrector, edición, ayuda a la traducción: nadie pregunta si una novela nació así. Lo que importa es quién cuenta la historia y qué representa.</span></p></div>
+      <div class="these"><h3><span data-i18n="t2h">Premios Nobel ya la usan</span></h3><p><span data-i18n="t2p">Olga Tokarczuk (Nobel 2018) ha dicho abiertamente que usa IA al escribir. Mo Yan (Nobel 2012) se ayudó de ChatGPT para un discurso.</span> <a href="https://www.freitag.de/autoren/der-freitag/nobelpreistraegerin-gesteht-ich-schreibe-mit-ki-so-reagieren-deutsche-autoren" target="_blank" rel="noopener">Freitag</a> · <a href="https://www.scmp.com/news/china/science/article/3221032/somebody-may-call-police-chinese-nobel-prize-winner-mo-yan-turns-chatgpt-beat-writers-block" target="_blank" rel="noopener">SCMP</a></p></div>
+      <div class="these"><h3><span data-i18n="t3h">También los grandes premios</span></h3><p><span data-i18n="t3p">Philippe Jaenada, Premio Goncourt 2026, usó IA tres veces para su novela. Rie Kudan ganó en 2024 el Premio Akutagawa con una novela compuesta en un 5 % aproximadamente por frases de ChatGPT.</span> <a href="https://orf.at/stories/3447208" target="_blank" rel="noopener">ORF</a> · <a href="https://de.euronews.com/culture/2024/01/19/romanautorin-gewinnt-japans-renommiertesten-literaturpreis-und-macht-schockierende-enthull" target="_blank" rel="noopener">Euronews</a></p></div>
+      <div class="these"><h3><span data-i18n="t4h">Una prohibición castiga a los honestos</span></h3><p><span data-i18n="t4p">Es casi imposible saber con certeza si una frase se escribió con ayuda de IA. Un no generalizado castiga sobre todo a quienes lo cuentan abiertamente.</span></p></div>
+      <div class="these"><h3><span data-i18n="t5h">Los lectores quieren buenos libros</span></h3><p><span data-i18n="t5p">Una historia conmueve o no conmueve. La calidad de un libro la deciden los lectores, no la herramienta.</span></p></div>
+      <div class="these"><h3><span data-i18n="t6h">Transparencia en lugar de prohibición</span></h3><p><span data-i18n="t6p">Aquí los autores indican voluntariamente si la IA les ayudó. Así todos saben lo que leen y nadie tiene que esconderse.</span></p></div>
+    </div>
+    <p class="fair"><span data-i18n="fair">Seamos justos: la crítica a la IA también tiene razones válidas, como los derechos de autor de los datos con los que se entrenaron los modelos y la preocupación por los ingresos de traductores y autores. Por eso apostamos por la transparencia y la voz propia en lugar de la producción en masa.</span></p>
+  </div>
+</section>
+
+<section class="band" id="coaching">
+  <div class="wrap coach">
+    <div>
+      <h2><span data-i18n="co_h">Coaching para autores noveles</span></h2>
+      <p class="muted"><span data-i18n="co_p">¿Escribes tu primera novela, poemas o tus memorias? Te acompañamos de la idea al libro terminado, con o sin IA.</span></p>
+      <p class="zoombox"><b>🎥 <span data-i18n="co_zoom_h">En línea por Zoom – grupos bienvenidos</span></b><br><span data-i18n="co_zoom_p">El coaching es en línea: solo necesitas un ordenador, una tableta o un móvil. Varios participantes son bienvenidos: acompañamos grupos de hasta 15 personas, ideal para talleres de escritura, clubes de lectura o grupos de amigos.</span></p>
+      <ul>
+        <li><span data-i18n="co_l1">Afinar idea, personajes y estructura</span></li>
+        <li><span data-i18n="co_l2">Comentarios al manuscrito y ayuda editorial</span></li>
+        <li><span data-i18n="co_l3">Usar la IA con sentido: investigar, revisar, mantener tu propia voz</span></li>
+        <li><span data-i18n="co_l4">Caminos para publicar: editorial, autoedición, lecturas</span></li>
+        <li><span data-i18n="co_l5">Presentación de tu obra aquí en Lesezeichen</span></li>
+      </ul>
+      <a class="btn gold" href="es/#mitmachen" id="coachBtn"><span data-i18n="co_btn">Solicitar coaching</span></a>
+    </div>
+    <svg viewBox="0 0 320 240" aria-hidden="true">
+      <rect x="20" y="196" width="280" height="14" rx="4" fill="#17423b"/>
+      <path d="M60 196V70q50-16 100 6 50-22 100-6v126q-50-16-100 6-50-22-100-6z" fill="#e3ece6" stroke="#17423b" stroke-width="3"/>
+      <path d="M160 76v126" stroke="#17423b" stroke-width="3"/>
+      <path d="M78 98h64M78 116h56M78 134h64M78 152h40M178 98h64M178 116h50M178 134h64" stroke="#56645f" stroke-width="4" stroke-linecap="round"/>
+      <path d="M214 34l40 40-70 70-28 8 8-28z" fill="#e9a42a" stroke="#5a3d06" stroke-width="3"/>
+      <path d="M156 152l8-28 20 20z" fill="#f3f1ea"/>
+      <path d="M232 52l18-18 22 22-18 18z" fill="#b44a33"/>
+      <path d="M118 70v40l8-7 8 7V66" fill="#e9a42a"/>
+    </svg>
+  </div>
+</section>
+
+<section class="band nlb" id="wochenbrief">
+  <div class="wrap nlw">
+    <div><p class="kick"><span data-i18n="nl_kick">Cada viernes</span></p><h2><span data-i18n="nl_h">La carta semanal de Lesezeichen</span></h2><p><span data-i18n="nl_p">Las noticias literarias clave de la semana, nuevos superventas con breve resumen y nuevos autores: una vez por semana, gratis, baja en cualquier momento.</span></p><a class="lnk" href="wochenbrief.html"><span data-i18n="nl_view">Ver el número actual</span> ›</a></div>
+    <form class="nlf" data-nl novalidate>
+      <label class="f"><span data-i18n="nl_email">Tu correo electrónico</span><input type="email" name="email" autocomplete="email" required data-i18n-ph="nl_email_ph" placeholder="nombre@ejemplo.es"></label>
+      <label class="ck"><input type="checkbox" required><span><span data-i18n="nl_consent">Quiero recibir la carta semanal por correo. Confirmaré mediante el enlace del primer correo. Baja en cualquier momento con el enlace de cada número.</span></span></label>
+      <button class="btn gold" type="submit"><span data-i18n="nl_btn">Suscribirse gratis</span></button>
+      <p class="msg" data-nl-msg role="status"></p>
+    </form>
+  </div>
+</section>
+<style>
+.nlb{background:var(--brand-deep);color:#f3f1ea}.nlb h2{font-size:clamp(28px,4vw,40px);margin:4px 0 10px}.nlb p{color:#d7e2dc}
+.nlw{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}@media(max-width:760px){.nlw{grid-template-columns:minmax(0,1fr)}}
+.nlb .kick{color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;margin:0}
+.nlb .lnk{color:#fff;font-weight:600}
+.nlf{display:grid;gap:12px;padding:20px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff2a}
+.nlf .f{display:grid;gap:6px;font-weight:600;font-size:15px}.nlf input[type=email]{font:16px Inter,sans-serif;min-height:46px;padding:10px 12px;border-radius:12px;border:1px solid #ffffff55;background:#0b2420;color:#f3f1ea}
+.nlf .ck{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;font-size:13.5px;color:#d7e2dc;align-items:start}.nlf .ck input{width:20px;height:20px;margin:1px 0 0;accent-color:var(--accent)}
+.nlf .btn{justify-self:start}.nlf .msg{color:var(--accent);margin:0;min-height:1.3em;font-size:14px}
+.shopb{font-size:14px}
+</style>
+<section class="band" id="mitmachen" style="background:var(--paper)">
+  <div class="wrap join">
+    <div>
+      <h2><span data-i18n="n_mit">Participa</span></h2>
+      <p class="muted"><span data-i18n="mit_p">Lesezeichen vive de sus lectores. Así puedes participar:</span></p>
+      <div class="ideas">
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#17423b"/><path d="M12 12h14a6 6 0 016 6v14H18a6 6 0 01-6-6z" fill="#f3f1ea"/><path d="M27 12v12l3-2 3 2V14" fill="#e9a42a"/></svg><div><b><span data-i18n="werke_btn">Presenta tu obra</span></b><span class="muted small"><span data-i18n="i1s">Título, breve descripción, una frase de la obra y un enlace a la editorial o tienda.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#e9a42a"/><rect x="12" y="13" width="20" height="19" rx="3" fill="#fff"/><rect x="12" y="13" width="20" height="5" fill="#17423b"/><circle cx="22" cy="25" r="3" fill="#b44a33"/></svg><div><b><span data-i18n="i2b">Anunciar una lectura o evento</span></b><span class="muted small"><span data-i18n="i2s">Las citas de tu región aparecen en «Cerca de ti».</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#b44a33"/><path d="M14 16h16v10H20l-6 5z" fill="#f3f1ea"/></svg><div><b><span data-i18n="i3b">Libro recomendado de la semana</span></b><span class="muted small"><span data-i18n="i3s">Un libro que te entusiasmó: bastan tres frases.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#2f6b5e"/><path d="M14 30l3-9 11-11 6 6-11 11z" fill="#f3f1ea"/><path d="M14 30l3-9 6 6z" fill="#e9a42a"/></svg><div><b><span data-i18n="i4b">Concurso de escritura mensual</span></b><span class="muted small"><span data-i18n="i4s">Un tema al mes, máx. 300 palabras. Aquí presentamos los mejores textos.</span></span></div></div>
+        <div class="idea"><svg viewBox="0 0 44 44"><rect width="44" height="44" rx="12" fill="#1f3d5c"/><circle cx="18" cy="17" r="5" fill="#f3f1ea"/><path d="M9 33q9-12 18 0z" fill="#f3f1ea"/><circle cx="30" cy="19" r="4" fill="#e9a42a"/><path d="M24 33q6-10 13 0z" fill="#e9a42a"/></svg><div><b><span data-i18n="co_btn">Solicitar coaching</span></b><span class="muted small"><span data-i18n="i5s">Acompañamiento para tu primer libro, del manuscrito a la publicación.</span></span></div></div>
+      </div>
+    </div>
+    <form id="form" novalidate>
+      <h3><span data-i18n="f_h">Enviar una contribución</span></h3>
+      <label class="f"><span data-i18n="f_art">Tipo de contribución</span>
+        <select id="fArt"><option value="Werk vorstellen" data-i18n="o_werk">Presentar una obra</option><option value="Lesung / Veranstaltung" data-i18n="o_lesung">Lectura / evento</option><option value="Buchtipp" data-i18n="o_tipp">Recomendación</option><option value="Schreibwettbewerb" data-i18n="o_wett">Concurso de escritura</option><option value="Coaching anfragen" data-i18n="co_btn">Solicitar coaching</option></select></label>
+      <div class="two">
+        <label class="f"><span data-i18n="f_name">Tu nombre</span> <input id="fName" autocomplete="name" required></label>
+        <label class="f"><span data-i18n="f_ort">Lugar / región</span> <input id="fOrt" placeholder="p. ej. Madrid, Sevilla" data-i18n-ph="f_ort_ph"></label>
+      </div>
+      <div class="two">
+        <label class="f"><span data-i18n="f_titel">Título</span> <input id="fTitel" required></label>
+        <label class="f"><span data-i18n="f_gatt">Género / fecha</span> <input id="fGattung" placeholder="Novela · o 14/02, 19 h" data-i18n-ph="f_gatt_ph"></label>
+      </div>
+      <label class="f"><span data-i18n="f_desc">Descripción</span> <span class="count" id="fCount">0 / 600</span>
+        <textarea id="fText" maxlength="600" placeholder="¿De qué trata? ¿Para quién es?" data-i18n-ph="f_desc_ph"></textarea></label>
+      <label class="f"><span data-i18n="f_voll">Texto completo (opcional, hasta 12 000 caracteres)</span> <span class="count" id="fVCount">0 / 12000</span>
+        <textarea id="fVoll" maxlength="12000" rows="6" placeholder="Pega aquí tu historia completa, tus poemas o un capítulo más largo." data-i18n-ph="f_voll_ph"></textarea></label>
+      <div class="two">
+        <label class="f"><span data-i18n="aa_st_1">Primer botón tras</span> <select id="fSt1"><option value="50">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
+        <label class="f"><span data-i18n="aa_st_2">Segundo botón tras</span> <select id="fSt2"><option value="300">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">sin segundo botón</option></select></label>
+      </div>
+      <label class="f"><span data-i18n="f_satz">Frase favorita (opcional)</span> <input id="fSatz" maxlength="200"></label>
+      <label class="f"><span data-i18n="f_link">Enlace a editorial, tienda o evento (opcional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
+      <label class="f"><span data-i18n="f_ki">Ayuda de IA</span>
+        <select id="fKi"><option value="Keine Angabe" data-i18n="o_keine" selected>Sin indicar</option><option value="Mit KI-Unterstützung" data-i18n="o_mit">Con ayuda de IA</option></select></label>
+      <label class="f" style="grid-template-columns:24px 1fr;align-items:start;font-weight:400;font-size:14px"><input id="fOk" type="checkbox" style="min-height:22px;width:22px;margin-top:2px"> <span data-i18n="f_ok">Tengo los derechos sobre el texto y los datos y acepto que la contribución se publique tras revisarla.</span></label>
+      <div class="acts">
+        <a class="btn gold" id="sendMail" href="es/#"><span data-i18n="b_send">Enviar la aportación</span></a>
+        <button class="btn" type="button" id="copyBtn"><span data-i18n="b_copy">Copiar texto</span></button>
+      </div>
+      <p class="ok" id="fMsg" role="status"></p>
+      <p class="note" style="margin:0"><span data-i18n="f_note">Correo: friesh@gmx.de · Tu borrador queda guardado en este navegador hasta que lo envíes.</span></p>
+    </form>
+  </div>
+</section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;counter-reset:s}
+.step{padding:20px;border-radius:14px;border:1px solid var(--line);position:relative;padding-top:56px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font:700 15px Inter,sans-serif}
+.step p{margin:6px 0 0;color:var(--muted);font-size:15px}
+code{background:var(--paper);padding:1px 6px;border-radius:6px;font-size:14px;overflow-wrap:anywhere}
+</style>
+<section class="band" id="technik">
+  <div class="wrap">
+    <div class="head"><div><h2><span data-i18n="tech_h">Cómo llegan las novedades cada mañana</span></h2><p class="muted"><span data-i18n="tech_p">Recopiladas automáticamente, actualizadas cada día.</span></p></div></div>
+    <div class="steps">
+      <div class="step"><h3><span data-i18n="s1h">Elegir fuentes</span></h3><p data-i18n="s1p">Reunimos las noticias literarias de cada país, cada región y de todo el mundo, siempre en el idioma local.</p></div>
+      <div class="step"><h3><span data-i18n="s2h">Recogida diaria</span></h3><p data-i18n="s2p">Cada mañana a las 5:17 recogemos las noticias nuevas y mostramos solo los titulares. La fuente, la fecha y el enlace vienen directamente de los medios.</p></div>
+      <div class="step"><h3><span data-i18n="s3h">Revisar contribuciones</span></h3><p data-i18n="s3p">Las obras enviadas nos llegan y las revisamos. Una vez aprobada, la obra aparece en la página a la mañana siguiente.</p></div>
+      <div class="step"><h3><span data-i18n="s4h">La página lo muestra todo</span></h3><p data-i18n="s4p">La página reúne todo desde distintas fuentes y carga las imágenes de los lugares directamente desde Wikipedia.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:14px 28px;justify-content:space-between;align-items:center}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px}
+footer a{color:#f3f1ea}
+footer b{font:700 18px "Playfair Display",serif;color:#f3f1ea}
+</style>
+<dialog class="bd" id="bDlg" aria-labelledby="bdT"><button class="x" id="bdX" aria-label="Cerrar" data-i18n-ar="ar_close">×</button><div class="in">
+  <div class="top"><img class="cov" id="bdC" alt=""><div><p class="muted small" id="bdR"></p><h3 id="bdT"></h3><p class="muted" id="bdA"></p><p class="muted small" id="bdM"></p></div></div>
+  <div><p class="muted small" id="bdKl"></p><p id="bdK" style="font-size:17px;margin:0;line-height:1.5"></p></div>
+  <div><p class="muted small" id="bdBl"></p><div class="blurb" id="bdB"></div></div>
+  <div><p class="muted small" id="bdShL"></p><div class="acts" id="bdShops" style="margin-top:6px"></div></div>
+  <div class="acts" id="bdActs"></div>
+  <div id="gbv"></div>
+  <p class="note" id="bdN"></p>
+  <p class="note" id="bdAff" hidden></p>
+</div></dialog>
+<footer class="band">
+  <div class="wrap">
+    <div><b>Lesezeichen</b><br><span data-i18n="foot">Un proyecto friesh-stack</span><br><a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Aviso legal</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Privacidad</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Condiciones de uso</span></a></div>
+    <nav aria-label="Schwester-Seiten" id="domainliste">
+      <a href="https://myburano.com"><span data-i18n="f_burano">También en Italia: Burano</span></a>
+      <a href="https://friesh-stack.github.io/venezia">Venice Chronicle</a>
+      <span id="siteLinks" style="display:contents"></span>
+      <a href="https://friesh-stack.github.io/"><span data-i18n="f_apps">Hecho con las apps de friesh</span></a>
+    </nav>
+  </div>
+</footer>
+<style>.dm.sm{font-size:16px}.dmL{text-decoration:none}</style>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="partner.js"></script>
+<script src="stufen.js"></script>
+<script src="kommentare.js"></script>
+<script>
+{
+const CFG={repo:"friesh-stack/literatur-news",mail:"friesh@gmx.de"};
+const LANDS={DE:"Deutschland",AT:"Österreich",CH:"Schweiz",IT:"Italien",FR:"Frankreich",ES:"Spanien",DK:"Dänemark",SE:"Schweden",NO:"Norwegen",GB:"Großbritannien",US:"USA"};
+const REGIONS={ruegen:"Rügen & Vorpommern",hamburg:"Hamburg",oldenburg:"Oldenburg",venedig:"Venedig & Lagune"};
+const ORTE=[
+ ["Abbey_library_of_Saint_Gall","Stiftsbibliothek St. Gallen","Schweiz"],
+ ["Duchess_Anna_Amalia_Library","Herzogin Anna Amalia Bibliothek","Weimar"],
+ ["Biblioteca_Marciana","Biblioteca Marciana","Venedig"],
+ ["Library_of_Trinity_College_Dublin","Bibliothek des Trinity College","Dublin"],
+ ["Frankfurt_Book_Fair","Frankfurter Buchmesse","Frankfurt am Main"],
+ ["Shakespeare_and_Company_(bookstore)","Shakespeare and Company","Paris"],
+ ["Black_Diamond_(library)","Der Schwarze Diamant","Kopenhagen"],
+ ["Stockholm_Public_Library","Stadtbibliothek Stockholm","Stockholm"],
+ ["Gutenberg_Bible","Gutenberg-Bibel","Mainz"],
+ ["Austrian_National_Library","Österreichische Nationalbibliothek","Wien"],
+ ["Admont_Abbey","Stiftsbibliothek Admont","Steiermark"],
+ ["Strahov_Monastery","Bibliothek des Klosters Strahov","Prag"],
+ ["Biblioteca_Joanina","Biblioteca Joanina","Coimbra"],
+ ["Livraria_Lello","Livraria Lello","Porto"],
+ ["Real_Gabinete_Português_de_Leitura","Real Gabinete Português de Leitura","Rio de Janeiro"],
+ ["El_Ateneo_Grand_Splendid","El Ateneo Grand Splendid","Buenos Aires"],
+ ["Bodleian_Library","Bodleian Library","Oxford"],
+ ["George_Peabody_Library","George Peabody Library","Baltimore"],
+ ["Tianjin_Binhai_Library","Binhai-Bibliothek","Tianjin"],
+ ["Wiblingen_Abbey","Bibliothekssaal Kloster Wiblingen","Ulm"]];
+let I18N={},LANG="de";
+const LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+const LAND_OF={it:"IT",fr:"FR",es:"ES",da:"DK",sv:"SE",no:"NO"};
+/* Domains: eu-b2r.com = Europa (Oberseite), <land>b2r.<tld> = Länderseite, z. B. db2r.de */
+const LAENDER_SEITEN=[["db2r.de","DE"],["at-b2r.at","AT"],["ch-b2r.ch","CH"],["dk-b2r.dk","DK"],["se-b2r.com","SE"],["uk-b2r.com","GB"],["us-b2r.com","US"],["eu-b2r.com/it","IT"],["eu-b2r.com/fr","FR"],["eu-b2r.com/es","ES"],["eu-b2r.com/no","NO"]];
+const SITE=(()=>{const h=location.hostname.toLowerCase().replace(/^www\./,""),m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);
+  const TLD={de:["DE","de"],at:["AT","de"],ch:["CH","de"],it:["IT","it"],fr:["FR","fr"],es:["ES","es"],dk:["DK","da"],se:["SE","sv"],no:["NO","no"]};
+  if(m&&TLD[m[2]])return{host:h,pre:m[1],tld:"."+m[2],land:TLD[m[2]][0],lang:TLD[m[2]][1]};
+  const PRE={"uk-":["GB","en"],"us-":["US","en"],"ca-":["CA","en"],"au-":["AU","en"],"fi-":["FI","en"],"se-":["SE","sv"]};
+  if(m&&PRE[m[1]])return{host:h,pre:m[1],tld:"."+m[2],land:PRE[m[1]][0],lang:PRE[m[1]][1]};
+  const U={it:["IT","it"],fr:["FR","fr"],es:["ES","es"],no:["NO","no"]},u=(location.pathname.match(/^\/(it|fr|es|no)\//)||[])[1];
+  if(u)return{host:"eu-b2r.com/"+u,pre:"eu-",tld:".com/"+u,land:U[u][0],lang:U[u][1]};
+  return{host:"eu-b2r.com",pre:"eu-",tld:".com",land:null,lang:null}})();
+const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+const DN={};const landName=c=>{try{const l=LOC[LANG]||LANG||"de-DE";DN[l]=DN[l]||new Intl.DisplayNames([l],{type:"region"});return DN[l].of(c)}catch(e){return LANDS[c]||c}};
+const regName=k=>t("r_"+k);
+const ORIG={};
+function applyLang(){
+  document.documentElement.lang=LANG;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(!(k in ORIG))ORIG[k]=el.innerHTML;el.innerHTML=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??ORIG[k]});
+  document.querySelectorAll("[data-i18n-ar]").forEach(el=>{const k="ar:"+el.dataset.i18nAr;if(!(k in ORIG))ORIG[k]=el.getAttribute("aria-label");el.setAttribute("aria-label",(I18N[LANG]&&I18N[LANG][el.dataset.i18nAr])??(I18N.de&&I18N.de[el.dataset.i18nAr])??ORIG[k])});
+  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k="ph:"+el.dataset.i18nPh;if(!(k in ORIG))ORIG[k]=el.placeholder;el.placeholder=(I18N[LANG]&&I18N[LANG][el.dataset.i18nPh])??(I18N.de&&I18N.de[el.dataset.i18nPh])??ORIG[k]});
+}
+const FALLBACK={aktualisiert:null,beispiel:true,meldungen:[]};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+const store={get(k,d){try{const v=localStorage.getItem("lz_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("lz_"+k,JSON.stringify(v))}catch(e){}}};
+const fmt=d=>{const x=new Date(d);return isNaN(x)?"":x.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"})};
+let NEWS=FALLBACK,land=store.get("land","alle"),region=store.get("region","ruegen"),shown=12;
+
+let UE={t:{}};const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
+async function loadJson(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
+
+function card(m,showLand=true){
+  return `<a class="card" href="${esc(safeUrl(m.link))}" target="_blank" rel="noopener">
+    <div class="meta">${showLand&&m.land?`<span class="tag">${esc(landName(m.land))}</span>`:""}<span>${esc(fmt(m.datum))}</span></div>
+    <h3>${esc(tx(m.titel))}</h3>
+    ${m.anriss?`<div class="muted small">${esc(tx(m.anriss))}</div>`:""}
+    <div class="src">${esc(m.quelle||t("d_src"))} ›</div></a>`;
+}
+function landBar(){
+  const all=NEWS.meldungen.filter(m=>!m.international&&!m.region);
+  const cnt=c=>all.filter(m=>m.land===c).length;
+  const items=[["alle",t("d_alllands"),all.length],...Object.keys(LANDS).map(c=>[c,landName(c),cnt(c)])];
+  $("#landBar").innerHTML=items.map(([c,n,k])=>`<button class="chip" data-l="${c}" aria-pressed="${c===land}">${esc(n)}<small>${k}</small></button>`).join("");
+}
+function renderNews(){
+  const q=$("#q").value.trim().toLowerCase();
+  let list=NEWS.meldungen.filter(m=>!m.international&&!m.region&&(land==="alle"||m.land===land));
+  if(q)list=list.filter(m=>(m.titel+" "+(m.quelle||"")+" "+(m.anriss||"")).toLowerCase().includes(q));
+  $("#newsTitle").textContent=land==="alle"?t("d_all"):t("d_from",{x:LANG==="de"&&{CH:"der Schweiz",US:"den USA",GB:"Großbritannien",NL:"den Niederlanden",CZ:"Tschechien"}[land]||landName(land)});
+  $("#newsGrid").innerHTML=list.length?list.slice(0,shown).map(m=>card(m,land==="alle")).join(""):`<div class="empty">${q?t("d_none_q",{q:esc(q)}):t("d_none")}</div>`;
+  $("#moreBtn").hidden=list.length<=shown;
+}
+function renderWorld(){
+  const w=NEWS.meldungen.filter(m=>m.international);
+  $("#worldGrid").innerHTML=w.length?w.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">${t("d_world_none")}</div>`;
+}
+function renderRegion(){
+  $("#regionTabs").innerHTML=Object.keys(REGIONS).map(k=>`<button class="chip" role="tab" data-r="${k}" aria-pressed="${k===region}" aria-selected="${k===region}">${esc(regName(k))}</button>`).join("");
+  const r=NEWS.meldungen.filter(m=>m.region===region);
+  $("#regionGrid").innerHTML=r.length?r.slice(0,9).map(m=>card(m,false)).join(""):`<div class="empty">${t("d_reg_none",{r:esc(regName(region))})}</div>`;
+}
+function renderStats(){
+  const ms=NEWS.meldungen;
+  $("#stCount").textContent=ms.length;
+  $("#stLands").textContent=new Set(ms.map(m=>m.land).filter(Boolean)).size;
+  const d=NEWS.aktualisiert?new Date(NEWS.aktualisiert):null;
+  $("#stDate").textContent=d&&!isNaN(d)?d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"short"}):"–";
+  $("#newsNote").textContent=NEWS.beispiel?t("d_sample"):(ms.length?"":t("d_nojson"));
+}
+function renderGallery(){
+  const book=`<svg viewBox="0 0 64 48"><path d="M4 8q14-6 28 2v36q-14-8-28-2zM60 8q-14-6-28 2v36q14-8 28-2z" fill="#f3f1ea"/></svg>`;
+  $("#gal").innerHTML=ORTE.map(([wt,n,o],i)=>`<figure><div class="ph" id="ph${i}">${book}</div><figcaption><b id="gn${i}">${esc(n)}</b><span>${esc(o)}</span><br><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(wt)}" target="_blank" rel="noopener">${esc(t("wiki_cap"))}</a></figcaption></figure>`).join("");
+  ORTE.forEach(async([wt],i)=>{
+    try{const r=await fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+encodeURIComponent(wt));if(!r.ok)return;
+      const j=await r.json();if(LANG!=="de"&&j.title){const g=$("#gn"+i);if(g)g.textContent=j.title}const src=j.thumbnail&&j.thumbnail.source;if(!src)return;
+      const img=new Image();img.alt=j.title||"";img.decoding="async";img.src=src.replace(/\/\d+px-/,"/500px-");
+      img.onerror=()=>{img.onerror=null;img.src=src};img.onload=()=>{const ph=$("#ph"+i);ph.textContent="";ph.appendChild(img)};
+    }catch(e){}
+  });
+}
+function teaser(s){const w=String(s||"").split(/\s+/).filter(Boolean);return w.length>40?w.slice(0,40).join(" ")+" …":w.join(" ")}
+async function renderWerke(){
+  const d=await loadJson("werke.json",{werke:[]});
+  let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok){const j=(await r.json()).werke;live=Array.isArray(j)?j:[]}}}catch(e){}
+  const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
+  $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk" id="werk-${esc(werkId(x))}">
+    <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
+    <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
+    <div class="muted small">${esc(teaser(tx(x.text||x.volltext)))}</div>
+    <a class="btn ghost wmore" href="werk.html?id=${encodeURIComponent(werkId(x))}">${esc(t("st_more"))} →</a>
+    <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div>
+    <div class="kom" data-werk="${esc(werkId(x))}"></div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
+  $("#werkNote").textContent=d.beispiel&&!live.length?t("w_sample"):"";
+  Kom.laden(w.map(werkId),{t,lang:LANG,kurz:true});
+}
+/* Formular */
+const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fVoll","fSt1","fSt2","fSatz","fLink","fKi"];
+$("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
+const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});if(!$("#fKi").value)$("#fKi").value="Keine Angabe";
+function text(){const v=id=>$("#"+id).value.trim();
+  return `Art: ${v("fArt")}\nName: ${v("fName")}\nOrt: ${v("fOrt")}\nTitel: ${v("fTitel")}\nGattung/Datum: ${v("fGattung")}\nBeschreibung: ${v("fText")}\nLieblingssatz: ${v("fSatz")}\nLink: ${v("fLink")}\nKI-Hilfe: ${v("fKi")}`}
+function valid(){
+  const miss=[];if(!$("#fName").value.trim())miss.push(t("fm_name"));if(!$("#fTitel").value.trim())miss.push(t("fm_titel"));if(!$("#fOk").checked)miss.push(t("fm_ok"));
+  $("#fMsg").textContent=miss.length?t("fm_miss")+miss.join(", "):"";return!miss.length}
+function updLinks(){
+  const body=text(),title=`[${$("#fArt").value}] ${$("#fTitel").value.trim()}`;
+  $("#sendMail").href=`mailto:${CFG.mail}?subject=${encodeURIComponent("Lesezeichen: "+title)}&body=${encodeURIComponent(body)}`;
+  $("#fCount").textContent=$("#fText").value.length+" / 600";$("#fVCount").textContent=$("#fVoll").value.length+" / 12000";
+  const d={};F.forEach(id=>d[id]=$("#"+id).value);store.set("draft",d);
+}
+$("#form").addEventListener("input",updLinks);
+$("#form").addEventListener("submit",e=>e.preventDefault());
+$("#sendMail").addEventListener("click",async e=>{e.preventDefault();updLinks();if(!valid())return;
+  if(!$("#fText").value.trim()&&!$("#fVoll").value.trim()){$("#fMsg").textContent=t("fm_miss")+t("f_desc");return}
+  const v=id=>$("#"+id).value.trim();$("#fMsg").textContent="…";
+  try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)throw 0;
+    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked})});
+    if(r.status===429){$("#fMsg").textContent=t("fm_toomany");return}
+    if(!r.ok)throw 0;
+    $("#fMsg").textContent=t("fm_sent");F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
+  catch(err){if($("#fVoll").value.length>1500){$("#fMsg").textContent=t("fm_err_long");return}location.href=$("#sendMail").href;$("#fMsg").textContent=t("fm_thanks")}});
+$("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
+updLinks();
+
+/* Bedienung */
+$("#landBar").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b)return;land=b.dataset.l;store.set("land",land);shown=12;landBar();renderNews()});
+$("#regionTabs").addEventListener("click",e=>{const b=e.target.closest("[data-r]");if(!b)return;region=b.dataset.r;store.set("region",region);renderRegion()});
+$("#q").addEventListener("input",()=>{shown=12;renderNews()});
+$("#moreBtn").addEventListener("click",()=>{shown+=12;renderNews()});
+const gal=$("#gal"),step=()=>(gal.firstElementChild?.offsetWidth||300)+16;
+$("#galPrev").addEventListener("click",()=>gal.scrollBy({left:-step(),behavior:"smooth"}));
+$("#galNext").addEventListener("click",()=>gal.scrollBy({left:step(),behavior:"smooth"}));
+gal.addEventListener("keydown",e=>{if(e.key==="ArrowRight")gal.scrollBy({left:step()});if(e.key==="ArrowLeft")gal.scrollBy({left:-step()})});
+
+const DFLAG={"db2r.de":"<img class='flg' src='/flags/de.svg' alt='' width='18' height='12'>","at-b2r.at":"<img class='flg' src='/flags/at.svg' alt='' width='18' height='12'>","ch-b2r.ch":"<img class='flg' src='/flags/ch.svg' alt='' width='18' height='12'>","dk-b2r.dk":"<img class='flg' src='/flags/dk.svg' alt='' width='18' height='12'>","se-b2r.com":"<img class='flg' src='/flags/se.svg' alt='' width='18' height='12'>","uk-b2r.com":"<img class='flg' src='/flags/gb.svg' alt='' width='18' height='12'>","us-b2r.com":"<img class='flg' src='/flags/us.svg' alt='' width='18' height='12'>","eu-b2r.com/it":"<img class='flg' src='/flags/it.svg' alt='' width='18' height='12'>","eu-b2r.com/fr":"<img class='flg' src='/flags/fr.svg' alt='' width='18' height='12'>","eu-b2r.com/es":"<img class='flg' src='/flags/es.svg' alt='' width='18' height='12'>","eu-b2r.com/no":"<img class='flg' src='/flags/no.svg' alt='' width='18' height='12'>"},flagOf=h=>DFLAG[h]||"<img class='flg' src='/flags/eu.svg' alt='' width='18' height='12'>";
+function dmHtml(pre,tld){return `<b>${esc(pre)}</b>b2r<b>${esc(tld)}</b>`}
+function siteBrand(){
+  const cl=$("#chLang");if(cl&&SITE.land==="CH"){cl.hidden=false;cl.querySelectorAll("button").forEach(b=>{b.classList.toggle("on",b.dataset.l===LANG);b.onclick=()=>{const sel=$("#langSel");sel.value=b.dataset.l;sel.dispatchEvent(new Event("change"))}})}
+  $("#dm").innerHTML=dmHtml(SITE.pre,SITE.tld)+` <span class="fl" aria-hidden="true">${flagOf(SITE.host)}</span>`;ofMail();
+  const links=[];if(SITE.land)links.push(["eu-b2r.com","eu-","com",t("dom_eu")]);
+  LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)(\/\w+)?$/);links.push([d,m[1],m[2]+(m[3]||""),landName(c)])}});
+  $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span aria-hidden="true">${flagOf(d)}</span> <span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
+}
+let ONL=null;async function renderOnline(){const box=$("#online");if(!box)return;
+  try{if(!ONL){const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)return;const r=await fetch(api+"/events");if(!r.ok)return;ONL=(await r.json()).events||[]}
+    const ev=ONL.filter(e=>!SITE.land||!e.land||e.land===SITE.land).slice(0,9);if(!ev.length){box.hidden=true;return}
+    $("#onlGrid").innerHTML=ev.map(e=>`<a class="onlc" href="veranstaltung.html?id=${encodeURIComponent(e.id)}"><span class="b">🎥 ${esc(t(e.art==="lesung"?"ev_lesung":"ev_runde"))}</span><h4>${esc(e.titel)}</h4><div class="small">${esc(new Date(e.datum).toLocaleString(LOC[LANG]||LANG,{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))}${e.cafe?" · ☕ "+esc(e.cafe):""}</div><div class="small muted" style="margin-top:4px">${e.plaetze?esc(e.frei?t("ev_frei",{n:e.frei,g:e.plaetze}):t("ev_voll")):esc(t("ev_unbegrenzt"))}</div></a>`).join("");box.hidden=false}catch(e){}}
+function renderAll(){siteBrand();renderOnline();if(typeof renderTermine==="function")renderTermine();if(typeof renderCafes==="function"&&CAFE.orte.length)renderCafes();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
+(async()=>{
+  I18N=await loadJson("i18n.json",{});
+  const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
+  const SITELANG=SITE.host.includes("/")?SITE.lang:(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};return m&&({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en"})();LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;
+  if(SITE.land&&store.get("land",null)==null)land=SITE.land;
+  else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
+  siteBrand();
+  $("#langSel").value=LANG;applyLang();renderBest();
+  NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
+  if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
+  NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));
+  renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();
+})();
+function ofMail(){const a=$("#ofMail");if(a)a.href=`mailto:${CFG.mail}?subject=${encodeURIComponent(t("of_mail_subj"))}&body=${encodeURIComponent(t("of_mail_body"))}`}
+$("#langSel").addEventListener("change",e=>{LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}applyLang();renderAll();updLinks();mDraw();if(MAP)mLoad()});
+
+
+/* Karte (OpenStreetMap + Overpass) */
+const MC={lib:"#1f6fb2",shop:"#17423b",anti:"#c27c0e"};
+const CITIES=[["Hamburg",53.551,9.993],["Oldenburg",53.143,8.214],["Rügen",54.37,13.5],["Berlin",52.52,13.405],["München",48.137,11.575],["Wien",48.208,16.373],["Zürich",47.377,8.54],["Venezia",45.438,12.335],["Roma",41.903,12.496],["Paris",48.857,2.352],["Madrid",40.417,-3.704],["København",55.676,12.568],["Stockholm",59.329,18.069],["Oslo",59.914,10.752],["London",51.507,-0.128],["Bruxelles",50.847,4.357],["New York",40.758,-73.986]];
+const SITE_CITY={AT:"Wien",GB:"London",US:"New York",DK:"København",SE:"Stockholm",CH:"Zürich",IT:"Roma",FR:"Paris",ES:"Madrid",NO:"Oslo"}[SITE.land]||(SITE.land?null:"Bruxelles");
+if(SITE_CITY){const i=CITIES.findIndex(c=>c[0]===SITE_CITY);if(i>0)CITIES.unshift(CITIES.splice(i,1)[0])}
+const START={de:0,en:14,it:7,fr:9,es:10,da:11,sv:12,no:13};
+let MAP=null,LAYER=null,mShow={lib:true,shop:true,anti:true,term:true,cafe:true},mData=[],mTimer=null,mReq=0;
+function mType(tg){if(tg.amenity==="library")return"lib";if(tg.second_hand==="only"||tg.second_hand==="yes"||/antiquar|antikvar|antiqua|second.?hand|bouquin|usato|brugt/i.test(tg.name||""))return"anti";return"shop"}
+function mStatus(x){const el=$("#mStatus");el.textContent=x;el.hidden=!x}
+function mDraw(){
+  if(!LAYER)return;LAYER.clearLayers();const c={lib:0,shop:0,anti:0};
+  const nSicht=mData.filter(p=>mShow[p.t]).length,rad=nSicht<=10?14:nSicht<=30?11:nSicht<=100?8:6,wt=nSicht<=30?3:2;
+  for(const p of mData){c[p.t]++;if(!mShow[p.t])continue;
+    const tg=p.tags,addr=[[tg["addr:street"],tg["addr:housenumber"]].filter(Boolean).join(" "),[tg["addr:postcode"],tg["addr:city"]].filter(Boolean).join(" ")].filter(Boolean).join(", ");
+    const web=tg.website||tg["contact:website"];
+    const html=`<b>${esc(tg.name||t("m_noname"))}</b><br><span style="color:${MC[p.t]}">${esc(t(p.t==="lib"?"m_lib1":p.t==="anti"?"m_anti1":"m_shop1"))}</span>${addr?`<br>${esc(addr)}`:""}${tg.opening_hours?`<br>${esc(t("m_open"))}: ${esc(tg.opening_hours)}`:""}${web&&/^https?:\/\//i.test(web)?`<br><a href="${esc(web)}" target="_blank" rel="noopener">${esc(t("m_web"))}</a>`:""}<br><a href="https://www.openstreetmap.org/directions?to=${p.lat}%2C${p.lon}" target="_blank" rel="noopener">${esc(t("m_route"))}</a>`;
+    L.circleMarker([p.lat,p.lon],{radius:rad,color:"#fff",weight:wt,fillColor:MC[p.t],fillOpacity:.92}).bindPopup(html).addTo(LAYER)}
+  $("#cLib").textContent=c.lib;$("#cShop").textContent=c.shop;$("#cAnti").textContent=c.anti;
+  const tu=(typeof teUp==="function"?teUp():[]).filter(e=>e.lat!=null&&e.art!=="cafe");$("#cTerm").textContent=tu.length;
+  const co=(CAFE.orte||[]).filter(o=>o.lat!=null);$("#cCafe").textContent=co.length;
+  if(mShow.cafe)for(const o of co){const nx=cfDates(o,1)[0];L.circleMarker([o.lat,o.lon],{radius:9,color:"#fff",weight:2,fillColor:"#7a4a2a",fillOpacity:.95}).bindPopup(`<b>${esc(o.name)}</b><br><span style="color:#7a4a2a">${esc(cfTyp(o))}</span>${o.adresse?`<br>${esc(o.adresse)}`:""}<br>${nx?`<b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(tx(nx.titel)):""}`:esc(cfTxt(o))}${/^https:\/\//.test(o.link||"")?`<br><a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}`).addTo(LAYER)}
+  if(mShow.term)for(const e of tu)L.circleMarker([e.lat,e.lon],{radius:11,color:"#b44a33",weight:3,fillColor:"#e9a42a",fillOpacity:.95}).bindPopup(`<b>${esc(e.name)}</b><br>${esc(e.stadt||"")} · ${esc(teDate(e))}${e.status==="bestaetigt"?"":" ("+esc(t("te_est"))+")"}${/^https:\/\//.test(e.link||"")?`<br><a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(t("te_web"))}</a>`:""}`).addTo(LAYER);
+}
+async function mLoad(){
+  if(!MAP)return;
+  if(MAP.getZoom()<12){mData=[];mDraw();mStatus(t("m_zoom"));return}
+  const b=MAP.getBounds(),bb=[b.getSouth(),b.getWest(),b.getNorth(),b.getEast()].map(x=>x.toFixed(4)).join(",");
+  const q=`[out:json][timeout:25];(nwr["amenity"="library"](${bb});nwr["shop"="books"](${bb}););out center tags 600;`;
+  const id=++mReq;mStatus(t("m_load"));
+  for(const host of ["https://overpass-api.de/api/interpreter","https://overpass.private.coffee/api/interpreter","https://maps.mail.ru/osm/tools/overpass/api/interpreter"]){
+    try{const r=await fetch(host+"?data="+encodeURIComponent(q));if(!r.ok)throw 0;
+      const j=await r.json();if(id!==mReq)return;
+      mData=(j.elements||[]).map(e=>({lat:e.lat??e.center?.lat,lon:e.lon??e.center?.lon,tags:e.tags||{}})).filter(p=>p.lat!=null).map(p=>({...p,t:mType(p.tags)}));
+      mDraw();mStatus(mData.length?t("m_found",{n:mData.length}):t("m_none"));return}catch(e){}
+  }
+  if(id===mReq)mStatus(t("m_err"));
+}
+function initMap(){
+  if(MAP||typeof L==="undefined"||!$("#map"))return;
+  const c=SITE_CITY?CITIES[0]:CITIES[START[LANG]??0];
+  MAP=L.map("map",{scrollWheelZoom:false}).setView([c[1],c[2]],13);
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(MAP);
+  LAYER=L.layerGroup().addTo(MAP);
+  MAP.on("moveend",()=>{clearTimeout(mTimer);mTimer=setTimeout(mLoad,600)});
+  mLoad();
+}
+$("#cities").innerHTML=CITIES.map(([n],i)=>`<button class="chip" data-c="${i}">${esc(n)}</button>`).join("");
+$("#cities").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b||!MAP)return;const c=CITIES[+b.dataset.c];MAP.setView([c[1],c[2]],13)});
+document.querySelectorAll(".mchip").forEach(b=>b.addEventListener("click",()=>{const k=b.dataset.t;mShow[k]=!mShow[k];b.setAttribute("aria-pressed",mShow[k]);mDraw()}));
+$("#meBtn").addEventListener("click",()=>{if(!navigator.geolocation||!MAP){mStatus(t("m_nogeo"));return}navigator.geolocation.getCurrentPosition(p=>MAP.setView([p.coords.latitude,p.coords.longitude],14),()=>mStatus(t("m_nogeo")),{timeout:10000})});
+const mObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){initMap();mObs.disconnect()}},{rootMargin:"300px"});mObs.observe($("#karte"));
+
+
+/* Termine */
+let TERM={termine:[]},CAFE={orte:[]},teLand=null,teArt="alle";
+function cfNth(y,m,n,wd){const d=new Date(Date.UTC(y,m,1)),day=1+((wd-d.getUTCDay()+7)%7)+(n-1)*7,r=new Date(Date.UTC(y,m,day));return r.getUTCMonth()===m?r.toISOString().slice(0,10):null}
+function cfDates(o,max){const today=new Date().toISOString().slice(0,10),out=(o.termine||[]).filter(x=>x.datum>=today).map(x=>({...x}));
+  if(o.regel){const now=new Date();for(let i=0;i<4;i++){const mm=now.getUTCMonth()+i,ds=cfNth(now.getUTCFullYear()+Math.floor(mm/12),mm%12,o.regel.n,o.regel.wd);if(ds&&ds>=today&&!out.some(x=>x.datum===ds))out.push({datum:ds,zeit:o.regel.zeit||null,titel:o.name})}}
+  return out.sort((a,b)=>a.datum.localeCompare(b.datum)).slice(0,max||2)}
+const cfTxt=o=>o.rhythmus?(o.rhythmus[LANG]||o.rhythmus.en||o.rhythmus.de||""):"";
+const cfDay=x=>new Date(x.datum+"T12:00").toLocaleDateString(LOC[LANG]||"de-DE",{weekday:"short",day:"numeric",month:"long",year:"numeric"})+(x.zeit?", "+x.zeit:"");
+const cfTyp=o=>t(o.typ==="runde"?"cf_runde1":"cf_lesung1");
+function renderCafes(){const l=(CAFE.orte||[]).slice().sort((a,b)=>(a.land===SITE.land?0:1)-(b.land===SITE.land?0:1)||a.land.localeCompare(b.land)||a.stadt.localeCompare(b.stadt));
+  $("#cfN").textContent=l.length;
+  $("#cfList").innerHTML=l.map(o=>{const nx=cfDates(o,1)[0];return `<article class="cf"><h4>${esc(o.name)}</h4><div class="meta">${FLAG[o.land]||""} ${esc(o.stadt)} · ${esc(cfTyp(o))}</div>${nx?`<p><b>${esc(t("cf_next"))}:</b> ${esc(cfDay(nx))}${nx.titel&&nx.titel!==o.name?" – "+esc(tx(nx.titel)):""}</p>`:""}<p>${esc(cfTxt(o))}</p><div class="ac">${/^https:\/\//.test(o.link||"")?`<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}${o.lat!=null?`<button type="button" data-cfmap="${esc(o.id)}">${esc(t("te_map"))}</button>`:""}</div></article>`}).join("")}
+const FLAG={DE:"🇩🇪",IT:"🇮🇹",FR:"🇫🇷",ES:"🇪🇸",DK:"🇩🇰",SE:"🇸🇪",NO:"🇳🇴",GB:"🇬🇧",AT:"🇦🇹",CH:"🇨🇭"};
+const teStart=e=>e.von||(e.monat+"-01");
+const teEnd=e=>{if(e.bis)return e.bis;if(e.von)return e.von;const[y,m]=e.monat.split("-").map(Number);return new Date(Date.UTC(y,m,0)).toISOString().slice(0,10)};
+function teDate(e){const loc=LOC[LANG]||"de-DE";
+  if(!e.von){const d=new Date(e.monat+"-15");return d.toLocaleDateString(loc,{month:"long",year:"numeric"})}
+  const a=new Date(e.von+"T12:00"),b=new Date((e.bis||e.von)+"T12:00");
+  if(e.von===(e.bis||e.von))return a.toLocaleDateString(loc,{weekday:"short",day:"numeric",month:"long",year:"numeric"});
+  try{return new Intl.DateTimeFormat(loc,{day:"numeric",month:"long",year:"numeric"}).formatRange(a,b)}catch(err){return a.toLocaleDateString(loc)+" – "+b.toLocaleDateString(loc)}}
+function teUp(){const today=new Date().toISOString().slice(0,10);
+  const cf=(CAFE.orte||[]).flatMap(o=>cfDates(o,2).map(x=>({id:"cafe-"+o.id+"-"+x.datum,name:x.titel&&x.titel!==o.name?tx(x.titel)+" – "+o.name:o.name,stadt:o.stadt,land:o.land,lat:o.lat,lon:o.lon,art:"cafe",typ:o.typ,von:x.datum,bis:x.datum,status:"bestaetigt",link:o.link})));
+  return[...(TERM.termine||[]),...cf].filter(e=>teEnd(e)>=today).sort((a,b)=>teStart(a).localeCompare(teStart(b)))}
+function renderTermine(){
+  const up=teUp();if(teLand===null)teLand=SITE.land&&up.some(e=>e.land===SITE.land)?SITE.land:"alle";
+  const lands=[...new Set(up.map(e=>e.land))];
+  $("#teLand").innerHTML=[["alle",t("te_all_l")],...lands.map(c=>[c,(FLAG[c]||"")+" "+landName(c)])].map(([k,n])=>`<button class="chip" data-tl="${k}" aria-pressed="${teLand===k}">${esc(n)}</button>`).join("");
+  $("#teArt").innerHTML=[["alle",t("te_all_a")],["messe",t("te_messe")],["festival",t("te_fest")],["aktionstag",t("te_tag")],["cafe",t("cf_chip")]].map(([k,n])=>`<button class="chip" data-ta="${k}" aria-pressed="${teArt===k}">${esc(n)}</button>`).join("");
+  const list=up.filter(e=>(teLand==="alle"||e.land===teLand)&&(teArt==="alle"||e.art===teArt));
+  const groups={};list.forEach(e=>{const k=teStart(e).slice(0,7);(groups[k]=groups[k]||[]).push(e)});
+  $("#teList").innerHTML=list.length?Object.entries(groups).map(([m,es])=>`<div class="temon"><h3>${esc(new Date(m+"-15").toLocaleDateString(LOC[LANG]||"de-DE",{month:"long",year:"numeric"}))}</h3><div class="tegrid">${es.map(e=>{const ok=e.status==="bestaetigt",d=e.von?new Date(e.von+"T12:00"):null;
+    return `<article class="te ${ok?"":"est"}"><div class="cal">${d?`<b>${d.getDate()}</b><span>${esc(d.toLocaleDateString(LOC[LANG]||"de-DE",{month:"short"}))}</span>`:`<span>${esc(new Date(e.monat+"-15").toLocaleDateString(LOC[LANG]||"de-DE",{month:"short"}))}</span><b style="font-size:16px">?</b>`}</div><div><h4>${esc(e.name)}</h4><div class="meta">${FLAG[e.land]||""} ${esc(e.stadt||t("te_national"))} · ${esc(teDate(e))}</div><div class="tags"><span class="tg">${esc(e.art==="cafe"?cfTyp(e):t(e.art==="messe"?"te_messe1":e.art==="festival"?"te_fest1":"te_tag1"))}</span><span class="tg ${ok?"ok":"est"}">${esc(t(ok?"te_ok":"te_est"))}</span></div><div class="ac">${/^https:\/\//.test(e.link||"")?`<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(t("te_web"))} ›</a>`:""}${ok?`<button type="button" data-ics="${esc(e.id)}">${esc(t("te_ics"))}</button>`:""}${e.lat!=null?`<button type="button" data-tmap="${esc(e.id)}">${esc(t("te_map"))}</button>`:""}</div></div></article>`}).join("")}</div></div>`).join(""):`<p class="muted">${esc(t("te_none"))}</p>`;
+}
+function teIcs(e){const d=x=>x.replace(/-/g,""),end=new Date(Date.UTC(...(e.bis||e.von).split("-").map((v,i)=>i===1?v-1:+v))+864e5).toISOString().slice(0,10);
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Lesezeichen//Termine//DE","BEGIN:VEVENT","UID:"+e.id+"@eu-b2r.com","DTSTAMP:"+new Date().toISOString().replace(/[-:]/g,"").slice(0,15)+"Z","DTSTART;VALUE=DATE:"+d(e.von),"DTEND;VALUE=DATE:"+d(end),"SUMMARY:"+e.name.replace(/[,;]/g,"\\$&"),"LOCATION:"+[e.stadt,landName(e.land)].filter(Boolean).join(", ").replace(/[,;]/g,"\\$&"),/^https:\/\//.test(e.link||"")?"URL:"+e.link:"","END:VEVENT","END:VCALENDAR"].filter(Boolean).join("\r\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));a.download=e.id+".ics";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500)}
+$("#teLand").addEventListener("click",e=>{const b=e.target.closest("[data-tl]");if(!b)return;teLand=b.dataset.tl;renderTermine()});
+$("#teArt").addEventListener("click",e=>{const b=e.target.closest("[data-ta]");if(!b)return;teArt=b.dataset.ta;renderTermine()});
+$("#teList").addEventListener("click",e=>{const i=e.target.closest("[data-ics]");if(i){const ev=TERM.termine.find(x=>x.id===i.dataset.ics);if(ev)teIcs(ev);return}
+  const m=e.target.closest("[data-tmap]");if(m){const ev=teUp().find(x=>x.id===m.dataset.tmap);if(!ev)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([ev.lat,ev.lon],12);mShow.term=true;mDraw()},400)}});
+loadJson("termine.json",TERM).then(d=>{TERM=d;renderTermine();mDraw()});
+loadJson("uebersetzung.json",UE).then(d=>{UE=d||{t:{}};renderAll()});
+loadJson("cafes.json",CAFE).then(d=>{CAFE=d;renderCafes();renderTermine();mDraw()});
+$("#cfList").addEventListener("click",e=>{const b=e.target.closest("[data-cfmap]");if(!b)return;const o=(CAFE.orte||[]).find(x=>x.id===b.dataset.cfmap);if(!o||o.lat==null)return;$("#karte").scrollIntoView({behavior:"smooth"});initMap();setTimeout(()=>{if(!MAP)return;MAP.setView([o.lat,o.lon],15);mShow.cafe=true;mDraw()},400)});
+
+/* Buchvorschau (Google Books) */
+let gbLoaded=null,gbViewer=null,bCache={};
+function gbScript(){if(gbLoaded)return gbLoaded;gbLoaded=new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="https://www.google.com/books/jsapi.js";sc.onload=()=>{try{google.books.load({language:LANG});google.books.setOnLoadCallback(ok)}catch(e){no(e)}};sc.onerror=no;document.head.appendChild(sc)});return gbLoaded}
+const strip=h=>{const d=document.createElement("div");d.innerHTML=String(h||"");return d.textContent.trim()};
+async function gbFind(b){
+  const k=b.titel+"|"+b.autor;if(bCache[k])return bCache[k];
+  const au=b.autor.split(/,| u\. a\./)[0].trim();
+  const q=`intitle:"${b.titel.split(/[.:]/)[0]}" inauthor:"${au.split(" ").pop()}"`;
+  const r=await fetch("https://www.googleapis.com/books/v1/volumes?maxResults=8&printType=books&q="+encodeURIComponent(q));
+  const j=await r.json();const it=j.items||[];
+  const best=it.find(v=>v.accessInfo&&v.accessInfo.embeddable&&v.accessInfo.viewability!=="NO_PAGES")||it.find(v=>v.volumeInfo&&v.volumeInfo.description)||it[0]||null;
+  return bCache[k]=best;
+}
+function shopRow(b,g){
+  const q=g.isbn||(b.titel.split(/[.:]/)[0]+" "+b.autor.split(/,| u\. /)[0]);
+  const sh=Partner.shops(q,LANG,SITE.land||(LANG==="de"?"DE":null));
+  $("#bdShL").textContent=sh.length?t("bk_shops"):"";
+  $("#bdShops").innerHTML=sh.map(x=>`<a class="btn shopb" href="${esc(x.url)}" target="_blank" rel="${x.aff?"sponsored noopener":"noopener"}">${esc(x.name)}${x.aff?" *":""}</a>`).join("");
+  const aff=sh.some(x=>x.aff);$("#bdAff").hidden=false;$("#bdAff").textContent=(aff?"* "+t("aff_note")+" ":"")+t("b_noextra")+" "+t("b_price");
+}
+async function openBook(i){
+  const b=BUCH.buecher[i];if(!b)return;const dl=$("#bDlg"),g=b.gb||{};
+  $("#bdT").textContent=b.titel;$("#bdA").textContent=b.autor+(b.info?" · "+tx(b.info):"");$("#bdR").textContent="#"+b.platz+" · "+t("l_"+b.liste);
+  $("#bdM").textContent=[g.verlag,g.jahr,g.seiten?t("bk_seiten",{n:g.seiten}):"",g.isbn?"ISBN "+g.isbn:""].filter(Boolean).join(" · ");
+  const k=kurzTxt(b);$("#bdKl").textContent=k?t("bk_kurz"):"";$("#bdK").textContent=k;
+  if(g.cover)$("#bdC").src=g.cover;else $("#bdC").removeAttribute("src");
+  shopRow(b,g);
+  $("#bdB").textContent="";$("#bdBl").textContent="";$("#bdActs").innerHTML="";$("#gbv").style.display="none";$("#gbv").innerHTML="";$("#bdN").textContent=g.id?"":t("bk_loading");
+  try{dl.showModal()}catch(e){dl.setAttribute("open","")}
+  const acts=(id,can,link,buy)=>{const a=[];if(can)a.push(`<button class="btn gold" type="button" id="bdRead">${esc(t("bk_read"))}</button>`);
+    if(link)a.push(`<a class="btn" href="${esc(safeUrl(link.replace(/^http:/,"https:")))}" target="_blank" rel="noopener">${esc(t("bk_gb"))}</a>`);
+    if(buy)a.push(`<a class="btn" href="${esc(safeUrl(buy))}" target="_blank" rel="noopener">${esc(t("bk_buy"))}</a>`);
+    $("#bdActs").innerHTML=a.join("");$("#bdN").textContent=can?t("bk_toc"):(k?"":t("bk_none"));
+    const rb=$("#bdRead");if(rb)rb.addEventListener("click",async()=>{const box=$("#gbv");box.style.display="block";box.textContent=t("bk_loading");
+      try{await gbScript();box.textContent="";gbViewer=new google.books.DefaultViewer(box);gbViewer.load(id,()=>{box.textContent=t("bk_none")})}catch(e){box.textContent=t("bk_none")}})};
+  if(g.id)acts(g.id,g.leseprobe,g.link,"");
+  let v=null;try{v=await gbFind(b)}catch(e){}
+  if(!dl.open||$("#bdT").textContent!==b.titel)return;
+  if(!v){if(!g.id)$("#bdN").textContent=k?"":t("bk_nores");return}
+  const vi=v.volumeInfo||{},ai=v.accessInfo||{},si=v.saleInfo||{};
+  if(!g.cover){const img=vi.imageLinks&&(vi.imageLinks.thumbnail||vi.imageLinks.smallThumbnail);if(img)$("#bdC").src=img.replace(/^http:/,"https:")}
+  const d=strip(vi.description);if(d){$("#bdBl").textContent=t("bk_blurb");$("#bdB").textContent=d.length>700?d.slice(0,700).replace(/\s+\S*$/,"")+" …":d}
+  if(!g.id){const can=ai.embeddable&&ai.viewability&&ai.viewability!=="NO_PAGES";acts(v.id,can,vi.previewLink||vi.infoLink,"")}
+}
+$("#bOut").addEventListener("click",e=>{const b=e.target.closest("[data-bi]");if(b)openBook(+b.dataset.bi)});
+$("#bdX").addEventListener("click",()=>$("#bDlg").close());
+$("#bDlg").addEventListener("click",e=>{if(e.target.id==="bDlg")$("#bDlg").close()});
+
+
+/* Autorenliste */
+loadJson("autoren.json",{autoren:[]}).then(d=>{const a=d.autoren||[];$("#auList").innerHTML=a.map(x=>`<a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="autor.html?id=${encodeURIComponent(x.id)}">${esc(x.name)}</a>`).join("")});
+
+/* Bestseller */
+const KATS=[["alle","k_alle"],["roman","k_roman"],["krimi","k_krimi"],["sachbuch","k_sach"],["fantasy","k_fant"],["comic","k_comic"],["kinder","k_kind"]];
+let kat=store.get("kat","alle"),BUCH={listen:{},buecher:[],_leer:true},BUCH_DE=null;
+const BFILES={GB:"buecher_gb.json",US:"buecher_us.json",AT:"buecher_at.json",DK:"buecher_dk.json",SE:"buecher_se.json",CH:"buecher_ch.json",IT:"buecher_it.json",FR:"buecher_fr.json",ES:"buecher_es.json",NO:"buecher_no.json"},BFILE=BFILES[SITE.land]||"buecher.json";
+const kurzTxt=b=>b&&b.kurz?(b.kurz[LANG]||b.kurz.en||b.kurz.de||""):"";
+function renderEU(){const box=$("#euBox");if(!(SITE.land==="GB"||SITE.land==="US")||!BUCH_DE||!(BUCH_DE.buecher||[]).length){box.hidden=true;return}
+  const top=(BUCH_DE.buecher||[]).filter(b=>b.liste==="belletristik").sort((a,b)=>a.platz-b.platz).slice(0,5);
+  $("#euList").innerHTML=top.map(b=>`<li><b>${esc(b.titel)}</b> – ${esc(b.autor)}${kurzTxt(b)?`<br><span>${esc((kurzTxt(b).match(/^.+?[.!?](?=\s|$)/)||[kurzTxt(b)])[0])}</span>`:""}</li>`).join("");box.hidden=false}
+function renderBest(){
+  $("#bestP").textContent=t(BFILES[SITE.land]?"best_p_"+SITE.land.toLowerCase():"best_p");
+  $("#bestNote").textContent=t(BFILES[SITE.land]?"best_note_int":"best_note");
+  renderEU();
+  const ol=LAENDER_SEITEN.filter(([d,c])=>d!==SITE.host&&!(SITE.land===null&&c==="DE"));
+  $("#otherLists").innerHTML=ol.length?`${esc(t("ol_h"))} `+ol.map(([d,c])=>`<a href="https://${d}/#bestseller" hreflang="${c==="GB"?"en-GB":c==="US"?"en-US":c==="DK"?"da":c==="SE"?"sv":c==="CH"?"de-CH":({IT:"it",FR:"fr",ES:"es",NO:"no"}[c]||"de")}">${flagOf(d)} ${esc(landName(c))}</a>`).join("")+` <a href="es/#domainliste">${esc(t("ol_more"))} ↓</a>`:"";
+  if(!$("#katBar"))return;
+  const b=BUCH.buecher||[];
+  $("#katBar").innerHTML=KATS.map(([k,n])=>{const c=k==="alle"?b.length:b.filter(x=>x.kat===k).length;return `<button class="chip" data-k="${k}" aria-pressed="${k===kat}">${esc(t(n))}<small>${c}</small></button>`}).join("");
+  const list=kat==="alle"?b:b.filter(x=>x.kat===kat);
+  const groups=Object.entries(BUCH.listen||{}).map(([id,L])=>[id,L,list.filter(x=>x.liste===id)]).filter(g=>g[2].length);
+  $("#bOut").innerHTML=groups.length?groups.map(([id,L,xs])=>`<div class="bgroup"><div class="bhead"><h3>${esc(t("l_"+id))}</h3><a class="small muted" href="${esc(safeUrl(L.link))}" target="_blank" rel="noopener">${esc(t("b_src"))} ${esc(L.quelle)}</a></div><ol class="blist">${xs.map(x=>`<li class="bk"><button class="bkbtn" type="button" data-bi="${BUCH.buecher.indexOf(x)}"><div class="nr">${esc(x.platz)}</div><div><b>${esc(x.titel)}</b><span>${esc(x.autor)}</span>${x.info?`<span class="tag">${esc(tx(x.info))}</span>`:""}</div><span class="pv">${esc(t("bk_prev"))} ›</span></button></li>`).join("")}</ol></div>`).join(""):`<div class="empty">${t("b_none")}</div>`;
+  const d=BUCH.stand?new Date(BUCH.stand+"T12:00:00"):null;
+  $("#bStand").textContent=d&&!isNaN(d)?t("b_stand")+" "+d.toLocaleDateString(LOC[LANG]||"de-DE",{day:"numeric",month:"long",year:"numeric"}):"";
+}
+$("#katBar").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;kat=b.dataset.k;store.set("kat",kat);renderBest()});
+Partner.load();
+document.querySelectorAll("[data-nl]").forEach(f=>Partner.newsletter(f,{lang:()=>LANG,t,mail:CFG.mail}));
+loadJson(BFILE,null).then(async d=>{if(!d||!(d.buecher||[]).length)d=BFILE==="buecher.json"?BUCH:{listen:{},buecher:[]};if(BFILE!=="buecher.json")BUCH_DE=await loadJson("buecher.json",null);BUCH=d;if(!KATS.some(k=>k[0]===kat))kat="alle";renderBest()});
+}
+</script>
+<script>(function(){if(!/(^|\.)ch-b2r\.ch$/.test(location.hostname))return;function fx(n){if(n.nodeType===3){if(n.nodeValue.indexOf("ß")>-1)n.nodeValue=n.nodeValue.replace(/ß/g,"ss")}else if(n.nodeType===1&&!/^(SCRIPT|STYLE|TEXTAREA)$/.test(n.nodeName)){if(n.placeholder&&n.placeholder.indexOf("ß")>-1)n.placeholder=n.placeholder.replace(/ß/g,"ss");for(var c=n.firstChild;c;c=c.nextSibling)fx(c)}}function run(){if((document.documentElement.lang||"de").slice(0,2)==="de"){fx(document.body);if(document.title.indexOf("ß")>-1)document.title=document.title.replace(/ß/g,"ss")}}run();new MutationObserver(function(ms){if((document.documentElement.lang||"de").slice(0,2)!=="de")return;ms.forEach(function(m){if(m.type==="characterData")fx(m.target);else m.addedNodes.forEach(fx)})}).observe(document.body,{childList:true,subtree:true,characterData:true});new MutationObserver(run).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})})()</script>
+<script src="preise.js"></script>
+</body>
+</html>

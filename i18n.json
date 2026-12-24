@@ -841,7 +841,11 @@
 "ev_dabei_p": "Hier ist Ihr Zugang. Bitte kommen Sie ein paar Minuten früher, damit Kamera und Ton getestet sind.",
 "ev_zoom": "Zum Zoom-Raum",
 "ev_back": "Alle Online-Veranstaltungen",
-"ev_none1": "Diese Veranstaltung gibt es nicht (mehr)."
+"ev_none1": "Diese Veranstaltung gibt es nicht (mehr).",
+"best_p_it": "Die meistverkauften Bücher in Italien – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_fr": "Die meistverkauften Bücher in Frankreich – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_es": "Die meistverkauften Bücher in Spanien – Romane und Sachbücher, nach Gattung sortierbar.",
+"best_p_no": "Die meistverkauften Bücher in Norwegen – Romane und Sachbücher, nach Gattung sortierbar."
 },
 "en": {
 "n_heute": "Today",
@@ -1688,7 +1692,11 @@
 "ev_dabei_p": "Here is your access link. Please join a few minutes early to test camera and sound.",
 "ev_zoom": "Open Zoom room",
 "ev_back": "All online events",
-"ev_none1": "This event does not exist (any more)."
+"ev_none1": "This event does not exist (any more).",
+"best_p_it": "The best-selling books in Italy – fiction and non-fiction, sortable by genre.",
+"best_p_fr": "The best-selling books in France – fiction and non-fiction, sortable by genre.",
+"best_p_es": "The best-selling books in Spain – fiction and non-fiction, sortable by genre.",
+"best_p_no": "The best-selling books in Norway – fiction and non-fiction, sortable by genre."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2535,7 +2543,11 @@
 "ev_dabei_p": "Ecco il tuo accesso. Collegati qualche minuto prima per provare video e audio.",
 "ev_zoom": "Apri la sala Zoom",
 "ev_back": "Tutti gli eventi online",
-"ev_none1": "Questo evento non esiste (più)."
+"ev_none1": "Questo evento non esiste (più).",
+"best_p_it": "I libri più venduti in Italia – narrativa e saggistica, ordinabili per genere.",
+"best_p_fr": "I libri più venduti in Francia – narrativa e saggistica, ordinabili per genere.",
+"best_p_es": "I libri più venduti in Spagna – narrativa e saggistica, ordinabili per genere.",
+"best_p_no": "I libri più venduti in Norvegia – narrativa e saggistica, ordinabili per genere."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3382,7 +3394,11 @@
 "ev_dabei_p": "Voici votre accès. Connectez-vous quelques minutes plus tôt pour tester image et son.",
 "ev_zoom": "Ouvrir la salle Zoom",
 "ev_back": "Tous les événements en ligne",
-"ev_none1": "Cet événement n’existe pas (ou plus)."
+"ev_none1": "Cet événement n’existe pas (ou plus).",
+"best_p_it": "Les livres les plus vendus en Italie – romans et essais, à trier par genre.",
+"best_p_fr": "Les livres les plus vendus en France – romans et essais, à trier par genre.",
+"best_p_es": "Les livres les plus vendus en Espagne – romans et essais, à trier par genre.",
+"best_p_no": "Les livres les plus vendus en Norvège – romans et essais, à trier par genre."
 },
 "es": {
 "n_heute": "Hoy",
@@ -4229,7 +4245,11 @@
 "ev_dabei_p": "Aquí tienes tu acceso. Conéctate unos minutos antes para probar cámara y sonido.",
 "ev_zoom": "Abrir la sala de Zoom",
 "ev_back": "Todos los eventos en línea",
-"ev_none1": "Este evento no existe (ya)."
+"ev_none1": "Este evento no existe (ya).",
+"best_p_it": "Los libros más vendidos en Italia: ficción y no ficción, ordenables por género.",
+"best_p_fr": "Los libros más vendidos en Francia: ficción y no ficción, ordenables por género.",
+"best_p_es": "Los libros más vendidos en España: ficción y no ficción, ordenables por género.",
+"best_p_no": "Los libros más vendidos en Noruega: ficción y no ficción, ordenables por género."
 },
 "da": {
 "n_heute": "I dag",
@@ -5076,7 +5096,11 @@
 "ev_dabei_p": "Her er dit link. Kom gerne et par minutter før for at teste kamera og lyd.",
 "ev_zoom": "Åbn Zoom-rummet",
 "ev_back": "Alle online-arrangementer",
-"ev_none1": "Dette arrangement findes ikke (længere)."
+"ev_none1": "Dette arrangement findes ikke (længere).",
+"best_p_it": "De mest solgte bøger i Italien – skønlitteratur og faglitteratur, kan sorteres efter genre.",
+"best_p_fr": "De mest solgte bøger i Frankrig – skønlitteratur og faglitteratur, kan sorteres efter genre.",
+"best_p_es": "De mest solgte bøger i Spanien – skønlitteratur og faglitteratur, kan sorteres efter genre.",
+"best_p_no": "De mest solgte bøger i Norge – skønlitteratur og faglitteratur, kan sorteres efter genre."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5923,7 +5947,11 @@
 "ev_dabei_p": "Här är din länk. Anslut gärna några minuter innan för att testa kamera och ljud.",
 "ev_zoom": "Öppna Zoom-rummet",
 "ev_back": "Alla evenemang online",
-"ev_none1": "Det här evenemanget finns inte (längre)."
+"ev_none1": "Det här evenemanget finns inte (längre).",
+"best_p_it": "De mest sålda böckerna i Italien – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_fr": "De mest sålda böckerna i Frankrike – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_es": "De mest sålda böckerna i Spanien – skönlitteratur och facklitteratur, sorterbara efter genre.",
+"best_p_no": "De mest sålda böckerna i Norge – skönlitteratur och facklitteratur, sorterbara efter genre."
 },
 "no": {
 "n_heute": "I dag",
@@ -6770,6 +6798,10 @@
 "ev_dabei_p": "Her er lenken din. Koble deg gjerne til noen minutter før for å teste kamera og lyd.",
 "ev_zoom": "Åpne Zoom-rommet",
 "ev_back": "Alle arrangementer på nett",
-"ev_none1": "Dette arrangementet finnes ikke (lenger)."
+"ev_none1": "Dette arrangementet finnes ikke (lenger).",
+"best_p_it": "De mest solgte bøkene i Italia – skjønnlitteratur og sakprosa, kan sorteres etter sjanger.",
+"best_p_fr": "De mest solgte bøkene i Frankrike – skjønnlitteratur og sakprosa, kan sorteres etter sjanger.",
+"best_p_es": "De mest solgte bøkene i Spania – skjønnlitteratur og sakprosa, kan sorteres etter sjanger.",
+"best_p_no": "De mest solgte bøkene i Norge – skjønnlitteratur og sakprosa, kan sorteres etter sjanger."
 }
 }

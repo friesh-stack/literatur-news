@@ -89,7 +89,10 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 <footer class="band"><div class="wrap"><span data-i18n="ap_foot">Lesezeichen wickelt keine Zahlungen ab: Bestellungen und E-Book-Käufe laufen direkt über die verlinkten Shops oder die Autorin bzw. den Autor.</span> · <a href="autoren-app.html"><span data-i18n="ap_own">Eigene Autorenseite anlegen</span></a> · Ein friesh-stack Projekt · <a href="rechtliches.html#impressum"><span data-i18n="leg_imp">Impressum</span></a> · <a href="rechtliches.html#datenschutz"><span data-i18n="leg_ds">Datenschutz</span></a> · <a href="rechtliches.html#nutzung"><span data-i18n="leg_nb">Nutzungsbedingungen</span></a><div class="lzsites" style="margin-top:8px;font-size:13px"><a href="https://eu-b2r.com/" hreflang="x-default"><img class='flg' src='/flags/eu.svg' alt='' width='18' height='12'> eu-b2r.com</a> · <a href="https://db2r.de/" hreflang="de"><img class='flg' src='/flags/de.svg' alt='' width='18' height='12'> db2r.de</a> · <a href="https://at-b2r.at/" hreflang="de-AT"><img class='flg' src='/flags/at.svg' alt='' width='18' height='12'> at-b2r.at</a> · <a href="https://ch-b2r.ch/" hreflang="de-CH"><img class='flg' src='/flags/ch.svg' alt='' width='18' height='12'> ch-b2r.ch</a> · <a href="https://dk-b2r.dk/" hreflang="da-DK"><img class='flg' src='/flags/dk.svg' alt='' width='18' height='12'> dk-b2r.dk</a> · <a href="https://se-b2r.com/" hreflang="sv-SE"><img class='flg' src='/flags/se.svg' alt='' width='18' height='12'> se-b2r.com</a> · <a href="https://uk-b2r.com/" hreflang="en-GB"><img class='flg' src='/flags/gb.svg' alt='' width='18' height='12'> uk-b2r.com</a> · <a href="https://us-b2r.com/" hreflang="en-US"><img class='flg' src='/flags/us.svg' alt='' width='18' height='12'> us-b2r.com</a></div></div></footer>
 <script src="stufen.js"></script>
 <script src="kommentare.js"></script>
-<script>
+<script>function setzeSuche(url,beschr,obj){try{const h=document.head;let c=h.querySelector('link[rel="canonical"]');if(!c){c=document.createElement("link");c.rel="canonical";h.appendChild(c)}c.href=url;
+  if(beschr){let d=h.querySelector('meta[name="description"]');if(!d){d=document.createElement("meta");d.name="description";h.appendChild(d)}d.content=beschr.slice(0,300)}
+  let s=document.getElementById("ldSeite");if(!s){s=document.createElement("script");s.type="application/ld+json";s.id="ldSeite";h.appendChild(s)}s.textContent=JSON.stringify(Object.assign({"@context":"https://schema.org"},obj))}catch(e){}}
+
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -103,6 +106,9 @@ function render(){
   const id=new URLSearchParams(location.search).get("id")||"",x=W.find(w=>werkId(w)===id);
   if(!x){$("#out").innerHTML=`<p>${esc(t("wk_none"))}</p><p><a class="btn" href="./#werke">${esc(t("wk_back"))}</a></p>`;return}
   document.title=tx(x.titel)+" – "+tx(x.autor)+" – Lesezeichen";
+  {const u="https://"+location.host+"/werk.html?id="+encodeURIComponent(x.id||new URLSearchParams(location.search).get("id")||"");
+   setzeSuche(u,x.satz||String(x.text||x.volltext||"").slice(0,200),{"@type":"CreativeWork",name:x.titel,author:{"@type":"Person",name:x.autor},genre:x.art||undefined,inLanguage:x.sprache||"de",url:u,
+     publisher:{"@type":"Organization",name:"Lesezeichen",url:"https://"+location.host+"/"}})}
   const url=location.origin+location.pathname+"?id="+encodeURIComponent(id);
   $("#out").innerHTML=`<article class="wk">
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span class="tag">${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>

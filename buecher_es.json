@@ -1,0 +1,127 @@
+{
+ "stand": "2026-12-24",
+ "listen": {
+  "belletristik": {
+   "name": "",
+   "quelle": "Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026",
+   "link": "https://www.elespanol.com/el-cultural/letras/los-libros-mas-vendidos/20261224/libros-vendidos-diciembre/1003744505847_0.html"
+  },
+  "sachbuch": {
+   "name": "",
+   "quelle": "Libros más vendidos (Todostuslibros), lista publicada el 24 de diciembre de 2026",
+   "link": "https://www.elespanol.com/el-cultural/letras/los-libros-mas-vendidos/20261224/libros-vendidos-diciembre/1003744505847_0.html"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Isabel Allende",
+   "titel": "La hora antes del alba",
+   "kat": "roman",
+   "info": "Novela, Premio Planeta 2026",
+   "kurz": {
+    "de": "Fortsetzung von „Das Geisterhaus“: Alba, die Enkelin von Esteban Trueba und Clara del Valle, kehrt nach Gefängnis und Folter unter der Diktatur in Chile ins Leben zurück. Ausgezeichnet mit dem Premio Planeta 2026."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Alana S. Portero",
+   "titel": "Cosamala",
+   "kat": "roman",
+   "info": "Novela gótica, Seix Barral",
+   "kurz": {
+    "de": "Ein Dorf in Andalusien, 1937: Die Autorin von „La mala costumbre“ verwandelt ein wahres Verbrechen des Bürgerkriegs, den Mord an siebzehn Frauen in Guillena, in eine düstere Geschichte über Hexen und weiblichen Widerstand."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Javier Castillo",
+   "titel": "Espinas en el aire",
+   "kat": "krimi",
+   "info": "Thriller psicológico, Suma",
+   "kurz": {
+    "de": "Psychothriller des spanischen Bestsellerautors: Liebe, Tragödie, Schmerz und Trauer werden zu einem Rätsel, dessen Lösung in der Luft liegt."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Dolores Redondo",
+   "titel": "Todas las noches, todas las ciudades",
+   "kat": "krimi",
+   "info": "Thriller, Destino",
+   "kurz": {
+    "de": "Dritter Band der Reihe „Los Valles Tranquilos“: Der gefeierte Schriftsteller Benedict Newman gerät in eine Krise, als jemand die Verbrechen aus seinen Romanen nachahmt – ein Spiel mit der Grenze zwischen Autor und Figur."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Arturo Pérez-Reverte",
+   "titel": "La hipótesis más peligrosa",
+   "kat": "roman",
+   "info": "Novela de aventuras, Alfaguara",
+   "kurz": {
+    "de": "Abenteuer- und Entwicklungsroman, in dem das Mittelmeer als lebendiges Gedächtnis der Geschichte erscheint – mit Schlachten, Exil, Piraten und versunkenen Reichen."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Isabel Díaz Ayuso",
+   "titel": "Íntimo",
+   "kat": "sachbuch",
+   "info": "Memorias, Planeta",
+   "kurz": {
+    "de": "Persönliches Buch der Madrider PP-Politikerin Isabel Díaz Ayuso, seit seinem Erscheinen an der Spitze der Sachbuchliste."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Víctor Manuel Fernández (ed.)",
+   "titel": "El diario íntimo del papa Francisco",
+   "kat": "sachbuch",
+   "info": "Espiritualidad, Debate",
+   "kurz": {
+    "de": "Persönliche Gedanken und Gebete von Papst Franziskus, herausgegeben von Kardinal Víctor Manuel Fernández."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Karlos Arguiñano",
+   "titel": "El gran libro de Karlos Arguiñano",
+   "kat": "sachbuch",
+   "info": "Cocina, Planeta",
+   "kurz": {
+    "de": "Großes Kochbuch des bekanntesten Fernsehkochs Spaniens."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Nieves Concostrina",
+   "titel": "Corona Nostra. De Felipe VI a Felipe V",
+   "kat": "sachbuch",
+   "info": "Historia, La Esfera de los Libros",
+   "kurz": {
+    "de": "Die Journalistin Nieves Concostrina erzählt die Geschichte der spanischen Bourbonen-Monarchie – rückwärts von Felipe VI. bis Felipe V."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Patrick Radden Keefe",
+   "titel": "El hijo del oligarca",
+   "kat": "sachbuch",
+   "info": "Reportaje, Seix Barral",
+   "kurz": {
+    "de": "Neues erzählendes Sachbuch des US-amerikanischen Reporters Patrick Radden Keefe, bekannt für seine großen Recherchen."
+   }
+  }
+ ]
+}

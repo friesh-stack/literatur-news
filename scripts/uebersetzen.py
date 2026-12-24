@@ -15,6 +15,8 @@ MODELLE = ["claude-sonnet-5-5", "claude-sonnet-4-6"]
 SPR = ["de", "en", "it", "fr", "es", "da", "sv", "no"]
 NAMEN = {"de": "German", "en": "English", "it": "Italian", "fr": "French", "es": "Spanish", "da": "Danish", "sv": "Swedish", "no": "Norwegian (Bokmål)"}
 LAND_SPR = {"DE": "de", "AT": "de", "CH": "de", "IT": "it", "FR": "fr", "ES": "es", "DK": "da", "SE": "sv", "NO": "no", "GB": "en", "US": "en", "IE": "en"}
+BUCHDATEIEN = [("buecher_gb.json", "en"), ("buecher_us.json", "en"), ("buecher_at.json", "de"), ("buecher_dk.json", "da"), ("buecher_se.json", "sv"), ("buecher_ch.json", "de"),
+               ("buecher_it.json", "it"), ("buecher_fr.json", "fr"), ("buecher_es.json", "es"), ("buecher_no.json", "no")]
 FELDER = ["kurz", "bio", "titel", "untertitel", "art", "text", "beschreibung", "satz", "leseprobe"]
 
 
@@ -37,7 +39,7 @@ def sammeln():
         add(m.get("anriss"), sp)
     for b in laden("buecher.json", {}).get("buecher", []):
         add(b.get("info"), "de")
-    for datei, sp in (("buecher_gb.json", "en"), ("buecher_us.json", "en"), ("buecher_at.json", "de"), ("buecher_dk.json", "da"), ("buecher_se.json", "sv"), ("buecher_ch.json", "de")):
+    for datei, sp in BUCHDATEIEN:
         for b in laden(datei, {}).get("buecher", []):
             add(b.get("info"), sp)
     for o in laden("cafes.json", {}).get("orte", []):
@@ -101,7 +103,36 @@ def uebersetze(paket):
     return out
 
 
+def kurz_ergaenzen():
+    """Fehlende Sprachen der Bestseller-Kurzbeschreibungen ("kurz") aus einer vorhandenen Sprache übersetzen (direkt in die Datei)."""
+    for datei, sp in [("buecher.json", "de")] + BUCHDATEIEN:
+        d = laden(datei, None)
+        if not d:
+            continue
+        offen = []
+        for b in d.get("buecher", []):
+            k = b.get("kurz") or {}
+            if k and any(not k.get(x) for x in SPR):
+                q = sp if k.get(sp) else ("de" if k.get("de") else next(x for x in k if k[x]))
+                offen.append((b, q))
+        if not offen:
+            continue
+        for i in range(0, len(offen), 4):
+            teil = offen[i:i + 4]
+            erg = uebersetze([(b["kurz"][q], q) for b, q in teil])
+            for (b, q), r in zip(teil, erg):
+                if r:
+                    b["kurz"] = {**r, **{x: v for x, v in b["kurz"].items() if v}}
+            time.sleep(1)
+        json.dump(d, open(os.path.join(BASIS, datei), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print(f"{datei}: {len(offen)} Kurzbeschreibungen ergänzt")
+
+
 def main():
+    try:
+        kurz_ergaenzen()
+    except Exception as ex:
+        print("Kurzbeschreibungen:", ex)
     alt = laden("uebersetzung.json", {"t": {}})
     t_alt = alt.get("t", {})
     quellen = sammeln()

@@ -1,0 +1,127 @@
+{
+ "stand": "2026-12-24",
+ "listen": {
+  "belletristik": {
+   "name": "",
+   "quelle": "Boklista, Bokhandlerforeningen, uke 50 2026 (skjønnlitteratur voksne)",
+   "link": "https://bokhandlerforeningen.no/boklista/"
+  },
+  "sachbuch": {
+   "name": "",
+   "quelle": "Boklista, Bokhandlerforeningen, uke 50 2026 (generell litteratur voksne)",
+   "link": "https://bokhandlerforeningen.no/boklista/"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Vetle Lid Larssen",
+   "titel": "Dragsug",
+   "kat": "roman",
+   "info": "Roman, Bonnier Norsk Forlag",
+   "kurz": {
+    "de": "Der neue Roman von Vetle Lid Larssen steht derzeit an der Spitze der norwegischen Belletristikliste."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Jo Nesbø",
+   "titel": "Nådeskudd",
+   "kat": "krimi",
+   "info": "Krim, Aschehoug",
+   "kurz": {
+    "de": "Neuer Kriminalroman von Jo Nesbø, wochenlang Nummer eins in Norwegen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Frode Øverli",
+   "titel": "25 rett hjem",
+   "kat": "comic",
+   "info": "Tegneserie, Strand",
+   "kurz": {
+    "de": "Comic-Band von Frode Øverli, dem Zeichner der beliebten Serie „Pondus“."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Diverse",
+   "titel": "Juleroser 2026",
+   "kat": "roman",
+   "info": "Julehefte, Samlaget",
+   "kurz": {
+    "de": "Das traditionelle norwegische Weihnachtsheft mit Erzählungen und Gedichten, das jedes Jahr zur Adventszeit erscheint."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Lars Kepler",
+   "titel": "Medusa",
+   "kat": "krimi",
+   "info": "Krim, Bonnier Norsk Forlag",
+   "kurz": {
+    "de": "Neuer Thriller des schwedischen Autorenpaars hinter dem Pseudonym Lars Kepler."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Erika Fatland",
+   "titel": "Ukraina",
+   "kat": "sachbuch",
+   "info": "Sakprosa, Kagge",
+   "kurz": {
+    "de": "Die Reiseschriftstellerin und Sozialanthropologin Erika Fatland über die Ukraine – eines der meistverkauften Sachbücher des Herbstes."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Wenche Andersen",
+   "titel": "Bakeskolen",
+   "kat": "sachbuch",
+   "info": "Bakebok, Cappelen Damm",
+   "kurz": {
+    "de": "Backschule der bekannten norwegischen Fernsehköchin Wenche Andersen."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Terje Tvedt",
+   "titel": "Norges historie",
+   "kat": "sachbuch",
+   "info": "Historie, J.M. Stenersens forlag",
+   "kurz": {
+    "de": "Der Historiker Terje Tvedt erzählt die Geschichte Norwegens."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Inga Strümke",
+   "titel": "Dette er et foredrag om AI",
+   "kat": "sachbuch",
+   "info": "Sakprosa, Kagge",
+   "kurz": {
+    "de": "Die KI-Forscherin Inga Strümke erklärt künstliche Intelligenz für alle – in Form eines Vortrags zum Lesen."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 5,
+   "autor": "Hege Duckert",
+   "titel": "Kodenavn Jakob",
+   "kat": "sachbuch",
+   "info": "Sakprosa, Kagge",
+   "kurz": {
+    "de": "Sachbuch der Journalistin Hege Duckert."
+   }
+  }
+ ]
+}

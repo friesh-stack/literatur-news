@@ -1,0 +1,116 @@
+{
+ "stand": "2026-12-24",
+ "listen": {
+  "belletristik": {
+   "name": "",
+   "quelle": "Classifica settimanale dei libri più venduti, 7–13 dicembre 2026 (narrativa italiana dalla top 10)",
+   "link": "https://mam-e.it/classifica-dei-libri-piu-venduti-della-settimana-una-novita-in-top-10/"
+  },
+  "sachbuch": {
+   "name": "",
+   "quelle": "Classifica settimanale dei libri più venduti, 7–13 dicembre 2026 (saggistica dalla top 10)",
+   "link": "https://mam-e.it/classifica-dei-libri-piu-venduti-della-settimana-una-novita-in-top-10/"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Fabio Volo",
+   "titel": "Vieni, torniamo a casa",
+   "kat": "roman",
+   "info": "Romanzo, Mondadori",
+   "kurz": {
+    "de": "Eine Liebe kommt unerwartet und zwingt die Figuren, sich einer verborgenen Seite ihrer selbst zu stellen. Der neue Roman des Bestsellerautors und Moderators Fabio Volo."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Donato Carrisi",
+   "titel": "La casa dei respiri",
+   "kat": "krimi",
+   "info": "Thriller, Longanesi",
+   "kurz": {
+    "de": "Ein Hypnotiseur dringt in den Kopf eines jungen Mannes ein, um dessen verschwundene Freunde zu finden – und läuft Gefahr, selbst darin gefangen zu bleiben. Psychothriller des italienischen Spannungsautors Donato Carrisi."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Gianrico Carofiglio",
+   "titel": "La confessione di Elsa",
+   "kat": "roman",
+   "info": "Romanzo, Einaudi",
+   "kurz": {
+    "de": "In einer Buchhandlung, die nur nachts geöffnet hat, begegnen sich zwei Menschen und erzählen einander Geschichten von anderen – und von dem, was sie selbst lange verschwiegen haben."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "Lorenzo Marone",
+   "titel": "I Sanacore",
+   "kat": "roman",
+   "info": "Romanzo, Feltrinelli",
+   "kurz": {
+    "de": "Die Geschichte einer neapolitanischen Schneiderfamilie über mehrere Generationen, erzählt von Lorenzo Marone, einem der beliebtesten Erzähler Neapels."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Alessia Gazzola",
+   "titel": "Miss Bee e l'inganno in prima classe",
+   "kat": "krimi",
+   "info": "Giallo storico, Longanesi",
+   "kurz": {
+    "de": "Neuer Band der Miss-Bee-Reihe: historisches Ambiente im Stil eines Kostümdramas, verbunden mit einem Kriminalrätsel."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Valentino Rossi (mit Giorgio Terruzzi)",
+   "titel": "La mia storia",
+   "kat": "sachbuch",
+   "info": "Autobiografia, Rizzoli",
+   "kurz": {
+    "de": "Der Motorradweltmeister erzählt sein Leben selbst – von den Kindheitserinnerungen bis zu den neun WM-Titeln, die seine Karriere geprägt haben."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Marco Travaglio, Alessandro Barbero",
+   "titel": "Storia della prossima guerra mondiale",
+   "kat": "sachbuch",
+   "info": "Saggio, PaperFIRST",
+   "kurz": {
+    "de": "Ein Journalist und ein Historiker im Gespräch über Krieg, Aufrüstung und Frieden – mit Blick auf Vergangenheit und Gegenwart."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "Aldo Cazzullo",
+   "titel": "Quando l'Italia rinacque. Il nostro Rinascimento",
+   "kat": "sachbuch",
+   "info": "Storia, HarperCollins Italia",
+   "kurz": {
+    "de": "Der Journalist und Erzähler Aldo Cazzullo widmet sich der italienischen Renaissance – erzählende Geschichtsschreibung für ein breites Publikum."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 4,
+   "autor": "Víctor Manuel Fernández (Hg.)",
+   "titel": "Il diario personale di papa Francesco",
+   "kat": "sachbuch",
+   "info": "Spiritualità, Libreria Editrice Vaticana",
+   "kurz": {
+    "de": "Persönliche Gedanken, Vertraulichkeiten und Gebete von Papst Franziskus, herausgegeben von Kardinal Víctor Manuel Fernández."
+   }
+  }
+ ]
+}

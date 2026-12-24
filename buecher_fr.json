@@ -1,0 +1,105 @@
+{
+ "stand": "2026-12-24",
+ "listen": {
+  "belletristik": {
+   "name": "",
+   "quelle": "Edistat, meilleures ventes du 7 au 13 décembre 2026 (romans du top 15)",
+   "link": "https://www.edistat.com/palmares.php"
+  },
+  "sachbuch": {
+   "name": "",
+   "quelle": "Edistat, meilleures ventes du 7 au 13 décembre 2026 (essais et documents du top 15)",
+   "link": "https://www.edistat.com/palmares.php"
+  }
+ },
+ "buecher": [
+  {
+   "liste": "belletristik",
+   "platz": 1,
+   "autor": "Philippe Jaenada",
+   "titel": "L'inconnue du quai de Javel",
+   "kat": "roman",
+   "info": "Roman, prix Goncourt 2026",
+   "kurz": {
+    "de": "Der neue Roman von Philippe Jaenada, ausgezeichnet mit dem Prix Goncourt 2026 – derzeit der meistverkaufte Roman in Frankreich."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 2,
+   "autor": "Collectif",
+   "titel": "13 à table",
+   "kat": "roman",
+   "info": "Nouvelles, au profit des Restos du Cœur",
+   "kurz": {
+    "de": "Die jährliche Sammlung von Erzählungen bekannter französischer Autorinnen und Autoren. Der Erlös geht an die Restos du Cœur, die Essen an Bedürftige verteilen."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 3,
+   "autor": "Valérie Perrin",
+   "titel": "Changer l'eau des fleurs",
+   "kat": "roman",
+   "info": "Roman, poche",
+   "kurz": {
+    "de": "Violette, Friedhofswärterin in einem burgundischen Dorf, erzählt von ihrem Leben, ihren Verlusten und den Menschen, die sie besuchen. Der Erfolgsroman von 2018 ist dank der Verfilmung durch Jean-Pierre Jeunet wieder ganz oben."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 4,
+   "autor": "François-Henri Désérable",
+   "titel": "Le palais",
+   "kat": "roman",
+   "info": "Roman, Gallimard",
+   "kurz": {
+    "de": "Der neue Roman von François-Henri Désérable, seit Monaten unter den meistverkauften Romanen der Herbstsaison."
+   }
+  },
+  {
+   "liste": "belletristik",
+   "platz": 5,
+   "autor": "Lilia Hassaine",
+   "titel": "Je",
+   "kat": "roman",
+   "info": "Roman, Gallimard, prix Goncourt des lycéens",
+   "kurz": {
+    "de": "Roman von Lilia Hassaine, ausgezeichnet mit dem Prix Goncourt des lycéens, den eine Jury aus Schülerinnen und Schülern vergibt."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 1,
+   "autor": "Jean-Luc Mélenchon",
+   "titel": "L'avenir en commun",
+   "kat": "sachbuch",
+   "info": "Essai politique, La Dispute",
+   "kurz": {
+    "de": "Das Programm der Partei La France insoumise in einer günstigen Taschenausgabe – seit Wochen das meistverkaufte Buch in Frankreich."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 2,
+   "autor": "Sarah Knafo",
+   "titel": "Le casse du siècle",
+   "kat": "sachbuch",
+   "info": "Essai",
+   "kurz": {
+    "de": "Buch der Politikerin Sarah Knafo; seit 15 Wochen in den Top 10 mit über 400.000 verkauften Exemplaren."
+   }
+  },
+  {
+   "liste": "sachbuch",
+   "platz": 3,
+   "autor": "François-Régis Gaudry",
+   "titel": "On va déguster le monde !",
+   "kat": "sachbuch",
+   "info": "Gastronomie, Marabout",
+   "kurz": {
+    "de": "Der Gastronomiejournalist François-Régis Gaudry nimmt seine Leser mit auf eine kulinarische Reise um die Welt – ein großes Ess- und Kochbuch."
+   }
+  }
+ ]
+}

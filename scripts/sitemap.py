@@ -36,6 +36,32 @@ def main():
             out.append(f"<lastmod>{heute}</lastmod>")
         out.append(f"<changefreq>{freq}</changefreq><priority>{prio}</priority>")
         out.append("</url>")
+    # Länder ohne eigene Domain: Unterseiten der Europa-Seite
+    unter = [("it", "it"), ("fr", "fr"), ("es", "es"), ("no", "no")]
+    for code, sp in unter:
+        out.append("<url>")
+        out.append(f"<loc>{EU}{code}/</loc>")
+        out.append(f'<xhtml:link rel="alternate" hreflang="x-default" href="{EU}"/>')
+        for sp2, basis in LAENDER:
+            out.append(f'<xhtml:link rel="alternate" hreflang="{sp2}" href="{basis}"/>')
+        for c2, s2 in unter:
+            out.append(f'<xhtml:link rel="alternate" hreflang="{s2}" href="{EU}{c2}/"/>')
+        out.append(f"<lastmod>{heute}</lastmod><changefreq>daily</changefreq><priority>0.9</priority>")
+        out.append("</url>")
+    # Online-Veranstaltungen und freigegebene Werke aus dem Dienst (ohne Netz: übersprungen)
+    try:
+        import urllib.request
+        def holen(pfad):
+            with urllib.request.urlopen(urllib.request.Request("https://autoren-api.friesh.workers.dev" + pfad, headers={"User-Agent": "lesezeichen-bot/1.0"}), timeout=20) as r:
+                return json.load(r)
+        for e in holen("/events").get("events") or []:
+            out.append(f"<url><loc>{escape(EU + 'veranstaltung.html?id=' + e['id'])}</loc><lastmod>{heute}</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>")
+        w = holen("/werke").get("werke") or []
+        for x in (w if isinstance(w, list) else []):
+            if x.get("id"):
+                out.append(f"<url><loc>{escape(EU + 'werk.html?id=' + x['id'])}</loc><changefreq>weekly</changefreq><priority>0.5</priority></url>")
+    except Exception as ex:
+        print("Dienst nicht erreichbar:", ex)
     out.append("</urlset>")
     with open(os.path.join(BASIS, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(out) + "\n")

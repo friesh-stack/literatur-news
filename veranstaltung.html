@@ -93,6 +93,9 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function setzeSuche(url,beschr,obj){try{const h=document.head;let c=h.querySelector('link[rel="canonical"]');if(!c){c=document.createElement("link");c.rel="canonical";h.appendChild(c)}c.href=url;
+  if(beschr){let d=h.querySelector('meta[name="description"]');if(!d){d=document.createElement("meta");d.name="description";h.appendChild(d)}d.content=beschr.slice(0,300)}
+  let s=document.getElementById("ldSeite");if(!s){s=document.createElement("script");s.type="application/ld+json";s.id="ldSeite";h.appendChild(s)}s.textContent=JSON.stringify(Object.assign({"@context":"https://schema.org"},obj))}catch(e){}}
 let I18N={},LANG="de",E=null,API="",UE={t:{}};const ORIG={};
 const t=(k,v={})=>{let x=(I18N[LANG]&&I18N[LANG][k])??(I18N.de&&I18N.de[k])??k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 async function load(f,fb){try{const r=await fetch(f,{cache:"no-cache"});if(!r.ok)throw 0;return await r.json()}catch(e){return fb}}
@@ -102,6 +105,11 @@ const zeit=e=>new Date(e.datum).toLocaleString(LOC[LANG]||LANG,{weekday:"long",d
 function render(){
   if(!E){$("#out").innerHTML=`<p>${esc(t("ev_none1"))}</p><p><a class="btn" href="./#online">${esc(t("ev_back"))}</a></p>`;return}
   document.title=E.titel+" – Lesezeichen";
+  {const u="https://"+location.host+"/veranstaltung.html?id="+encodeURIComponent(E.id),ende=new Date(new Date(E.datum).getTime()+60000*(E.dauer||90)).toISOString();
+   setzeSuche(u,E.beschreibung||E.titel,{"@type":"Event",name:E.titel,startDate:E.datum,endDate:ende,eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OnlineEventAttendanceMode",
+     location:{"@type":"VirtualLocation",url:u},url:u,isAccessibleForFree:true,description:E.beschreibung||undefined,inLanguage:E.sprache||undefined,
+     offers:{"@type":"Offer",price:0,priceCurrency:"EUR",url:u,availability:(!E.plaetze||E.frei)?"https://schema.org/InStock":"https://schema.org/SoldOut"},
+     organizer:{"@type":"Organization",name:E.cafe||"Lesezeichen",url:"https://"+location.host+"/"}})}
   const lesung=E.art==="lesung",voll=E.plaetze&&E.frei===0;
   $("#out").innerHTML=`<article class="wk">
     <div class="meta"><span class="tag">🎥 ${esc(t(lesung?"ev_lesung":"ev_runde"))}</span>${E.cafe?`<span class="tag">☕ ${esc(E.cafe)}</span>`:""}${E.ort?`<span class="tag">${esc(E.ort)}</span>`:""}</div>
