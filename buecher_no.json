@@ -21,7 +21,14 @@
    "kat": "roman",
    "info": "Roman, Bonnier Norsk Forlag",
    "kurz": {
-    "de": "Der neue Roman von Vetle Lid Larssen steht derzeit an der Spitze der norwegischen Belletristikliste."
+    "de": "Der neue Roman von Vetle Lid Larssen steht derzeit an der Spitze der norwegischen Belletristikliste.",
+    "en": "Vetle Lid Larssen's new novel is currently at the top of the Norwegian fiction bestseller list.",
+    "it": "Il nuovo romanzo di Vetle Lid Larssen è attualmente in cima alla classifica norvegese della narrativa.",
+    "fr": "Le nouveau roman de Vetle Lid Larssen occupe actuellement la tête de la liste norvégienne des meilleures ventes de fiction.",
+    "es": "La nueva novela de Vetle Lid Larssen ocupa actualmente el primer puesto de la lista noruega de narrativa.",
+    "da": "Vetle Lid Larssens nye roman ligger i øjeblikket i toppen af den norske liste over skønlitteratur.",
+    "sv": "Vetle Lid Larssens nya roman ligger för närvarande i topp på den norska skönlitteraturlistan.",
+    "no": "Vetle Lid Larssens nye roman troner for tiden øverst på den norske romanlisten."
    }
   },
   {
@@ -32,7 +39,14 @@
    "kat": "krimi",
    "info": "Krim, Aschehoug",
    "kurz": {
-    "de": "Neuer Kriminalroman von Jo Nesbø, wochenlang Nummer eins in Norwegen."
+    "de": "Neuer Kriminalroman von Jo Nesbø, wochenlang Nummer eins in Norwegen.",
+    "en": "New crime novel by Jo Nesbø, number one in Norway for weeks.",
+    "it": "Nuovo romanzo giallo di Jo Nesbø, per settimane al primo posto in Norvegia.",
+    "fr": "Nouveau roman policier de Jo Nesbø, numéro un en Norvège pendant des semaines.",
+    "es": "Nueva novela negra de Jo Nesbø, durante semanas número uno en Noruega.",
+    "da": "Ny kriminalroman af Jo Nesbø, i ugevis nummer et i Norge.",
+    "sv": "Ny kriminalroman av Jo Nesbø, i flera veckor etta i Norge.",
+    "no": "Ny kriminalroman av Jo Nesbø, ukevis på førsteplass i Norge."
    }
   },
   {
@@ -43,7 +57,14 @@
    "kat": "comic",
    "info": "Tegneserie, Strand",
    "kurz": {
-    "de": "Comic-Band von Frode Øverli, dem Zeichner der beliebten Serie „Pondus“."
+    "de": "Comic-Band von Frode Øverli, dem Zeichner der beliebten Serie „Pondus“.",
+    "en": "Comic album by Frode Øverli, the cartoonist behind the popular series \"Pondus\".",
+    "it": "Albo a fumetti di Frode Øverli, il disegnatore della popolare serie «Pondus».",
+    "fr": "Album de bande dessinée de Frode Øverli, le dessinateur de la célèbre série « Pondus ».",
+    "es": "Álbum de cómic de Frode Øverli, el dibujante de la popular serie «Pondus».",
+    "da": "Tegneseriealbum af Frode Øverli, tegneren bag den populære serie »Pondus«.",
+    "sv": "Seriealbum av Frode Øverli, tecknaren bakom den populära serien ”Pondus”.",
+    "no": "Tegneseriealbum av Frode Øverli, tegneren bak den populære serien «Pondus»."
    }
   },
   {
@@ -54,7 +75,14 @@
    "kat": "roman",
    "info": "Julehefte, Samlaget",
    "kurz": {
-    "de": "Das traditionelle norwegische Weihnachtsheft mit Erzählungen und Gedichten, das jedes Jahr zur Adventszeit erscheint."
+    "de": "Das traditionelle norwegische Weihnachtsheft mit Erzählungen und Gedichten, das jedes Jahr zur Adventszeit erscheint.",
+    "en": "The traditional Norwegian Christmas booklet of stories and poems, published every year during Advent.",
+    "it": "Il tradizionale fascicolo natalizio norvegese di racconti e poesie, che esce ogni anno nel periodo dell'Avvento.",
+    "fr": "Le traditionnel recueil de Noël norvégien de nouvelles et de poèmes, qui paraît chaque année pendant l'Avent.",
+    "es": "El tradicional cuaderno navideño noruego con relatos y poemas, que se publica cada año en época de Adviento.",
+    "da": "Det traditionelle norske julehæfte med fortællinger og digte, der udkommer hvert år i adventstiden.",
+    "sv": "Det traditionella norska julheftet med berättelser och dikter, som utkommer varje år under advent.",
+    "no": "Det tradisjonelle norske julehefte med fortellinger og dikt, som kommer ut hvert år i adventstiden."
    }
   },
   {
@@ -65,7 +93,14 @@
    "kat": "krimi",
    "info": "Krim, Bonnier Norsk Forlag",
    "kurz": {
-    "de": "Neuer Thriller des schwedischen Autorenpaars hinter dem Pseudonym Lars Kepler."
+    "de": "Neuer Thriller des schwedischen Autorenpaars hinter dem Pseudonym Lars Kepler.",
+    "en": "A new thriller by the Swedish husband-and-wife writing duo behind the pseudonym Lars Kepler.",
+    "it": "Nuovo thriller della coppia di autori svedesi che si cela dietro lo pseudonimo Lars Kepler.",
+    "fr": "Nouveau thriller du couple d'auteurs suédois qui se cache derrière le pseudonyme Lars Kepler.",
+    "es": "Nuevo thriller de la pareja de autores suecos que se esconde tras el seudónimo Lars Kepler.",
+    "da": "Ny thriller fra det svenske forfatterpar bag pseudonymet Lars Kepler.",
+    "sv": "Ny thriller från det svenska författarparet bakom pseudonymen Lars Kepler.",
+    "no": "Ny thriller fra det svenske forfatterparet bak pseudonymet Lars Kepler."
    }
   },
   {
@@ -76,7 +111,14 @@
    "kat": "sachbuch",
    "info": "Sakprosa, Kagge",
    "kurz": {
-    "de": "Die Reiseschriftstellerin und Sozialanthropologin Erika Fatland über die Ukraine – eines der meistverkauften Sachbücher des Herbstes."
+    "de": "Die Reiseschriftstellerin und Sozialanthropologin Erika Fatland über die Ukraine – eines der meistverkauften Sachbücher des Herbstes.",
+    "en": "Travel writer and social anthropologist Erika Fatland on Ukraine – one of the best-selling non-fiction books of the autumn.",
+    "it": "La scrittrice di viaggi e antropologa sociale Erika Fatland racconta l'Ucraina – uno dei libri di saggistica più venduti dell'autunno.",
+    "fr": "L'écrivaine voyageuse et anthropologue sociale Erika Fatland sur l'Ukraine – l'un des documents les plus vendus de l'automne.",
+    "es": "La escritora de viajes y antropóloga social Erika Fatland sobre Ucrania: uno de los libros de no ficción más vendidos del otoño.",
+    "da": "Rejseforfatteren og socialantropologen Erika Fatland om Ukraine – en af efterårets mest solgte faglitterære bøger.",
+    "sv": "Reseskildraren och socialantropologen Erika Fatland om Ukraina – en av höstens mest sålda facklitterära böcker.",
+    "no": "Reiseforfatteren og samfunnsantropologen Erika Fatland om Ukraina – en av høstens mest solgte sakprosabøker."
    }
   },
   {
@@ -87,7 +129,14 @@
    "kat": "sachbuch",
    "info": "Bakebok, Cappelen Damm",
    "kurz": {
-    "de": "Backschule der bekannten norwegischen Fernsehköchin Wenche Andersen."
+    "de": "Backschule der bekannten norwegischen Fernsehköchin Wenche Andersen.",
+    "en": "A baking course in book form from the well-known Norwegian TV chef Wenche Andersen.",
+    "it": "La scuola di pasticceria della nota cuoca televisiva norvegese Wenche Andersen.",
+    "fr": "L'école de pâtisserie de la célèbre cuisinière de télévision norvégienne Wenche Andersen.",
+    "es": "La escuela de repostería de la conocida cocinera de televisión noruega Wenche Andersen.",
+    "da": "Bageskole af den kendte norske tv-kok Wenche Andersen.",
+    "sv": "Bakskola av den kända norska tv-kocken Wenche Andersen.",
+    "no": "Bakeskole av den kjente norske tv-kokken Wenche Andersen."
    }
   },
   {
@@ -98,7 +147,14 @@
    "kat": "sachbuch",
    "info": "Historie, J.M. Stenersens forlag",
    "kurz": {
-    "de": "Der Historiker Terje Tvedt erzählt die Geschichte Norwegens."
+    "de": "Der Historiker Terje Tvedt erzählt die Geschichte Norwegens.",
+    "en": "The historian Terje Tvedt tells the story of Norway.",
+    "it": "Lo storico Terje Tvedt racconta la storia della Norvegia.",
+    "fr": "L'historien Terje Tvedt raconte l'histoire de la Norvège.",
+    "es": "El historiador Terje Tvedt cuenta la historia de Noruega.",
+    "da": "Historikeren Terje Tvedt fortæller Norges historie.",
+    "sv": "Historikern Terje Tvedt berättar Norges historia.",
+    "no": "Historikeren Terje Tvedt forteller Norges historie."
    }
   },
   {
@@ -109,7 +165,14 @@
    "kat": "sachbuch",
    "info": "Sakprosa, Kagge",
    "kurz": {
-    "de": "Die KI-Forscherin Inga Strümke erklärt künstliche Intelligenz für alle – in Form eines Vortrags zum Lesen."
+    "de": "Die KI-Forscherin Inga Strümke erklärt künstliche Intelligenz für alle – in Form eines Vortrags zum Lesen.",
+    "en": "AI researcher Inga Strümke explains artificial intelligence for everyone – in the form of a lecture to read.",
+    "it": "La ricercatrice di IA Inga Strümke spiega l'intelligenza artificiale a tutti – sotto forma di una conferenza da leggere.",
+    "fr": "La chercheuse en IA Inga Strümke explique l'intelligence artificielle à tous – sous la forme d'une conférence à lire.",
+    "es": "La investigadora de IA Inga Strümke explica la inteligencia artificial para todos, en forma de una conferencia para leer.",
+    "da": "AI-forskeren Inga Strümke forklarer kunstig intelligens for alle – i form af et foredrag, man kan læse.",
+    "sv": "AI-forskaren Inga Strümke förklarar artificiell intelligens för alla – i form av ett föredrag att läsa.",
+    "no": "KI-forskeren Inga Strümke forklarer kunstig intelligens for alle – i form av et foredrag å lese."
    }
   },
   {
@@ -120,7 +183,14 @@
    "kat": "sachbuch",
    "info": "Sakprosa, Kagge",
    "kurz": {
-    "de": "Sachbuch der Journalistin Hege Duckert."
+    "de": "Sachbuch der Journalistin Hege Duckert.",
+    "en": "Non-fiction book by the journalist Hege Duckert.",
+    "it": "Saggio della giornalista Hege Duckert.",
+    "fr": "Ouvrage de non-fiction de la journaliste Hege Duckert.",
+    "es": "Libro de no ficción de la periodista Hege Duckert.",
+    "da": "Faglitteratur af journalisten Hege Duckert.",
+    "sv": "Sakprosa av journalisten Hege Duckert.",
+    "no": "Sakprosa av journalisten Hege Duckert."
    }
   }
  ]
