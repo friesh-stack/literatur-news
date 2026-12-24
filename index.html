@@ -254,6 +254,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 .zoombox{margin:12px 0 14px;padding:12px 16px;border-radius:14px;background:#e9a42a1f;border-left:4px solid var(--accent);line-height:1.55}
 .komkurz{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:inherit;text-decoration:none}.kom details{margin-top:10px;border-top:1px solid var(--line,#0001);padding-top:8px}.kom summary{cursor:pointer;font-weight:600;font-size:14px}.kst{color:#d4a017;letter-spacing:1px}.klist{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px;font-size:14px}.klist li{background:#0000000a;border-radius:10px;padding:8px 10px}.kform{display:grid;gap:6px;margin-top:6px;position:relative}.kform input,.kform select,.kform textarea{font:inherit;padding:8px 10px;border-radius:10px;border:1px solid #0003;width:100%;box-sizing:border-box}.kform .btn{justify-self:start}
 .linkbtn{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}.wmore{margin-top:10px;padding:6px 14px;font-size:14px;min-height:0}.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}.st-acts .btn{padding:6px 12px;font-size:13px;min-height:0;cursor:pointer}
+.onl{margin-bottom:34px}.onlgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}.onlc{display:block;padding:14px 16px;border-radius:14px;background:var(--bg,#fff);border:1px solid #0001;color:inherit;text-decoration:none;box-shadow:0 1px 3px #0001}.onlc h4{margin:4px 0;font:700 18px "Playfair Display",Georgia,serif}.onlc .b{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:#e9a42a33}
 .privacy{display:block;margin:14px 0 4px;padding:8px 14px;border-radius:14px;background:#ffffff14;border:1px solid #ffffff33;font-size:14px;line-height:1.5;max-width:46em}.privacy summary{cursor:pointer;list-style:none;display:grid;gap:2px;padding-right:22px;position:relative}.privacy summary::-webkit-details-marker{display:none}.privacy summary::after{content:"▾";position:absolute;right:0;top:0;color:var(--accent)}.privacy[open] summary::after{content:"▴"}.privacy b{color:var(--accent)}.privacy p{margin:8px 0 0}.privacy a{color:inherit;white-space:nowrap}
 .eubox{margin:22px 0 6px;padding:16px 18px;border-radius:14px;background:var(--paper);border-left:4px solid var(--accent)}.eubox h3{margin:0 0 6px;font:700 20px "Playfair Display",Georgia,serif}.eulist{margin:8px 0;padding-left:22px;display:grid;gap:6px}.eulist span{color:var(--muted);font-size:14px}
 .cfbox{margin:14px 0 4px;background:var(--paper);border-radius:14px;padding:12px 16px}.cfbox summary{cursor:pointer;font-weight:600}
@@ -287,6 +288,7 @@ dialog.bd::backdrop{background:#0b2420b3}
 </section>
 <section class="band" id="termine" style="background:var(--paper)">
   <div class="wrap">
+    <div id="online" class="onl" hidden><div class="head"><div><h2>🎥 <span data-i18n="ev_h">Online dabei</span></h2><p class="muted"><span data-i18n="ev_p">Lesungen und Literaturrunden aus Cafés – per Zoom von zu Hause. In kleinen Runden reden alle mit, bei großen Lesungen kommentieren Sie live.</span></p></div></div><div class="onlgrid" id="onlGrid"></div></div>
     <div class="head"><div><h2><span data-i18n="te_h">Events: book fairs, festivals and reading days</span></h2><p class="muted"><span data-i18n="te_p">Europe’s big literary meeting places – with date, place and link. Confirmed dates can be added straight to your own calendar.</span></p></div></div>
     <div class="scroll tbar" id="teLand" role="group" aria-label="Land"></div>
     <div class="scroll tbar" id="teArt" role="group" aria-label="Art"></div>
@@ -703,7 +705,7 @@ function renderGallery(){
 function teaser(s){const w=String(s||"").split(/\s+/).filter(Boolean);return w.length>40?w.slice(0,40).join(" ")+" …":w.join(" ")}
 async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
-  let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok)live=(await r.json()).werke||[]}}catch(e){}
+  let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok){const j=(await r.json()).werke;live=Array.isArray(j)?j:[]}}}catch(e){}
   const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
   $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk" id="werk-${esc(werkId(x))}">
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
@@ -763,7 +765,11 @@ function siteBrand(){
   LAENDER_SEITEN.forEach(([d,c])=>{if(d!==SITE.host){const m=d.match(/^(.*?)b2r\.(\w+)$/);links.push([d,m[1],m[2],landName(c)])}});
   $("#siteLinks").innerHTML=links.map(([d,p,tl,n])=>`<a class="dmL" href="https://${d}"><span aria-hidden="true">${flagOf(d)}</span> <span class="dm sm">${dmHtml(p,"."+tl)}</span> · ${esc(n)}</a>`).join("");
 }
-function renderAll(){siteBrand();if(typeof renderTermine==="function")renderTermine();if(typeof renderCafes==="function"&&CAFE.orte.length)renderCafes();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
+let ONL=null;async function renderOnline(){const box=$("#online");if(!box)return;
+  try{if(!ONL){const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)return;const r=await fetch(api+"/events");if(!r.ok)return;ONL=(await r.json()).events||[]}
+    const ev=ONL.filter(e=>!SITE.land||!e.land||e.land===SITE.land).slice(0,9);if(!ev.length){box.hidden=true;return}
+    $("#onlGrid").innerHTML=ev.map(e=>`<a class="onlc" href="veranstaltung.html?id=${encodeURIComponent(e.id)}"><span class="b">🎥 ${esc(t(e.art==="lesung"?"ev_lesung":"ev_runde"))}</span><h4>${esc(e.titel)}</h4><div class="small">${esc(new Date(e.datum).toLocaleString(LOC[LANG]||LANG,{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))}${e.cafe?" · ☕ "+esc(e.cafe):""}</div><div class="small muted" style="margin-top:4px">${e.plaetze?esc(e.frei?t("ev_frei",{n:e.frei,g:e.plaetze}):t("ev_voll")):esc(t("ev_unbegrenzt"))}</div></a>`).join("");box.hidden=false}catch(e){}}
+function renderAll(){siteBrand();renderOnline();if(typeof renderTermine==="function")renderTermine();if(typeof renderCafes==="function"&&CAFE.orte.length)renderCafes();renderStats();landBar();renderNews();renderWorld();renderRegion();renderGallery();renderWerke();renderBest()}
 (async()=>{
   I18N=await loadJson("i18n.json",{});
   const saved=store.get("lang",null),nav=(navigator.language||"de").slice(0,2).toLowerCase(),nav2=nav==="nb"||nav==="nn"?"no":nav;
