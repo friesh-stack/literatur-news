@@ -861,7 +861,8 @@
 "wb_b2": "Wir gestalten das E-Book aus Ihrem Manuskript mit – sauber gesetzt, mit Titelbild und Inhaltsverzeichnis",
 "wb_b3": "Jede verkaufte Datei trägt Name und Bestellnummer des Käufers als Wasserzeichen – das schreckt vom Weitergeben ab",
 "wb_b4": "Lesen ohne Internet, auch auf E-Readern mit E-Ink",
-"wb_note": "Beides lässt sich kombinieren: das Web-Buch zum Lesen online, dazu das E-Book zum Herunterladen. Animationen zeigt nur das Web-Buch; E-Reader mit E-Ink zeigen stattdessen ein Standbild."
+"wb_note": "Beides lässt sich kombinieren: das Web-Buch zum Lesen online, dazu das E-Book zum Herunterladen. Animationen zeigt nur das Web-Buch; E-Reader mit E-Ink zeigen stattdessen ein Standbild.",
+"wb_demo": "Muster-Web-Buch ausprobieren"
 },
 "en": {
 "n_heute": "Today",
@@ -1728,7 +1729,8 @@
 "wb_b2": "We help design the e-book from your manuscript – cleanly typeset, with cover and table of contents",
 "wb_b3": "Every file sold carries the buyer’s name and order number as a watermark – this discourages sharing",
 "wb_b4": "Read offline, also on e-ink e-readers",
-"wb_note": "Both can be combined: the web book for reading online plus the e-book to download. Only the web book shows animations; e-ink readers show a still image instead."
+"wb_note": "Both can be combined: the web book for reading online plus the e-book to download. Only the web book shows animations; e-ink readers show a still image instead.",
+"wb_demo": "Try the sample web book"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2595,7 +2597,8 @@
 "wb_b2": "Realizziamo con te l’e-book dal tuo manoscritto – impaginato con cura, con copertina e indice",
 "wb_b3": "Ogni file venduto riporta come filigrana il nome e il numero d’ordine dell’acquirente – scoraggia la condivisione",
 "wb_b4": "Lettura senza internet, anche su e-reader con e-ink",
-"wb_note": "Le due cose si possono combinare: il web-book da leggere online e in più l’e-book da scaricare. Le animazioni le mostra solo il web-book; gli e-reader con e-ink mostrano un’immagine fissa."
+"wb_note": "Le due cose si possono combinare: il web-book da leggere online e in più l’e-book da scaricare. Le animazioni le mostra solo il web-book; gli e-reader con e-ink mostrano un’immagine fissa.",
+"wb_demo": "Prova il web-book di esempio"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3462,7 +3465,8 @@
 "wb_b2": "Nous concevons avec vous l’e-book à partir de votre manuscrit – soigneusement mis en page, avec couverture et sommaire",
 "wb_b3": "Chaque fichier vendu porte en filigrane le nom et le numéro de commande de l’acheteur – cela dissuade de le partager",
 "wb_b4": "Lecture hors ligne, aussi sur liseuses à encre électronique",
-"wb_note": "Les deux se combinent : le livre web pour lire en ligne, plus l’e-book à télécharger. Seul le livre web affiche les animations ; les liseuses à encre électronique montrent une image fixe."
+"wb_note": "Les deux se combinent : le livre web pour lire en ligne, plus l’e-book à télécharger. Seul le livre web affiche les animations ; les liseuses à encre électronique montrent une image fixe.",
+"wb_demo": "Essayer le livre web d’exemple"
 },
 "es": {
 "n_heute": "Hoy",
@@ -4329,7 +4333,8 @@
 "wb_b2": "Diseñamos contigo el e-book a partir de tu manuscrito: bien maquetado, con portada e índice",
 "wb_b3": "Cada archivo vendido lleva como marca de agua el nombre y el número de pedido del comprador, lo que disuade de compartirlo",
 "wb_b4": "Lectura sin internet, también en lectores de tinta electrónica",
-"wb_note": "Se pueden combinar: el libro web para leer en línea y además el e-book para descargar. Solo el libro web muestra animaciones; los lectores de tinta electrónica muestran una imagen fija."
+"wb_note": "Se pueden combinar: el libro web para leer en línea y además el e-book para descargar. Solo el libro web muestra animaciones; los lectores de tinta electrónica muestran una imagen fija.",
+"wb_demo": "Probar el libro web de ejemplo"
 },
 "da": {
 "n_heute": "I dag",
@@ -5196,7 +5201,8 @@
 "wb_b2": "Vi er med til at lave e-bogen ud fra dit manuskript – pænt sat op, med forside og indholdsfortegnelse",
 "wb_b3": "Hver solgt fil bærer køberens navn og ordrenummer som vandmærke – det afholder fra at dele den",
 "wb_b4": "Læsning uden internet, også på e-læsere med e-ink",
-"wb_note": "Begge dele kan kombineres: webbogen til at læse online og e-bogen til download. Kun webbogen viser animationer; e-læsere med e-ink viser i stedet et stillbillede."
+"wb_note": "Begge dele kan kombineres: webbogen til at læse online og e-bogen til download. Kun webbogen viser animationer; e-læsere med e-ink viser i stedet et stillbillede.",
+"wb_demo": "Prøv eksempel-webbogen"
 },
 "sv": {
 "n_heute": "I dag",
@@ -6063,7 +6069,8 @@
 "wb_b2": "Vi hjälper till att utforma e-boken utifrån ditt manus – snyggt satt, med omslag och innehållsförteckning",
 "wb_b3": "Varje såld fil har köparens namn och ordernummer som vattenstämpel – det avskräcker från att dela den",
 "wb_b4": "Läsning utan internet, även på läsplattor med e-ink",
-"wb_note": "Båda går att kombinera: webboken för läsning online och e-boken att ladda ner. Bara webboken visar animationer; läsplattor med e-ink visar en stillbild i stället."
+"wb_note": "Båda går att kombinera: webboken för läsning online och e-boken att ladda ner. Bara webboken visar animationer; läsplattor med e-ink visar en stillbild i stället.",
+"wb_demo": "Prova exempelwebboken"
 },
 "no": {
 "n_heute": "I dag",
@@ -6930,6 +6937,7 @@
 "wb_b2": "Vi lager e-boken sammen med deg ut fra manuset ditt – pent satt opp, med omslag og innholdsfortegnelse",
 "wb_b3": "Hver solgte fil har kjøperens navn og ordrenummer som vannmerke – det avskrekker fra å dele den",
 "wb_b4": "Lesing uten internett, også på lesebrett med e-ink",
-"wb_note": "Begge deler kan kombineres: nettboken for lesing på nett og e-boken til nedlasting. Bare nettboken viser animasjoner; lesebrett med e-ink viser et stillbilde i stedet."
+"wb_note": "Begge deler kan kombineres: nettboken for lesing på nett og e-boken til nedlasting. Bare nettboken viser animasjoner; lesebrett med e-ink viser et stillbilde i stedet.",
+"wb_demo": "Prøv eksempel-nettboken"
 }
 }

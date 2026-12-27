@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+<head><script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muster-Web-Buch – Lesezeichen</title>
+<meta name="description" content="So liest sich ein Web-Buch auf Lesezeichen: Lesetempo in 4 Stufen, Wort für Wort, Vorlesen mit Markierung, farbige Bilder und Animation.">
+<link href="fonts/fonts.css" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1715);--paper:light-dark(#f7f4ec,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--brand-deep:#0f2f2a;--accent:#e8a42c;--line:light-dark(#e2ddd0,#2a3a35);--hl:light-dark(#ffe7a8,#5a4512)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
+a{color:inherit}
+.top{background:var(--brand-deep);color:#f3f1ea}
+.nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{text-decoration:none;display:flex;gap:8px;align-items:center;margin-right:auto}
+.logo i{width:10px;height:22px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.dm{font:700 22px/1 "Playfair Display",serif;color:#fff}
+.lang{min-height:40px;padding:0 10px;border-radius:10px;border:1px solid #ffffff40;background:#0b2420;color:#f3f1ea;font:600 14px Inter,sans-serif}
+.hero{padding:22px max(5vw,16px) 26px;max-width:760px;margin:0 auto}
+.hero h1{font-size:clamp(28px,6vw,44px)}
+.hero p{color:#d7e2dc;margin:8px 0 0}
+.muster{display:inline-block;margin-bottom:10px;padding:3px 10px;border-radius:999px;background:var(--accent);color:#1d1503;font:600 12px Inter,sans-serif}
+/* Bedienleiste */
+.bar{position:sticky;top:0;z-index:5;background:light-dark(#ffffffee,#0f1715ee);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:760px;margin:0 auto;padding:8px 12px;display:grid;gap:8px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.row .lb{font-size:12px;color:var(--muted);margin-right:2px}
+.b{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.b[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.b.sp{min-width:44px;padding:0}
+.b.go{background:var(--accent);border-color:var(--accent);color:#1d1503;min-width:110px}
+.b:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* Buch */
+.book{max-width:680px;margin:0 auto;padding:22px 18px 120px;font:19px/1.8 Georgia,"Times New Roman",serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.book h2{font-size:28px;margin:44px 0 6px}.book .au{font:500 14px Inter,sans-serif;color:var(--muted);margin:0 0 16px}
+.book p{margin:0 0 1em}
+.w{border-radius:3px;transition:background .12s}
+.w.on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
+.s-on .w{background:light-dark(#fff4d6,#3a2f12)}
+figure{margin:18px 0 24px}
+figure img,figure svg{display:block;width:100%;height:auto;border-radius:12px}
+figcaption{font:13px Inter,sans-serif;color:var(--muted);margin-top:6px}
+.wz{margin:40px 0 0;padding:12px;border:1px dashed var(--line);border-radius:10px;font:13px Inter,sans-serif;color:var(--muted);text-align:center}
+/* Wort für Wort */
+.rsvp{position:fixed;inset:0;z-index:9;background:light-dark(#fffdf7f5,#0f1715f5);display:none;place-items:center;text-align:center;padding:20px}
+.rsvp.show{display:grid}
+.rsvp .word{font:700 clamp(36px,11vw,64px)/1.1 Georgia,serif}
+.rsvp .word b{color:#c0392b}
+.rsvp .info{font:14px Inter,sans-serif;color:var(--muted);margin-top:18px}
+.rsvp .b{margin-top:16px}
+/* Animation */
+.wave{animation:wv 6s ease-in-out infinite alternate}.wave2{animation:wv 8s ease-in-out infinite alternate-reverse}
+.glit{animation:gl 2.4s ease-in-out infinite}
+.sun{animation:sn 9s ease-in-out infinite alternate}
+@keyframes wv{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
+@keyframes gl{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes sn{from{transform:translateY(0)}to{transform:translateY(10px)}}
+.noanim .wave,.noanim .wave2,.noanim .glit,.noanim .sun{animation:none}
+@media (prefers-reduced-motion:reduce){.wave,.wave2,.glit,.sun{animation:none}}
+footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px;padding:24px max(5vw,16px)}footer a{color:#f3f1ea}
+</style>
+</head>
+<body>
+<header class="top">
+  <nav class="nav"><a class="logo" href="./"><i></i><span class="dm">Lese<b style="color:var(--accent)">zeichen</b></span></a>
+    <select class="lang" id="langSel" aria-label="Sprache"><option value="de">Deutsch</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="es">Español</option><option value="da">Dansk</option><option value="sv">Svenska</option><option value="no">Norsk</option></select></nav>
+  <div class="hero"><span class="muster" id="tMuster"></span><h1 id="tH"></h1><p id="tP"></p></div>
+</header>
+<div class="bar"><div class="in">
+  <div class="row" role="group" id="modes"><span class="lb" id="tMode"></span>
+    <button class="b" data-m="lesen"></button><button class="b" data-m="auto"></button><button class="b" data-m="wort"></button><button class="b" data-m="vor"></button></div>
+  <div class="row" role="group" id="speeds"><span class="lb" id="tTempo"></span>
+    <button class="b sp" data-s="1">1</button><button class="b sp" data-s="2">2</button><button class="b sp" data-s="3">3</button><button class="b sp" data-s="4">4</button>
+    <button class="b go" id="go"></button><button class="b" id="anim" aria-pressed="true"></button></div>
+</div></div>
+<main class="book" id="book"></main>
+<div class="rsvp" id="rsvp" role="dialog" aria-live="off"><div><div class="word" id="rw"></div><div class="info" id="ri"></div><button class="b" id="rstop"></button></div></div>
+<footer><div><a href="./#webbuch" id="tBack"></a> · Ein friesh-stack Projekt · <a href="rechtliches.html#impressum">Impressum</a> · <a href="rechtliches.html#datenschutz">Datenschutz</a></div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const UI={
+de:{muster:"Muster",h:"So liest sich ein Web-Buch",p:"Drei kurze Beispieltexte von Lesezeichen – zum Ausprobieren: Lesetempo, Wort für Wort, Vorlesen und Animation.",mode:"Lesen:",lesen:"Selbst lesen",auto:"Läuft von selbst",wort:"Wort für Wort",vor:"Vorlesen",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stopp",kap:"Kapitel",wpm:"Wörter pro Minute",wz:"Leseexemplar · Muster · Dieses Web-Buch kann nur online gelesen werden – Text markieren und kopieren ist gesperrt.",back:"← Zurück zu den Angeboten für Autoren",cap1:"Farbiges Bild in voller Breite",cap2:"Animation – lässt sich oben abschalten",cap3:"Bild zum Kapitel",novoice:"Vorlesen wird von diesem Browser nicht unterstützt."},
+en:{muster:"Sample",h:"How a web book reads",p:"Three short sample texts from Lesezeichen to try out: reading speed, word by word, read aloud and animation.",mode:"Read:",lesen:"Read yourself",auto:"Scrolls by itself",wort:"Word by word",vor:"Read aloud",tempo:"Speed:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stop",kap:"Chapter",wpm:"words per minute",wz:"Reading copy · Sample · This web book can only be read online – selecting and copying text is disabled.",back:"← Back to the offers for authors",cap1:"Colour image in full width",cap2:"Animation – can be switched off above",cap3:"Chapter image",novoice:"This browser does not support reading aloud."},
+it:{muster:"Esempio",h:"Come si legge un web-book",p:"Tre brevi testi di esempio di Lesezeichen da provare: velocità di lettura, parola per parola, lettura ad alta voce e animazione.",mode:"Lettura:",lesen:"Leggi da solo",auto:"Scorre da solo",wort:"Parola per parola",vor:"Ad alta voce",tempo:"Velocità:",start:"▶ Avvia",pause:"❚❚ Pausa",anim:"Animazione",stop:"Stop",kap:"Capitolo",wpm:"parole al minuto",wz:"Copia di lettura · Esempio · Questo web-book si legge solo online – selezionare e copiare il testo è disattivato.",back:"← Torna alle offerte per autori",cap1:"Immagine a colori a tutta larghezza",cap2:"Animazione – si può disattivare in alto",cap3:"Immagine del capitolo",novoice:"Questo browser non supporta la lettura ad alta voce."},
+fr:{muster:"Exemple",h:"Lire un livre web",p:"Trois courts textes d’exemple de Lesezeichen à essayer : vitesse de lecture, mot à mot, lecture à voix haute et animation.",mode:"Lecture :",lesen:"Lire soi-même",auto:"Défile tout seul",wort:"Mot à mot",vor:"À voix haute",tempo:"Vitesse :",start:"▶ Démarrer",pause:"❚❚ Pause",anim:"Animation",stop:"Arrêt",kap:"Chapitre",wpm:"mots par minute",wz:"Exemplaire de lecture · Exemple · Ce livre web se lit uniquement en ligne – la sélection et la copie du texte sont désactivées.",back:"← Retour aux offres pour les auteurs",cap1:"Image en couleur pleine largeur",cap2:"Animation – désactivable en haut",cap3:"Image du chapitre",novoice:"Ce navigateur ne permet pas la lecture à voix haute."},
+es:{muster:"Ejemplo",h:"Así se lee un libro web",p:"Tres textos breves de ejemplo de Lesezeichen para probar: velocidad de lectura, palabra por palabra, lectura en voz alta y animación.",mode:"Leer:",lesen:"Leer uno mismo",auto:"Avanza solo",wort:"Palabra por palabra",vor:"En voz alta",tempo:"Velocidad:",start:"▶ Empezar",pause:"❚❚ Pausa",anim:"Animación",stop:"Parar",kap:"Capítulo",wpm:"palabras por minuto",wz:"Ejemplar de lectura · Ejemplo · Este libro web solo se lee en línea: seleccionar y copiar el texto está desactivado.",back:"← Volver a las ofertas para autores",cap1:"Imagen en color a todo el ancho",cap2:"Animación: se puede desactivar arriba",cap3:"Imagen del capítulo",novoice:"Este navegador no admite la lectura en voz alta."},
+da:{muster:"Eksempel",h:"Sådan læses en webbog",p:"Tre korte eksempeltekster fra Lesezeichen at prøve: læsetempo, ord for ord, oplæsning og animation.",mode:"Læs:",lesen:"Læs selv",auto:"Ruller af sig selv",wort:"Ord for ord",vor:"Oplæsning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stop",kap:"Kapitel",wpm:"ord i minuttet",wz:"Læseeksemplar · Eksempel · Denne webbog kan kun læses online – markering og kopiering af tekst er spærret.",back:"← Tilbage til tilbuddene for forfattere",cap1:"Farvebillede i fuld bredde",cap2:"Animation – kan slås fra foroven",cap3:"Billede til kapitlet",novoice:"Denne browser understøtter ikke oplæsning."},
+sv:{muster:"Exempel",h:"Så läser man en webbok",p:"Tre korta exempeltexter från Lesezeichen att prova: lästempo, ord för ord, uppläsning och animation.",mode:"Läs:",lesen:"Läs själv",auto:"Rullar av sig själv",wort:"Ord för ord",vor:"Uppläsning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Paus",anim:"Animation",stop:"Stopp",kap:"Kapitel",wpm:"ord per minut",wz:"Läsexemplar · Exempel · Den här webboken kan bara läsas online – att markera och kopiera text är spärrat.",back:"← Tillbaka till erbjudandena för författare",cap1:"Färgbild i full bredd",cap2:"Animation – kan stängas av ovan",cap3:"Bild till kapitlet",novoice:"Den här webbläsaren stöder inte uppläsning."},
+no:{muster:"Eksempel",h:"Slik leses en nettbok",p:"Tre korte eksempeltekster fra Lesezeichen å prøve: lesetempo, ord for ord, opplesning og animasjon.",mode:"Les:",lesen:"Les selv",auto:"Ruller av seg selv",wort:"Ord for ord",vor:"Opplesning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animasjon",stop:"Stopp",kap:"Kapittel",wpm:"ord i minuttet",wz:"Leseeksemplar · Eksempel · Denne nettboken kan bare leses på nett – markering og kopiering av tekst er sperret.",back:"← Tilbake til tilbudene for forfattere",cap1:"Fargebilde i full bredde",cap2:"Animasjon – kan slås av øverst",cap3:"Bilde til kapittelet",novoice:"Denne nettleseren støtter ikke opplesning."}};
+const VOICE={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
+const SCROLL=[0,22,40,65,100],WPM=[0,150,250,350,450],RATE=[0,.8,1,1.25,1.5];
+const st=(()=>{try{return JSON.parse(localStorage.getItem("lz_wb")||"{}")}catch(e){return{}}})();
+const save=()=>{try{localStorage.setItem("lz_wb",JSON.stringify(st))}catch(e){}};
+st.mode=st.mode||"lesen";st.speed=st.speed||2;if(st.anim===undefined)st.anim=true;
+const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};if(m)return({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en";const n=(navigator.language||"de").slice(0,2);return UI[n]?n:"de"})();
+let LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;if(!UI[LANG])LANG="en";
+let UE={t:{}},W=[],words=[],run=false,raf=0,timer=0,last=0;
+const u=k=>(UI[LANG]||UI.en)[k]||UI.de[k];
+const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const load=async(f,d)=>{try{const r=await fetch(f,{cache:"no-cache"});return r.ok?await r.json():d}catch(e){return d}};
+const SVG=`<svg viewBox="0 0 640 300" role="img" aria-label="Lagune"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset=".55" stop-color="#f9d9a6"/><stop offset="1" stop-color="#9fd3e0"/></linearGradient><linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8fb0"/><stop offset="1" stop-color="#17423b"/></linearGradient></defs><rect width="640" height="300" fill="url(#sk)"/><g class="sun"><circle cx="470" cy="120" r="46" fill="#fff3c4"/></g><path d="M0 170 L80 168 L90 150 L100 168 L210 166 L222 140 L234 166 L330 165 L640 168 V180 H0Z" fill="#7a5a64" opacity=".55"/><rect y="178" width="640" height="122" fill="url(#se)"/><g class="wave"><path d="M-60 200 Q20 192 100 200 T260 200 T420 200 T580 200 T740 200" stroke="#cfe9f1" stroke-width="3" fill="none" opacity=".6"/></g><g class="wave2"><path d="M-60 232 Q20 224 100 232 T260 232 T420 232 T580 232 T740 232" stroke="#cfe9f1" stroke-width="3" fill="none" opacity=".45"/></g><g class="wave"><path d="M-60 266 Q20 258 100 266 T260 266 T420 266 T580 266 T740 266" stroke="#cfe9f1" stroke-width="2" fill="none" opacity=".35"/></g><g fill="#fff6d0"><rect class="glit" x="455" y="196" width="30" height="3" rx="1.5"/><rect class="glit" style="animation-delay:.8s" x="440" y="214" width="60" height="3" rx="1.5"/><rect class="glit" style="animation-delay:1.6s" x="450" y="236" width="40" height="3" rx="1.5"/></g><path d="M150 214 q26 10 60 0 l-8 8 q-22 6 -44 0z" fill="#0f2f2a"/><line x1="182" y1="214" x2="186" y2="188" stroke="#0f2f2a" stroke-width="2"/></svg>`;
+const BILD=[["bilder/strand-lesen.jpg","cap1"],[null,"cap2"],["bilder/bibliothek-1000.jpg","cap3"]];
+function render(){
+  document.documentElement.lang=LANG;$("#langSel").value=LANG;
+  $("#tMuster").textContent=u("muster");$("#tH").textContent=u("h");$("#tP").textContent=u("p");$("#tMode").textContent=u("mode");$("#tTempo").textContent=u("tempo");
+  $$("#modes .b").forEach(b=>{b.textContent=u(b.dataset.m);b.setAttribute("aria-pressed",String(b.dataset.m===st.mode))});
+  $$("#speeds .sp").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.s===st.speed)));
+  $("#anim").textContent=u("anim");$("#anim").setAttribute("aria-pressed",String(st.anim));document.body.classList.toggle("noanim",!st.anim);
+  $("#rstop").textContent=u("stop");$("#tBack").textContent=u("back");setGo();
+  let h="",n=0;
+  W.forEach((x,i)=>{
+    const [img,cap]=BILD[i%BILD.length];
+    h+=`<h2>${u("kap")} ${i+1} · ${esc(tx(x.titel))}</h2><p class="au">${esc(tx(x.autor))} · ${esc(tx(x.art))}</p>`;
+    h+=`<figure>${img?`<img src="${img}" alt="" loading="lazy">`:SVG}<figcaption>${esc(u(cap))}</figcaption></figure>`;
+    String(tx(x.volltext||x.text||"")).split(/\n\s*\n/).forEach(par=>{
+      h+="<p>"+par.split(/\n/).map(l=>l.split(/\s+/).filter(Boolean).map(w=>`<span class="w" data-i="${n++}">${esc(w)}</span>`).join(" ")).join("<br>")+"</p>";
+    });
+  });
+  h+=`<div class="wz">${esc(u("wz"))}</div>`;
+  $("#book").innerHTML=h;words=$$("#book .w");
+  if(st.idx&&words[st.idx])requestAnimationFrame(()=>words[st.idx].scrollIntoView({block:"center"}));
+}
+function setGo(){$("#go").textContent=run?u("pause"):u("start");$("#go").hidden=st.mode==="lesen"}
+function firstVisible(){const y=innerHeight*.25;for(const w of words){const r=w.getBoundingClientRect();if(r.bottom>y)return +w.dataset.i}return 0}
+function mark(i){words.forEach(w=>w.classList.remove("on"));if(words[i])words[i].classList.add("on")}
+function stop(){run=false;cancelAnimationFrame(raf);clearTimeout(timer);try{speechSynthesis.cancel()}catch(e){}$("#rsvp").classList.remove("show");$$(".s-on").forEach(e=>e.classList.remove("s-on"));setGo();st.idx=firstVisible();save()}
+function start(){
+  stop();run=true;setGo();const i0=firstVisible();
+  if(st.mode==="auto"){last=performance.now();const step=t=>{if(!run)return;const dt=(t-last)/1000;last=t;scrollBy(0,SCROLL[st.speed]*dt);if(innerHeight+scrollY>=document.body.scrollHeight-2){stop();return}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
+  else if(st.mode==="wort"){$("#rsvp").classList.add("show");let i=i0;const show=()=>{if(!run)return;if(i>=words.length){stop();return}const w=words[i].textContent,p=Math.max(0,Math.min(w.length-1,Math.floor((w.length-1)/3)));$("#rw").innerHTML=esc(w.slice(0,p))+"<b>"+esc(w[p]||"")+"</b>"+esc(w.slice(p+1));$("#ri").textContent=`${u("tempo")} ${st.speed} · ${WPM[st.speed]} ${u("wpm")}`;st.idx=i;const ms=60000/WPM[st.speed]*(/[.!?…]$/.test(w)?2:/[,;:–]$/.test(w)?1.5:1);i++;timer=setTimeout(show,ms)};show()}
+  else if(st.mode==="vor"){
+    if(!("speechSynthesis" in window)){alert(u("novoice"));stop();return}
+    // Sätze bilden (Wortindizes), Satz für Satz sprechen und markieren
+    const S=[];let cur=[];for(let i=i0;i<words.length;i++){cur.push(i);if(/[.!?…»«"]$/.test(words[i].textContent)&&/[.!?…]/.test(words[i].textContent)){S.push(cur);cur=[]}}if(cur.length)S.push(cur);
+    let k=0;const voices=speechSynthesis.getVoices(),vo=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(VOICE[LANG].slice(0,2)));
+    const say=()=>{if(!run||k>=S.length){if(run)stop();return}const ids=S[k],txt=ids.map(i=>words[i].textContent).join(" ");
+      $$(".s-on").forEach(e=>e.classList.remove("s-on"));ids.forEach(i=>words[i].classList.add("s-on"));words[ids[0]].scrollIntoView({block:"center",behavior:"smooth"});
+      const ut=new SpeechSynthesisUtterance(txt);ut.lang=VOICE[LANG];if(vo)ut.voice=vo;ut.rate=RATE[st.speed];
+      const off=[];let p=0;ids.forEach(i=>{off.push(p);p+=words[i].textContent.length+1});
+      ut.onboundary=e=>{if(e.name&&e.name!=="word")return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=ids[j]};
+      ut.onend=()=>{words[ids[ids.length-1]].classList.remove("on");k++;say()};ut.onerror=()=>{k++;say()};speechSynthesis.speak(ut)};
+    say()}
+}
+$("#modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;stop();st.mode=b.dataset.m;save();render()});
+$("#speeds").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const was=run;st.speed=+b.dataset.s;save();$$("#speeds .sp").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(was&&st.mode!=="auto")start()});
+$("#go").addEventListener("click",()=>run?stop():start());
+$("#anim").addEventListener("click",()=>{st.anim=!st.anim;save();$("#anim").setAttribute("aria-pressed",String(st.anim));document.body.classList.toggle("noanim",!st.anim)});
+$("#rstop").addEventListener("click",stop);
+$("#book").addEventListener("click",()=>{if(run&&st.mode==="auto")stop()});
+addEventListener("touchstart",e=>{if(run&&st.mode==="auto"&&!e.target.closest(".bar"))stop()},{passive:true});
+$("#langSel").addEventListener("change",e=>{stop();LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}render()});
+["copy","cut","contextmenu","dragstart"].forEach(ev=>$("#book").addEventListener(ev,e=>e.preventDefault()));
+let sv=0;addEventListener("scroll",()=>{if(run)return;clearTimeout(sv);sv=setTimeout(()=>{st.idx=firstVisible();save()},400)},{passive:true});
+(async()=>{UE=await load("uebersetzung.json",{t:{}});W=((await load("werke.json",{werke:[]})).werke||[]).slice(0,3);render()})();
+</script>
+</body>
+</html>
