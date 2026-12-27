@@ -1,16 +1,7 @@
 {
- "aktualisiert": "2026-12-27T20:59:48.087405+00:00",
+ "aktualisiert": "2026-12-27T21:12:20.639833+00:00",
  "beispiel": false,
  "meldungen": [
-  {
-   "titel": "Ist Ebenezer eine gute Verfilmung? Dickens' Weihnachtsgeschichte im Wandel",
-   "quelle": "tele.at",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOb0FOYkFJZ28tT3NycHB1YmlPWkpvTlRlNGVxTWZyM3AyNExYNW9QN3J4WkdYR3BJdklhNHlRZDhNZnp4dGl6X01ib29zcTl4bHlGLW9nUUlZVEdfYnlsTFNGajV2Z1V2Z1VJaUhDYWFJTzVhT3ExS0xsUWJuN1cyZ3BsRjJTN0NOaUxkbmdBMmFNVVV3eEtVcXFGbHJNYmtSR1ZYdmtvLVFla0w1SWJGR2M1c2ZLblY5M2JVVjBvcFphaEEtY2FwcjFsMmZWcWRXVHlN?oc=5",
-   "datum": "2026-12-27T19:42:28+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
   {
    "titel": "Europäische Literaturtage",
    "quelle": "tele.at",
@@ -21,10 +12,10 @@
    "international": false
   },
   {
-   "titel": "Mariù Safier stellt ihren Roman im Magazzino 26 in Triest vor",
-   "quelle": "Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVVQS00zb1U5dEtIb1dkTk8zU01qWl9pREREUjN6eDRsYmZCVUd2ME9Damk0R0E4NkdHNm5PMlJxXzFGSzc0RzZpOVM0SzlhRG5ucWxKUERkUEVCdDZsWVNyUTBrbHhhVnFGQWJBNTI1UThxTHhCdXg0RUxNUEJGMTJ6Y0ctaU9aeXRrbC0tT0Njbkp1dTZuRHZ4NGpSMWwteDlLVE93?oc=5",
-   "datum": "2026-12-27T17:02:25+00:00",
+   "titel": "Ist Ebenezer eine gute Verfilmung? Dickens' Weihnachtsgeschichte im Wandel",
+   "quelle": "tele.at",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQOEhRZFVvRlhSQ29leTNfaWdOaDA1Sk5SYlphLUxhcE9ZZzdudEFuX0t5aDdSNzNEZ1MzQ2hCbm5DV3Y4aEs3ZExxa0VYZ3E3VnFVbS0yblhNbkQ2ajlJbEdJbmZ2MEhVRk9KRk1rRGJudk1DRkdkSnd3TmdIeVR3ckZPVXhlTXQ0cEpHTmFvMS1wTzYwVXB6YWZ3ZGZWQmk4b1hIRE50NEVVT3hHM3NnbEJsRVpTYUdMeFY3V3k2bDlPVEtla0ZsRG1MX3hyNDdYTXNR?oc=5",
+   "datum": "2026-12-27T17:22:03+00:00",
    "land": "DE",
    "region": null,
    "international": false
@@ -75,6 +66,24 @@
    "international": false
   },
   {
+   "titel": "Dong Thap: Schulung zu einigen Themen der zeitgenössischen vietnamesischen Literatur sowie der Literatur- und Kunsttheorie und -kritik.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOblh6d0hRX3MxbDFCSmh5d1M0a2JHOTUtM3hSV2xhQUhCTkFkeklNSlVVMGM1SjhhSlRQa3NXekIyZXNEM3lTelFzS1FJY2NxZ0ZheHZkSXBra1llQ0VRODU5dUFmV3I3dXgxU1ZWQlJFZlhtSFRIcS1xd1ZKMnc5VGZpSHNRYy1aUEUxWGxVMGxQNnA3Q2NWTFpkZVdscXVqaFpUQ24zTlhQU1RySUlKN2pCZTNaQnNhZ2wyd3dlQ1RXVEtS?oc=5",
+   "datum": "2026-12-27T11:06:20+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Mariù Safier stellt ihren Roman im Magazzino 26 in Triest vor",
+   "quelle": "Foro3D",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWVVQS00zb1U5dEtIb1dkTk8zU01qWl9pREREUjN6eDRsYmZCVUd2ME9Damk0R0E4NkdHNm5PMlJxXzFGSzc0RzZpOVM0SzlhRG5ucWxKUERkUEVCdDZsWVNyUTBrbHhhVnFGQWJBNTI1UThxTHhCdXg0RUxNUEJGMTJ6Y0ctaU9aeXRrbC0tT0Njbkp1dTZuRHZ4NGpSMWwteDlLVE93?oc=5",
+   "datum": "2026-12-27T17:02:25+00:00",
+   "land": "AT",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Aslı Tunç analysiert Antropologlar als Erzählung einer Generation auf der Suche nach Verwurzelung",
    "quelle": "Foro3D",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbG5fdWtVZk1yeFI4RXFqVkhzc1EwdndQLWpxNk8xRFhSU09JbnFzZ1gyQXY1SzY5cjdtaFkzbWFhUVdRS0VHeExzSHZKbjVlUFZpeHlxc0QzYjFxYUJvQ0hibG9IOC14c3pEb3A4UGV3SmVBaGRzRVNlLThxNFJ0cnRoMnJJMUV5SU91bmdlTnZ4clg5b3BFUkxxNFRlX2JRV0g1WUQ3djVubDlGcURnWnV3?oc=5",
@@ -84,20 +93,11 @@
    "international": false
   },
   {
-   "titel": "Was steht im angeblich letzten Text von Elfriede Jelinek?",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnhtNnZwZVhKQXE5aUxHUmRnRXo0VnBVMlhONk1CR09JRWtmelQ3RjczLWR5czI4UjlQX29SaU5td0NsZmJ4ZTlOMVJLd0FCeTYyNEZPWXVZUGU4eXoxNUh5eFRnM3AyLXdsb2ZRVHg5eVBNZmMxRThwaUR1dEFOamNRck1aT3pHdDVDTXNGR2VvQVFjVWd1N196OGpTZ1FiNXdrZ1lkUXJtaWhJZUZrLVROMmNGRWwyeTJHeGdiZUJ4Z3pHXzVhVE82bw?oc=5",
-   "datum": "2026-12-27T15:59:21+00:00",
-   "land": "AT",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Babel widmet Pappan och havet eine Sondersendung vor dem Dreikönigsmarathon",
-   "quelle": "Foro3D",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZWFKdmFkXzRyenRFUnNobEt2VlFyZHlTeEVQd21mbGJtOFFZTll1bTJSX3pfR283SVZWeW1laHZkNHB1OENIUjd6aU9zemdUeVNfOVBDQXNDdDVIWTV6TDV6NjM1eG5PeHhJQkpaNkZ6VWZvdl9OSGpsU2RLUkx2bjIzYzN5VU5FWXdjUm93WGJZamdDUFRBY3hBOXR6LWlfa3AwYlMySVVSSWl6anNNU3Zn?oc=5",
-   "datum": "2026-12-27T14:50:43+00:00",
-   "land": "CH",
+   "titel": "Addio a Dario Meneghetti, ex tenore della Fenice e scrittore",
+   "quelle": "Blasting News",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUC1lbWM3WWdtajBpdmhPUTQ3NHRXaDVVQXFLQnBKbnBQN2ZzU1E4bFV2TFBSMkpTbnhvUmFwOW5BRmJBUDB1NU9qMVZTcWxpX3ZkXzFsTnFMUWZLb2dSMGZ4Q1VQT0x4aUs5cWlsY1U0YXhqU1NWSjRGLTVHUlRvci1kWlhFdVNMQlVUc29Ta05wa01WZHRnM043LWtUVHhlb19vNWxNSUxVUmJZcTFZdW93T09aYjBaZG9fY3hXNS1XVldpcm1YdA?oc=5",
+   "datum": "2026-12-27T21:01:34+00:00",
+   "land": "IT",
    "region": null,
    "international": false
   },
@@ -106,15 +106,6 @@
    "quelle": "www.pausacaffe.net",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczVweFNCNE56LXZkRUFyYVR5MTJQNzB2ZjdicEkwUTlzM2ZKanZsZjBrdy1TWUhuNjBzeXlpZmhobHJ2NGtEazhrYVpMbWVJUzdOOWVYTW5XcHNXZXQ5RVhFVDdNYUZlLVZVNS0zaFZRS2t5VERUSVVXMU5lWnI0eHNDaDV1VzFRaFEzdmdJYUpLX1N1dkZrVGg5VDNnanRZSjNnQjlJQWx4VXVGWmp4Rg?oc=5",
    "datum": "2026-12-27T19:55:38+00:00",
-   "land": "IT",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Grazia Deledda, La scrittrice geniale",
-   "quelle": "L'Espresso",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSFkwbDdDeFRKWUhZM1ZTdkRGNjlkdTJfaXBOMW9rWEw3dzRidXdQNWlwQzY2eGxrTEVEckdMRTVPeHZKMDRqdGdlUllaVXNlM0xpN3NQN1ljcWpRM2h1eGQzWktsOXFJWVRaaHAtM1JhMTByaXJPbnVXbmwwY1Q2ZmJqWjk2RkRQSkRDNkhlWWFGU1g4dEhEbV9CTEltMTZGWk5aS2FSODBVRlpJQTVaYmw0cEpKaDUtZmJrcFhtN0E5TnRzNV9YZ29IdEp2anNXM2dFRXNoVGJrWFloLUJRSVlCR1c?oc=5",
-   "datum": "2026-12-27T19:27:23+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -133,6 +124,15 @@
    "quelle": "ilLibraio.it",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uaVhBRHFESk1BQ1VEMkxkTTF6T1hEYXJOM0Y2WHlpQU8wRUlya1I2VjdnWEJWSFdHTzRkR0tocDNFV3pGdlFxbUxqM2lhY3R1dUd5TEZYYk9ITnYzYTE3MndHbml4c2d1UTFzMHoyYlJyeDFrcEE?oc=5",
    "datum": "2026-12-27T17:04:44+00:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Grazia Deledda, La scrittrice geniale",
+   "quelle": "L'Espresso",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNHMwSFlpd0Z6OHE1dDBTMjVaYkxURHR6VkRZZjFYWkZ2YU0wZjBQLVFZWUlrekpTcWxKZ0VPa01ZUFQ5dXd4bGJEQXBIZkpJczJvZlJ6SnlPY2dWSTdCaWppU0UtdERpWE9CT3ZRa0hWVEE3OVo1X2hZVXgtRmw3cnN5aXFJUXhDSkNKc09GTUY4T1ZOclFPTnJsV19peF9zMDNpRmluOEljQUU2MHgxMV9ZZmNFM2VLUFVHQ25SRnZYdzVJRWh5dURjZDVMWFVJYW5mYjBYNG5WenBINnBz?oc=5",
+   "datum": "2026-12-27T15:49:45+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -160,15 +160,6 @@
    "quelle": "Martin Cid Magazine",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQVZ4T1dJQ19UWG5IZUdCa3hYQ0lDdl9wSHo3Mm5leFlsVkhkbFBMUENMUW54b3lhRzJIVUFuNXVTWC05M2RQaEZsbFRrN0d2c2E2dWlkdllPTTRkcWszVVZHdTJONldNTnZPVDBobk1yRm9tZE12SV9hXzBEc2FqTjJreGNLOXVRdmFPbVEtVEdCRkJDRUw2aUprZVJCZUdHZE5WbXNqUFVQSGRj?oc=5",
    "datum": "2026-12-27T15:21:19+00:00",
-   "land": "IT",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Segnalibro. Tolkien, il prof che amava i draghi, sotto la lente di Gianfranco de Turris",
-   "quelle": "Barbadillo.it",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQUVzWVRILXd2VjM1dGVXWC1oX1Y2V1BYLWhxNVk3YU9XYXc5X085RjFwT0doUnIyLWp0ZDBTU1AydVFUb1RPcUFyb0FmcEdReHY0NFhUdmtvTGFpekEtUjdZVGxhZ01Xa3U0WDVlcXBtTFc4Nkh5aGFzZXJHdXM5TXBvSXNyOWwxUFRMYk5ZLW1sRERCX2dVTlpEU05vWlNHdldseDFGbzRkM2ROQnpJWHotVWo?oc=5",
-   "datum": "2026-12-27T15:09:44+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -246,10 +237,10 @@
    "international": false
   },
   {
-   "titel": "Teatro, música, literatura y jardinería: todas las actividades de enero en Villa Victoria - Mi 8 - Mar del Plata",
-   "quelle": "Mi 8 - Mar del Plata",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVnNVX3VTN1VUamJQNkx2TlFNWWhRc2FpOEFLZWFXOWZyVGV0RG5kMWJHVkJoYWJWUTRJQ3F3Y016R0lHeFBCdHM3QlRrbk43ZHFhbFpFQjNHc3pKRDBKRU1heGJ2QlphNWpERmp5Vk1MbnF6cmFsdjA4YUJZOEh6WEhtNjZqRm5rVXZaQUxyUkFzdVpHaW5FNzNOXzVoOVNWajBXSjd1UjNQZw?oc=5",
-   "datum": "2026-12-27T20:36:06+00:00",
+   "titel": "Juan Cruz, escritor y periodista: «Una pequeña joya», el libro de una escritora canaria que vuelve a recomendar",
+   "quelle": "El Placer de la Lectura",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLTUzOXpKNUxEVGFjb3BGQ0Ziamxmc0lzNWl0LXZmbzd3LTBfMTBWQktYcHc5S3FYcFIzRXBRanFQdzgxNnZZNm9UaEJwaG9haEthekpvdGl1ckVDYm1vVnVMY1M1MHNuaVNGM1d4TUdqcDhzb09YODRkOUpvcmhRbjJLN0ViTmJWb2RBb0hrd3VnU1BHYzVCWEl4VU8tS0VCbFdJWlRvVUE2S0F1bDJzZ3RacHo4cUpfN1FNcE9MRml4X0ZQV3E5anJkSWxwbUoxR3Noak5PTnJWb2d6cFRTN0tIeU55dw?oc=5",
+   "datum": "2026-12-27T21:01:16+00:00",
    "land": "ES",
    "region": null,
    "international": false
@@ -336,10 +327,10 @@
    "international": false
   },
   {
-   "titel": "Emily Henry, forfatteren som gjorde skrivesperren til en bestselger",
-   "quelle": "Martin Cid Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUx3SWdmcDlGazc4R3FHc2E1NW9NdXJaZXVmMDJ4WGVSQVdoVE5VSXBVQkxXSXAxdXN3NHZrRUhBZnUydVBvLWxfWnNnaFU1cy11UGdzTWZxWVNyNTBzbDRJREJNcGJEMVctd2tQOHFBN3pRQmE5ekw5bVNKX2djamRBUGhZLWU3S0U5cDFHdmpPYUZ6bk1YN3Ztd3U2OHpKNU5n?oc=5",
-   "datum": "2026-12-27T15:41:48+00:00",
+   "titel": "Hung Yen organiserer opplæring for å forbedre kvaliteten på forberedelsene til avgangseksamen i litteratur fra videregående skole.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWpiaWZDcF9PM0Z1WkVsXy0ybjZiUVVFN3JJUF9NQTNfM1NWNTZFMHNkN1NycEtadERwSXpTSFQ5Vm1pNTFNamN5cVhCRVBacWtWXzJiTmc2Z3ctbG9pRmpiWmMzNW9PNlpJSEJyN2hTcmZoaUFzdHJtOUI4OG11R2lvUG9xWFlnZ1BIOFlYa0ctNXltVWhvRENLREsxams?oc=5",
+   "datum": "2026-12-27T15:58:41+00:00",
    "land": "DK",
    "region": null,
    "international": false
@@ -354,10 +345,10 @@
    "international": false
   },
   {
-   "titel": "225 elever fra Dong Nai-provinsen skal delta i den nasjonale utvelgelsesprøven for fremragende elever for skoleåret 2026–2027.",
+   "titel": "Dong Thap: Opplæring i noen problemstillinger knyttet til samtidsvietnamesisk litteratur og litterær og kunstnerisk teori og kritikk.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWjZhZnVFaklxRy1ONnlFckdMV1FvU1dIc0g0aTVHeWU1VHdENVF3UkpXVnZ2QkwxYmlCVzE1eGlhOWljSXJ4cVQzN2F3NEdJVDFPWFNBenpmUXhQbUxaV2RCaWc2R0hyTWd3WElFd1VqVGlVeEJFc29kRUN1LTJvMlRYU1JKek1RcUVJRXNDQWxlZWZDblZJNGs5LUxNcTJoUlctSWpGR2NMR1NZOUktM2tWNA?oc=5",
-   "datum": "2026-12-27T13:38:51+00:00",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2Vma01DekRVbFRWOXB5TnpfSG93QV9yaFpQMUFGMXJlT0dRWklnVWh6V2RmbVB0N3dNdGhHS2Z3YlpNdUdpUFdITTgzUXpDR1QtUXlKSW9wMVpKNGYxZXJqWW1Fa0tadXZvSDFQVVdqM3d2YnlXREFPT1ctcG5rTU5Pd2JFZ2NpRUdldGV3MmVPdkRHNG9BQzRhb0lDSzBFbFMwNUlsYnU5a3Bvel9VNFVIUDRrcEhIX2xDaEpjSnJ2S0Mw?oc=5",
+   "datum": "2026-12-27T12:38:19+00:00",
    "land": "DK",
    "region": null,
    "international": false
@@ -372,15 +363,6 @@
    "international": false
   },
   {
-   "titel": "Van Hien University starter sitt nye studieår og tildeler doktorgrader og mastergrader i 2026.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHZtX1kxT3gtaTFNY3U2QXRUZF9WZ3RpN0x5UmNqWlRST1AxQjNwWXlCZzJqM3dFOElibC1GcVQ4ZWQ2UklGc0lsZHJpVW5ManFEc2w3bWVMQnZ4NmJRU25TX0VRaTlLM3BHd1czbWU5WXhDTkxRQ2ZublFwX3F2clZ4MHFuaXN3VGVLUE9nUXlIcFBtYUFEN3FTVlFYSEk?oc=5",
-   "datum": "2026-12-27T10:07:39+00:00",
-   "land": "DK",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Bac Ninh-provinsen har valgt engelsk som tredjefag til opptaksprøven til 10. trinn.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUG05T3hkN3laLUs5ZERzdFpUbTh1cTJ3OWh4c2Qzc1R0b3lvVkkxZDRvWjVrY0hNM1d0ZGM2SXJWY0RTM08ybkpmTEtLT0lFVWZFQVoxZEZBR3duMW9ob1BSVTJuSkZ3cjJKT1BMWWZyRUVkQ3JEcXpuaDZ3aldIT0s4UQ?oc=5",
@@ -390,10 +372,28 @@
    "international": false
   },
   {
+   "titel": "Justeringer i den generelle læreplanen: 6 obligatoriske arbeider forblir uendret i litteraturfaget.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeERwWnRQUHVDUV9OT1lzUm9BMVI0RkYxMkY4Q3AwMEJZZWE2UGxDd3AtcDJwYkxyNE9BWkxfRjJUeVN2TTc5S0dFSHdickFyY3JicDJHQ1B2cjlWM2VVR3dOWDl3VGJJM2hFZHhGYWFyN3JYZlNqTUxvNnVUeERiRDE4TVB5SDhPdnJienFtcnRpNldXLUxzQXNZTnA4LWlUWmlyaXBOWHp5aFl4bjFIcFJBMzFOektn?oc=5",
+   "datum": "2026-12-27T05:10:57+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Författare med Skoghallsrötter belönas: ”Berikar språket”",
    "quelle": "Nya Wermlands-Tidningen",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZFJrbzhQY21UZkluTTNzRnQwVjlGcDZ1NTFNM19sYVZNSDJKNXk3Zy12c3IzREM1X2J2TFJxRFlhSU9pamlVRDc4eUhHQVdIMEk2WUR3ZDBIcUUzV3lSQ01uZERXWkMyZjVGeXF1NDBrUi1ub3JrVmg2Sk5mQXU0VGVGbHotbDlR?oc=5",
    "datum": "2026-12-27T17:10:37+00:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Jubel på det lilla bokförlaget när \"deras\" författare vann litteraturpríset",
+   "quelle": "TV4 Nyheterna",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc3BpTWw0Z3NLTkhQLVpHd2FmV2Q5amtZbFQxa2RvV3BDZHJSdkJVNTJxb2dWbHRXaUFsMmhhNldnZ25SYjdjbU5ZalBjWXRXRW5RNmZlaGdTY0M0WGhpdGFyaHd1UmE5MlRuSG1vNXBYaGF5NE1aQnAtMzZOaGNMUXJXSXhwZjh2ZFlXZktiNnJCOXI5RUZGbVU2dFczSkZ0VWNSd2ZUUTh5dVo4QkU5N0x4QlpHRURLTjZEM1dDTQ?oc=5",
+   "datum": "2026-12-27T16:15:13+00:00",
    "land": "SE",
    "region": null,
    "international": false
@@ -453,47 +453,20 @@
    "international": false
   },
   {
-   "titel": "Van Hien University kommer att inleda sitt nya läsår och utfärda doktorsexamina och masterexamina år 2026.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeVUyTGYyMkhCeVROY0YyU2Jrbk1fRWZkR1IyWmpNdzJudF9xdUZld2tZdEpRVGdQZmhfNTQtNEs2Q3JvSGZZb0lJZl9tRkZvQ01OLWR6NjhNWTZ1bGctdUtKelVSNzZRcXE3SHg2VlVTb0ZFa3FfcXBHc0dhTU9ncWE0WDA3OUsyVFVpZ09CRTI3U1NhYm1FMGRyekdJbVU?oc=5",
-   "datum": "2026-12-27T09:54:35+00:00",
-   "land": "SE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Hung Yen organiserer opplæring for å forbedre kvaliteten på forberedelsene til avgangseksamen i litteratur fra videregående skole.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdWpiaWZDcF9PM0Z1WkVsXy0ybjZiUVVFN3JJUF9NQTNfM1NWNTZFMHNkN1NycEtadERwSXpTSFQ5Vm1pNTFNamN5cVhCRVBacWtWXzJiTmc2Z3ctbG9pRmpiWmMzNW9PNlpJSEJyN2hTcmZoaUFzdHJtOUI4OG11R2lvUG9xWFlnZ1BIOFlYa0ctNXltVWhvRENLREsxams?oc=5",
-   "datum": "2026-12-27T15:58:41+00:00",
+   "titel": "Emily Henry, forfatteren som gjorde skrivesperren til en bestselger",
+   "quelle": "Martin Cid Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVUx3SWdmcDlGazc4R3FHc2E1NW9NdXJaZXVmMDJ4WGVSQVdoVE5VSXBVQkxXSXAxdXN3NHZrRUhBZnUydVBvLWxfWnNnaFU1cy11UGdzTWZxWVNyNTBzbDRJREJNcGJEMVctd2tQOHFBN3pRQmE5ekw5bVNKX2djamRBUGhZLWU3S0U5cDFHdmpPYUZ6bk1YN3Ztd3U2OHpKNU5n?oc=5",
+   "datum": "2026-12-27T15:41:48+00:00",
    "land": "NO",
    "region": null,
    "international": false
   },
   {
-   "titel": "Dong Thap: Opplæring i noen problemstillinger knyttet til samtidsvietnamesisk litteratur og litterær og kunstnerisk teori og kritikk.",
+   "titel": "Van Hien University starter sitt nye studieår og tildeler doktorgrader og mastergrader i 2026.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2Vma01DekRVbFRWOXB5TnpfSG93QV9yaFpQMUFGMXJlT0dRWklnVWh6V2RmbVB0N3dNdGhHS2Z3YlpNdUdpUFdITTgzUXpDR1QtUXlKSW9wMVpKNGYxZXJqWW1Fa0tadXZvSDFQVVdqM3d2YnlXREFPT1ctcG5rTU5Pd2JFZ2NpRUdldGV3MmVPdkRHNG9BQzRhb0lDSzBFbFMwNUlsYnU5a3Bvel9VNFVIUDRrcEhIX2xDaEpjSnJ2S0Mw?oc=5",
-   "datum": "2026-12-27T12:38:19+00:00",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHZtX1kxT3gtaTFNY3U2QXRUZF9WZ3RpN0x5UmNqWlRST1AxQjNwWXlCZzJqM3dFOElibC1GcVQ4ZWQ2UklGc0lsZHJpVW5ManFEc2w3bWVMQnZ4NmJRU25TX0VRaTlLM3BHd1czbWU5WXhDTkxRQ2ZublFwX3F2clZ4MHFuaXN3VGVLUE9nUXlIcFBtYUFEN3FTVlFYSEk?oc=5",
+   "datum": "2026-12-27T10:07:39+00:00",
    "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Justeringer i den generelle læreplanen: 6 obligatoriske arbeider forblir uendret i litteraturfaget.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeERwWnRQUHVDUV9OT1lzUm9BMVI0RkYxMkY4Q3AwMEJZZWE2UGxDd3AtcDJwYkxyNE9BWkxfRjJUeVN2TTc5S0dFSHdickFyY3JicDJHQ1B2cjlWM2VVR3dOWDl3VGJJM2hFZHhGYWFyN3JYZlNqTUxvNnVUeERiRDE4TVB5SDhPdnJienFtcnRpNldXLUxzQXNZTnA4LWlUWmlyaXBOWHp5aFl4bjFIcFJBMzFOektn?oc=5",
-   "datum": "2026-12-27T05:10:57+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "A New Novel, Audiobook Plans, and a Trilogy in the Works #EricKnott",
-   "quelle": "Celtic news now - Celtic FC News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0FjamctZklnZXJMYzh3TXpwbDhtakJrNC1PeWxTc0xDUmh1WURaVFJXaEhuU2RBMjRjWXJsZjRWODhRQnFpM3ItZXZCSDRyZEE1R1k1dklmOTJmbE5EQ2l6U09hQmhXTVprelpyTTQtMW1OOE1ZRG5KQjJZQU1FZXdqc2ZmZ1dYVlNmSkl6ZjdWVFpReUM3ODMwMGM5aHBiRFU0WDVEbEJnRHc?oc=5",
-   "datum": "2026-12-27T19:46:03+00:00",
-   "land": "GB",
    "region": null,
    "international": false
   },
@@ -552,11 +525,29 @@
    "international": false
   },
   {
-   "titel": "Al Jasra Club Hosts Talk by Qatari Novelist Abdulaziz Al Sheikh",
-   "quelle": "Fana News -",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVhwX29zY0p4VE1LOG1CTUJvY2I0ZVdmTWp1NTROeEQ0X2twZTc0em1HUVpHa1hBX19nUUdKNE95U2U0bV9TSXpZSndoTWdCX2V5MnRsUDBrWEI0Z1NEOWxDb2xGMndualZXNmQzV2dOcFFWal91UFoyWUJySkRabVRjOGNkdHNGRXd5MldCYTJ4UTVsS2NlcDdCek04RkZsS3Y0?oc=5",
-   "datum": "2026-12-27T13:39:36+00:00",
+   "titel": "What Will Trent Author Karin Slaughter Thinks About The Hit TV Show",
+   "quelle": "TVLine",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM1lFbml0TXVLZmlYZGNobEQ4dVBFRTJyb1VDa19QemJmbnhfaDJBcGRYYUdObXdFWmEwRFRrNG4tNjA1MTVkN1ZJVDdBY3lmMXRpM1lYVmpzdHVncTMzaGhDX2s3anV3SWZvZHBTem1ZUkJ3UzlmX2pXRnBDNGxHdlgwVXVONndvbHRtcDFR?oc=5",
+   "datum": "2026-12-27T14:52:00+00:00",
    "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Gavaskar, Perumal Murugan and Alka Saraogi Head Back to KaLaM",
+   "quelle": "AltBollywood.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcm52Wi1fSzJnXy1oTDE3QzFZWGJHTlBPcUFXeXd4V3ZmcUZhVC1tZDRWWm5leVdqZzVLNF96X3d1RzhHc0VidmJYajlTWDB4OGpDQW85VjZWMVVveTRiRzJ1YS1rR2ExbFhkTmNzalNKdFFjNWpRUUNra0FrX0FaWElEYVo2LUp2aWtuSlFfTTI1N2FmSjBOM2tUTF9LUk0?oc=5",
+   "datum": "2026-12-27T12:54:38+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "A New Novel, Audiobook Plans, and a Trilogy in the Works #EricKnott",
+   "quelle": "Celtic news now - Celtic FC News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0FjamctZklnZXJMYzh3TXpwbDhtakJrNC1PeWxTc0xDUmh1WURaVFJXaEhuU2RBMjRjWXJsZjRWODhRQnFpM3ItZXZCSDRyZEE1R1k1dklmOTJmbE5EQ2l6U09hQmhXTVprelpyTTQtMW1OOE1ZRG5KQjJZQU1FZXdqc2ZmZ1dYVlNmSkl6ZjdWVFpReUM3ODMwMGM5aHBiRFU0WDVEbEJnRHc?oc=5",
+   "datum": "2026-12-27T19:46:03+00:00",
+   "land": "US",
    "region": null,
    "international": false
   },
@@ -696,15 +687,6 @@
    "international": true
   },
   {
-   "titel": "Gavaskar, Perumal Murugan and Alka Saraogi Head Back to KaLaM",
-   "quelle": "AltBollywood.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcm52Wi1fSzJnXy1oTDE3QzFZWGJHTlBPcUFXeXd4V3ZmcUZhVC1tZDRWWm5leVdqZzVLNF96X3d1RzhHc0VidmJYajlTWDB4OGpDQW85VjZWMVVveTRiRzJ1YS1rR2ExbFhkTmNzalNKdFFjNWpRUUNra0FrX0FaWElEYVo2LUp2aWtuSlFfTTI1N2FmSjBOM2tUTF9LUk0?oc=5",
-   "datum": "2026-12-27T12:54:38+00:00",
-   "land": null,
-   "region": null,
-   "international": true
-  },
-  {
    "titel": "Japanese Children’s Book Authors to Visit India for World Book Fair",
    "quelle": "Asian Community News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN0RTX3kzS1RxUjFPdGpFRVdLMUNfZUpwaEVPa2FpUDBYSXFQcjY0VDlSTjdsSmd2c0dsdzhNbDB2ZkdqU2U2SEhEVkFjM0FhbnVYZWFoWGhWQVNyMURlUFJ0MTJqOUszX1NyY0g1aHkxZnpIbnVycm5MSkwzMTVqZmhiSWtSaEZ1RHE3WDNGY2QwVXVKWmQxUWQ0bmZUUTNyRFlUeQ?oc=5",
@@ -748,15 +730,6 @@
    "land": null,
    "region": null,
    "international": true
-  },
-  {
-   "titel": "Hänsel und Gretel am 27.12.2026 in Stralsund",
-   "quelle": "Sundblick",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4ybm02U1YtbU0yWEhKZ09TSG9oZG5QYlJsNXJrdXpuS2hTVTl1ZklUZnByU18tdmtoRnNVRGJWR2NDY3lvOXlUQzVWYnNNbktXbmZaVmFaejczeW16NWZhTHBMbGduQQ?oc=5",
-   "datum": "2026-12-27T17:00:00+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
   },
   {
    "titel": "Autorenlesung: Als wir auf die Straße gingen",
@@ -810,6 +783,24 @@
    "datum": "2026-12-26T07:00:00+00:00",
    "land": "DE",
    "region": "hamburg",
+   "international": false
+  },
+  {
+   "titel": "È morto a 56 anni Dario Meneghetti, tenore lirico della Fenice: era immobilizzato a letto e lottava contro la Sla",
+   "quelle": "Corriere del Veneto",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOR0xRZk1pT0YxQ3l1Sll3cV9hZG42VU1EUzEzbVJONkdfZUxxQUJNVHdDa0dwSHM1S05JUGVOc041VWZiQVhYMnVUal9XNEFWQUNHbHQxQnI4TE9SY2RZdlV6SU4yZl9nb1RrelFNRjJjdmR4aUxDYzMtMGoybk5RcE15UHV6OU10a0kzWWI3NlpISG9mSDhKTjk5dVFrVE1uZ0cwSGg0MHVhUnlkZ2ZqVjhncWNFVFR0NVdJUHo4T0ZzTXdNVkJZOXh5LVNrV2Z3NFJaN1Jtck91U0FCa1EzT2JKcDE3WndmU3EwNzB6cHUwbFpVZ2xzRzBwQ3hLeHpOWFY1VkE4UHpSSWdwQ0w1NjcwTUFOMzEwTmdiR0VQWUZyUm1WNE1hZ2Y2TC0ybUxVMDZwcmwzMnpQV3BMNl83NXRzVF92NHRERklZdWNuMlE4TWlJRGl4RVlrb1NRLVhzc2hpbHNpMS1fZ1B0NHfSAfMCQVVfeXFMTTUySHdkQ1ZzY0NSRDRWYUxOYU01OGVYVmVyWjVmVGxEajYzMEE5RzAzWkxaM1J5OGduSGotUkVSZ2hwYzIyQVdiRG9nWmRTdU5FUzczOHFSVzk4MFVBbEEwU0YwSlpjc1dqQW5mTU84OUxUMDc5QjdJN0tpWDlxZ3p4ajJUMDRIYU1OU3gwNDJtRDJ3RFVrQVVlTVQ4ZzI5NHN1SHgzYVNudTVySTZCN0JkVVgyUXhrUzl4N1Y4blNFbGZLdVY0Q3BaVENaNnlrYWF2NUpDNFFzZ0Rtb21TZDVhOG9nOVhqTm0wZzlQaC1JWHlmX3E0aUJDaHlHaktSdFBtVmRmX1RVaWxxUzR3UHBqbnY2U1JPbHE1RFRtczQtaE1razNRdTZwNGRHZXEweFRfSnVNRVY0NWd2LU9vaU0yZEFjdWg4emlvVFNsMFctekNKYV9DZ2NxV19IWDJfcW1RZXlOSzM1YjJOUHV1MlpCVU0?oc=5",
+   "datum": "2026-12-27T17:39:55+00:00",
+   "land": "IT",
+   "region": "venedig",
+   "international": false
+  },
+  {
+   "titel": "Etnabook 2026: i libri tornano protagonisti del settembre catanese",
+   "quelle": "L'Urlo | News e Lifestyle",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pUVc0OHBDNGlDa3AxaXd1RGdZS1d1V2hRbEI4cE1vTENqb3hoX1luQkpjdUVaRV9fOXZWX2otS2JGRmtuS1NwUVlLbldTakV2S2JXOTY0V0R4YmtaQzNadTRqajFITlk5M2RWUnhR?oc=5",
+   "datum": "2026-12-26T23:36:04+00:00",
+   "land": "IT",
+   "region": "venedig",
    "international": false
   }
  ]
