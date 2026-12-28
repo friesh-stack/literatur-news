@@ -37,7 +37,7 @@
   <p class="small muted">${k.offen ? esc(t("km_open", { d: bis })) : esc(t("km_closed"))}</p>
   ${n ? `<ul class="klist">${k.kommentare.slice().reverse().map(c => `<li><b>${esc(c.name)}</b>${c.sterne ? ` <span class="kst">${sterne(c.sterne)}</span>` : ""} <span class="small muted">${esc(new Date(c.datum).toLocaleDateString(O.lang, { day: "numeric", month: "short" }))}</span><br>${esc(c.text)}</li>`).join("")}</ul>` : k.offen ? `<p class="small">${esc(t("km_none"))}</p>` : ""}
   ${k.offen && !MG() ? (window.Mitglied ? Mitglied.sperre(t, esc) : "") : ""}
-  ${k.offen && MG() ? `<form class="kform"><p class="small" style="margin:0">${esc(t("mg_als", { name: MG().name }))}</p>
+  ${k.offen && MG() ? `<form class="kform"><p class="small" style="margin:0">${esc(t("mg_als", { name: (n => n.length > 1 ? n[0] + " " + n[n.length - 1][0].toUpperCase() + "." : n[0])(String(MG().name).trim().split(/\s+/)) }))}</p>
   <select name="sterne" aria-label="${esc(t("km_stars"))}"><option value="0">${esc(t("km_stars"))} –</option>${[5, 4, 3, 2, 1].map(i => `<option value="${i}">${"★".repeat(i)}</option>`).join("")}</select>
   <textarea name="text" maxlength="800" rows="4" placeholder="${esc(t("km_text"))}" aria-label="${esc(t("km_text"))}"></textarea>
   <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">

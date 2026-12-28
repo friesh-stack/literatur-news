@@ -217,6 +217,7 @@ async function mgSchluessel(env, g, id) {
   await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
   return key;
 }
+const kurzName = n => { const t = String(n || "").trim().split(/\s+/); return S(t.length > 1 ? t[0] + " " + t[t.length - 1][0].toUpperCase() + "." : t[0], 60); };
 const mgFehlt = req => fehler(req, 401, "mitglied", "Bitte tragen Sie zuerst Ihre Daten ein.");
 
 async function hmacHex(schluessel, text) {
@@ -719,7 +720,7 @@ export default {
         if (b.website) return json(req, { ok: true });
         const mg = await mitglied(req, env);
         if (!mg) return mgFehlt(req);
-        const id = S(b.werk, 80), name = S(mg.name, 60), text = S(b.text, 800), sterne = Math.max(0, Math.min(5, parseInt(b.sterne, 10) || 0));
+        const id = S(b.werk, 80), name = kurzName(mg.name), text = S(b.text, 800), sterne = Math.max(0, Math.min(5, parseInt(b.sterne, 10) || 0));
         if (!/^[a-z0-9-]{3,80}$/.test(id)) return fehler(req, 400, "werk", "Werk unbekannt.");
         if (!name) return fehler(req, 400, "name", "Name fehlt.");
         if (text.length < 3 && !sterne) return fehler(req, 400, "text", "Kommentar fehlt.");
