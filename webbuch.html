@@ -200,11 +200,13 @@ function start(){
     const S=[];let cur=[];for(let i=i0;i<words.length;i++){cur.push(i);if(/[.!?…]["»«”]?$/.test(words[i].textContent)){S.push(cur);cur=[]}}if(cur.length)S.push(cur);
     let k=0;const voices=speechSynthesis.getVoices(),vo=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(VOICE[LANG].slice(0,2)));
     const say=()=>{if(!run||g!==gen)return;if(k>=S.length){stop();return}const ids=S[k],txt=ids.map(i=>words[i].textContent).join(" ");pos=ids[0];
-      $$(".s-on").forEach(e=>e.classList.remove("s-on"));ids.forEach(i=>words[i].classList.add("s-on"));reveal(words[ids[0]]);
+      mark(ids[0]);reveal(words[ids[0]]);let bnd=false,est=0;
       const ut=new SpeechSynthesisUtterance(txt);ut.lang=VOICE[LANG];if(vo)ut.voice=vo;ut.rate=RATE[st.speed];
       const off=[];let p=0;ids.forEach(i=>{off.push(p);p+=words[i].textContent.length+1});
-      ut.onboundary=e=>{if(g!==gen||(e.name&&e.name!=="word"))return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=pos=ids[j];reveal(words[ids[j]])};
-      ut.onend=()=>{if(g!==gen)return;mark(-1);k++;say()};ut.onerror=e=>{if(g!==gen||e.error==="interrupted"||e.error==="canceled")return;k++;say()};
+      ut.onboundary=e=>{if(g!==gen||(e.name&&e.name!=="word"))return;bnd=true;clearTimeout(est);let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=pos=ids[j];reveal(words[ids[j]])};
+      ut.onend=()=>{if(g!==gen)return;clearTimeout(est);mark(-1);k++;say()};
+      // Handys ohne Wort-Rückmeldung: Wort für Wort nach geschätzter Sprechdauer weiterschalten
+      ut.onstart=()=>{if(g!==gen)return;let j=0;const tick=()=>{if(bnd||g!==gen||!run)return;mark(ids[j]);st.idx=pos=ids[j];reveal(words[ids[j]]);const w=words[ids[j]].textContent;j++;if(j<ids.length)est=setTimeout(tick,(110+w.length*55)/RATE[st.speed]*(/[,.;:!?]$/.test(w)?1.6:1))};est=setTimeout(()=>{if(!bnd)tick()},350)};ut.onerror=e=>{if(g!==gen||e.error==="interrupted"||e.error==="canceled")return;k++;say()};
       speechSynthesis.speak(ut);
       const kk=k;clearTimeout(timer);timer=setTimeout(()=>{if(run&&g===gen&&k===kk&&!speechSynthesis.speaking){try{speechSynthesis.cancel()}catch(e){}setTimeout(()=>{if(run&&g===gen)speechSynthesis.speak(ut)},300)}},2500)};
     setTimeout(say,350)}
