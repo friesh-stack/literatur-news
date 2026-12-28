@@ -187,6 +187,38 @@ async function mailBezahlt(env, k) {
 }
 
 /* ---------- Stripe ---------- */
+/* ---------- Lesezeichen-Profil (Mitglieder): eine Dateneingabe für alle Dienste ---------- */
+const hexSha = async t => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, "0")).join("");
+const zufallHex = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => x.toString(16).padStart(2, "0")).join("");
+async function mitglied(req, env) {
+  const m = (req.headers.get("Authorization") || "").match(/^Bearer (mk_[a-f0-9]{32})$/);
+  if (!m) return null;
+  const id = await env.AUTOREN.get("mkey:" + await hexSha(m[1]));
+  const g = id && await env.AUTOREN.get("mitgl:" + id, "json");
+  return g ? { ...g, id } : null;
+}
+const mgOeffentlich = g => ({ name: g.name, email: g.email, ort: g.ort, seit: g.erstellt, bestaetigt: !!g.bestaetigt });
+function mgHost(req) {
+  const h = (req.headers.get("Origin") || "").replace(/^https?:\/\//, "").toLowerCase().replace(/^www\./, "");
+  return /^([a-z0-9-]+\.)*([a-z-]*b2r\.[a-z]{2,3})$/.test(h) ? h : "eu-b2r.com";
+}
+async function mgLink(req, env, g, id, neu) {
+  const tok = zufallHex(16);
+  await env.AUTOREN.put("mtok:" + tok, id, { expirationTtl: 60 * 60 * 48 });
+  const url = "https://" + mgHost(req) + "/?mitglied=" + tok + "#werke";
+  return mail(env, g.email, g.name, neu ? "Bitte bestätigen Sie Ihre Anmeldung bei Lesezeichen" : "Ihr Anmeldelink für Lesezeichen",
+    ["Hallo " + g.name + ",", neu ? "schön, dass Sie bei Lesezeichen mitmachen möchten. Bitte bestätigen Sie Ihre E-Mail-Adresse mit dem Knopf unten. Danach sind alle Dienste für Sie freigeschaltet: Beiträge einreichen, kommentieren, Lesungen buchen, Wochenbrief und eigene Autorenseite." : "mit dem Knopf unten melden Sie sich auf diesem Gerät bei Lesezeichen an.", "Der Link gilt 48 Stunden. Haben Sie das nicht angefordert, können Sie diese Mail einfach löschen."],
+    { text: neu ? "E-Mail bestätigen" : "Jetzt anmelden", url });
+}
+async function mgSchluessel(env, g, id) {
+  const key = "mk_" + zufallHex(16), h = await hexSha(key);
+  await env.AUTOREN.put("mkey:" + h, id);
+  g.keys = [...(g.keys || []).slice(-9), h];
+  await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
+  return key;
+}
+const mgFehlt = req => fehler(req, 401, "mitglied", "Bitte tragen Sie zuerst Ihre Daten ein.");
+
 async function hmacHex(schluessel, text) {
   const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(schluessel), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return [...new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(text)))].map(b => b.toString(16).padStart(2, "0")).join("");
@@ -402,7 +434,9 @@ export default {
         const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
         if (n >= 5) return fehler(req, 429, "zu_oft", "Zu viele Registrierungen heute.");
         const b = await req.json().catch(() => ({}));
-        const slug = S(b.slug, 40).toLowerCase(), name = S(b.name, 120), email = S(b.email, 160);
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        const slug = S(b.slug, 40).toLowerCase(), name = S(b.name, 120) || mg.name, email = mg.email;
         if (!/^[a-z0-9](?:[a-z0-9-]{1,38}[a-z0-9])$/.test(slug) || RESERVIERT.has(slug)) return fehler(req, 400, "slug", "Adresse ungültig.");
         if (!name) return fehler(req, 400, "name", "Name fehlt.");
         if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return fehler(req, 400, "email", "E-Mail ungültig.");
@@ -488,6 +522,68 @@ export default {
         return json(req, { ok: true });
       }
 
+      if (req.method === "POST" && p === "/mitglied") {
+        const b = await req.json().catch(() => ({}));
+        if (b.website) return json(req, { ok: true });
+        const name = S(b.name, 80), email = S(b.email, 120).toLowerCase(), ort = S(b.ort, 80);
+        if (name.length < 3 || !/\p{L}.*\s+.*\p{L}/u.test(name)) return fehler(req, 400, "name", "Bitte Vor- und Nachnamen angeben.");
+        if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return fehler(req, 400, "email", "E-Mail ungültig.");
+        if (!ort) return fehler(req, 400, "ort", "Bitte den Wohnort angeben.");
+        if (!b.ok) return fehler(req, 400, "ok", "Bitte der Speicherung zustimmen.");
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "mrl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
+        const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= 6) return fehler(req, 429, "zu_oft", "Zu viele Versuche heute.");
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        const id = (await hexSha(email)).slice(0, 20), alt = await env.AUTOREN.get("mitgl:" + id, "json");
+        // bestätigte Profile werden nicht überschrieben – dann nur ein Anmeldelink
+        const g = alt && alt.bestaetigt ? alt : { ...(alt || {}), name, email, ort, sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", erstellt: (alt && alt.erstellt) || tag(), bestaetigt: false };
+        if (!alt || !alt.bestaetigt) await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
+        if (await mgLink(req, env, g, id, !(alt && alt.bestaetigt))) return json(req, { ok: true, mail: true }, 201);
+        // ohne Mail-Versand (Brevo nicht eingerichtet) sofort freischalten, damit die Seite nutzbar bleibt
+        if (alt && alt.bestaetigt) return fehler(req, 503, "mail", "Der Anmeldelink konnte nicht verschickt werden.");
+        return json(req, { ok: true, mail: false, schluessel: await mgSchluessel(env, g, id), mitglied: mgOeffentlich(g) }, 201);
+      }
+      if (req.method === "POST" && p === "/mitglied/anmelden") {
+        const b = await req.json().catch(() => ({}));
+        const email = S(b.email, 120).toLowerCase();
+        if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return fehler(req, 400, "email", "E-Mail ungültig.");
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "mrl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
+        const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= 6) return fehler(req, 429, "zu_oft", "Zu viele Versuche heute.");
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        const id = (await hexSha(email)).slice(0, 20), g = await env.AUTOREN.get("mitgl:" + id, "json");
+        if (g) await mgLink(req, env, g, id, !g.bestaetigt);
+        return json(req, { ok: true });
+      }
+      if (req.method === "POST" && p === "/mitglied/bestaetigen") {
+        const b = await req.json().catch(() => ({}));
+        const tok = S(b.token, 40);
+        if (!/^[a-f0-9]{32}$/.test(tok)) return fehler(req, 400, "token", "Link ungültig.");
+        const id = await env.AUTOREN.get("mtok:" + tok);
+        const g = id && await env.AUTOREN.get("mitgl:" + id, "json");
+        if (!g) return fehler(req, 404, "token", "Der Link ist abgelaufen. Bitte fordern Sie einen neuen an.");
+        await env.AUTOREN.delete("mtok:" + tok);
+        g.bestaetigt = true; g.bestaetigt_am = g.bestaetigt_am || new Date().toISOString();
+        return json(req, { ok: true, schluessel: await mgSchluessel(env, g, id), mitglied: mgOeffentlich(g) });
+      }
+      if (p === "/mitglied" && ["GET", "PUT", "DELETE"].includes(req.method)) {
+        const g = await mitglied(req, env);
+        if (!g) return mgFehlt(req);
+        const { id } = g; delete g.id;
+        if (req.method === "GET") return json(req, { mitglied: mgOeffentlich(g) });
+        if (req.method === "PUT") {
+          const b = await req.json().catch(() => ({}));
+          const name = S(b.name, 80), ort = S(b.ort, 80);
+          if (name.length >= 3 && /\p{L}.*\s+.*\p{L}/u.test(name)) g.name = name;
+          if (ort) g.ort = ort;
+          await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
+          return json(req, { ok: true, mitglied: mgOeffentlich(g) });
+        }
+        for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
+        await env.AUTOREN.delete("mitgl:" + id);
+        return json(req, { ok: true });
+      }
+
       if (req.method === "GET" && p === "/events") {
         const out = [];
         for (const k of (await env.AUTOREN.list({ prefix: "ev:" })).keys) {
@@ -502,7 +598,9 @@ export default {
       if (req.method === "POST" && p === "/events/anmelden") {
         const b = await req.json().catch(() => ({}));
         if (b.website) return json(req, { ok: true });
-        const id = S(b.id, 60), name = S(b.name, 80), email = S(b.email, 120).toLowerCase();
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        const id = S(b.id, 60), name = mg.name, email = mg.email;
         if (!/^ev-[a-z0-9-]{3,56}$/.test(id)) return fehler(req, 400, "id", "Veranstaltung unbekannt.");
         if (!name || !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return fehler(req, 400, "daten", "Bitte Name und E-Mail angeben.");
         const e = await env.AUTOREN.get("ev:" + id, "json");
@@ -539,8 +637,11 @@ export default {
       if (req.method === "POST" && p === "/einreichen") {
         const b = await req.json().catch(() => ({}));
         if (b.website) return json(req, { ok: true });
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
         const e = {
-          art: S(b.art, 60), name: S(b.name, 80), ort: S(b.ort, 80), titel: S(b.titel, 160), gattung: S(b.gattung, 120),
+          mitglied: mg.id, email: mg.email,
+          art: S(b.art, 60), name: S(b.name, 80) || mg.name, ort: S(b.ort, 80) || mg.ort, titel: S(b.titel, 160), gattung: S(b.gattung, 120),
           text: S(b.text, 700), volltext: S(b.volltext, 12500), satz: S(b.satz, 240), link: /^https:\/\//i.test(b.link || "") ? S(b.link, 400) : "",
           ki: S(b.ki, 40), st1: [50, 100, 300].includes(+b.st1) ? +b.st1 : 50, st2: [0, 300, 500, 1000].includes(+b.st2) ? +b.st2 : 300,
           sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", seite: S((req.headers.get("Origin") || "").replace(/^https?:\/\//, ""), 60), datum: new Date().toISOString(),
@@ -616,7 +717,9 @@ export default {
       if (req.method === "POST" && p === "/kommentare") {
         const b = await req.json().catch(() => ({}));
         if (b.website) return json(req, { ok: true });
-        const id = S(b.werk, 80), name = S(b.name, 60), text = S(b.text, 800), sterne = Math.max(0, Math.min(5, parseInt(b.sterne, 10) || 0));
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        const id = S(b.werk, 80), name = S(mg.name, 60), text = S(b.text, 800), sterne = Math.max(0, Math.min(5, parseInt(b.sterne, 10) || 0));
         if (!/^[a-z0-9-]{3,80}$/.test(id)) return fehler(req, 400, "werk", "Werk unbekannt.");
         if (!name) return fehler(req, 400, "name", "Name fehlt.");
         if (text.length < 3 && !sterne) return fehler(req, 400, "text", "Kommentar fehlt.");
@@ -772,6 +875,17 @@ export default {
           if (!value) return fehler(req, 404, "weg", "Nicht vorhanden.");
           const name = (metadata && metadata.name) || "manuskript";
           return new Response(value, { headers: { "Content-Type": (metadata && metadata.typ) || "application/octet-stream", "Content-Disposition": "attachment; filename*=UTF-8''" + encodeURIComponent(name), "Cache-Control": "no-store", ...cors(req) } });
+        }
+        if (req.method === "GET" && p === "/admin/mitglieder") {
+          const out = [];
+          for (const k2 of (await env.AUTOREN.list({ prefix: "mitgl:" })).keys) { const g = await env.AUTOREN.get(k2.name, "json"); if (g) out.push({ id: k2.name.slice(6), ...mgOeffentlich(g) }); }
+          return json(req, { mitglieder: out.sort((a, b2) => String(b2.seit).localeCompare(String(a.seit))) });
+        }
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/mitglied\/([a-f0-9]{20})$/))) {
+          const g = await env.AUTOREN.get("mitgl:" + m[1], "json");
+          if (g) for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
+          await env.AUTOREN.delete("mitgl:" + m[1]);
+          return json(req, { ok: true });
         }
         if (req.method === "GET" && p === "/admin/events") {
           const out = [];

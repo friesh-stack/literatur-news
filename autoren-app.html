@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
-<head><script src="stufen.js"></script>
+<head><script src="stufen.js"></script><script src="mitglied.js"></script>
 <script>if(location.protocol==="http:"&&/(^|\.)([a-z-]*b2r\.[a-z]{2,3})$/i.test(location.hostname))location.replace("https://"+location.host+location.pathname+location.search+location.hash)</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -109,15 +109,16 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <h2><span data-i18n="aa_ms_h">Your own author page</span></h2>
     <p class="small"><span data-i18n="aa_ms_p">Set up in two minutes: the app creates your page on our domain and fills it automatically with your profile, books, posts and readings.</span></p>
     <div class="plan"><div><b id="msTestTxt"></b></div><div class="small" id="msPreisTxt"></div></div>
-    <div class="two">
-      <label class="f"><span data-i18n="aa_name">Name, pen name or nickname</span><input id="rName" autocomplete="name"></label>
-      <label class="f"><span data-i18n="aa_mail">Email</span><input id="rMail" type="email" autocomplete="email"></label>
-    </div>
+    <input type="hidden" id="rName"><input type="hidden" id="rMail">
+    <div id="rSperre" hidden></div>
+    <div id="rForm">
+    <p class="small" id="rProfil" style="padding:10px 12px;border-radius:12px;background:var(--paper,#f4f1ea)"></p>
     <label class="f"><span data-i18n="aa_ms_slug">Your address</span><input id="rSlug" autocapitalize="off" spellcheck="false" maxlength="40"></label>
     <p class="small muted" id="rSlugInfo"></p>
     <label class="ck"><input type="checkbox" id="rOk"><span><span data-i18n="aa_ms_agb">I accept the terms of use and have read the privacy notice.</span> (<a href="rechtliches.html#nutzung" target="_blank"><span data-i18n="leg_nb">Terms</span></a>, <a href="rechtliches.html#datenschutz" target="_blank"><span data-i18n="leg_ds">Privacy</span></a>) <span data-i18n="aa_ms_ok">I am the author of the texts or hold the rights. I understand: after the free trial the page stays visible only with a paid subscription, otherwise it is paused.</span></span></label>
     <div class="acts"><button class="btn gold" type="button" id="rGo"><span data-i18n="aa_ms_go">Set up my page now</span></button></div>
     <p class="msg" id="rMsg" role="status"></p>
+    </div>
     <details style="margin-top:18px"><summary class="small"><span data-i18n="aa_ms_have">I already have an access key (other device)</span></summary>
       <label class="f"><span data-i18n="aa_ms_key">Access key</span><input id="kIn" autocapitalize="off" spellcheck="false"></label>
       <div class="acts"><button class="btn" type="button" id="kGo"><span data-i18n="aa_ms_link">Connect</span></button></div>
@@ -546,7 +547,8 @@ function renderSeite(){
   if(API_OK===false)renderPub();
   $("#msTestTxt").textContent=t("aa_ms_test",{n:DIENST.test_tage||30});
   $("#msPreisTxt").textContent=t("aa_ms_preis",{p:(DIENST.zahlung&&DIENST.zahlung.preis)||"9,99 €",j:(DIENST.zahlung&&DIENST.zahlung.jahr)||"99 €"});
-  if(!has){if(!$("#rName").value)$("#rName").value=D.p.name||"";if(!$("#rMail").value)$("#rMail").value=D.p.mail||"";if(!$("#rSlug").value&&D.p.name)$("#rSlug").value=slugify(D.p.name);slugInfo();return}
+  if(!has){const mg=window.Mitglied&&Mitglied.get();$("#rSperre").hidden=!!mg;$("#rForm").hidden=!mg;if(!mg)$("#rSperre").innerHTML=Mitglied.sperre(t,esc);
+    else{$("#rName").value=mg.name;$("#rMail").value=mg.email;$("#rProfil").textContent=t("mg_reg",{name:mg.name,email:mg.email})}const nm=D.p.name||(mg&&mg.name);if(!$("#rSlug").value&&nm)$("#rSlug").value=slugify(nm);slugInfo();return}
   const k=KONTO||{},st=k.status||"test",url=seitenUrl(D.konto.slug);
   $("#kLink").textContent=url.replace("https://","");$("#kLink").href=url;$("#kView").href=url;
   $("#kWa").href="https://wa.me/?text="+encodeURIComponent(t("aa_ms_share",{n:D.p.name||k.name||""})+" "+url);
@@ -571,14 +573,14 @@ function slugInfo(){const s=slugify($("#rSlug").value);if($("#rSlug").value!==s)
   $("#rSlugInfo").textContent=s?seitenUrl(s).replace("https://",""):"";clearTimeout(slugT);
   if(s.length>=3)slugT=setTimeout(async()=>{try{const j=await api("/frei?slug="+encodeURIComponent(s),{auth:false});if(slugify($("#rSlug").value)===s)$("#rSlugInfo").textContent=seitenUrl(s).replace("https://","")+" – "+t(j.frei?"aa_ms_frei":"aa_ms_belegt")}catch(e){}},400)}
 $("#rSlug").addEventListener("input",slugInfo);
-$("#rName").addEventListener("input",()=>{if(!$("#rSlug").dataset.touched){$("#rSlug").value=slugify($("#rName").value);slugInfo()}});
+document.addEventListener("mitglied",()=>{try{renderSeite()}catch(e){}});
 $("#rSlug").addEventListener("keydown",()=>{$("#rSlug").dataset.touched="1"});
 $("#rGo").addEventListener("click",async()=>{
-  const name=$("#rName").value.trim(),email=$("#rMail").value.trim(),slug=slugify($("#rSlug").value),m=$("#rMsg");
+  const mg=Mitglied.get();if(!mg){renderSeite();return}const name=mg.name,email=mg.email,slug=slugify($("#rSlug").value),m=$("#rMsg");
   if(!name){m.textContent=t("aa_v_noname");return}if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){m.textContent=t("nl_invalid");return}
   if(slug.length<3){m.textContent=t("aa_ms_slugkurz");return}if(!$("#rOk").checked){m.textContent=t("aa_v_needok");return}
   $("#rGo").disabled=true;m.textContent=t("aa_ms_busy");
-  try{const j=await api("/registrieren",{method:"POST",auth:false,body:JSON.stringify({slug,name,email,agb:true,sprache:LANG})});
+  try{const j=await api("/registrieren",{method:"POST",auth:false,headers:Mitglied.kopf(),body:JSON.stringify({slug,name,email,agb:true,sprache:LANG})});
     D.konto={slug,schluessel:j.schluessel,email};D.p.name=D.p.name||name;D.p.mail=D.p.mail||email;KONTO=j.konto;save(true);
     await publish(true);renderAll();m.textContent="";$("#pubMsg").textContent=t("aa_ms_fertig");
   }catch(e){m.textContent=e.code==="vergeben"?t("aa_ms_belegt2"):e.code==="offline"?t("aa_ms_offline"):(t("aa_err")+" ("+e.message+")");if(e.code==="offline")renderSeite()}

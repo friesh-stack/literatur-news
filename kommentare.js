@@ -7,6 +7,8 @@
   window.werkId = w => w.id || (String(w.autor || "") + "-" + String(w.titel || "")).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
   const sterne = n => "★★★★★".slice(0, Math.round(n)) + "☆☆☆☆☆".slice(0, 5 - Math.round(n));
   let API = "", KOM = {}, O = { t: k => k, lang: "de", kurz: false };
+  const MG = () => (window.Mitglied ? Mitglied.get() : null);
+  document.addEventListener("mitglied", () => { if (!O.kurz) document.querySelectorAll(".kom[data-werk]").forEach(zeigen); });
 
   async function laden(ids, opts) {
     O = { ...O, ...(opts || {}) };
@@ -34,7 +36,8 @@
     el.innerHTML = `<h2 id="kommentare">${kopf}</h2>
   <p class="small muted">${k.offen ? esc(t("km_open", { d: bis })) : esc(t("km_closed"))}</p>
   ${n ? `<ul class="klist">${k.kommentare.slice().reverse().map(c => `<li><b>${esc(c.name)}</b>${c.sterne ? ` <span class="kst">${sterne(c.sterne)}</span>` : ""} <span class="small muted">${esc(new Date(c.datum).toLocaleDateString(O.lang, { day: "numeric", month: "short" }))}</span><br>${esc(c.text)}</li>`).join("")}</ul>` : k.offen ? `<p class="small">${esc(t("km_none"))}</p>` : ""}
-  ${k.offen ? `<form class="kform"><input name="name" maxlength="60" required placeholder="${esc(t("km_name"))}" aria-label="${esc(t("km_name"))}">
+  ${k.offen && !MG() ? (window.Mitglied ? Mitglied.sperre(t, esc) : "") : ""}
+  ${k.offen && MG() ? `<form class="kform"><p class="small" style="margin:0">${esc(t("mg_als", { name: MG().name }))}</p>
   <select name="sterne" aria-label="${esc(t("km_stars"))}"><option value="0">${esc(t("km_stars"))} –</option>${[5, 4, 3, 2, 1].map(i => `<option value="${i}">${"★".repeat(i)}</option>`).join("")}</select>
   <textarea name="text" maxlength="800" rows="4" placeholder="${esc(t("km_text"))}" aria-label="${esc(t("km_text"))}"></textarea>
   <input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
@@ -48,8 +51,9 @@
       if (/https?:\/\/|www\./i.test(fd.get("text"))) { msg.textContent = t("km_nolinks"); return; }
       msg.textContent = "…";
       try {
-        const r = await fetch(API + "/kommentare", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ werk: id, name: fd.get("name"), text: fd.get("text"), sterne: +fd.get("sterne"), website: fd.get("website") }) });
+        const r = await fetch(API + "/kommentare", { method: "POST", headers: { "Content-Type": "application/json", ...(window.Mitglied ? Mitglied.kopf() : {}) }, body: JSON.stringify({ werk: id, text: fd.get("text"), sterne: +fd.get("sterne"), website: fd.get("website") }) });
         const j = await r.json().catch(() => ({}));
+        if (r.status === 401 && window.Mitglied) { Mitglied.abmelden(); return; }
         if (!r.ok) { msg.textContent = r.status === 403 ? t("km_closed") : r.status === 429 ? t("km_toomany") : t("km_err"); return; }
         KOM[id] = { ...k, kommentare: j.kommentare, schnitt: j.schnitt, stimmen: j.stimmen };
         zeigen(el);
