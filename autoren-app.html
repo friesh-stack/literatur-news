@@ -215,6 +215,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     </div>
     <div class="acts"><img id="wCovPrev" alt="" hidden style="width:72px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 20px -10px #0008"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Upload cover</span></label></div>
     <p class="msg" data-upmsg="cover" role="status"></p>
+    <div class="manu" style="margin:14px 0;padding:12px 14px;border:1px dashed var(--line,#cfc8b8);border-radius:12px">
+      <b>📄 <span data-i18n="aa_mn_h">Manuscript for web book and e-book</span></b>
+      <p class="small muted" style="margin:4px 0 8px"><span data-i18n="aa_mn_hint">PDF, Word, EPUB, ODT, RTF or TXT, up to 20 MB. For the editors only – not public. We turn it into your web book or e-book.</span></p>
+      <input type="hidden" data-w="manu">
+      <div id="wManuList"></div>
+      <div class="acts"><label class="btn"><input type="file" id="wManu" hidden accept=".pdf,.doc,.docx,.epub,.odt,.rtf,.txt,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/epub+zip,application/vnd.oasis.opendocument.text,application/rtf,text/plain">📄 <span data-i18n="aa_mn_btn">Upload manuscript</span></label></div>
+      <p class="msg" id="wManuMsg" role="status"></p>
+    </div>
     <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Write it with our AI</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Keywords about the book (plot, characters, setting, mood, audience)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Suggest texts</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Only these keywords are sent to our AI. The suggestions go into the fields below – please check and edit them.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
     <label class="f"><span data-i18n="aa_w_text">Short description</span> <textarea data-w="text" maxlength="800"></textarea></label>
     <label class="f"><span data-i18n="aa_w_besch">Full description</span> <textarea data-w="beschreibung" maxlength="3000"></textarea></label>
@@ -422,7 +430,7 @@ function renderWerke(){
   $("#wDl").innerHTML=D.werke.map(w=>`<option value="${esc(w.titel)}">`).join("");
 }
 function editWerk(i){wIdx=i;const w=i>=0?D.werke[i]:{};$("#wEdit").hidden=false;$("#wEditH").textContent=i>=0?(w.titel||""):t("aa_w_new");
-  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");covPrev();$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");covPrev();manuRender();$("#wManuMsg").textContent="";$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
 $("#wList").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(b)editWerk(+b.dataset.wi)});
 $("#wNew").addEventListener("click",()=>editWerk(-1));
 $("#wCancel").addEventListener("click",()=>{$("#wEdit").hidden=true});
@@ -605,6 +613,23 @@ async function upload(fileOrBlob,maxW){if(!D.konto)throw Object.assign(new Error
 const bildSrc=u=>/^lokal:/.test(u||"")?((D.offen||{})[u.slice(6)]||""):(/^https:\/\//.test(u||"")?u:"");
 function covPrev(){const u=bildSrc($("[data-w=cover]").value.trim()),im=$("#wCovPrev");im.hidden=!u;if(u)im.src=u;else im.removeAttribute("src")}
 $("[data-w=cover]").addEventListener("input",covPrev);
+/* Manuskript (nicht öffentlich): mit Fortschritt hochladen, Liste je Werk im versteckten Feld data-w="manu" (JSON) */
+const MANU_EXT={pdf:"application/pdf",doc:"application/msword",docx:"application/vnd.openxmlformats-officedocument.wordprocessingml.document",epub:"application/epub+zip",odt:"application/vnd.oasis.opendocument.text",rtf:"application/rtf",txt:"text/plain"};
+const manuGet=()=>{try{return JSON.parse($("[data-w=manu]").value||"[]")}catch(e){return[]}};
+const mb=n=>(n/1048576).toFixed(n<1048576?2:1).replace(".",LANG==="en"?".":",")+" MB";
+function manuRender(){const l=manuGet();$("#wManuList").innerHTML=l.map(x=>`<div class="row small" style="display:flex;gap:8px;align-items:center;margin:4px 0"><span style="flex:1;min-width:0;overflow-wrap:anywhere">📄 ${esc(x.name)} · ${mb(x.groesse||0)} · ${esc(new Date(x.datum).toLocaleDateString(LOCN[LANG]))}</span><button type="button" class="btn" data-mdel="${esc(x.id)}">${esc(t("aa_mn_del"))}</button></div>`).join("")}
+$("#wManu").addEventListener("change",e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const m=$("#wManuMsg");
+  if(!D.konto){m.textContent=t("aa_ms_needacc");return}
+  const ext=(f.name.split(".").pop()||"").toLowerCase(),typ=MANU_EXT[ext]||(Object.values(MANU_EXT).includes(f.type)?f.type:"");
+  if(!typ){m.textContent=t("aa_mn_typ");return}if(f.size>20*1048576){m.textContent=t("aa_mn_big");return}
+  const x=new XMLHttpRequest();x.open("POST",DIENST.autoren_api.replace(/\/$/,"")+"/manuskript");
+  x.setRequestHeader("Authorization","Bearer "+D.konto.schluessel);x.setRequestHeader("Content-Type",typ);x.setRequestHeader("X-Dateiname",encodeURIComponent(f.name));x.setRequestHeader("X-Werk",encodeURIComponent($("[data-w=titel]").value.trim()));
+  x.upload.onprogress=ev=>{if(ev.lengthComputable)m.textContent=t("aa_mn_busy",{p:Math.round(ev.loaded/ev.total*100)})};
+  x.onload=()=>{let j={};try{j=JSON.parse(x.responseText)}catch(err){}if(x.status===201){const l=manuGet();l.push({id:j.id,name:j.name,groesse:j.groesse,datum:j.datum});$("[data-w=manu]").value=JSON.stringify(l);manuRender();m.textContent=t("aa_mn_ok")+" "+(wIdx>=0?"":t("aa_mn_save"));if(wIdx>=0){D.werke[wIdx].manu=$("[data-w=manu]").value;save(true)}}
+    else m.textContent=x.status===413?t("aa_mn_big"):x.status===415?t("aa_mn_typ"):x.status===402?t("aa_ms_abgel"):t("aa_err")+" ("+(j.text||x.status)+")"};
+  x.onerror=()=>{m.textContent=t("aa_ms_offline")};m.textContent=t("aa_mn_busy",{p:0});x.send(f)});
+$("#wManuList").addEventListener("click",async e=>{const b=e.target.closest("[data-mdel]");if(!b)return;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_del_sure");setTimeout(()=>{b.dataset.c="";b.textContent=t("aa_mn_del")},4000);return}
+  try{if(D.konto)await api("/manuskript/"+b.dataset.mdel,{method:"DELETE"})}catch(err){}const l=manuGet().filter(x=>x.id!==b.dataset.mdel);$("[data-w=manu]").value=JSON.stringify(l);manuRender();if(wIdx>=0){D.werke[wIdx].manu=$("[data-w=manu]").value;save(true)}});
 async function lokalMerken(f,maxW){const b=await shrink(f,maxW,.82),d="data:image/jpeg;base64,"+await blobB64(b),id="o"+Date.now().toString(36);D.offen=D.offen||{};D.offen[id]=d;return"lokal:"+id}
 async function offenHochladen(){if(!D.konto||!D.offen)return;const ids=Object.keys(D.offen);if(!ids.length)return;
   for(const id of ids){try{const blob=await (await fetch(D.offen[id])).blob(),url=await upload(blob,1200),ref="lokal:"+id;

@@ -869,7 +869,16 @@
 "f_cover_del": "Cover entfernen",
 "f_cover_err": "Das Bild konnte nicht gelesen werden.",
 "aa_up_lokal": "Bild gespeichert. Es wird automatisch hochgeladen, sobald Sie ein Konto anlegen und veröffentlichen.",
-"aa_up_voll": "Der Speicher auf diesem Gerät ist voll – bitte zuerst ein Konto anlegen, dann das Bild erneut wählen."
+"aa_up_voll": "Der Speicher auf diesem Gerät ist voll – bitte zuerst ein Konto anlegen, dann das Bild erneut wählen.",
+"aa_mn_h": "Manuskript für Web-Buch und E-Book",
+"aa_mn_btn": "Manuskript hochladen",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF oder TXT, bis 20 MB. Nur für die Redaktion – nicht öffentlich. Wir machen daraus Ihr Web-Buch oder E-Book.",
+"aa_mn_busy": "Wird hochgeladen … {p} %",
+"aa_mn_ok": "Manuskript angekommen – vielen Dank! Wir melden uns.",
+"aa_mn_big": "Die Datei ist größer als 20 MB. Bitte als PDF ohne große Bilder speichern oder per E-Mail anfragen.",
+"aa_mn_typ": "Dieses Dateiformat geht leider nicht. Bitte PDF, Word, EPUB, ODT, RTF oder TXT.",
+"aa_mn_del": "Löschen",
+"aa_mn_save": "Bitte das Werk unten noch speichern."
 },
 "en": {
 "n_heute": "Today",
@@ -1744,7 +1753,16 @@
 "f_cover_del": "Remove cover",
 "f_cover_err": "The image could not be read.",
 "aa_up_lokal": "Image saved. It will be uploaded automatically as soon as you create an account and publish.",
-"aa_up_voll": "The storage on this device is full – please create an account first, then choose the image again."
+"aa_up_voll": "The storage on this device is full – please create an account first, then choose the image again.",
+"aa_mn_h": "Manuscript for web book and e-book",
+"aa_mn_btn": "Upload manuscript",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF or TXT, up to 20 MB. For the editors only – not public. We turn it into your web book or e-book.",
+"aa_mn_busy": "Uploading … {p} %",
+"aa_mn_ok": "Manuscript received – thank you! We will be in touch.",
+"aa_mn_big": "The file is larger than 20 MB. Please save it as a PDF without large images or ask us by e-mail.",
+"aa_mn_typ": "This file format is not supported. Please use PDF, Word, EPUB, ODT, RTF or TXT.",
+"aa_mn_del": "Delete",
+"aa_mn_save": "Please save the work below."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2619,7 +2637,16 @@
 "f_cover_del": "Rimuovi copertina",
 "f_cover_err": "Impossibile leggere l’immagine.",
 "aa_up_lokal": "Immagine salvata. Verrà caricata automaticamente non appena crei un account e pubblichi.",
-"aa_up_voll": "La memoria di questo dispositivo è piena – crea prima un account, poi scegli di nuovo l’immagine."
+"aa_up_voll": "La memoria di questo dispositivo è piena – crea prima un account, poi scegli di nuovo l’immagine.",
+"aa_mn_h": "Manoscritto per web-book ed e-book",
+"aa_mn_btn": "Carica il manoscritto",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF o TXT, fino a 20 MB. Solo per la redazione – non pubblico. Ne ricaviamo il tuo web-book o e-book.",
+"aa_mn_busy": "Caricamento … {p} %",
+"aa_mn_ok": "Manoscritto ricevuto – grazie! Ti contatteremo.",
+"aa_mn_big": "Il file supera i 20 MB. Salvalo come PDF senza immagini grandi o scrivici per e-mail.",
+"aa_mn_typ": "Questo formato non è supportato. Usa PDF, Word, EPUB, ODT, RTF o TXT.",
+"aa_mn_del": "Elimina",
+"aa_mn_save": "Salva l’opera qui sotto."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3494,7 +3521,16 @@
 "f_cover_del": "Retirer la couverture",
 "f_cover_err": "L’image n’a pas pu être lue.",
 "aa_up_lokal": "Image enregistrée. Elle sera téléversée automatiquement dès que vous créez un compte et publiez.",
-"aa_up_voll": "La mémoire de cet appareil est pleine – créez d’abord un compte, puis choisissez à nouveau l’image."
+"aa_up_voll": "La mémoire de cet appareil est pleine – créez d’abord un compte, puis choisissez à nouveau l’image.",
+"aa_mn_h": "Manuscrit pour livre web et e-book",
+"aa_mn_btn": "Téléverser le manuscrit",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF ou TXT, jusqu’à 20 Mo. Réservé à la rédaction – non public. Nous en faisons votre livre web ou votre e-book.",
+"aa_mn_busy": "Téléversement … {p} %",
+"aa_mn_ok": "Manuscrit reçu – merci ! Nous vous recontacterons.",
+"aa_mn_big": "Le fichier dépasse 20 Mo. Enregistrez-le en PDF sans grandes images ou écrivez-nous par e-mail.",
+"aa_mn_typ": "Ce format n’est pas pris en charge. Utilisez PDF, Word, EPUB, ODT, RTF ou TXT.",
+"aa_mn_del": "Supprimer",
+"aa_mn_save": "Enregistrez l’œuvre ci-dessous."
 },
 "es": {
 "n_heute": "Hoy",
@@ -4369,7 +4405,16 @@
 "f_cover_del": "Quitar la portada",
 "f_cover_err": "No se ha podido leer la imagen.",
 "aa_up_lokal": "Imagen guardada. Se subirá automáticamente en cuanto crees una cuenta y publiques.",
-"aa_up_voll": "La memoria de este dispositivo está llena: crea primero una cuenta y vuelve a elegir la imagen."
+"aa_up_voll": "La memoria de este dispositivo está llena: crea primero una cuenta y vuelve a elegir la imagen.",
+"aa_mn_h": "Manuscrito para libro web y e-book",
+"aa_mn_btn": "Subir el manuscrito",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF o TXT, hasta 20 MB. Solo para la redacción, no es público. Con él hacemos tu libro web o e-book.",
+"aa_mn_busy": "Subiendo … {p} %",
+"aa_mn_ok": "Manuscrito recibido, ¡gracias! Nos pondremos en contacto.",
+"aa_mn_big": "El archivo supera los 20 MB. Guárdalo como PDF sin imágenes grandes o escríbenos por correo.",
+"aa_mn_typ": "Este formato no es compatible. Usa PDF, Word, EPUB, ODT, RTF o TXT.",
+"aa_mn_del": "Eliminar",
+"aa_mn_save": "Guarda la obra abajo."
 },
 "da": {
 "n_heute": "I dag",
@@ -5244,7 +5289,16 @@
 "f_cover_del": "Fjern forside",
 "f_cover_err": "Billedet kunne ikke læses.",
 "aa_up_lokal": "Billedet er gemt. Det uploades automatisk, så snart du opretter en konto og udgiver.",
-"aa_up_voll": "Lageret på denne enhed er fuldt – opret først en konto, og vælg derefter billedet igen."
+"aa_up_voll": "Lageret på denne enhed er fuldt – opret først en konto, og vælg derefter billedet igen.",
+"aa_mn_h": "Manuskript til webbog og e-bog",
+"aa_mn_btn": "Upload manuskript",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, op til 20 MB. Kun for redaktionen – ikke offentligt. Vi laver din webbog eller e-bog ud fra det.",
+"aa_mn_busy": "Uploader … {p} %",
+"aa_mn_ok": "Manuskriptet er modtaget – tak! Vi vender tilbage.",
+"aa_mn_big": "Filen er større end 20 MB. Gem den som PDF uden store billeder, eller skriv til os.",
+"aa_mn_typ": "Dette filformat understøttes ikke. Brug PDF, Word, EPUB, ODT, RTF eller TXT.",
+"aa_mn_del": "Slet",
+"aa_mn_save": "Gem værket nedenfor."
 },
 "sv": {
 "n_heute": "I dag",
@@ -6119,7 +6173,16 @@
 "f_cover_del": "Ta bort omslag",
 "f_cover_err": "Bilden kunde inte läsas.",
 "aa_up_lokal": "Bilden är sparad. Den laddas upp automatiskt så snart du skapar ett konto och publicerar.",
-"aa_up_voll": "Lagringen på den här enheten är full – skapa först ett konto och välj sedan bilden igen."
+"aa_up_voll": "Lagringen på den här enheten är full – skapa först ett konto och välj sedan bilden igen.",
+"aa_mn_h": "Manus för webbok och e-bok",
+"aa_mn_btn": "Ladda upp manus",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, upp till 20 MB. Bara för redaktionen – inte offentligt. Vi gör din webbok eller e-bok av det.",
+"aa_mn_busy": "Laddar upp … {p} %",
+"aa_mn_ok": "Manuset har kommit fram – tack! Vi hör av oss.",
+"aa_mn_big": "Filen är större än 20 MB. Spara den som PDF utan stora bilder eller mejla oss.",
+"aa_mn_typ": "Det här filformatet stöds inte. Använd PDF, Word, EPUB, ODT, RTF eller TXT.",
+"aa_mn_del": "Ta bort",
+"aa_mn_save": "Spara verket nedan."
 },
 "no": {
 "n_heute": "I dag",
@@ -6994,6 +7057,15 @@
 "f_cover_del": "Fjern omslag",
 "f_cover_err": "Bildet kunne ikke leses.",
 "aa_up_lokal": "Bildet er lagret. Det lastes opp automatisk så snart du oppretter en konto og publiserer.",
-"aa_up_voll": "Lagringen på denne enheten er full – opprett først en konto, og velg deretter bildet på nytt."
+"aa_up_voll": "Lagringen på denne enheten er full – opprett først en konto, og velg deretter bildet på nytt.",
+"aa_mn_h": "Manus for nettbok og e-bok",
+"aa_mn_btn": "Last opp manus",
+"aa_mn_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, opptil 20 MB. Bare for redaksjonen – ikke offentlig. Vi lager nettboken eller e-boken din av det.",
+"aa_mn_busy": "Laster opp … {p} %",
+"aa_mn_ok": "Manuset er mottatt – takk! Vi tar kontakt.",
+"aa_mn_big": "Filen er større enn 20 MB. Lagre den som PDF uten store bilder, eller send oss en e-post.",
+"aa_mn_typ": "Dette filformatet støttes ikke. Bruk PDF, Word, EPUB, ODT, RTF eller TXT.",
+"aa_mn_del": "Slett",
+"aa_mn_save": "Lagre verket nedenfor."
 }
 }

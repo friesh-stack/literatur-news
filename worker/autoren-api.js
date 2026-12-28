@@ -45,6 +45,9 @@ const TEST_TAGE_STD = 30;
 const MAX_SEITE = 300 * 1024;       // Seite als JSON
 const MAX_BILD = 800 * 1024;        // ein Bild
 const MAX_BILDER = 40;              // Bilder je Konto
+const MAX_MANU = 20 * 1024 * 1024;  // ein Manuskript (PDF, Word, EPUB …), KV fasst bis 25 MB je Eintrag
+const MAX_MANUS = 10;               // Manuskripte je Konto
+const MANU_TYPEN = { "application/pdf": "pdf", "application/vnd.openxmlformats-officedocument.wordprocessingml.document": "docx", "application/msword": "doc", "application/epub+zip": "epub", "application/vnd.oasis.opendocument.text": "odt", "application/rtf": "rtf", "text/rtf": "rtf", "text/plain": "txt" };
 const RESERVIERT = new Set(["admin", "api", "app", "autor", "autoren", "neu", "test", "beispiel-lena-duenberg", "impressum", "datenschutz", "lesezeichen", "eu-b2r", "db2r", "hilfe", "login"]);
 const ERLAUBT = /^https?:\/\/(([a-z0-9-]+\.)*(eu-b2r\.com|db2r\.de|[a-z-]{1,5}b2r\.[a-z]{2,3})|friesh-stack\.github\.io)$|^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i;
 
@@ -59,7 +62,8 @@ function cors(req) {
   return {
     "Access-Control-Allow-Origin": ERLAUBT.test(o) ? o : "https://eu-b2r.com",
     "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key, X-Dateiname, X-Werk",
+    "Access-Control-Expose-Headers": "Content-Disposition",
     "Access-Control-Max-Age": "86400",
     "Vary": "Origin",
   };
@@ -557,7 +561,7 @@ export default {
       }
 
       /* ----- mit Zugangsschlüssel ----- */
-      if (["/konto", "/konto/einstellungen", "/konto/code", "/seite", "/bild", "/ki"].includes(p) || p.startsWith("/bild/")) {
+      if (["/konto", "/konto/einstellungen", "/konto/code", "/seite", "/bild", "/ki", "/manuskript", "/manuskripte"].includes(p) || p.startsWith("/bild/") || p.startsWith("/manuskript/")) {
         const k = await konto(req, env);
         if (!k) return fehler(req, 401, "schluessel", "Zugangsschlüssel ungültig.");
 
@@ -640,6 +644,32 @@ export default {
           return json(req, { ok: true, url: basis + "/bild/" + k.slug + "/" + id }, 201);
         }
 
+        /* Manuskripte: nur für die Verwaltung sichtbar (Web-Buch / E-Book), nie öffentlich */
+        if (req.method === "POST" && p === "/manuskript") {
+          if (!sichtbar(k)) return fehler(req, 402, "abgelaufen", "Testphase bzw. Abo abgelaufen.");
+          const typ = (req.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+          if (!MANU_TYPEN[typ]) return fehler(req, 415, "typ", "Bitte PDF, Word, EPUB, ODT, RTF oder TXT.");
+          const len = parseInt(req.headers.get("Content-Length") || "0", 10);
+          if (len > MAX_MANU) return fehler(req, 413, "gross", "Datei zu groß (höchstens 20 MB).");
+          const liste = await env.AUTOREN.list({ prefix: "manu:" + k.slug + ":" });
+          if (liste.keys.length >= MAX_MANUS) return fehler(req, 429, "viele", "Zu viele Manuskripte – bitte alte löschen.");
+          const buf = await req.arrayBuffer();
+          if (!buf.byteLength) return fehler(req, 400, "leer", "Leere Datei.");
+          if (buf.byteLength > MAX_MANU) return fehler(req, 413, "gross", "Datei zu groß (höchstens 20 MB).");
+          const id = b64url(crypto.getRandomValues(new Uint8Array(9))).toLowerCase().replace(/[^a-z0-9]/g, "") + Date.now().toString(36);
+          const meta = { typ, name: S(decodeURIComponent(req.headers.get("X-Dateiname") || "manuskript." + MANU_TYPEN[typ]), 140), groesse: buf.byteLength, werk: S(decodeURIComponent(req.headers.get("X-Werk") || ""), 160), datum: new Date().toISOString() };
+          await env.AUTOREN.put("manu:" + k.slug + ":" + id, buf, { metadata: meta });
+          return json(req, { ok: true, id, ...meta }, 201);
+        }
+        if (req.method === "GET" && p === "/manuskripte") {
+          const out = (await env.AUTOREN.list({ prefix: "manu:" + k.slug + ":" })).keys.map(x => ({ id: x.name.split(":")[2], ...(x.metadata || {}) }));
+          return json(req, { manuskripte: out });
+        }
+        if (req.method === "DELETE" && (m = p.match(/^\/manuskript\/([a-z0-9]{6,40})$/))) {
+          await env.AUTOREN.delete("manu:" + k.slug + ":" + m[1]);
+          return json(req, { ok: true });
+        }
+
         if (req.method === "DELETE" && (m = p.match(/^\/bild\/([a-z0-9]{6,40})$/))) {
           await env.AUTOREN.delete("bild:" + k.slug + ":" + m[1]);
           k.bilder = Math.max(0, (k.bilder || 1) - 1); await env.AUTOREN.put("konto:" + k.slug, JSON.stringify(k));
@@ -650,6 +680,19 @@ export default {
       /* ----- Verwaltung ----- */
       if (p.startsWith("/admin")) {
         if (!env.ADMIN_KEY || !gleich(req.headers.get("X-Admin-Key") || "", env.ADMIN_KEY)) return fehler(req, 401, "admin", "Kein Zugriff.");
+        if (req.method === "GET" && p === "/admin/manuskripte") {
+          const out = (await env.AUTOREN.list({ prefix: "manu:" })).keys.map(x => { const [, slug, id] = x.name.split(":"); return { slug, id, ...(x.metadata || {}) }; });
+          out.sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
+          return json(req, { manuskripte: out });
+        }
+        if ((m = p.match(/^\/admin\/manuskript\/([a-z0-9-]{3,40})\/([a-z0-9]{6,40})$/))) {
+          const key = "manu:" + m[1] + ":" + m[2];
+          if (req.method === "DELETE") { await env.AUTOREN.delete(key); return json(req, { ok: true }); }
+          const { value, metadata } = await env.AUTOREN.getWithMetadata(key, "arrayBuffer");
+          if (!value) return fehler(req, 404, "weg", "Nicht vorhanden.");
+          const name = (metadata && metadata.name) || "manuskript";
+          return new Response(value, { headers: { "Content-Type": (metadata && metadata.typ) || "application/octet-stream", "Content-Disposition": "attachment; filename*=UTF-8''" + encodeURIComponent(name), "Cache-Control": "no-store", ...cors(req) } });
+        }
         if (req.method === "GET" && p === "/admin/events") {
           const out = [];
           for (const k of (await env.AUTOREN.list({ prefix: "ev:" })).keys) {
@@ -748,7 +791,7 @@ export default {
         }
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/konto\/([a-z0-9-]{3,40})$/))) {
           const slug = m[1];
-          for (const pre of ["bild:" + slug + ":", "aufrufe:" + slug + ":"]) for (const key of (await env.AUTOREN.list({ prefix: pre })).keys) await env.AUTOREN.delete(key.name);
+          for (const pre of ["bild:" + slug + ":", "aufrufe:" + slug + ":", "manu:" + slug + ":"]) for (const key of (await env.AUTOREN.list({ prefix: pre })).keys) await env.AUTOREN.delete(key.name);
           await env.AUTOREN.delete("seite:" + slug); await env.AUTOREN.delete("konto:" + slug);
           return json(req, { ok: true });
         }
