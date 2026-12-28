@@ -74,13 +74,13 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:
 <style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
 <style>.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.st-acts .btn{cursor:pointer}</style>
 <style>.wk h1{font:700 clamp(28px,5vw,44px)/1.15 "Playfair Display",Georgia,serif;margin:0 0 6px}.wk .meta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.wk .meta .tag{background:var(--paper);border-radius:999px;padding:3px 10px;font-size:13px}.wk blockquote{margin:16px 0;padding:10px 16px;border-left:4px solid var(--gold,#e9a42a);font-style:italic}.wk .txt{font-size:17px;line-height:1.75;max-width:42em}.wk .txt p{margin:0 0 14px}.verlag{margin:24px 0;padding:14px 16px;border-radius:14px;background:var(--paper)}.kom{margin-top:30px;max-width:42em}.kom h2{font:700 22px "Playfair Display",Georgia,serif}.kst{color:#d4a017;letter-spacing:1px}.klist{list-style:none;padding:0;margin:10px 0;display:grid;gap:10px}.klist li{background:var(--paper);border-radius:12px;padding:10px 12px}.kform{display:grid;gap:8px;margin-top:8px;position:relative}.kform input,.kform select,.kform textarea{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid #0003;width:100%;background:var(--bg);color:var(--ink)}.kform .btn{justify-self:start}.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.st-acts .btn{cursor:pointer}</style>
-<script defer src="/zaehler.js"></script><style>.evf{display:grid;gap:8px;max-width:30em;margin-top:10px;position:relative}.evf input{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid #0003;background:var(--bg);color:var(--ink)}.evf .btn{justify-self:start}.evbox{margin:20px 0;padding:16px 18px;border-radius:14px;background:var(--paper);max-width:42em}.evok{margin-top:12px;padding:14px 16px;border-radius:14px;background:#e9a42a26;border-left:4px solid var(--gold,#e9a42a)}</style>
+<script defer src="/zaehler.js"></script><style>.evf{display:grid;gap:8px;max-width:30em;margin-top:10px;position:relative}.evf input{font:inherit;padding:10px 12px;border-radius:12px;border:1px solid #0003;background:var(--bg);color:var(--ink)}.evf .btn{justify-self:start}.evbox{margin:20px 0;padding:16px 18px;border-radius:14px;background:var(--paper);max-width:42em}.evw{display:grid;gap:8px;margin-bottom:10px}.evo{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;border:1px solid #0002;background:var(--bg);cursor:pointer}.evo.on{border:2px solid var(--gold,#e9a42a)}.evo input{margin-top:4px}.evok{margin-top:12px;padding:14px 16px;border-radius:14px;background:#e9a42a26;border-left:4px solid var(--gold,#e9a42a)}</style>
 </head>
 <body>
 <header class="top">
   <nav class="nav">
     <a class="logo" href="./"><i></i><span class="wm"><span class="dm" id="dm"><b>eu-</b>b2r<b>.com</b></span><small>Lesezeichen · books to read</small></span></a>
-    <a class="l" href="./#online"><span data-i18n="ev_back">Alle Online-Veranstaltungen</span></a>
+    <a class="l" href="./#erleben"><span data-i18n="ev_back">Alle Lesungen und Termine</span></a>
         <select id="langSel" class="lang" aria-label="Sprache / Language"><option value="de">DE</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option><option value="es">ES</option><option value="da">DA</option><option value="sv">SV</option><option value="no">NO</option></select>
   </nav>
   <p class="sample" id="sample" hidden></p>
@@ -106,29 +106,41 @@ function render(){
   if(!E){$("#out").innerHTML=`<p>${esc(t("ev_none1"))}</p><p><a class="btn" href="./#online">${esc(t("ev_back"))}</a></p>`;return}
   document.title=E.titel+" – Lesezeichen";
   {const u="https://"+location.host+"/veranstaltung.html?id="+encodeURIComponent(E.id),ende=new Date(new Date(E.datum).getTime()+60000*(E.dauer||90)).toISOString();
-   setzeSuche(u,E.beschreibung||E.titel,{"@type":"Event",name:E.titel,startDate:E.datum,endDate:ende,eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/OnlineEventAttendanceMode",
-     location:{"@type":"VirtualLocation",url:u},url:u,isAccessibleForFree:true,description:E.beschreibung||undefined,inLanguage:E.sprache||undefined,
-     offers:{"@type":"Offer",price:0,priceCurrency:"EUR",url:u,availability:(!E.plaetze||E.frei)?"https://schema.org/InStock":"https://schema.org/SoldOut"},
+   setzeSuche(u,E.beschreibung||E.titel,{"@type":"Event",name:E.titel,startDate:E.datum,endDate:ende,eventStatus:"https://schema.org/EventScheduled",eventAttendanceMode:"https://schema.org/"+(E.vorort&&E.online!==false?"Mixed":E.vorort?"Offline":"Online")+"EventAttendanceMode",
+     location:[E.online!==false?{"@type":"VirtualLocation",url:u}:null,E.vorort?{"@type":"Place",name:E.cafe||E.ort||"Café",address:E.adresse||E.ort||undefined}:null].filter(Boolean),url:u,isAccessibleForFree:!(E.preis_online||E.preis_vorort),description:E.beschreibung||undefined,inLanguage:E.sprache||undefined,
+     offers:{"@type":"Offer",price:((E.online!==false?E.preis_online:E.preis_vorort)||0)/100,priceCurrency:"EUR",url:u,availability:(E.online!==false?(!E.plaetze||E.frei):E.frei_vorort)?"https://schema.org/InStock":"https://schema.org/SoldOut"},
      organizer:{"@type":"Organization",name:E.cafe||"Lesezeichen",url:"https://"+location.host+"/"}})}
-  const lesung=E.art==="lesung",voll=E.plaetze&&E.frei===0;
+  const lesung=E.art==="lesung",ON=E.online!==false,VO=!!E.vorort;
+  const voll={on:!!(E.plaetze&&E.frei===0),vo:!!(VO&&E.frei_vorort===0)};
+  const preis=c=>(c/100).toLocaleString(LOC[LANG]||LANG,{style:"currency",currency:"EUR",minimumFractionDigits:c%100?2:0});
+  const opt=[];if(VO)opt.push("vo");if(ON)opt.push("on");
+  let wahl=(()=>{try{return sessionStorage.getItem("lz_evw_"+E.id)}catch(e){return null}})();if(!opt.includes(wahl))wahl=opt.find(o=>!voll[o])||opt[0];
+  const info=o=>o==="vo"?`<b>☕ ${esc(t("ev_vo"))}</b>${E.adresse?`<br><span class="small">${esc(t("ev_adresse"))}: ${esc(E.adresse)}</span>`:""}<br><span class="small">${esc(E.preis_vorort?t("ev_eintritt",{p:preis(E.preis_vorort)})+(E.vorab_vorort?"":" · "+t("ev_kasse")):t("ev_frei_e"))} · ${esc(voll.vo?t("ev_voll"):t("ev_vo_frei",{n:E.frei_vorort,g:E.plaetze_vorort}))}</span>`
+    :`<b>🎥 ${esc(t(lesung?"ev_lesung_h":"ev_runde_h"))}</b><br><span class="small">${esc(t(lesung?"ev_lesung_p":"ev_runde_p"))}</span><br><span class="small">${esc(E.preis_online?t("ev_eintritt",{p:preis(E.preis_online)}):t("ev_frei_e"))} · ${esc(E.plaetze?(voll.on?t("ev_voll"):t("ev_frei",{n:E.frei,g:E.plaetze})):t("ev_unbegrenzt"))}</span>`;
+  const knopf=o=>{const p=o==="vo"?E.preis_vorort:E.preis_online,vorab=o==="vo"?(E.preis_vorort&&E.vorab_vorort):E.preis_online;return vorab?t("ev_ticket",{p:preis(p)}):o==="vo"?t("ev_reserv"):t("ev_anmelden")};
+  const bez=new URLSearchParams(location.search).get("bezahlt");
   $("#out").innerHTML=`<article class="wk">
-    <div class="meta"><span class="tag">🎥 ${esc(t(lesung?"ev_lesung":"ev_runde"))}</span>${E.cafe?`<span class="tag">☕ ${esc(E.cafe)}</span>`:""}${E.ort?`<span class="tag">${esc(E.ort)}</span>`:""}</div>
+    <div class="meta">${VO?`<span class="tag">☕ ${esc(t("ev_vo"))}</span>`:""}${ON?`<span class="tag">🎥 ${esc(t(lesung?"ev_lesung":"ev_runde"))}</span>`:""}${E.cafe?`<span class="tag">${esc(E.cafe)}</span>`:""}${E.ort?`<span class="tag">${esc(E.ort)}</span>`:""}</div>
     <h1>${esc(E.titel)}</h1>
     <p><b>${esc(zeit(E))}</b> · ${esc(t("ev_dauer",{m:E.dauer}))}<br><span class="small muted">${esc(t("ev_tz"))}</span></p>
     ${E.beschreibung?`<div class="txt"><p>${esc(E.beschreibung).replace(/\n+/g,"</p><p>")}</p></div>`:""}
-    <div class="evbox"><b>${esc(t(lesung?"ev_lesung_h":"ev_runde_h"))}</b><br><span class="small">${esc(t(lesung?"ev_lesung_p":"ev_runde_p"))}</span>
-      <p class="small" style="margin:10px 0 0"><b>${E.plaetze?esc(voll?t("ev_voll"):t("ev_frei",{n:E.frei,g:E.plaetze})):esc(t("ev_unbegrenzt"))}</b></p>
-      ${voll?"":`<form class="evf" id="evForm"><input name="name" required maxlength="80" placeholder="${esc(t("km_name"))}" aria-label="${esc(t("km_name"))}"><input name="email" type="email" required maxlength="120" placeholder="${esc(t("ev_mail"))}" aria-label="${esc(t("ev_mail"))}"><input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+    ${bez?`<div class="evok"><b>✓ ${esc(t("ev_danke_zahl"))}</b></div>`:""}
+    <div class="evbox">${opt.length>1?`<p style="margin:0 0 8px"><b>${esc(t("ev_wie"))}</b></p><div class="evw">${opt.map(o=>`<label class="evo${o===wahl?" on":""}"><input type="radio" name="evw" value="${o}"${o===wahl?" checked":""}${voll[o]?" disabled":""}> <span>${info(o)}</span></label>`).join("")}</div>`:`<div>${info(opt[0])}</div>`}
+      ${opt.every(o=>voll[o])?"":`<form class="evf" id="evForm"><input name="name" required maxlength="80" placeholder="${esc(t("km_name"))}" aria-label="${esc(t("km_name"))}"><input name="email" type="email" required maxlength="120" placeholder="${esc(t("ev_mail"))}" aria-label="${esc(t("ev_mail"))}"><input name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
       <label class="small"><input type="checkbox" name="ok" required> ${esc(t("ev_ok"))} <a href="rechtliches.html#datenschutz">${esc(t("pv_more"))}</a></label>
-      <button class="btn gold" type="submit">${esc(t("ev_anmelden"))}</button><span class="small" id="evMsg" role="status"></span></form>`}
+      <button class="btn gold" type="submit" id="evBtn">${esc(knopf(wahl))}</button><span class="small" id="evMsg" role="status"></span></form>`}
       <div id="evOk"></div></div>
-    ${lesung?`<div class="kom" data-werk="${esc(E.id)}"></div>`:""}</article>`;
+    ${lesung&&ON?`<div class="kom" data-werk="${esc(E.id)}"></div>`:""}</article>`;
+  document.querySelectorAll("[name=evw]").forEach(x=>x.addEventListener("change",()=>{wahl=x.value;try{sessionStorage.setItem("lz_evw_"+E.id,wahl)}catch(e){}document.querySelectorAll(".evo").forEach(l=>l.classList.toggle("on",l.querySelector("input").checked));const b=$("#evBtn");if(b)b.textContent=knopf(wahl)}));
+  const zoomOk=z=>`<div class="evok"><b>✓ ${esc(t("ev_dabei"))}</b><br><span class="small">${esc(t("ev_dabei_p"))}</span><p style="margin:10px 0 0"><a class="btn gold" href="${esc(z)}" target="_blank" rel="noopener">${esc(t("ev_zoom"))} ↗</a></p></div>`;
   const f=$("#evForm");if(f)f.addEventListener("submit",async e=>{e.preventDefault();const fd=new FormData(f);$("#evMsg").textContent="…";
-    try{const r=await fetch(API+"/events/anmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:E.id,name:fd.get("name"),email:fd.get("email"),website:fd.get("website")})});const j=await r.json().catch(()=>({}));
+    try{const r=await fetch(API+"/events/anmelden",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({id:E.id,name:fd.get("name"),email:fd.get("email"),website:fd.get("website"),teilnahme:wahl==="vo"?"vorort":"online"})});const j=await r.json().catch(()=>({}));
       if(r.status===409){$("#evMsg").textContent=t("ev_voll");return}if(!r.ok){$("#evMsg").textContent=t("km_err");return}
-      f.remove();$("#evOk").innerHTML=`<div class="evok"><b>✓ ${esc(t("ev_dabei"))}</b><br><span class="small">${esc(t("ev_dabei_p"))}</span><p style="margin:10px 0 0"><a class="btn gold" href="${esc(j.zoom)}" target="_blank" rel="noopener">${esc(t("ev_zoom"))} ↗</a></p></div>`;
-      try{localStorage.setItem("lz_ev_"+E.id,JSON.stringify(j.zoom))}catch(err){}}catch(err){$("#evMsg").textContent=t("km_err")}});
-  try{const z=JSON.parse(localStorage.getItem("lz_ev_"+E.id)||"null");if(z&&f){f.remove();$("#evOk").innerHTML=`<div class="evok"><b>✓ ${esc(t("ev_dabei"))}</b><p style="margin:10px 0 0"><a class="btn gold" href="${esc(z)}" target="_blank" rel="noopener">${esc(t("ev_zoom"))} ↗</a></p></div>`}}catch(err){}
+      if(j.zahlen&&/^https:\/\/(buy|checkout)\.stripe\.com\//.test(j.zahlen)){f.remove();$("#evOk").innerHTML=`<div class="evok"><b>${esc(t("ev_weiter"))}</b><br><span class="small">${esc(t("ev_zahl_hint"))}</span><p style="margin:10px 0 0"><a class="btn gold" href="${esc(j.zahlen)}">${esc(t("ev_zahl_weiter"))} →</a></p></div>`;setTimeout(()=>{location.href=j.zahlen},900);return}
+      f.remove();
+      if(j.vorort){$("#evOk").innerHTML=`<div class="evok"><b>✓ ${esc(t("ev_platz_ok"))}</b><br><span class="small">${esc(t("ev_platz_ok_p"))}</span></div>`;try{localStorage.setItem("lz_evvo_"+E.id,"1")}catch(err){}return}
+      $("#evOk").innerHTML=zoomOk(j.zoom);try{localStorage.setItem("lz_ev_"+E.id,JSON.stringify(j.zoom))}catch(err){}}catch(err){$("#evMsg").textContent=t("km_err")}});
+  try{const z=JSON.parse(localStorage.getItem("lz_ev_"+E.id)||"null");if(z&&f&&wahl==="on"){f.remove();$("#evOk").innerHTML=zoomOk(z)}}catch(err){}
   if(lesung)Kom.laden([E.id],{t,lang:LANG,kurz:false});
 }
 (async()=>{

@@ -203,6 +203,7 @@ async function stripePruefen(env, kopf, roh) {
 const tagAus = sek => new Date(sek * 1000).toISOString().slice(0, 10);
 async function stripeEreignis(env, ev) {
   const o = (ev.data && ev.data.object) || {};
+  if (ev.type === "checkout.session.completed" && /^t_/.test(String(o.client_reference_id || ""))) return (await evTicketBezahlt(env, o.client_reference_id, o)) || "ticket_unbekannt";
   if (ev.type === "checkout.session.completed") {
     const slug = S(o.client_reference_id, 40).toLowerCase();
     const k = slug && await env.AUTOREN.get("konto:" + slug, "json");
@@ -329,8 +330,40 @@ async function werkeVeroeffentlicht(env) {
   return out.sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
 }
 /* ---------- Online-Veranstaltungen (Zoom) ---------- */
-const evOeffentlich = (e, n) => ({ id: e.id, titel: e.titel, datum: e.datum, dauer: e.dauer, cafe: e.cafe, ort: e.ort, land: e.land, art: e.art, plaetze: e.plaetze, frei: e.plaetze ? Math.max(0, e.plaetze - n) : null, beschreibung: e.beschreibung, sprache: e.sprache });
+const evOnline = e => !!e.zoom;
+const evOeffentlich = (e, n, nv = 0) => ({ id: e.id, titel: e.titel, datum: e.datum, dauer: e.dauer, cafe: e.cafe, ort: e.ort, adresse: e.adresse || "", land: e.land, art: e.art,
+  online: evOnline(e), plaetze: e.plaetze, frei: e.plaetze ? Math.max(0, e.plaetze - n) : null, preis_online: e.preis_online || 0,
+  vorort: !!e.plaetze_vorort, plaetze_vorort: e.plaetze_vorort || 0, frei_vorort: e.plaetze_vorort ? Math.max(0, e.plaetze_vorort - nv) : null, preis_vorort: e.preis_vorort || 0, vorab_vorort: !!e.zahl_vorort,
+  beschreibung: e.beschreibung, sprache: e.sprache });
 async function evAnzahl(env, id) { return (await env.AUTOREN.list({ prefix: "evan:" + id + ":" })).keys.length; }
+async function evAnzahlVo(env, id) { return (await env.AUTOREN.list({ prefix: "evvo:" + id + ":" })).keys.length; }
+const euro = c => (c / 100).toFixed(2).replace(".", ",") + " €";
+const evZeit = e => new Date(e.datum).toLocaleString("de-DE", { timeZone: "Europe/Berlin", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
+/* Bestätigung nach Anmeldung oder Zahlung: online mit Zoom-Link, vor Ort mit Adresse */
+async function evBestaetigen(env, e, typ, a) {
+  const wo = e.cafe ? " (" + e.cafe + ")" : "";
+  if (typ === "vo") {
+    const zahl = e.preis_vorort ? (a.bezahlt ? "Ihr Eintritt von " + euro(e.preis_vorort) + " ist bezahlt." : "Der Eintritt von " + euro(e.preis_vorort) + " wird vor Ort bezahlt.") : "Der Eintritt ist frei.";
+    return mail(env, a.email, a.name, "Ihr Platz: " + e.titel, ["Hallo " + a.name + ",", "Ihr Platz für „" + e.titel + "“" + wo + " am " + evZeit(e) + " Uhr ist reserviert.", (e.adresse ? "Adresse: " + e.adresse + ". " : "") + zahl, "Sie können doch nicht kommen? Antworten Sie einfach auf diese Mail – dann geben wir Ihren Platz frei."]);
+  }
+  return mail(env, a.email, a.name, "Ihre Anmeldung: " + e.titel, ["Hallo " + a.name + ",", "Sie sind " + (a.bezahlt ? "angemeldet, Ihr Ticket ist bezahlt" : "angemeldet") + " für „" + e.titel + "“" + wo + " am " + evZeit(e) + " Uhr (deutsche Zeit).", e.art === "lesung" ? "Während der Lesung können Sie auf der Veranstaltungsseite live kommentieren und Fragen stellen." : "Bitte kommen Sie ein paar Minuten früher, damit Kamera und Mikrofon getestet sind.", "Sie möchten doch nicht teilnehmen? Antworten Sie einfach auf diese Mail."], { text: "Zum Zoom-Raum", url: e.zoom });
+}
+/* Ticket bezahlt (Stripe-Zahlungslink mit client_reference_id t_<on|vo>_<hash>_<ev-id>) */
+async function evTicketBezahlt(env, ref, o) {
+  const tm = String(ref || "").match(/^t_(on|vo)_([a-f0-9]{20})_(ev-[a-z0-9-]{3,56})$/);
+  if (!tm) return null;
+  const [, typ, h, id] = tm, e = await env.AUTOREN.get("ev:" + id, "json");
+  if (!e) return "kein_event";
+  const key = (typ === "vo" ? "evvo:" : "evan:") + id + ":" + h;
+  const c = o.customer_details || {};
+  const a = (await env.AUTOREN.get(key, "json")) || { name: S(c.name, 80) || "Gast", email: S(c.email, 120).toLowerCase(), datum: new Date().toISOString() };
+  if (a.bezahlt) return "doppelt";
+  a.bezahlt = true; a.betrag = o.amount_total || 0; a.bezahlt_am = new Date().toISOString();
+  const ende = Date.parse(e.datum) + (e.dauer || 90) * 60e3;
+  await env.AUTOREN.put(key, JSON.stringify(a), { expirationTtl: Math.max(3600, Math.round((ende - Date.now()) / 1000) + 60 * 60 * 24 * 7) });
+  await evBestaetigen(env, e, typ, a);
+  return "ticket";
+}
 async function werkFenster(env, id) {
   if (id.startsWith("ev-")) {
     const e = await env.AUTOREN.get("ev:" + id, "json");
@@ -460,7 +493,7 @@ export default {
         for (const k of (await env.AUTOREN.list({ prefix: "ev:" })).keys) {
           const e = await env.AUTOREN.get(k.name, "json");
           if (!e || Date.parse(e.datum) + ((e.dauer || 90) + 60) * 60e3 < Date.now()) continue;
-          out.push(evOeffentlich(e, await evAnzahl(env, e.id)));
+          out.push(evOeffentlich(e, await evAnzahl(env, e.id), await evAnzahlVo(env, e.id)));
         }
         out.sort((a, b) => String(a.datum).localeCompare(String(b.datum)));
         return json(req, { events: out }, 200, { "Cache-Control": "public, max-age=30" });
@@ -476,19 +509,29 @@ export default {
         if (!e) return fehler(req, 404, "id", "Veranstaltung unbekannt.");
         const ende = Date.parse(e.datum) + (e.dauer || 90) * 60e3;
         if (Date.now() > ende) return fehler(req, 403, "vorbei", "Die Veranstaltung ist vorbei.");
-        const key = "evan:" + id + ":" + (await sha(email)).slice(0, 20), schon = await env.AUTOREN.get(key);
+        const typ = b.teilnahme === "vorort" || !evOnline(e) ? "vo" : "on";
+        if (typ === "vo" && !e.plaetze_vorort) return fehler(req, 400, "vorort", "Für diese Veranstaltung gibt es keine Plätze vor Ort.");
+        const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(email)))].map(x => x.toString(16).padStart(2, "0")).join("").slice(0, 20), key = (typ === "vo" ? "evvo:" : "evan:") + id + ":" + h;
+        const preis = typ === "vo" ? (e.preis_vorort || 0) : (e.preis_online || 0), link = typ === "vo" ? e.zahl_vorort : e.zahl_online, vorab = !!(preis && link);
+        const zahlUrl = () => link + (link.includes("?") ? "&" : "?") + "client_reference_id=t_" + typ + "_" + h + "_" + id + "&prefilled_email=" + encodeURIComponent(email);
+        const schon = await env.AUTOREN.get(key, "json");
+        const kap = typ === "vo" ? e.plaetze_vorort : e.plaetze, zahl = async () => typ === "vo" ? evAnzahlVo(env, id) : evAnzahl(env, id);
         if (!schon) {
           const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "evrl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
           const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
           if (n >= 6) return fehler(req, 429, "zu_oft", "Zu viele Anmeldungen.");
-          if (e.plaetze && (await evAnzahl(env, id)) >= e.plaetze) return fehler(req, 409, "voll", "Leider ausgebucht.");
-          const ttl = Math.max(3600, Math.round((ende - Date.now()) / 1000) + 60 * 60 * 24 * 7);
-          await env.AUTOREN.put(key, JSON.stringify({ name, email, datum: new Date().toISOString() }), { expirationTtl: ttl });
+          if (kap && (await zahl()) >= kap) return fehler(req, 409, "voll", "Leider ausgebucht.");
+          // unbezahlte Tickets halten den Platz nur 2 Stunden
+          const ttl = vorab ? 2 * 3600 : Math.max(3600, Math.round((ende - Date.now()) / 1000) + 60 * 60 * 24 * 7);
+          const a = { name, email, datum: new Date().toISOString(), bezahlt: false };
+          await env.AUTOREN.put(key, JSON.stringify(a), { expirationTtl: ttl });
           await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
-          const zeit = new Date(e.datum).toLocaleString("de-DE", { timeZone: "Europe/Berlin", weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
-          await mail(env, email, name, "Ihre Anmeldung: " + e.titel, ["Hallo " + name + ",", "Sie sind angemeldet für „" + e.titel + "“" + (e.cafe ? " (" + e.cafe + ")" : "") + " am " + zeit + " Uhr (deutsche Zeit).", e.art === "lesung" ? "Während der Lesung können Sie auf der Veranstaltungsseite live kommentieren und Fragen stellen." : "Bitte kommen Sie ein paar Minuten früher, damit Kamera und Mikrofon getestet sind.", "Sie möchten doch nicht teilnehmen? Antworten Sie einfach auf diese Mail – dann geben wir Ihren Platz frei."], { text: "Zum Zoom-Raum", url: e.zoom });
+          if (!vorab) await evBestaetigen(env, e, typ, a);
         }
-        return json(req, { ok: true, zoom: e.zoom, frei: e.plaetze ? Math.max(0, e.plaetze - (await evAnzahl(env, id))) : null }, schon ? 200 : 201);
+        const frei = kap ? Math.max(0, kap - (await zahl())) : null;
+        if (vorab && !(schon && schon.bezahlt)) return json(req, { ok: true, zahlen: zahlUrl(), preis, frei }, schon ? 200 : 201);
+        if (typ === "vo") return json(req, { ok: true, vorort: true, adresse: e.adresse || "", preis, bezahlt: !!(schon && schon.bezahlt), frei }, schon ? 200 : 201);
+        return json(req, { ok: true, zoom: e.zoom, frei }, schon ? 200 : 201);
       }
 
       if (req.method === "GET" && p === "/werke") return json(req, { werke: await werkeVeroeffentlicht(env) }, 200, { "Cache-Control": "public, max-age=60" });
@@ -725,8 +768,10 @@ export default {
           for (const k of (await env.AUTOREN.list({ prefix: "ev:" })).keys) {
             const e = await env.AUTOREN.get(k.name, "json"); if (!e) continue;
             const an = [];
-            for (const a of (await env.AUTOREN.list({ prefix: "evan:" + e.id + ":" })).keys) { const x = await env.AUTOREN.get(a.name, "json"); if (x) an.push(x); }
-            out.push({ ...e, anmeldungen: an });
+            for (const a of (await env.AUTOREN.list({ prefix: "evan:" + e.id + ":" })).keys) { const x = await env.AUTOREN.get(a.name, "json"); if (x) an.push({ ...x, typ: "on", h: a.name.split(":").pop() }); }
+            const vo = [];
+            for (const a of (await env.AUTOREN.list({ prefix: "evvo:" + e.id + ":" })).keys) { const x = await env.AUTOREN.get(a.name, "json"); if (x) vo.push({ ...x, typ: "vo", h: a.name.split(":").pop() }); }
+            out.push({ ...e, anmeldungen: an, vorort: vo });
           }
           out.sort((a, b) => String(a.datum).localeCompare(String(b.datum)));
           return json(req, { events: out });
@@ -735,16 +780,31 @@ export default {
           const b = await req.json().catch(() => ({}));
           const titel = S(b.titel, 160), datum = S(b.datum, 40), zoom = S(b.zoom, 400);
           if (!titel || isNaN(Date.parse(datum))) return fehler(req, 400, "daten", "Titel und Datum fehlen.");
-          if (!/^https:\/\/([a-z0-9-]+\.)*zoom\.(us|com)\//i.test(zoom)) return fehler(req, 400, "zoom", "Bitte einen Zoom-Link (https://…zoom.us/…) angeben.");
+          const vplaetze = Math.max(0, Math.min(500, parseInt(b.plaetze_vorort, 10) || 0));
+          if (zoom && !/^https:\/\/([a-z0-9-]+\.)*zoom\.(us|com)\//i.test(zoom)) return fehler(req, 400, "zoom", "Bitte einen Zoom-Link (https://…zoom.us/…) angeben.");
+          if (!zoom && !vplaetze) return fehler(req, 400, "zoom", "Bitte einen Zoom-Link oder Plätze vor Ort angeben.");
+          const cent = v => Math.max(0, Math.min(50000, Math.round(parseFloat(String(v || "0").replace(",", ".")) * 100) || 0));
+          const zl = v => { const u = S(v, 300); return /^https:\/\/(buy\.stripe\.com|checkout\.stripe\.com)\//i.test(u) ? u : ""; };
+          const preis_online = zoom ? cent(b.preis_online) : 0, preis_vorort = vplaetze ? cent(b.preis_vorort) : 0, zahl_online = preis_online ? zl(b.zahl_online) : "", zahl_vorort = preis_vorort ? zl(b.zahl_vorort) : "";
+          if (preis_online && !zahl_online) return fehler(req, 400, "zahlung", "Für ein bezahltes Online-Ticket bitte einen Stripe-Zahlungslink (https://buy.stripe.com/…) angeben.");
+          if ((b.zahl_online && !zl(b.zahl_online)) || (b.zahl_vorort && !zl(b.zahl_vorort))) return fehler(req, 400, "zahlung", "Zahlungslinks bitte von Stripe (https://buy.stripe.com/…).");
           const id = /^ev-[a-z0-9-]{3,56}$/.test(b.id || "") ? b.id : "ev-" + datum.slice(0, 10) + "-" + titel.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
-          const e = { id, titel, datum: new Date(datum).toISOString(), dauer: Math.max(15, Math.min(600, parseInt(b.dauer, 10) || 90)), cafe: S(b.cafe, 120), ort: S(b.ort, 120), land: /^[A-Z]{2}$/.test(b.land || "") ? b.land : "", art: b.art === "lesung" ? "lesung" : "runde", plaetze: b.art === "lesung" ? (parseInt(b.plaetze, 10) || 0) : Math.max(1, Math.min(100, parseInt(b.plaetze, 10) || 20)), zoom, beschreibung: S(b.beschreibung, 1200), sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de" };
+          const e = { id, titel, datum: new Date(datum).toISOString(), dauer: Math.max(15, Math.min(600, parseInt(b.dauer, 10) || 90)), cafe: S(b.cafe, 120), ort: S(b.ort, 120), land: /^[A-Z]{2}$/.test(b.land || "") ? b.land : "", art: b.art === "lesung" ? "lesung" : "runde", plaetze: b.art === "lesung" ? (parseInt(b.plaetze, 10) || 0) : Math.max(1, Math.min(100, parseInt(b.plaetze, 10) || 20)), zoom, plaetze_vorort: vplaetze, adresse: S(b.adresse, 160), preis_online, preis_vorort, zahl_online, zahl_vorort, beschreibung: S(b.beschreibung, 1200), sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de" };
           await env.AUTOREN.put("ev:" + id, JSON.stringify(e), { expirationTtl: Math.max(3600, Math.round((Date.parse(e.datum) - Date.now()) / 1000) + 60 * 60 * 24 * 30) });
           return json(req, { ok: true, event: e });
         }
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/event\/(ev-[a-z0-9-]{3,56})$/))) {
           await env.AUTOREN.delete("ev:" + m[1]);
           for (const a of (await env.AUTOREN.list({ prefix: "evan:" + m[1] + ":" })).keys) await env.AUTOREN.delete(a.name);
+          for (const a of (await env.AUTOREN.list({ prefix: "evvo:" + m[1] + ":" })).keys) await env.AUTOREN.delete(a.name);
           return json(req, { ok: true });
+        }
+        /* Zahlung von Hand bestätigen (z. B. Überweisung oder Webhook nicht eingerichtet) */
+        if (req.method === "POST" && (m = p.match(/^\/admin\/event\/(ev-[a-z0-9-]{3,56})\/bezahlt$/))) {
+          const b = await req.json().catch(() => ({}));
+          if (!/^(on|vo)$/.test(b.typ || "") || !/^[a-f0-9]{20}$/.test(b.h || "")) return fehler(req, 400, "daten", "Unbekannt.");
+          const r2 = await evTicketBezahlt(env, "t_" + b.typ + "_" + b.h + "_" + m[1], {});
+          return r2 === "ticket" || r2 === "doppelt" ? json(req, { ok: true }) : fehler(req, 404, "weg", "Nicht gefunden.");
         }
         if (req.method === "GET" && p === "/admin/einreichungen") {
           const out = [];

@@ -178,9 +178,12 @@ def daten(Q, L, land, url, ev=None):
         except Exception:
             continue
         seite = S + "veranstaltung.html?id=" + e["id"]
+        on, vo = e.get("online", True) is not False, bool(e.get("vorort"))
         x = {"@type": "Event", "name": e["titel"], "startDate": e["datum"], "endDate": ende, "eventStatus": "https://schema.org/EventScheduled",
-             "eventAttendanceMode": "https://schema.org/OnlineEventAttendanceMode", "url": seite, "location": {"@type": "VirtualLocation", "url": seite},
-             "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": 0, "priceCurrency": "EUR", "availability": "https://schema.org/InStock" if (not e.get("plaetze") or e.get("frei")) else "https://schema.org/SoldOut", "url": seite},
+             "eventAttendanceMode": "https://schema.org/" + ("Mixed" if (on and vo) else "Offline" if vo else "Online") + "EventAttendanceMode", "url": seite,
+             "location": [l for l in ({"@type": "VirtualLocation", "url": seite} if on else None, {"@type": "Place", "name": e.get("cafe") or e.get("ort") or "Café", "address": e.get("adresse") or e.get("ort") or ""} if vo else None) if l],
+             "isAccessibleForFree": not (e.get("preis_online") or e.get("preis_vorort")),
+             "offers": {"@type": "Offer", "price": ((e.get("preis_online") if on else e.get("preis_vorort")) or 0) / 100, "priceCurrency": "EUR", "availability": "https://schema.org/InStock" if ((not e.get("plaetze") or e.get("frei")) if on else e.get("frei_vorort")) else "https://schema.org/SoldOut", "url": seite},
              "organizer": {"@type": "Organization", "name": e.get("cafe") or "Lesezeichen", "url": S}}
         if e.get("beschreibung"):
             x["description"] = e["beschreibung"]
