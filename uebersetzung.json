@@ -2,6 +2,16 @@
 "stand": "2026-12-28",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News": {
+"de": "„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News",
+"en": "\"Gauckeltasche\": A Baroque Word for the Age of Fake News",
+"it": "\"Gauckeltasche\": una parola barocca per l'era delle fake news",
+"fr": "« Gauckeltasche » : un mot baroque pour l'ère des fake news",
+"es": "\"Gauckeltasche\": una palabra barroca para la era de las fake news",
+"da": "\"Gauckeltasche\": Et barokord for fake news-tiden",
+"sv": "\"Gauckeltasche\": Ett barockord för fake news-eran",
+"no": "\"Gauckeltasche\": Et barokkord for fake news-tiden"
+},
 "Ist Ebenezer eine gute Verfilmung? Dickens' Weihnachtsgeschichte im Wandel": {
 "de": "Ist Ebenezer eine gute Verfilmung? Dickens' Weihnachtsgeschichte im Wandel",
 "en": "Is Ebenezer a good adaptation? Dickens' A Christmas Carol through the years",
@@ -12,15 +22,275 @@
 "sv": "Är Ebenezer en bra filmatisering? Dickens' En julsaga genom tiderna",
 "no": "Er Ebenezer en god filmatisering? Dickens' Et juleeventyr i endring"
 },
-"Horten, Lokal forfatter | Fra Horten til Slottet: – Fikk prinsesse Märtha Louise på fanget": {
-"de": "Horten, lokaler Autor | Von Horten zum Schloss: – Hatte Prinzessin Märtha Louise auf dem Schoß",
-"en": "Horten, local author | From Horten to the Palace: – Had Princess Märtha Louise on his lap",
-"it": "Horten, autore locale | Da Horten al Palazzo: – Ha avuto la principessa Märtha Louise in grembo",
-"fr": "Horten, auteur local | De Horten au Palais : – Il a eu la princesse Märtha Louise sur ses genoux",
-"es": "Horten, autor local | De Horten al Palacio: – Tuvo a la princesa Märtha Louise en su regazo",
-"da": "Horten, Lokal forfatter | Fra Horten til Slottet: – Fikk prinsesse Märtha Louise på fanget",
-"sv": "Horten, lokal författare | Från Horten till slottet: – Fick prinsessan Märtha Louise i knät",
-"no": "Horten, Lokal forfatter | Fra Horten til Slottet: – Fikk prinsesse Märtha Louise på fanget"
+"Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag": {
+"de": "Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag",
+"en": "Burgpreppach: A Life Between Cash Register, Love and Literature: Vera Müller Celebrates Her 90th Birthday",
+"it": "Burgpreppach: una vita tra registratore di cassa, amore e letteratura: Vera Müller festeggia i 90 anni",
+"fr": "Burgpreppach : une vie entre tiroir-caisse, amour et littérature : Vera Müller fête ses 90 ans",
+"es": "Burgpreppach: una vida entre la caja registradora, el amor y la literatura: Vera Müller celebra su 90 cumpleaños",
+"da": "Burgpreppach: Et liv mellem kasseapparat, kærlighed og litteratur: Vera Müller fejrer sin 90-års fødselsdag",
+"sv": "Burgpreppach: Ett liv mellan kassaapparat, kärlek och litteratur: Vera Müller firar sin 90-årsdag",
+"no": "Burgpreppach: Et liv mellom kasseapparat, kjærlighet og litteratur: Vera Müller feirer sin 90-årsdag"
+},
+"Analyse: Zensur der Literatur und politische Vereinnahmung der Musik": {
+"de": "Analyse: Zensur der Literatur und politische Vereinnahmung der Musik",
+"en": "Analysis: The Censorship of Literature and the Political Co-optation of Music",
+"it": "Analisi: la censura della letteratura e la strumentalizzazione politica della musica",
+"fr": "Analyse : la censure de la littérature et la récupération politique de la musique",
+"es": "Análisis: la censura de la literatura y la apropiación política de la música",
+"da": "Analyse: Censur af litteraturen og politisk tilegnelse af musikken",
+"sv": "Analys: Censur av litteraturen och politisk kapning av musiken",
+"no": "Analyse: Sensur av litteraturen og politisk overtakelse av musikken"
+},
+"Schriftsteller Burkhard Spinnen wird 70 Jahre alt": {
+"de": "Schriftsteller Burkhard Spinnen wird 70 Jahre alt",
+"en": "Writer Burkhard Spinnen Turns 70",
+"it": "Lo scrittore Burkhard Spinnen compie 70 anni",
+"fr": "L'écrivain Burkhard Spinnen fête ses 70 ans",
+"es": "El escritor Burkhard Spinnen cumple 70 años",
+"da": "Forfatteren Burkhard Spinnen fylder 70 år",
+"sv": "Författaren Burkhard Spinnen fyller 70 år",
+"no": "Forfatteren Burkhard Spinnen fyller 70 år"
+},
+"Lesung: \"Die Flucht\" und andere Prosa von Rainer Maria Rilke": {
+"de": "Lesung: \"Die Flucht\" und andere Prosa von Rainer Maria Rilke",
+"en": "Reading: \"Die Flucht\" and Other Prose by Rainer Maria Rilke",
+"it": "Lettura: \"Die Flucht\" e altra prosa di Rainer Maria Rilke",
+"fr": "Lecture : « Die Flucht » et d'autres textes en prose de Rainer Maria Rilke",
+"es": "Lectura: \"Die Flucht\" y otras prosas de Rainer Maria Rilke",
+"da": "Oplæsning: \"Die Flucht\" og anden prosa af Rainer Maria Rilke",
+"sv": "Uppläsning: \"Die Flucht\" och annan prosa av Rainer Maria Rilke",
+"no": "Opplesning: \"Die Flucht\" og annen prosa av Rainer Maria Rilke"
+},
+"China legt Entwurf für umfassendes KI-Gesetz zur ersten Lesung vor": {
+"de": "China legt Entwurf für umfassendes KI-Gesetz zur ersten Lesung vor",
+"en": "China Submits Draft of Comprehensive AI Law for First Reading",
+"it": "La Cina presenta in prima lettura la bozza di una legge generale sull'IA",
+"fr": "La Chine soumet à une première lecture un projet de loi complète sur l'IA",
+"es": "China presenta el proyecto de una ley integral de IA para su primera lectura",
+"da": "Kina fremlægger udkast til omfattende AI-lov til første behandling",
+"sv": "Kina lägger fram utkast till en heltäckande AI-lag för första behandling",
+"no": "Kina legger fram utkast til en omfattende KI-lov til første behandling"
+},
+"Tim Winton, lo scrittore che dimenticò Cloudstreet su un autobus a Roma": {
+"de": "Tim Winton, der Schriftsteller, der Cloudstreet in einem Bus in Rom vergaß",
+"en": "Tim Winton, the writer who left Cloudstreet on a bus in Rome",
+"it": "Tim Winton, lo scrittore che dimenticò Cloudstreet su un autobus a Roma",
+"fr": "Tim Winton, l’écrivain qui oublia Cloudstreet dans un bus à Rome",
+"es": "Tim Winton, el escritor que olvidó Cloudstreet en un autobús en Roma",
+"da": "Tim Winton, forfatteren der glemte Cloudstreet i en bus i Rom",
+"sv": "Tim Winton, författaren som glömde Cloudstreet på en buss i Rom",
+"no": "Tim Winton, forfatteren som glemte Cloudstreet på en buss i Roma"
+},
+"Addio a Laura Costa Damarco, scrittrice e insegnante": {
+"de": "Abschied von Laura Costa Damarco, Schriftstellerin und Lehrerin",
+"en": "Farewell to Laura Costa Damarco, writer and teacher",
+"it": "Addio a Laura Costa Damarco, scrittrice e insegnante",
+"fr": "Adieu à Laura Costa Damarco, écrivaine et enseignante",
+"es": "Adiós a Laura Costa Damarco, escritora y docente",
+"da": "Farvel til Laura Costa Damarco, forfatter og lærer",
+"sv": "Farväl till Laura Costa Damarco, författare och lärare",
+"no": "Farvel til Laura Costa Damarco, forfatter og lærer"
+},
+"La letteratura, e la Bibbia, ci invitano alla speranza. Una rilettura per il nuovo anno": {
+"de": "Die Literatur und die Bibel laden uns zur Hoffnung ein. Eine Neulektüre zum neuen Jahr",
+"en": "Literature, and the Bible, invite us to hope. A rereading for the new year",
+"it": "La letteratura, e la Bibbia, ci invitano alla speranza. Una rilettura per il nuovo anno",
+"fr": "La littérature, et la Bible, nous invitent à l’espérance. Une relecture pour la nouvelle année",
+"es": "La literatura, y la Biblia, nos invitan a la esperanza. Una relectura para el nuevo año",
+"da": "Litteraturen og Bibelen inviterer os til håb. En genlæsning til det nye år",
+"sv": "Litteraturen, och Bibeln, bjuder in oss till hopp. En omläsning inför det nya året",
+"no": "Litteraturen, og Bibelen, inviterer oss til håp. En gjenlesning for det nye året"
+},
+"Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide": {
+"de": "In Mexiko wurde ein Schriftsteller festgenommen, nachdem einer seiner Vampirromane einen Femizid inspiriert haben soll",
+"en": "In Mexico, a writer arrested after one of his vampire novels allegedly inspired a femicide",
+"it": "In Messico arrestato uno scrittore dopo che uno dei suoi romanzi di vampiri avrebbe ispirato un femminicidio",
+"fr": "Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide",
+"es": "En México, detienen a un escritor después de que una de sus novelas de vampiros inspirara un feminicidio",
+"da": "I Mexico er en forfatter blevet anholdt, efter at en af hans vampyrromaner angiveligt har inspireret et kvindedrab",
+"sv": "I Mexiko har en författare gripits efter att en av hans vampyrromaner påstås ha inspirerat till ett kvinnomord",
+"no": "I Mexico er en forfatter arrestert etter at en av vampyrromanene hans angivelig skal ha inspirert til et kvinnedrap"
+},
+"35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.": {
+"de": "35 Werke wurden mit dem 5. Literatur- und Kunstpreis von Lai Chau ausgezeichnet.",
+"en": "35 works won the 5th Lai Chau Literary and Artistic Prize.",
+"it": "35 opere hanno vinto la 5ª edizione del premio letterario e artistico di Lai Chau.",
+"fr": "35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.",
+"es": "35 obras han ganado el 5.º premio literario y artístico de Lai Chau.",
+"da": "35 værker har vundet den 5. litteratur- og kunstpris i Lai Chau.",
+"sv": "35 verk har vunnit det femte litteratur- och konstpriset i Lai Chau.",
+"no": "35 verk har vunnet den 5. litteratur- og kunstprisen i Lai Chau."
+},
+"VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles": {
+"de": "VIDEO - Champagner, der von Balzac am häufigsten erwähnte Wein: Eine Ausstellung zeichnet die Verbindung zwischen dem Schriftsteller und den Weinbergen nach",
+"en": "VIDEO - Champagne, the wine most often cited by Balzac: an exhibition traces the link between the writer and the vineyards",
+"it": "VIDEO - Lo champagne, il vino più citato da Balzac: una mostra ripercorre il legame tra lo scrittore e i vigneti",
+"fr": "VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles",
+"es": "VÍDEO - El champán, el vino más citado por Balzac: una exposición recorre el vínculo entre el escritor y los viñedos",
+"da": "VIDEO - Champagne, den vin Balzac oftest nævner: En udstilling følger forbindelsen mellem forfatteren og vinmarkerne",
+"sv": "VIDEO - Champagne, vinet som Balzac oftast nämner: en utställning skildrar kopplingen mellan författaren och vinodlingarna",
+"no": "VIDEO - Champagne, vinen Balzac oftest nevner: En utstilling følger forbindelsen mellom forfatteren og vinmarkene"
+},
+"Sire Gauvain : les quatre poèmes du manuscrit réunis en français": {
+"de": "Sir Gawain: Die vier Gedichte der Handschrift erstmals vereint auf Französisch",
+"en": "Sir Gawain: the four poems of the manuscript brought together in French",
+"it": "Sir Gawain: le quattro poesie del manoscritto riunite in francese",
+"fr": "Sire Gauvain : les quatre poèmes du manuscrit réunis en français",
+"es": "Sir Gawain: los cuatro poemas del manuscrito reunidos en francés",
+"da": "Sir Gawain: Manuskriptets fire digte samlet på fransk",
+"sv": "Sir Gawain: manuskriptets fyra dikter samlade på franska",
+"no": "Sir Gawain: Manuskriptets fire dikt samlet på fransk"
+},
+"Piedad Bonnett une poesía y dibujo en 'La voz de las cosas' para reivindicar el valor de los objetos y el paso del tiempo": {
+"de": "Piedad Bonnett verbindet in 'La voz de las cosas' Poesie und Zeichnung, um den Wert der Dinge und das Vergehen der Zeit zu würdigen",
+"en": "Piedad Bonnett combines poetry and drawing in 'La voz de las cosas' to vindicate the value of objects and the passage of time",
+"it": "Piedad Bonnett unisce poesia e disegno in 'La voz de las cosas' per rivendicare il valore degli oggetti e il passare del tempo",
+"fr": "Piedad Bonnett associe poésie et dessin dans 'La voz de las cosas' pour revendiquer la valeur des objets et le passage du temps",
+"es": "Piedad Bonnett une poesía y dibujo en 'La voz de las cosas' para reivindicar el valor de los objetos y el paso del tiempo",
+"da": "Piedad Bonnett forener poesi og tegning i 'La voz de las cosas' for at hævde genstandenes værdi og tidens gang",
+"sv": "Piedad Bonnett förenar poesi och teckning i 'La voz de las cosas' för att hävda föremålens värde och tidens gång",
+"no": "Piedad Bonnett forener poesi og tegning i 'La voz de las cosas' for å hevde gjenstandenes verdi og tidens gang"
+},
+"Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.": {
+"de": "Eduardo Mendoza, Schriftsteller: «Es hat mir unglaublich gut gefallen. Eine Parade von Figuren, die mir sehr ans Herz gewachsen und längst verschwunden sind.",
+"en": "Eduardo Mendoza, writer: «I loved it enormously. A parade of characters who are very dear to me and who are now long gone.",
+"it": "Eduardo Mendoza, scrittore: «Mi è piaciuto da morire. Una sfilata di personaggi per me molto cari e ormai scomparsi.",
+"fr": "Eduardo Mendoza, écrivain : «J'ai énormément aimé. Un défilé de personnages pour moi très attachants et aujourd'hui disparus.",
+"es": "Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.",
+"da": "Eduardo Mendoza, forfatter: «Jeg har holdt umådelig meget af den. En parade af personer, der er mig meget kære, og som for længst er forsvundet.",
+"sv": "Eduardo Mendoza, författare: «Jag älskade den. En parad av gestalter som är mig mycket kära och som sedan länge är borta.",
+"no": "Eduardo Mendoza, forfatter: «Jeg likte den veldig godt. En parade av personer som er meg svært kjære, og som for lengst er borte."
+},
+"A 55 años del Nobel de Pablo Neruda, Chile le dedica un sello postal": {
+"de": "55 Jahre nach dem Nobelpreis für Pablo Neruda widmet Chile ihm eine Briefmarke",
+"en": "55 years after Pablo Neruda's Nobel Prize, Chile dedicates a postage stamp to him",
+"it": "A 55 anni dal Nobel di Pablo Neruda, il Cile gli dedica un francobollo",
+"fr": "55 ans après le prix Nobel de Pablo Neruda, le Chili lui consacre un timbre-poste",
+"es": "A 55 años del Nobel de Pablo Neruda, Chile le dedica un sello postal",
+"da": "55 år efter Pablo Nerudas Nobelpris dedikerer Chile et frimærke til ham",
+"sv": "55 år efter Pablo Nerudas Nobelpris hyllar Chile honom med ett frimärke",
+"no": "55 år etter Pablo Nerudas Nobelpris hedrer Chile ham med et frimerke"
+},
+"Alba Carreres, periodista y escritora, sobre las bromas que hacen daño a nuestros hijos: \"Hay que pedir perdón y tomar nota\"": {
+"de": "Alba Carreres, Journalistin und Schriftstellerin, über Scherze, die unseren Kindern wehtun: \"Man muss sich entschuldigen und es sich merken\"",
+"en": "Alba Carreres, journalist and writer, on jokes that hurt our children: \"You have to apologise and take note\"",
+"it": "Alba Carreres, giornalista e scrittrice, sugli scherzi che fanno male ai nostri figli: \"Bisogna chiedere scusa e prenderne nota\"",
+"fr": "Alba Carreres, journaliste et écrivaine, sur les blagues qui blessent nos enfants : \"Il faut demander pardon et en prendre note\"",
+"es": "Alba Carreres, periodista y escritora, sobre las bromas que hacen daño a nuestros hijos: \"Hay que pedir perdón y tomar nota\"",
+"da": "Alba Carreres, journalist og forfatter, om de vittigheder, der gør vores børn ondt: \"Man må bede om undskyldning og tage ved lære\"",
+"sv": "Alba Carreres, journalist och författare, om skämt som sårar våra barn: \"Man måste be om förlåtelse och ta det till sig\"",
+"no": "Alba Carreres, journalist og forfatter, om vitser som sårer barna våre: \"Man må be om unnskyldning og ta det til seg\""
+},
+"USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke": {
+"de": "USA-Experte Jan Arild Snoen über einen Angriff auf Kuba: „Trump will Stärke zeigen“",
+"en": "US expert Jan Arild Snoen on an attack on Cuba: “Trump wants to show strength”",
+"it": "L'esperto di Stati Uniti Jan Arild Snoen su un attacco a Cuba: «Trump vuole mostrare la sua forza»",
+"fr": "L'expert des États-Unis Jan Arild Snoen à propos d'une attaque contre Cuba : « Trump veut montrer sa force »",
+"es": "El experto en EE. UU. Jan Arild Snoen sobre un ataque a Cuba: «Trump quiere mostrar fuerza»",
+"da": "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke",
+"sv": "USA-experten Jan Arild Snoen om ett angrepp mot Kuba: – Trump vill visa styrka",
+"no": "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke"
+},
+"Opptaksprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruke materialer utenfor lærebøker, matematikk vil gi 3 poeng til geometri.": {
+"de": "Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt 2027: Literatur greift auf Materialien außerhalb der Lehrbücher zurück, Mathematik vergibt 3 Punkte für Geometrie.",
+"en": "Grade 10 entrance exam in Ho Chi Minh City in 2027: Literature will use material from outside the textbooks, and mathematics will award 3 points for geometry.",
+"it": "Esame di ammissione alla classe 10 a Ho Chi Minh City nel 2027: letteratura userà materiali esterni ai libri di testo, matematica assegnerà 3 punti alla geometria.",
+"fr": "Concours d'entrée en classe de 10e à Hô Chi Minh-Ville en 2027 : la littérature utilisera des documents extérieurs aux manuels, les mathématiques accorderont 3 points à la géométrie.",
+"es": "Examen de ingreso a 10.º grado en Ciudad Ho Chi Minh en 2027: literatura usará materiales ajenos a los libros de texto y matemáticas otorgará 3 puntos a la geometría.",
+"da": "Optagelsesprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruge materialer uden for lærebøger, matematik vil give 3 point til geometri.",
+"sv": "Antagningsprov till årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböckerna, matematik kommer att ge 3 poäng till geometri.",
+"no": "Opptaksprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruke materialer utenfor lærebøker, matematikk vil gi 3 poeng til geometri."
+},
+"Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen.": {
+"de": "Ho-Chi-Minh-Stadt, Aufnahmeprüfung für die 10. Klasse: Die Kandidaten legen eine 150-minütige spezialisierte Fachprüfung ab.",
+"en": "Ho Chi Minh City, Grade 10 entrance exam: Candidates take a 150-minute specialized subject exam.",
+"it": "Ho Chi Minh City, esame di ammissione alla classe 10: i candidati sostengono un esame specialistico di 150 minuti.",
+"fr": "Hô Chi Minh-Ville, concours d'entrée en classe de 10e : les candidats passent une épreuve spécialisée de 150 minutes.",
+"es": "Ciudad Ho Chi Minh, examen de ingreso a 10.º grado: los candidatos realizan un examen de materia especializada de 150 minutos.",
+"da": "Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen.",
+"sv": "Ho Chi Minh-staden, antagningsprov till årskurs 10: Kandidaterna skriver ett 150 minuter långt specialiserat ämnesprov.",
+"no": "Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen."
+},
+"Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk.": {
+"de": "Ho-Chi-Minh-Stadt gibt die Prüfungsstruktur für die 10. Klasse 2027 in Mathematik, Literatur und Englisch bekannt.",
+"en": "Ho Chi Minh City announces the 2027 Grade 10 exam structure for mathematics, literature and English.",
+"it": "Ho Chi Minh City annuncia la struttura dell'esame per la classe 10 del 2027 in matematica, letteratura e inglese.",
+"fr": "Hô Chi Minh-Ville dévoile la structure de l'examen d'entrée en classe de 10e en 2027 pour les mathématiques, la littérature et l'anglais.",
+"es": "Ciudad Ho Chi Minh anuncia la estructura del examen de 10.º grado de 2027 para matemáticas, literatura e inglés.",
+"da": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk.",
+"sv": "Ho Chi Minh-staden presenterar provstrukturen för årskurs 10 år 2027 i matematik, litteratur och engelska.",
+"no": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk."
+},
+"Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?": {
+"de": "Versteckte Details im ersten Harry-Potter-Buch, 2026: Wird Autorin J.K. Rowling auftauchen?",
+"en": "Hidden details in the first Harry Potter book, 2026: Will author J.K. Rowling appear?",
+"it": "Dettagli nascosti nel primo libro di Harry Potter, 2026: apparirà l'autrice J.K. Rowling?",
+"fr": "Détails cachés dans le premier livre Harry Potter, 2026 : l'autrice J.K. Rowling va-t-elle faire une apparition ?",
+"es": "Detalles ocultos en el primer libro de Harry Potter, 2026: ¿aparecerá la autora J.K. Rowling?",
+"da": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?",
+"sv": "Dolda detaljer i den första Harry Potter-boken, 2026: Dyker författaren J.K. Rowling upp?",
+"no": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?"
+},
+"Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden": {
+"de": "Harstadinger des Jahres 2026, Kultur | Saß mit seinem Sohn beim Zeichnen, als er die Nachricht erhielt",
+"en": "Harstad Resident of the Year 2026, Culture | Was sitting drawing with his son when he got the news",
+"it": "Harstadese dell'anno 2026, Cultura | Stava disegnando con il figlio quando ha ricevuto la notizia",
+"fr": "Habitant de Harstad de l'année 2026, Culture | Il dessinait avec son fils quand il a appris la nouvelle",
+"es": "Habitante de Harstad del año 2026, Cultura | Estaba dibujando con su hijo cuando recibió la noticia",
+"da": "Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden",
+"sv": "Årets Harstadbo 2026, Kultur | Satt och ritade med sonen när han fick beskedet",
+"no": "Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden"
+},
+"Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago": {
+"de": "Autor enthüllt bizarres nächtliches Ritual mit Donald Trump in Mar-a-Lago",
+"en": "Author reveals bizarre nighttime ritual with Donald Trump at Mar-a-Lago",
+"it": "Un autore rivela uno strano rituale notturno con Donald Trump a Mar-a-Lago",
+"fr": "Un auteur révèle un étrange rituel nocturne avec Donald Trump à Mar-a-Lago",
+"es": "Un autor revela un extraño ritual nocturno con Donald Trump en Mar-a-Lago",
+"da": "Forfatter afslører bizart natligt ritual med Donald Trump på Mar-a-Lago",
+"sv": "Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago",
+"no": "Forfatter avslører bisarrt nattlig ritual med Donald Trump på Mar-a-Lago"
+},
+"Emma Watson har tagit examen – satsar på poesi": {
+"de": "Emma Watson hat ihren Abschluss gemacht – und setzt jetzt auf Poesie",
+"en": "Emma Watson has graduated – and is turning to poetry",
+"it": "Emma Watson si è laureata – ora punta sulla poesia",
+"fr": "Emma Watson a obtenu son diplôme – elle se tourne vers la poésie",
+"es": "Emma Watson se ha graduado y apuesta por la poesía",
+"da": "Emma Watson er blevet færdiguddannet – satser på poesi",
+"sv": "Emma Watson har tagit examen – satsar på poesi",
+"no": "Emma Watson har tatt eksamen – satser på poesi"
+},
+"Inträdesprov för årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböcker, matematik kommer att ge 3 poäng till geometri.": {
+"de": "Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt 2027: Literatur greift auf Material außerhalb der Lehrbücher zurück, Mathematik vergibt 3 Punkte für Geometrie.",
+"en": "Grade 10 entrance exam in Ho Chi Minh City 2027: Literature will use material from outside the textbooks, and mathematics will award 3 points to geometry.",
+"it": "Esame di ammissione alla classe 10 a Ho Chi Minh City 2027: Letteratura utilizzerà materiale esterno ai libri di testo, la matematica assegnerà 3 punti alla geometria.",
+"fr": "Examen d'entrée en classe de 10e à Hô Chi Minh-Ville en 2027 : la littérature utilisera des textes extérieurs aux manuels, les mathématiques attribueront 3 points à la géométrie.",
+"es": "Examen de ingreso a 10.º grado en Ciudad Ho Chi Minh 2027: Literatura utilizará material ajeno a los libros de texto y Matemáticas otorgará 3 puntos a la geometría.",
+"da": "Optagelsesprøve til 10. klasse i Ho Chi Minh-byen 2027: Litteratur vil bruge materiale uden for lærebøgerne, matematik vil give 3 point til geometri.",
+"sv": "Inträdesprov för årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböcker, matematik kommer att ge 3 poäng till geometri.",
+"no": "Opptaksprøve til 10. trinn i Ho Chi Minh-byen 2027: Litteratur vil bruke materiale utenfor lærebøkene, matematikk vil gi 3 poeng til geometri."
+},
+"Författare varnar: Trump kommer att möta sin största mardröm innan han dör": {
+"de": "Autor warnt: Trump wird vor seinem Tod seinem größten Albtraum begegnen",
+"en": "Author warns: Trump will face his greatest nightmare before he dies",
+"it": "L'autore avverte: Trump affronterà il suo peggior incubo prima di morire",
+"fr": "Un auteur avertit : Trump affrontera son plus grand cauchemar avant de mourir",
+"es": "Un autor advierte: Trump se enfrentará a su mayor pesadilla antes de morir",
+"da": "Forfatter advarer: Trump vil møde sit største mareridt, før han dør",
+"sv": "Författare varnar: Trump kommer att möta sin största mardröm innan han dör",
+"no": "Forfatter advarer: Trump kommer til å møte sitt største mareritt før han dør"
+},
+"Al Jasra Club hosts talk by Qatari novelist Abdulaziz Al Sheikh": {
+"de": "Der Al Jasra Club veranstaltet einen Vortrag des katarischen Romanautors Abdulaziz Al Sheikh",
+"en": "Al Jasra Club hosts talk by Qatari novelist Abdulaziz Al Sheikh",
+"it": "L'Al Jasra Club ospita un incontro con il romanziere qatariota Abdulaziz Al Sheikh",
+"fr": "L'Al Jasra Club accueille une conférence du romancier qatari Abdulaziz Al Sheikh",
+"es": "El Al Jasra Club acoge una charla del novelista catarí Abdulaziz Al Sheikh",
+"da": "Al Jasra Club er vært for foredrag af den qatariske romanforfatter Abdulaziz Al Sheikh",
+"sv": "Al Jasra Club står värd för ett samtal med den qatariske romanförfattaren Abdulaziz Al Sheikh",
+"no": "Al Jasra Club er vertskap for foredrag av den qatariske romanforfatteren Abdulaziz Al Sheikh"
 },
 "William Kennedy Obituary (2026) - Averill Park, NY - Albany Times Union": {
 "de": "Nachruf auf William Kennedy (2026) - Averill Park, NY - Albany Times Union",
@@ -32,6 +302,26 @@
 "sv": "Dödsruna över William Kennedy (2026) - Averill Park, NY - Albany Times Union",
 "no": "Nekrolog over William Kennedy (2026) - Averill Park, NY - Albany Times Union"
 },
+"‘Nowhere haunts me quite like the Peak District’ - award-winning novelist Sarah Hilary": {
+"de": "„Kein Ort geht mir so nach wie der Peak District“ – preisgekrönte Schriftstellerin Sarah Hilary",
+"en": "‘Nowhere haunts me quite like the Peak District’ - award-winning novelist Sarah Hilary",
+"it": "«Nessun luogo mi ossessiona quanto il Peak District» – Sarah Hilary, romanziera pluripremiata",
+"fr": "« Aucun endroit ne me hante autant que le Peak District » – la romancière primée Sarah Hilary",
+"es": "«Ningún lugar me obsesiona como el Peak District», afirma la premiada novelista Sarah Hilary",
+"da": "»Intet sted forfølger mig som Peak District« – prisbelønnet forfatter Sarah Hilary",
+"sv": "”Ingen plats förföljer mig som Peak District” – prisbelönta romanförfattaren Sarah Hilary",
+"no": "«Ingen steder hjemsøker meg som Peak District» – prisbelønt romanforfatter Sarah Hilary"
+},
+"2026 Literary Year in Review: These Nine Books Shaped the Year": {
+"de": "Das Literaturjahr 2026 im Rückblick: Diese neun Bücher haben das Jahr geprägt",
+"en": "2026 Literary Year in Review: These Nine Books Shaped the Year",
+"it": "Il bilancio dell'anno letterario 2026: i nove libri che hanno segnato l'anno",
+"fr": "Bilan littéraire 2026 : ces neuf livres qui ont marqué l'année",
+"es": "Balance del año literario 2026: los nueve libros que marcaron el año",
+"da": "Det litterære år 2026 i tilbageblik: Disse ni bøger prægede året",
+"sv": "Litteraturåret 2026 i backspegeln: Dessa nio böcker präglade året",
+"no": "Litteråret 2026 i tilbakeblikk: Disse ni bøkene preget året"
+},
 "Anthony McCarten, the Oscar-nominated screenwriter Germany knows as a novelist": {
 "de": "Anthony McCarten, der für den Oscar nominierte Drehbuchautor, den Deutschland als Romanautor kennt",
 "en": "Anthony McCarten, the Oscar-nominated screenwriter Germany knows as a novelist",
@@ -42,35 +332,25 @@
 "sv": "Anthony McCarten, den Oscarsnominerade manusförfattaren som Tyskland känner som romanförfattare",
 "no": "Anthony McCarten, den Oscar-nominerte manusforfatteren som Tyskland kjenner som romanforfatter"
 },
-"Marissa Stapley, the novelist who wrote a con artist her swindled mother could love": {
-"de": "Marissa Stapley, die Romanautorin, die eine Trickbetrügerin erfand, die ihre betrogene Mutter lieben könnte",
-"en": "Marissa Stapley, the novelist who wrote a con artist her swindled mother could love",
-"it": "Marissa Stapley, la romanziera che ha creato una truffatrice che la madre, vittima di un raggiro, potrebbe amare",
-"fr": "Marissa Stapley, la romancière qui a imaginé une arnaqueuse que sa mère escroquée pourrait aimer",
-"es": "Marissa Stapley, la novelista que escribió a una estafadora a la que su madre estafada podría querer",
-"da": "Marissa Stapley, romanforfatteren, der skabte en bedrager, som hendes snydte mor kunne holde af",
-"sv": "Marissa Stapley, romanförfattaren som skapade en bedragare som hennes lurade mamma skulle kunna älska",
-"no": "Marissa Stapley, romanforfatteren som skapte en svindler som moren hennes, som ble lurt, kunne elske"
+"The Slip by Lucas Schaefer review – does this hit US debut pack a punch?": {
+"de": "Rezension zu The Slip von Lucas Schaefer – hat dieses erfolgreiche US-Debüt Wucht?",
+"en": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+"it": "Recensione di The Slip di Lucas Schaefer: questo fortunato esordio americano colpisce nel segno?",
+"fr": "Critique de The Slip de Lucas Schaefer : ce premier roman américain à succès frappe-t-il fort ?",
+"es": "Reseña de The Slip, de Lucas Schaefer: ¿tiene fuerza este exitoso debut estadounidense?",
+"da": "Anmeldelse af The Slip af Lucas Schaefer – har denne amerikanske debutsucces slagkraft?",
+"sv": "Recension av The Slip av Lucas Schaefer – har den här amerikanska debutsuccén slagkraft?",
+"no": "Anmeldelse av The Slip av Lucas Schaefer – har denne amerikanske debutsuksessen slagkraft?"
 },
-"Emily Henry, the novelist who turned writer’s block into a bestseller": {
-"de": "Emily Henry, die Romanautorin, die aus einer Schreibblockade einen Bestseller machte",
-"en": "Emily Henry, the novelist who turned writer’s block into a bestseller",
-"it": "Emily Henry, la romanziera che ha trasformato il blocco dello scrittore in un bestseller",
-"fr": "Emily Henry, la romancière qui a fait d'une panne d'inspiration un best-seller",
-"es": "Emily Henry, la novelista que convirtió el bloqueo del escritor en un bestseller",
-"da": "Emily Henry, romanforfatteren, der gjorde skriveblokering til en bestseller",
-"sv": "Emily Henry, romanförfattaren som förvandlade skrivkramp till en bestseller",
-"no": "Emily Henry, romanforfatteren som gjorde skrivesperre til en bestselger"
-},
-"What Will Trent Author Karin Slaughter Thinks About The Hit TV Show": {
-"de": "Was „Will Trent“-Autorin Karin Slaughter über die erfolgreiche TV-Serie denkt",
-"en": "What Will Trent Author Karin Slaughter Thinks About The Hit TV Show",
-"it": "Cosa pensa Karin Slaughter, autrice di Will Trent, del telefilm di successo",
-"fr": "Ce que Karin Slaughter, l'autrice de Will Trent, pense de la série télévisée à succès",
-"es": "Lo que opina Karin Slaughter, autora de Will Trent, de la exitosa serie de televisión",
-"da": "Hvad Will Trent-forfatteren Karin Slaughter synes om hit-tv-serien",
-"sv": "Vad Will Trent-författaren Karin Slaughter tycker om tv-succén",
-"no": "Hva Will Trent-forfatter Karin Slaughter synes om hit-TV-serien"
+"Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story": {
+"de": "Rezension zu Birth of a Culture von Grandmaster Flash und Scoop Jackson – die Entstehungsgeschichte des Hip-Hop",
+"en": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+"it": "Recensione di Birth of a Culture di Grandmaster Flash e Scoop Jackson: la storia delle origini dell'hip-hop",
+"fr": "Critique de Birth of a Culture de Grandmaster Flash et Scoop Jackson : les origines du hip-hop",
+"es": "Reseña de Birth of a Culture, de Grandmaster Flash y Scoop Jackson: la historia de los orígenes del hip-hop",
+"da": "Anmeldelse af Birth of a Culture af Grandmaster Flash og Scoop Jackson – hiphoppens oprindelseshistorie",
+"sv": "Recension av Birth of a Culture av Grandmaster Flash och Scoop Jackson – hiphopens ursprungshistoria",
+"no": "Anmeldelse av Birth of a Culture av Grandmaster Flash og Scoop Jackson – hiphopens opprinnelseshistorie"
 },
 "Tom Gauld’s bookish board game – cartoon": {
 "de": "Tom Gaulds Brettspiel für Bücherwürmer – Cartoon",
@@ -101,6 +381,36 @@
 "da": "Børne- og ungdomsbøger i overblik – de bedste nye billedbøger og romaner",
 "sv": "Barn- och ungdomsböcker i översikt – de bästa nya bilderböckerna och romanerna",
 "no": "Barne- og ungdomsbøker i oversikt – de beste nye bildebøkene og romanene"
+},
+"End of Year Book Recommendations Based on Your Mood": {
+"de": "Buchempfehlungen zum Jahresende passend zu deiner Stimmung",
+"en": "End of Year Book Recommendations Based on Your Mood",
+"it": "Consigli di lettura di fine anno in base al tuo umore",
+"fr": "Recommandations de lecture de fin d’année selon votre humeur",
+"es": "Recomendaciones de libros de fin de año según tu estado de ánimo",
+"da": "Boganbefalinger til årets afslutning efter dit humør",
+"sv": "Bokrekommendationer inför årsskiftet efter ditt humör",
+"no": "Bokanbefalinger til slutten av året etter humøret ditt"
+},
+"Book Review: ‘London,’ by Louis-Ferdinand Céline": {
+"de": "Buchbesprechung: „London“ von Louis-Ferdinand Céline",
+"en": "Book Review: ‘London,’ by Louis-Ferdinand Céline",
+"it": "Recensione del libro: «London» di Louis-Ferdinand Céline",
+"fr": "Critique : « London » de Louis-Ferdinand Céline",
+"es": "Reseña: «London», de Louis-Ferdinand Céline",
+"da": "Boganmeldelse: »London« af Louis-Ferdinand Céline",
+"sv": "Bokrecension: ”London” av Louis-Ferdinand Céline",
+"no": "Bokanmeldelse: «London» av Louis-Ferdinand Céline"
+},
+"‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?": {
+"de": "„Diaspora-Schund“: Warum machen asiatisch-amerikanische Einwandererromane die Leute so wütend?",
+"en": "‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?",
+"it": "«Diaspora slop»: perché i romanzi sugli immigrati asioamericani fanno arrabbiare così tanto?",
+"fr": "« Diaspora slop » : pourquoi les romans d'immigrés asio-américains mettent-ils tant de gens en colère ?",
+"es": "«Diaspora slop»: ¿por qué las novelas de inmigrantes asiático-estadounidenses enfurecen tanto a la gente?",
+"da": "»Diaspora-slop«: Hvorfor gør asiatisk-amerikanske immigrantromaner folk så vrede?",
+"sv": "”Diaspora-slop”: Varför gör asiatamerikanska invandrarromaner folk så arga?",
+"no": "«Diaspora-slop»: Hvorfor gjør asiatisk-amerikanske innvandrerromaner folk så sinte?"
 },
 "Book Review: ‘Magazine,’ by Ben Lasman": {
 "de": "Buchkritik: „Magazine“ von Ben Lasman",
@@ -152,15 +462,45 @@
 "sv": "2026 i bokbranschen: AI, ljudböcker och trad wives",
 "no": "2026 i bokbransjen: KI, lydbøker og trad wives"
 },
-"End of Year Book Recommendations Based on Your Mood": {
-"de": "Buchempfehlungen zum Jahresende passend zu deiner Stimmung",
-"en": "End of Year Book Recommendations Based on Your Mood",
-"it": "Consigli di lettura di fine anno in base al tuo umore",
-"fr": "Recommandations de lecture de fin d’année selon votre humeur",
-"es": "Recomendaciones de libros de fin de año según tu estado de ánimo",
-"da": "Boganbefalinger til årets afslutning efter dit humør",
-"sv": "Bokrekommendationer inför årsskiftet efter ditt humör",
-"no": "Bokanbefalinger til slutten av året etter humøret ditt"
+"At LABAF, an Exhibition Commemorates Four Decades of Soyinka’s Nobel Prize": {
+"de": "Auf dem LABAF erinnert eine Ausstellung an vier Jahrzehnte seit Soyinkas Nobelpreis",
+"en": "At LABAF, an Exhibition Commemorates Four Decades of Soyinka’s Nobel Prize",
+"it": "Al LABAF una mostra celebra i quarant'anni del Nobel a Soyinka",
+"fr": "Au LABAF, une exposition commémore les quarante ans du prix Nobel de Soyinka",
+"es": "En el LABAF, una exposición conmemora cuatro décadas del Nobel de Soyinka",
+"da": "På LABAF markerer en udstilling fire årtier siden Soyinkas Nobelpris",
+"sv": "På LABAF högtidlighåller en utställning fyra decennier sedan Soyinkas Nobelpris",
+"no": "På LABAF markerer en utstilling fire tiår siden Soyinkas nobelpris"
+},
+"Fiction books of the year: 2026": {
+"de": "Belletristik-Bücher des Jahres: 2026",
+"en": "Fiction books of the year: 2026",
+"it": "I libri di narrativa dell'anno: 2026",
+"fr": "Les livres de fiction de l'année : 2026",
+"es": "Libros de ficción del año: 2026",
+"da": "Årets skønlitterære bøger: 2026",
+"sv": "Årets skönlitterära böcker: 2026",
+"no": "Årets skjønnlitterære bøker: 2026"
+},
+"Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing": {
+"de": "Warum eine historische chinesische Buchhandlung in Paris Bücher entfernt, die Peking kritisieren",
+"en": "Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing",
+"it": "Perché una storica libreria cinese a Parigi sta rimuovendo i libri critici nei confronti di Pechino",
+"fr": "Pourquoi une librairie chinoise historique à Paris retire des livres critiques envers Pékin",
+"es": "Por qué una histórica librería china de París está retirando libros críticos con Pekín",
+"da": "Hvorfor en historisk kinesisk boghandel i Paris fjerner bøger, der er kritiske over for Beijing",
+"sv": "Varför en historisk kinesisk bokhandel i Paris tar bort böcker som är kritiska mot Peking",
+"no": "Hvorfor en historisk kinesisk bokhandel i Paris fjerner bøker som er kritiske til Beijing"
+},
+"The National Assembly passed the Press Law (1989)": {
+"de": "Die Nationalversammlung verabschiedete das Pressegesetz (1989)",
+"en": "The National Assembly passed the Press Law (1989)",
+"it": "L'Assemblea nazionale approvò la legge sulla stampa (1989)",
+"fr": "L'Assemblée nationale a adopté la loi sur la presse (1989)",
+"es": "La Asamblea Nacional aprobó la Ley de Prensa (1989)",
+"da": "Nationalforsamlingen vedtog presseloven (1989)",
+"sv": "Nationalförsamlingen antog presslagen (1989)",
+"no": "Nasjonalforsamlingen vedtok presseloven (1989)"
 },
 "Gavaskar, Perumal Murugan and Alka Saraogi Head Back to KaLaM": {
 "de": "Gavaskar, Perumal Murugan und Alka Saraogi kehren zum KaLaM zurück",
@@ -192,6 +532,26 @@
 "sv": "”Vi har aldrig haft någon plan på global dominans”: William Dalrymple, medchef för Jaipur Literature Festival",
 "no": "«Vi har aldri hatt en plan om global dominans»: William Dalrymple, medleder for Jaipur Literature Festival"
 },
+"Anna Funk »Zwei«": {
+"de": "Anna Funk »Zwei«",
+"en": "Anna Funk \"Two\"",
+"it": "Anna Funk «Due»",
+"fr": "Anna Funk « Deux »",
+"es": "Anna Funk «Dos»",
+"da": "Anna Funk »To«",
+"sv": "Anna Funk ”Två”",
+"no": "Anna Funk «To»"
+},
+"Hänsel und Gretel am 27.12.2026 in Stralsund": {
+"de": "Hänsel und Gretel am 27.12.2026 in Stralsund",
+"en": "Hansel and Gretel on 27 December 2026 in Stralsund",
+"it": "Hänsel e Gretel il 27.12.2026 a Stralsund",
+"fr": "Hansel et Gretel le 27 décembre 2026 à Stralsund",
+"es": "Hansel y Gretel el 27.12.2026 en Stralsund",
+"da": "Hans og Grete den 27.12.2026 i Stralsund",
+"sv": "Hans och Greta den 27.12.2026 i Stralsund",
+"no": "Hans og Grete 27.12.2026 i Stralsund"
+},
 "Rauhnächte auf dem Baumwipfelpfad": {
 "de": "Rauhnächte auf dem Baumwipfelpfad",
 "en": "Rauhnächte on the Treetop Walkway",
@@ -212,15 +572,25 @@
 "sv": "Författarläsning: När vi gick ut på gatorna",
 "no": "Forfatterlesning: Da vi gikk ut i gatene"
 },
-"Lesung: REISINGER x DENK x HÖLLRIGL TSCHAIKNER": {
-"de": "Lesung: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"en": "Reading: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"it": "Lettura: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"fr": "Lecture : REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"es": "Lectura: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"da": "Oplæsning: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"sv": "Uppläsning: REISINGER x DENK x HÖLLRIGL TSCHAIKNER",
-"no": "Opplesning: REISINGER x DENK x HÖLLRIGL TSCHAIKNER"
+"Antje Schomaker in Hamburg: „Fun Facts“ und Konzert": {
+"de": "Antje Schomaker in Hamburg: „Fun Facts“ und Konzert",
+"en": "Antje Schomaker in Hamburg: \"Fun Facts\" and concert",
+"it": "Antje Schomaker ad Amburgo: «Fun Facts» e concerto",
+"fr": "Antje Schomaker à Hambourg : « Fun Facts » et concert",
+"es": "Antje Schomaker en Hamburgo: «Fun Facts» y concierto",
+"da": "Antje Schomaker i Hamborg: »Fun Facts« og koncert",
+"sv": "Antje Schomaker i Hamburg: ”Fun Facts” och konsert",
+"no": "Antje Schomaker i Hamburg: «Fun Facts» og konsert"
+},
+"È morto Dario Meneghetti, l’ex tenore 57enne era malato di SLA da 14 anni": {
+"de": "Dario Meneghetti ist tot: Der 57-jährige ehemalige Tenor war seit 14 Jahren an ALS erkrankt",
+"en": "Dario Meneghetti has died: the 57-year-old former tenor had suffered from ALS for 14 years",
+"it": "È morto Dario Meneghetti, l’ex tenore 57enne era malato di SLA da 14 anni",
+"fr": "Dario Meneghetti est mort : l'ancien ténor de 57 ans était atteint de la SLA depuis 14 ans",
+"es": "Ha muerto Dario Meneghetti: el extenor de 57 años padecía ELA desde hacía 14 años",
+"da": "Dario Meneghetti er død: Den 57-årige tidligere tenor havde lidt af ALS i 14 år",
+"sv": "Dario Meneghetti är död: den 57-årige före detta tenoren hade lidit av ALS i 14 år",
+"no": "Dario Meneghetti er død: Den 57 år gamle tidligere tenoren hadde vært syk av ALS i 14 år"
 },
 "Etnabook 2026: i libri tornano protagonisti del settembre catanese": {
 "de": "Etnabook 2026: Bücher stehen im Catania-September wieder im Mittelpunkt",
@@ -2232,645 +2602,335 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag": {
-"de": "Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag",
-"en": "Burgpreppach: A Life Between Cash Register, Love and Literature: Vera Müller Celebrates Her 90th Birthday",
-"it": "Burgpreppach: una vita tra registratore di cassa, amore e letteratura: Vera Müller festeggia i 90 anni",
-"fr": "Burgpreppach : une vie entre tiroir-caisse, amour et littérature : Vera Müller fête ses 90 ans",
-"es": "Burgpreppach: una vida entre la caja registradora, el amor y la literatura: Vera Müller celebra su 90 cumpleaños",
-"da": "Burgpreppach: Et liv mellem kasseapparat, kærlighed og litteratur: Vera Müller fejrer sin 90-års fødselsdag",
-"sv": "Burgpreppach: Ett liv mellan kassaapparat, kärlek och litteratur: Vera Müller firar sin 90-årsdag",
-"no": "Burgpreppach: Et liv mellom kasseapparat, kjærlighet og litteratur: Vera Müller feirer sin 90-årsdag"
+"Eeva Aichner: Wie lustig war Ingeborg Bachmann?": {
+"de": "Eeva Aichner: Wie lustig war Ingeborg Bachmann?",
+"en": "Eeva Aichner: How Funny Was Ingeborg Bachmann?",
+"it": "Eeva Aichner: Quanto era divertente Ingeborg Bachmann?",
+"fr": "Eeva Aichner : Ingeborg Bachmann était-elle drôle ?",
+"es": "Eeva Aichner: ¿Cómo de divertida era Ingeborg Bachmann?",
+"da": "Eeva Aichner: Hvor sjov var Ingeborg Bachmann?",
+"sv": "Eeva Aichner: Hur rolig var Ingeborg Bachmann?",
+"no": "Eeva Aichner: Hvor morsom var Ingeborg Bachmann?"
 },
-"Analyse: Zensur der Literatur und politische Vereinnahmung der Musik": {
-"de": "Analyse: Zensur der Literatur und politische Vereinnahmung der Musik",
-"en": "Analysis: The Censorship of Literature and the Political Co-optation of Music",
-"it": "Analisi: la censura della letteratura e la strumentalizzazione politica della musica",
-"fr": "Analyse : la censure de la littérature et la récupération politique de la musique",
-"es": "Análisis: la censura de la literatura y la apropiación política de la música",
-"da": "Analyse: Censur af litteraturen og politisk tilegnelse af musikken",
-"sv": "Analys: Censur av litteraturen och politisk kapning av musiken",
-"no": "Analyse: Sensur av litteraturen og politisk overtakelse av musikken"
+"HTV und der Verband der Literatur- und Kunstvereinigungen von Ho-Chi-Minh-Stadt haben einen gemeinsamen Plan für den Zeitraum 2026-2030 unterzeichnet.": {
+"de": "HTV und der Verband der Literatur- und Kunstvereinigungen von Ho-Chi-Minh-Stadt haben einen gemeinsamen Plan für den Zeitraum 2026-2030 unterzeichnet.",
+"en": "HTV and the Union of Literature and Arts Associations of Ho Chi Minh City have signed a joint plan for the period 2026-2030.",
+"it": "HTV e l'Unione delle Associazioni di Letteratura e Arte di Ho Chi Minh City hanno firmato un piano congiunto per il periodo 2026-2030.",
+"fr": "HTV et l'Union des associations de littérature et d'art de Hô Chi Minh-Ville ont signé un plan commun pour la période 2026-2030.",
+"es": "HTV y la Unión de Asociaciones de Literatura y Arte de Ciudad Ho Chi Minh han firmado un plan conjunto para el período 2026-2030.",
+"da": "HTV og Forbundet af Litteratur- og Kunstforeninger i Ho Chi Minh-byen har underskrevet en fælles plan for perioden 2026-2030.",
+"sv": "HTV och Förbundet för litteratur- och konstföreningar i Ho Chi Minh-staden har undertecknat en gemensam plan för perioden 2026-2030.",
+"no": "HTV og Forbundet av litteratur- og kunstforeninger i Ho Chi Minh-byen har undertegnet en felles plan for perioden 2026-2030."
 },
-"Schriftsteller Burkhard Spinnen wird 70 Jahre alt": {
-"de": "Schriftsteller Burkhard Spinnen wird 70 Jahre alt",
-"en": "Writer Burkhard Spinnen Turns 70",
-"it": "Lo scrittore Burkhard Spinnen compie 70 anni",
-"fr": "L'écrivain Burkhard Spinnen fête ses 70 ans",
-"es": "El escritor Burkhard Spinnen cumple 70 años",
-"da": "Forfatteren Burkhard Spinnen fylder 70 år",
-"sv": "Författaren Burkhard Spinnen fyller 70 år",
-"no": "Forfatteren Burkhard Spinnen fyller 70 år"
+"Telese Terme, Maria Pia Selvaggio porta la letteratura glocale a Città del Capo": {
+"de": "Telese Terme: Maria Pia Selvaggio bringt glokale Literatur nach Kapstadt",
+"en": "Telese Terme: Maria Pia Selvaggio brings glocal literature to Cape Town",
+"it": "Telese Terme, Maria Pia Selvaggio porta la letteratura glocale a Città del Capo",
+"fr": "Telese Terme : Maria Pia Selvaggio apporte la littérature glocale au Cap",
+"es": "Telese Terme: Maria Pia Selvaggio lleva la literatura glocal a Ciudad del Cabo",
+"da": "Telese Terme: Maria Pia Selvaggio bringer glokal litteratur til Cape Town",
+"sv": "Telese Terme: Maria Pia Selvaggio tar glokal litteratur till Kapstaden",
+"no": "Telese Terme: Maria Pia Selvaggio tar glokal litteratur til Cape Town"
 },
-"Lesung: \"Die Flucht\" und andere Prosa von Rainer Maria Rilke": {
-"de": "Lesung: \"Die Flucht\" und andere Prosa von Rainer Maria Rilke",
-"en": "Reading: \"Die Flucht\" and Other Prose by Rainer Maria Rilke",
-"it": "Lettura: \"Die Flucht\" e altra prosa di Rainer Maria Rilke",
-"fr": "Lecture : « Die Flucht » et d'autres textes en prose de Rainer Maria Rilke",
-"es": "Lectura: \"Die Flucht\" y otras prosas de Rainer Maria Rilke",
-"da": "Oplæsning: \"Die Flucht\" og anden prosa af Rainer Maria Rilke",
-"sv": "Uppläsning: \"Die Flucht\" och annan prosa av Rainer Maria Rilke",
-"no": "Opplesning: \"Die Flucht\" og annen prosa av Rainer Maria Rilke"
+"Quarrata, addio a Carlo Rossetti: storico giornalista e scrittore": {
+"de": "Quarrata: Abschied von Carlo Rossetti, bekannter Journalist und Schriftsteller",
+"en": "Quarrata bids farewell to Carlo Rossetti: veteran journalist and writer",
+"it": "Quarrata, addio a Carlo Rossetti: storico giornalista e scrittore",
+"fr": "Quarrata : adieu à Carlo Rossetti, journaliste et écrivain de renom",
+"es": "Quarrata, adiós a Carlo Rossetti: histórico periodista y escritor",
+"da": "Quarrata tager afsked med Carlo Rossetti: kendt journalist og forfatter",
+"sv": "Quarrata tar farväl av Carlo Rossetti: legendarisk journalist och författare",
+"no": "Quarrata tar farvel med Carlo Rossetti: kjent journalist og forfatter"
 },
-"China legt Entwurf für umfassendes KI-Gesetz zur ersten Lesung vor": {
-"de": "China legt Entwurf für umfassendes KI-Gesetz zur ersten Lesung vor",
-"en": "China Submits Draft of Comprehensive AI Law for First Reading",
-"it": "La Cina presenta in prima lettura la bozza di una legge generale sull'IA",
-"fr": "La Chine soumet à une première lecture un projet de loi complète sur l'IA",
-"es": "China presenta el proyecto de una ley integral de IA para su primera lectura",
-"da": "Kina fremlægger udkast til omfattende AI-lov til første behandling",
-"sv": "Kina lägger fram utkast till en heltäckande AI-lag för första behandling",
-"no": "Kina legger fram utkast til en omfattende KI-lov til første behandling"
+"L’Aquila, al MU.SP.A.C.l’incontro dedicato a Fabio Mauri scrittore": {
+"de": "L'Aquila: Im MU.SP.A.C. findet eine Veranstaltung über Fabio Mauri als Schriftsteller statt",
+"en": "L'Aquila: MU.SP.A.C. hosts an event dedicated to Fabio Mauri as a writer",
+"it": "L’Aquila, al MU.SP.A.C.l’incontro dedicato a Fabio Mauri scrittore",
+"fr": "L'Aquila : le MU.SP.A.C. accueille une rencontre consacrée à Fabio Mauri écrivain",
+"es": "L'Aquila: el MU.SP.A.C. acoge un encuentro dedicado a Fabio Mauri como escritor",
+"da": "L'Aquila: MU.SP.A.C. lægger hus til et arrangement om Fabio Mauri som forfatter",
+"sv": "L'Aquila: MU.SP.A.C. är värd för ett evenemang om Fabio Mauri som författare",
+"no": "L'Aquila: MU.SP.A.C. er vertskap for et arrangement om Fabio Mauri som forfatter"
 },
-"35 Werke wurden mit dem 5. Lai Chau Literatur- und Kunstpreis ausgezeichnet.": {
-"de": "35 Werke wurden mit dem 5. Lai Chau Literatur- und Kunstpreis ausgezeichnet.",
-"en": "35 works were honored with the 5th Lai Chau Literature and Art Award.",
-"it": "35 opere sono state premiate con il 5° Premio di letteratura e arte di Lai Chau.",
-"fr": "35 œuvres ont été récompensées par le 5e Prix de littérature et d'art de Lai Chau.",
-"es": "35 obras fueron galardonadas con el 5.º Premio de Literatura y Arte de Lai Chau.",
-"da": "35 værker blev tildelt den 5. Lai Chau-pris for litteratur og kunst.",
-"sv": "35 verk belönades med det femte Lai Chau-priset för litteratur och konst.",
-"no": "35 verk ble tildelt den 5. Lai Chau-prisen for litteratur og kunst."
+"Niccolò Ammaniti, lo scrittore snobbato dalla critica che ora la critica premia": {
+"de": "Niccolò Ammaniti, der von der Kritik verschmähte Schriftsteller, den die Kritik nun auszeichnet",
+"en": "Niccolò Ammaniti, the writer snubbed by critics who is now rewarded by them",
+"it": "Niccolò Ammaniti, lo scrittore snobbato dalla critica che ora la critica premia",
+"fr": "Niccolò Ammaniti, l'écrivain dédaigné par la critique que la critique récompense aujourd'hui",
+"es": "Niccolò Ammaniti, el escritor menospreciado por la crítica al que ahora la crítica premia",
+"da": "Niccolò Ammaniti, forfatteren som kritikerne afviste, og som nu bliver hædret af kritikerne",
+"sv": "Niccolò Ammaniti, författaren som kritikerna avfärdade men som nu belönas av kritikerna",
+"no": "Niccolò Ammaniti, forfatteren som kritikerne avfeide, og som nå hedres av kritikerne"
 },
-"Neu im Januar 2027: \"Der Wald der verlorenen Kinder\"": {
-"de": "Neu im Januar 2027: \"Der Wald der verlorenen Kinder\"",
-"en": "New in January 2027: \"Der Wald der verlorenen Kinder\"",
-"it": "Novità di gennaio 2027: \"Der Wald der verlorenen Kinder\"",
-"fr": "Nouveauté de janvier 2027 : « Der Wald der verlorenen Kinder »",
-"es": "Novedad de enero de 2027: \"Der Wald der verlorenen Kinder\"",
-"da": "Nyt i januar 2027: \"Der Wald der verlorenen Kinder\"",
-"sv": "Nytt i januari 2027: \"Der Wald der verlorenen Kinder\"",
-"no": "Nytt i januar 2027: \"Der Wald der verlorenen Kinder\""
+"Fabio Mauri scrittore, al MUSPAC il volume curato da Franco Fiorillo": {
+"de": "Fabio Mauri als Schriftsteller: Im MUSPAC wird der von Franco Fiorillo herausgegebene Band vorgestellt",
+"en": "Fabio Mauri the writer: MUSPAC presents the volume edited by Franco Fiorillo",
+"it": "Fabio Mauri scrittore, al MUSPAC il volume curato da Franco Fiorillo",
+"fr": "Fabio Mauri écrivain : le MUSPAC présente le volume dirigé par Franco Fiorillo",
+"es": "Fabio Mauri escritor: el MUSPAC presenta el volumen editado por Franco Fiorillo",
+"da": "Fabio Mauri som forfatter: MUSPAC præsenterer bogen redigeret af Franco Fiorillo",
+"sv": "Fabio Mauri som författare: MUSPAC presenterar volymen redigerad av Franco Fiorillo",
+"no": "Fabio Mauri som forfatter: MUSPAC presenterer boken redigert av Franco Fiorillo"
 },
-"„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News": {
-"de": "„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News",
-"en": "\"Gauckeltasche\": A Baroque Word for the Age of Fake News",
-"it": "\"Gauckeltasche\": una parola barocca per l'era delle fake news",
-"fr": "« Gauckeltasche » : un mot baroque pour l'ère des fake news",
-"es": "\"Gauckeltasche\": una palabra barroca para la era de las fake news",
-"da": "\"Gauckeltasche\": Et barokord for fake news-tiden",
-"sv": "\"Gauckeltasche\": Ett barockord för fake news-eran",
-"no": "\"Gauckeltasche\": Et barokkord for fake news-tiden"
+"Gabriel Katz publie un roman sur l'après-guerre": {
+"de": "Gabriel Katz veröffentlicht einen Roman über die Nachkriegszeit",
+"en": "Gabriel Katz publishes a novel about the post-war period",
+"it": "Gabriel Katz pubblica un romanzo sul dopoguerra",
+"fr": "Gabriel Katz publie un roman sur l'après-guerre",
+"es": "Gabriel Katz publica una novela sobre la posguerra",
+"da": "Gabriel Katz udgiver en roman om efterkrigstiden",
+"sv": "Gabriel Katz ger ut en roman om efterkrigstiden",
+"no": "Gabriel Katz utgir en roman om etterkrigstiden"
 },
-"Tim Winton, lo scrittore che dimenticò Cloudstreet su un autobus a Roma": {
-"de": "Tim Winton, der Schriftsteller, der Cloudstreet in einem Bus in Rom vergaß",
-"en": "Tim Winton, the writer who left Cloudstreet on a bus in Rome",
-"it": "Tim Winton, lo scrittore che dimenticò Cloudstreet su un autobus a Roma",
-"fr": "Tim Winton, l’écrivain qui oublia Cloudstreet dans un bus à Rome",
-"es": "Tim Winton, el escritor que olvidó Cloudstreet en un autobús en Roma",
-"da": "Tim Winton, forfatteren der glemte Cloudstreet i en bus i Rom",
-"sv": "Tim Winton, författaren som glömde Cloudstreet på en buss i Rom",
-"no": "Tim Winton, forfatteren som glemte Cloudstreet på en buss i Roma"
+"« Être écrivaine ? Ce n’était pas prévu au programme » : Anna Adella, de l’histoire personnelle à la passion de l’écriture": {
+"de": "„Schriftstellerin sein? Das stand eigentlich nicht auf dem Programm“: Anna Adella, von der persönlichen Geschichte zur Leidenschaft für das Schreiben",
+"en": "“Being a writer? It wasn’t part of the plan”: Anna Adella, from personal history to a passion for writing",
+"it": "«Fare la scrittrice? Non era nei programmi»: Anna Adella, dalla storia personale alla passione per la scrittura",
+"fr": "« Être écrivaine ? Ce n’était pas prévu au programme » : Anna Adella, de l’histoire personnelle à la passion de l’écriture",
+"es": "«¿Ser escritora? No estaba en el programa»: Anna Adella, de la historia personal a la pasión por la escritura",
+"da": "“At være forfatter? Det stod ikke på programmet”: Anna Adella, fra personlig historie til passion for at skrive",
+"sv": "”Att bli författare? Det stod inte på programmet”: Anna Adella, från personlig historia till passion för skrivandet",
+"no": "«Å være forfatter? Det sto ikke på programmet»: Anna Adella, fra personlig historie til lidenskap for skriving"
 },
-"Addio a Laura Costa Damarco, scrittrice e insegnante": {
-"de": "Abschied von Laura Costa Damarco, Schriftstellerin und Lehrerin",
-"en": "Farewell to Laura Costa Damarco, writer and teacher",
-"it": "Addio a Laura Costa Damarco, scrittrice e insegnante",
-"fr": "Adieu à Laura Costa Damarco, écrivaine et enseignante",
-"es": "Adiós a Laura Costa Damarco, escritora y docente",
-"da": "Farvel til Laura Costa Damarco, forfatter og lærer",
-"sv": "Farväl till Laura Costa Damarco, författare och lärare",
-"no": "Farvel til Laura Costa Damarco, forfatter og lærer"
+"Exposition, littérature et cinéma, en janvier, au centre culturel de la Haute Sambre": {
+"de": "Ausstellung, Literatur und Kino im Januar im Kulturzentrum der Haute Sambre",
+"en": "Exhibition, literature and cinema in January at the Haute Sambre cultural centre",
+"it": "Mostra, letteratura e cinema a gennaio presso il centro culturale dell'Haute Sambre",
+"fr": "Exposition, littérature et cinéma, en janvier, au centre culturel de la Haute Sambre",
+"es": "Exposición, literatura y cine, en enero, en el centro cultural de la Haute Sambre",
+"da": "Udstilling, litteratur og film i januar i kulturcentret i Haute Sambre",
+"sv": "Utställning, litteratur och film i januari i kulturcentret i Haute Sambre",
+"no": "Utstilling, litteratur og film i januar ved kultursenteret i Haute Sambre"
 },
-"La letteratura, e la Bibbia, ci invitano alla speranza. Una rilettura per il nuovo anno": {
-"de": "Die Literatur und die Bibel laden uns zur Hoffnung ein. Eine Neulektüre zum neuen Jahr",
-"en": "Literature, and the Bible, invite us to hope. A rereading for the new year",
-"it": "La letteratura, e la Bibbia, ci invitano alla speranza. Una rilettura per il nuovo anno",
-"fr": "La littérature, et la Bible, nous invitent à l’espérance. Une relecture pour la nouvelle année",
-"es": "La literatura, y la Biblia, nos invitan a la esperanza. Una relectura para el nuevo año",
-"da": "Litteraturen og Bibelen inviterer os til håb. En genlæsning til det nye år",
-"sv": "Litteraturen, och Bibeln, bjuder in oss till hopp. En omläsning inför det nya året",
-"no": "Litteraturen, og Bibelen, inviterer oss til håp. En gjenlesning for det nye året"
+"Iran, un an après : « La population a été sacrifiée », explique l'écrivaine Fariba Hachtroudi": {
+"de": "Iran, ein Jahr danach: „Die Bevölkerung wurde geopfert“, erklärt die Schriftstellerin Fariba Hachtroudi",
+"en": "Iran, one year on: “The population has been sacrificed,” says writer Fariba Hachtroudi",
+"it": "Iran, un anno dopo: «La popolazione è stata sacrificata», spiega la scrittrice Fariba Hachtroudi",
+"fr": "Iran, un an après : « La population a été sacrifiée », explique l'écrivaine Fariba Hachtroudi",
+"es": "Irán, un año después: «La población ha sido sacrificada», explica la escritora Fariba Hachtroudi",
+"da": "Iran, et år efter: “Befolkningen er blevet ofret”, forklarer forfatteren Fariba Hachtroudi",
+"sv": "Iran, ett år senare: ”Befolkningen har offrats”, förklarar författaren Fariba Hachtroudi",
+"no": "Iran, ett år etter: «Befolkningen er blitt ofret», forklarer forfatteren Fariba Hachtroudi"
 },
-"Intervista allo scrittore Marco Morellato, autore di “Il canto della ligèra”": {
-"de": "Interview mit dem Schriftsteller Marco Morellato, Autor von „Il canto della ligèra“",
-"en": "Interview with the writer Marco Morellato, author of “Il canto della ligèra”",
-"it": "Intervista allo scrittore Marco Morellato, autore di “Il canto della ligèra”",
-"fr": "Entretien avec l’écrivain Marco Morellato, auteur de « Il canto della ligèra »",
-"es": "Entrevista al escritor Marco Morellato, autor de «Il canto della ligèra»",
-"da": "Interview med forfatteren Marco Morellato, forfatter til “Il canto della ligèra”",
-"sv": "Intervju med författaren Marco Morellato, författare till ”Il canto della ligèra”",
-"no": "Intervju med forfatteren Marco Morellato, forfatter av «Il canto della ligèra»"
+"J.K. Rowling (61 años), escritora: “La cantidad de melanina en la piel es irrelevante”": {
+"de": "J.K. Rowling (61 Jahre), Schriftstellerin: „Die Menge an Melanin in der Haut ist irrelevant“",
+"en": "J.K. Rowling (61), writer: “The amount of melanin in the skin is irrelevant”",
+"it": "J.K. Rowling (61 anni), scrittrice: «La quantità di melanina nella pelle è irrilevante»",
+"fr": "J.K. Rowling (61 ans), écrivaine : « La quantité de mélanine dans la peau est sans importance »",
+"es": "J.K. Rowling (61 años), escritora: “La cantidad de melanina en la piel es irrelevante”",
+"da": "J.K. Rowling (61 år), forfatter: “Mængden af melanin i huden er irrelevant”",
+"sv": "J.K. Rowling (61 år), författare: ”Mängden melanin i huden är irrelevant”",
+"no": "J.K. Rowling (61 år), forfatter: «Mengden melanin i huden er irrelevant»"
 },
-"“Corrado Alvaro, un calabrese nel mondo”: su RaiPlay Sound il podcast dedicato allo scrittore a 70 anni dalla scomparsa": {
-"de": "„Corrado Alvaro, un calabrese nel mondo“: auf RaiPlay Sound der Podcast über den Schriftsteller, 70 Jahre nach seinem Tod",
-"en": "“Corrado Alvaro, un calabrese nel mondo”: the podcast dedicated to the writer, on RaiPlay Sound 70 years after his death",
-"it": "“Corrado Alvaro, un calabrese nel mondo”: su RaiPlay Sound il podcast dedicato allo scrittore a 70 anni dalla scomparsa",
-"fr": "« Corrado Alvaro, un calabrese nel mondo » : sur RaiPlay Sound, le podcast consacré à l’écrivain 70 ans après sa disparition",
-"es": "«Corrado Alvaro, un calabrese nel mondo»: en RaiPlay Sound, el pódcast dedicado al escritor a los 70 años de su muerte",
-"da": "“Corrado Alvaro, un calabrese nel mondo”: på RaiPlay Sound findes podcasten om forfatteren 70 år efter hans død",
-"sv": "”Corrado Alvaro, un calabrese nel mondo”: på RaiPlay Sound finns podden om författaren 70 år efter hans bortgång",
-"no": "«Corrado Alvaro, un calabrese nel mondo»: på RaiPlay Sound finnes podkasten om forfatteren 70 år etter hans bortgang"
+"La energía de las palabras que son literatura": {
+"de": "Die Energie der Worte, die Literatur sind",
+"en": "The energy of the words that are literature",
+"it": "L'energia delle parole che sono letteratura",
+"fr": "L'énergie des mots qui font la littérature",
+"es": "La energía de las palabras que son literatura",
+"da": "Energien i de ord, der er litteratur",
+"sv": "Energin i de ord som är litteratur",
+"no": "Energien i ordene som er litteratur"
 },
-"Intervista a Simone Riccioni Regista Attore Scrittore": {
-"de": "Interview mit Simone Riccioni, Regisseur, Schauspieler, Schriftsteller",
-"en": "Interview with Simone Riccioni, Director, Actor, Writer",
-"it": "Intervista a Simone Riccioni Regista Attore Scrittore",
-"fr": "Entretien avec Simone Riccioni, réalisateur, acteur, écrivain",
-"es": "Entrevista a Simone Riccioni, director, actor, escritor",
-"da": "Interview med Simone Riccioni, instruktør, skuespiller, forfatter",
-"sv": "Intervju med Simone Riccioni, regissör, skådespelare, författare",
-"no": "Intervju med Simone Riccioni, regissør, skuespiller, forfatter"
+"Juan Manuel de Prada, escritor: “Vale más el plano final de ‘Centauros del desierto’ que la filmografía entera": {
+"de": "Juan Manuel de Prada, Schriftsteller: „Die Schlusseinstellung von ‚Der schwarze Falke‘ ist mehr wert als die gesamte Filmografie",
+"en": "Juan Manuel de Prada, writer: “The final shot of ‘The Searchers’ is worth more than the entire filmography",
+"it": "Juan Manuel de Prada, scrittore: «L'inquadratura finale di ‘Sentieri selvaggi’ vale più dell'intera filmografia",
+"fr": "Juan Manuel de Prada, écrivain : « Le plan final de ‘La Prisonnière du désert’ vaut plus que toute la filmographie",
+"es": "Juan Manuel de Prada, escritor: “Vale más el plano final de ‘Centauros del desierto’ que la filmografía entera",
+"da": "Juan Manuel de Prada, forfatter: “Det sidste billede i ‘The Searchers’ er mere værd end hele filmografien",
+"sv": "Juan Manuel de Prada, författare: ”Slutbilden i ‘The Searchers’ är värd mer än hela filmografin",
+"no": "Juan Manuel de Prada, forfatter: «Sluttbildet i ‘The Searchers’ er mer verdt enn hele filmografien"
 },
-"Baldur’s Gate 3: in arrivo un nuovo romanzo prequel dedicato a Shadowheart": {
-"de": "Baldur’s Gate 3: Ein neuer Prequel-Roman über Shadowheart erscheint bald",
-"en": "Baldur’s Gate 3: a new prequel novel dedicated to Shadowheart is on the way",
-"it": "Baldur’s Gate 3: in arrivo un nuovo romanzo prequel dedicato a Shadowheart",
-"fr": "Baldur’s Gate 3 : un nouveau roman préquel consacré à Shadowheart arrive bientôt",
-"es": "Baldur’s Gate 3: llega una nueva novela precuela dedicada a Shadowheart",
-"da": "Baldur’s Gate 3: en ny prequel-roman om Shadowheart er på vej",
-"sv": "Baldur’s Gate 3: en ny prequel-roman om Shadowheart är på väg",
-"no": "Baldur’s Gate 3: en ny prequel-roman om Shadowheart er på vei"
+"Emma Watson da el salto a la literatura tras enfrentamiento con JK Rowling": {
+"de": "Emma Watson wagt den Sprung in die Literatur nach Streit mit JK Rowling",
+"en": "Emma Watson makes the leap into literature after clash with JK Rowling",
+"it": "Emma Watson fa il salto nella letteratura dopo lo scontro con JK Rowling",
+"fr": "Emma Watson se lance dans la littérature après son affrontement avec JK Rowling",
+"es": "Emma Watson da el salto a la literatura tras enfrentamiento con JK Rowling",
+"da": "Emma Watson springer ud i litteraturen efter opgør med JK Rowling",
+"sv": "Emma Watson tar steget in i litteraturen efter konflikt med JK Rowling",
+"no": "Emma Watson tar steget inn i litteraturen etter oppgjør med JK Rowling"
 },
-"Alagna, sulle orme della Regina Margherita: cinema e letteratura raccontano il Monte Rosa": {
-"de": "Alagna auf den Spuren von Königin Margherita: Kino und Literatur erzählen vom Monte Rosa",
-"en": "Alagna, in the footsteps of Queen Margherita: cinema and literature tell the story of Monte Rosa",
-"it": "Alagna, sulle orme della Regina Margherita: cinema e letteratura raccontano il Monte Rosa",
-"fr": "Alagna, sur les traces de la reine Margherita : cinéma et littérature racontent le Mont Rose",
-"es": "Alagna, tras los pasos de la reina Margherita: cine y literatura cuentan el Monte Rosa",
-"da": "Alagna, i dronning Margheritas fodspor: film og litteratur fortæller om Monte Rosa",
-"sv": "Alagna, i drottning Margheritas fotspår: film och litteratur berättar om Monte Rosa",
-"no": "Alagna, i dronning Margheritas fotspor: film og litteratur forteller om Monte Rosa"
+"Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel.": {
+"de": "Mittel- und Oberstufe Chi Lang: Innovationsschwung schaffen, indem man dem Vorbild von Präsident Ho Chi Minh lernend folgt.",
+"en": "Chi Lang Secondary and High School: Creating momentum for innovation by learning from and following President Ho Chi Minh's example.",
+"it": "Scuola secondaria di primo e secondo grado Chi Lang: creare slancio per l'innovazione imparando dall'esempio del presidente Ho Chi Minh e seguendolo.",
+"fr": "Collège et lycée de Chi Lang : créer une dynamique d'innovation en s'inspirant de l'exemple du président Hô Chi Minh et en le suivant.",
+"es": "Instituto de educación secundaria Chi Lang: generar impulso para la innovación aprendiendo del ejemplo del presidente Ho Chi Minh y siguiéndolo.",
+"da": "Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel.",
+"sv": "Chi Lang högstadie- och gymnasieskola: Skapar drivkraft för innovation genom att lära av och följa president Ho Chi Minhs exempel.",
+"no": "Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel."
 },
-"Exposition, littérature et cinéma, en janvier, en Haute Sambre": {
-"de": "Ausstellung, Literatur und Kino im Januar in der Haute Sambre",
-"en": "Exhibition, literature and cinema in January, in the Haute Sambre",
-"it": "Mostra, letteratura e cinema a gennaio, nell'Haute Sambre",
-"fr": "Exposition, littérature et cinéma, en janvier, en Haute Sambre",
-"es": "Exposición, literatura y cine en enero, en el Haute Sambre",
-"da": "Udstilling, litteratur og film i januar i Haute Sambre",
-"sv": "Utställning, litteratur och film i januari i Haute Sambre",
-"no": "Utstilling, litteratur og film i januar i Haute Sambre"
+"Fysiske bøker er blitt et nytt statussymbol": {
+"de": "Gedruckte Bücher sind zu einem neuen Statussymbol geworden",
+"en": "Physical books have become a new status symbol",
+"it": "I libri cartacei sono diventati un nuovo status symbol",
+"fr": "Les livres papier sont devenus un nouveau symbole de statut",
+"es": "Los libros físicos se han convertido en un nuevo símbolo de estatus",
+"da": "Fysiske bøker er blitt et nytt statussymbol",
+"sv": "Fysiska böcker har blivit en ny statussymbol",
+"no": "Fysiske bøker er blitt et nytt statussymbol"
 },
-"Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide": {
-"de": "In Mexiko wurde ein Schriftsteller festgenommen, nachdem einer seiner Vampirromane einen Femizid inspiriert haben soll",
-"en": "In Mexico, a writer arrested after one of his vampire novels allegedly inspired a femicide",
-"it": "In Messico arrestato uno scrittore dopo che uno dei suoi romanzi di vampiri avrebbe ispirato un femminicidio",
-"fr": "Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide",
-"es": "En México, detienen a un escritor después de que una de sus novelas de vampiros inspirara un feminicidio",
-"da": "I Mexico er en forfatter blevet anholdt, efter at en af hans vampyrromaner angiveligt har inspireret et kvindedrab",
-"sv": "I Mexiko har en författare gripits efter att en av hans vampyrromaner påstås ha inspirerat till ett kvinnomord",
-"no": "I Mexico er en forfatter arrestert etter at en av vampyrromanene hans angivelig skal ha inspirert til et kvinnedrap"
+"Många provinser och städer har valt ett främmande språk som tredjeämne för inträdesprovet för årskurs 10.": {
+"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung zur 10. Klasse gewählt.",
+"en": "Many provinces and cities have chosen a foreign language as the third subject for the 10th-grade entrance exam.",
+"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l'esame di ammissione alla 10ª classe.",
+"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière de l'examen d'entrée en classe de 10e.",
+"es": "Muchas provincias y ciudades han elegido una lengua extranjera como tercera materia del examen de ingreso a 10.º curso.",
+"da": "Mange provinser og byer har valgt et fremmedsprog som tredje fag til optagelsesprøven til 10. klasse.",
+"sv": "Många provinser och städer har valt ett främmande språk som tredjeämne för inträdesprovet för årskurs 10.",
+"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag for opptaksprøven til 10. klasse."
 },
-"35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.": {
-"de": "35 Werke wurden mit dem 5. Literatur- und Kunstpreis von Lai Chau ausgezeichnet.",
-"en": "35 works won the 5th Lai Chau Literary and Artistic Prize.",
-"it": "35 opere hanno vinto la 5ª edizione del premio letterario e artistico di Lai Chau.",
-"fr": "35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.",
-"es": "35 obras han ganado el 5.º premio literario y artístico de Lai Chau.",
-"da": "35 værker har vundet den 5. litteratur- og kunstpris i Lai Chau.",
-"sv": "35 verk har vunnit det femte litteratur- och konstpriset i Lai Chau.",
-"no": "35 verk har vunnet den 5. litteratur- og kunstprisen i Lai Chau."
+"Här är Talang-juryn": {
+"de": "Das ist die Jury von Talang",
+"en": "Meet the Talang jury",
+"it": "Ecco la giuria di Talang",
+"fr": "Voici le jury de Talang",
+"es": "Este es el jurado de Talang",
+"da": "Her er Talang-dommerne",
+"sv": "Här är Talang-juryn",
+"no": "Her er Talang-juryen"
 },
-"Iran, un an après: «La population a été sacrifiée», explique l'écrivaine Fariba Hachtroud": {
-"de": "Iran, ein Jahr danach: „Die Bevölkerung wurde geopfert“, sagt die Schriftstellerin Fariba Hachtroud",
-"en": "Iran, one year on: “The population has been sacrificed,” says writer Fariba Hachtroud",
-"it": "Iran, un anno dopo: «La popolazione è stata sacrificata», afferma la scrittrice Fariba Hachtroud",
-"fr": "Iran, un an après: «La population a été sacrifiée», explique l'écrivaine Fariba Hachtroud",
-"es": "Irán, un año después: «La población ha sido sacrificada», explica la escritora Fariba Hachtroud",
-"da": "Iran, et år efter: »Befolkningen er blevet ofret«, siger forfatteren Fariba Hachtroud",
-"sv": "Iran, ett år senare: ”Befolkningen har offrats”, säger författaren Fariba Hachtroud",
-"no": "Iran, ett år etter: «Befolkningen har blitt ofret», sier forfatteren Fariba Hachtroud"
+"Väder-Anki följde drömmen och blev författare": {
+"de": "Wetter-Anki folgte ihrem Traum und wurde Autorin",
+"en": "Weather Anki followed her dream and became an author",
+"it": "Anki del meteo ha seguito il suo sogno ed è diventata scrittrice",
+"fr": "Anki de la météo a suivi son rêve et est devenue auteure",
+"es": "Anki, la del tiempo, siguió su sueño y se hizo escritora",
+"da": "Vejr-Anki fulgte drømmen og blev forfatter",
+"sv": "Väder-Anki följde drömmen och blev författare",
+"no": "Vær-Anki fulgte drømmen og ble forfatter"
 },
-"VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles": {
-"de": "VIDEO - Champagner, der von Balzac am häufigsten erwähnte Wein: Eine Ausstellung zeichnet die Verbindung zwischen dem Schriftsteller und den Weinbergen nach",
-"en": "VIDEO - Champagne, the wine most often cited by Balzac: an exhibition traces the link between the writer and the vineyards",
-"it": "VIDEO - Lo champagne, il vino più citato da Balzac: una mostra ripercorre il legame tra lo scrittore e i vigneti",
-"fr": "VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles",
-"es": "VÍDEO - El champán, el vino más citado por Balzac: una exposición recorre el vínculo entre el escritor y los viñedos",
-"da": "VIDEO - Champagne, den vin Balzac oftest nævner: En udstilling følger forbindelsen mellem forfatteren og vinmarkerne",
-"sv": "VIDEO - Champagne, vinet som Balzac oftast nämner: en utställning skildrar kopplingen mellan författaren och vinodlingarna",
-"no": "VIDEO - Champagne, vinen Balzac oftest nevner: En utstilling følger forbindelsen mellom forfatteren og vinmarkene"
+"Med inspiration från professorn och folkkonstnären Tran Bangs arv söker vi en riktning för Cheo-konsten idag.": {
+"de": "Inspiriert vom Erbe des Professors und Volkskünstlers Tran Bang suchen wir heute nach einer Richtung für die Cheo-Kunst.",
+"en": "Inspired by the legacy of professor and folk artist Tran Bang, we are seeking a direction for Cheo art today.",
+"it": "Ispirandoci all'eredità del professore e artista popolare Tran Bang, cerchiamo oggi una direzione per l'arte del Cheo.",
+"fr": "Inspirés par l'héritage du professeur et artiste populaire Tran Bang, nous cherchons aujourd'hui une orientation pour l'art du Cheo.",
+"es": "Inspirados por el legado del profesor y artista popular Tran Bang, buscamos hoy una dirección para el arte del Cheo.",
+"da": "Inspireret af professoren og folkekunstneren Tran Bangs arv søger vi en retning for Cheo-kunsten i dag.",
+"sv": "Med inspiration från professorn och folkkonstnären Tran Bangs arv söker vi en riktning för Cheo-konsten idag.",
+"no": "Inspirert av arven etter professoren og folkekunstneren Tran Bang søker vi en retning for Cheo-kunsten i dag."
 },
-"Sire Gauvain : les quatre poèmes du manuscrit réunis en français": {
-"de": "Sir Gawain: Die vier Gedichte der Handschrift erstmals vereint auf Französisch",
-"en": "Sir Gawain: the four poems of the manuscript brought together in French",
-"it": "Sir Gawain: le quattro poesie del manoscritto riunite in francese",
-"fr": "Sire Gauvain : les quatre poèmes du manuscrit réunis en français",
-"es": "Sir Gawain: los cuatro poemas del manuscrito reunidos en francés",
-"da": "Sir Gawain: Manuskriptets fire digte samlet på fransk",
-"sv": "Sir Gawain: manuskriptets fyra dikter samlade på franska",
-"no": "Sir Gawain: Manuskriptets fire dikt samlet på fransk"
+"Frank Ocean med julelåt": {
+"de": "Frank Ocean mit Weihnachtslied",
+"en": "Frank Ocean with a Christmas song",
+"it": "Frank Ocean con una canzone di Natale",
+"fr": "Frank Ocean signe une chanson de Noël",
+"es": "Frank Ocean con una canción navideña",
+"da": "Frank Ocean med julesang",
+"sv": "Frank Ocean med julsång",
+"no": "Frank Ocean med julelåt"
 },
-"La ville d'Hô Chi Minh annonce la structure des examens de mathématiques, de littérature et d'anglais pour la 10e année en 2027.": {
-"de": "Ho-Chi-Minh-Stadt gibt die Struktur der Prüfungen in Mathematik, Literatur und Englisch für die 10. Klasse im Jahr 2027 bekannt.",
-"en": "Ho Chi Minh City announces the structure of the math, literature and English exams for 10th grade in 2027.",
-"it": "La città di Ho Chi Minh annuncia la struttura degli esami di matematica, letteratura e inglese per la prima classe del liceo (10º anno) nel 2027.",
-"fr": "La ville d'Hô Chi Minh annonce la structure des examens de mathématiques, de littérature et d'anglais pour la 10e année en 2027.",
-"es": "La ciudad de Ho Chi Minh anuncia la estructura de los exámenes de matemáticas, literatura e inglés para el 10.º curso en 2027.",
-"da": "Ho Chi Minh-byen offentliggør strukturen for eksamenerne i matematik, litteratur og engelsk for 10. klasse i 2027.",
-"sv": "Ho Chi Minh-staden presenterar strukturen för proven i matematik, litteratur och engelska för årskurs 10 år 2027.",
-"no": "Ho Chi Minh-byen kunngjør strukturen på eksamenene i matematikk, litteratur og engelsk for 10. trinn i 2027."
+"På teppet": {
+"de": "Zum Rapport",
+"en": "On the carpet",
+"it": "Sulla graticola",
+"fr": "Sur la sellette",
+"es": "En la picota",
+"da": "På tæppet",
+"sv": "På mattan",
+"no": "På teppet"
 },
-"Orpheline née à Sancoins, bergère en Sologne, couturière à Paris, prix Femina en 1910 : qui se souvient de l’écrivaine Marguerite Audoux": {
-"de": "Waise, geboren in Sancoins, Schäferin in der Sologne, Näherin in Paris, Prix Femina 1910: Wer erinnert sich noch an die Schriftstellerin Marguerite Audoux?",
-"en": "Orphan born in Sancoins, shepherdess in the Sologne, seamstress in Paris, Prix Femina winner in 1910: who remembers the writer Marguerite Audoux?",
-"it": "Orfana nata a Sancoins, pastora in Sologna, sarta a Parigi, premio Femina nel 1910: chi ricorda la scrittrice Marguerite Audoux?",
-"fr": "Orpheline née à Sancoins, bergère en Sologne, couturière à Paris, prix Femina en 1910 : qui se souvient de l’écrivaine Marguerite Audoux",
-"es": "Huérfana nacida en Sancoins, pastora en Sologne, costurera en París, premio Femina en 1910: ¿quién recuerda a la escritora Marguerite Audoux?",
-"da": "Forældreløs født i Sancoins, hyrdinde i Sologne, syerske i Paris, Femina-prisen i 1910: Hvem husker forfatteren Marguerite Audoux?",
-"sv": "Föräldralös född i Sancoins, herdinna i Sologne, sömmerska i Paris, Femina-pristagare 1910: vem minns författaren Marguerite Audoux?",
-"no": "Foreldreløs født i Sancoins, gjeterjente i Sologne, syerske i Paris, Femina-prisen i 1910: Hvem husker forfatteren Marguerite Audoux?"
+"Ho Chi Minh-byen kunngjør strukturen for den trefags opptaksprøven for 10. klasse.": {
+"de": "Ho-Chi-Minh-Stadt gibt die Struktur der Aufnahmeprüfung in drei Fächern für die 10. Klasse bekannt.",
+"en": "Ho Chi Minh City announces the structure of the three-subject entrance exam for 10th grade.",
+"it": "Ho Chi Minh annuncia la struttura dell'esame di ammissione in tre materie per la 10ª classe.",
+"fr": "Hô Chi Minh-Ville annonce la structure de l'examen d'entrée en classe de 10e, qui comportera trois matières.",
+"es": "La ciudad de Ho Chi Minh anuncia la estructura del examen de ingreso de tres materias para 10.º curso.",
+"da": "Ho Chi Minh-byen offentliggør strukturen for optagelsesprøven i tre fag til 10. klasse.",
+"sv": "Ho Chi Minh-staden tillkännager strukturen för inträdesprovet i tre ämnen för årskurs 10.",
+"no": "Ho Chi Minh-byen kunngjør strukturen for den trefags opptaksprøven for 10. klasse."
 },
-"Piedad Bonnett une poesía y dibujo en 'La voz de las cosas' para reivindicar el valor de los objetos y el paso del tiempo": {
-"de": "Piedad Bonnett verbindet in 'La voz de las cosas' Poesie und Zeichnung, um den Wert der Dinge und das Vergehen der Zeit zu würdigen",
-"en": "Piedad Bonnett combines poetry and drawing in 'La voz de las cosas' to vindicate the value of objects and the passage of time",
-"it": "Piedad Bonnett unisce poesia e disegno in 'La voz de las cosas' per rivendicare il valore degli oggetti e il passare del tempo",
-"fr": "Piedad Bonnett associe poésie et dessin dans 'La voz de las cosas' pour revendiquer la valeur des objets et le passage du temps",
-"es": "Piedad Bonnett une poesía y dibujo en 'La voz de las cosas' para reivindicar el valor de los objetos y el paso del tiempo",
-"da": "Piedad Bonnett forener poesi og tegning i 'La voz de las cosas' for at hævde genstandenes værdi og tidens gang",
-"sv": "Piedad Bonnett förenar poesi och teckning i 'La voz de las cosas' för att hävda föremålens värde och tidens gång",
-"no": "Piedad Bonnett forener poesi og tegning i 'La voz de las cosas' for å hevde gjenstandenes verdi og tidens gang"
+"Presidentvalg i Frankrike – Han har truffet en nerve": {
+"de": "Präsidentschaftswahl in Frankreich – Er hat einen Nerv getroffen",
+"en": "French presidential election – He has struck a nerve",
+"it": "Elezioni presidenziali in Francia – Ha toccato un nervo scoperto",
+"fr": "Présidentielle en France – Il a touché une corde sensible",
+"es": "Elecciones presidenciales en Francia: ha tocado un nervio sensible",
+"da": "Præsidentvalg i Frankrig – Han har ramt en nerve",
+"sv": "Presidentval i Frankrike – Han har träffat en nerv",
+"no": "Presidentvalg i Frankrike – Han har truffet en nerve"
 },
-"Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.": {
-"de": "Eduardo Mendoza, Schriftsteller: «Es hat mir unglaublich gut gefallen. Eine Parade von Figuren, die mir sehr ans Herz gewachsen und längst verschwunden sind.",
-"en": "Eduardo Mendoza, writer: «I loved it enormously. A parade of characters who are very dear to me and who are now long gone.",
-"it": "Eduardo Mendoza, scrittore: «Mi è piaciuto da morire. Una sfilata di personaggi per me molto cari e ormai scomparsi.",
-"fr": "Eduardo Mendoza, écrivain : «J'ai énormément aimé. Un défilé de personnages pour moi très attachants et aujourd'hui disparus.",
-"es": "Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.",
-"da": "Eduardo Mendoza, forfatter: «Jeg har holdt umådelig meget af den. En parade af personer, der er mig meget kære, og som for længst er forsvundet.",
-"sv": "Eduardo Mendoza, författare: «Jag älskade den. En parad av gestalter som är mig mycket kära och som sedan länge är borta.",
-"no": "Eduardo Mendoza, forfatter: «Jeg likte den veldig godt. En parade av personer som er meg svært kjære, og som for lengst er borte."
+"Donald Antrim’s New Novel Revisits the Strangeness of Childhood": {
+"de": "Donald Antrims neuer Roman kehrt zur Seltsamkeit der Kindheit zurück",
+"en": "Donald Antrim’s New Novel Revisits the Strangeness of Childhood",
+"it": "Il nuovo romanzo di Donald Antrim torna a esplorare la stranezza dell’infanzia",
+"fr": "Le nouveau roman de Donald Antrim revient sur l’étrangeté de l’enfance",
+"es": "La nueva novela de Donald Antrim vuelve a la extrañeza de la infancia",
+"da": "Donald Antrims nye roman vender tilbage til barndommens mærkelighed",
+"sv": "Donald Antrims nya roman återvänder till barndomens märklighet",
+"no": "Donald Antrims nye roman vender tilbake til barndommens underlighet"
 },
-"A 55 años del Nobel de Pablo Neruda, Chile le dedica un sello postal": {
-"de": "55 Jahre nach dem Nobelpreis für Pablo Neruda widmet Chile ihm eine Briefmarke",
-"en": "55 years after Pablo Neruda's Nobel Prize, Chile dedicates a postage stamp to him",
-"it": "A 55 anni dal Nobel di Pablo Neruda, il Cile gli dedica un francobollo",
-"fr": "55 ans après le prix Nobel de Pablo Neruda, le Chili lui consacre un timbre-poste",
-"es": "A 55 años del Nobel de Pablo Neruda, Chile le dedica un sello postal",
-"da": "55 år efter Pablo Nerudas Nobelpris dedikerer Chile et frimærke til ham",
-"sv": "55 år efter Pablo Nerudas Nobelpris hyllar Chile honom med ett frimärke",
-"no": "55 år etter Pablo Nerudas Nobelpris hedrer Chile ham med et frimerke"
+"UB40 – Unstoppable (Album)": {
+"de": "UB40 – Unstoppable (Album)",
+"en": "UB40 – Unstoppable (Album)",
+"it": "UB40 – Unstoppable (album)",
+"fr": "UB40 – Unstoppable (album)",
+"es": "UB40 – Unstoppable (álbum)",
+"da": "UB40 – Unstoppable (album)",
+"sv": "UB40 – Unstoppable (album)",
+"no": "UB40 – Unstoppable (album)"
 },
-"Alba Carreres, periodista y escritora, sobre las bromas que hacen daño a nuestros hijos: \"Hay que pedir perdón y tomar nota\"": {
-"de": "Alba Carreres, Journalistin und Schriftstellerin, über Scherze, die unseren Kindern wehtun: \"Man muss sich entschuldigen und es sich merken\"",
-"en": "Alba Carreres, journalist and writer, on jokes that hurt our children: \"You have to apologise and take note\"",
-"it": "Alba Carreres, giornalista e scrittrice, sugli scherzi che fanno male ai nostri figli: \"Bisogna chiedere scusa e prenderne nota\"",
-"fr": "Alba Carreres, journaliste et écrivaine, sur les blagues qui blessent nos enfants : \"Il faut demander pardon et en prendre note\"",
-"es": "Alba Carreres, periodista y escritora, sobre las bromas que hacen daño a nuestros hijos: \"Hay que pedir perdón y tomar nota\"",
-"da": "Alba Carreres, journalist og forfatter, om de vittigheder, der gør vores børn ondt: \"Man må bede om undskyldning og tage ved lære\"",
-"sv": "Alba Carreres, journalist och författare, om skämt som sårar våra barn: \"Man måste be om förlåtelse och ta det till sig\"",
-"no": "Alba Carreres, journalist og forfatter, om vitser som sårer barna våre: \"Man må be om unnskyldning og ta det til seg\""
+"A New Novel, Audiobook Plans, and a Trilogy in the Works #EricKnott": {
+"de": "Ein neuer Roman, Pläne für Hörbücher und eine Trilogie in Arbeit #EricKnott",
+"en": "A New Novel, Audiobook Plans, and a Trilogy in the Works #EricKnott",
+"it": "Un nuovo romanzo, progetti per gli audiolibri e una trilogia in cantiere #EricKnott",
+"fr": "Un nouveau roman, des projets de livres audio et une trilogie en préparation #EricKnott",
+"es": "Una nueva novela, planes de audiolibros y una trilogía en camino #EricKnott",
+"da": "En ny roman, planer om lydbøger og en trilogi på vej #EricKnott",
+"sv": "En ny roman, planer för ljudböcker och en trilogi på gång #EricKnott",
+"no": "En ny roman, planer om lydbøker og en trilogi på gang #EricKnott"
 },
-"Nacho Ares, escritor y egiptólogo: “Egipto tiene la rara virtud de responder una pregunta y plantear diez nuev": {
-"de": "Nacho Ares, Schriftsteller und Ägyptologe: „Ägypten hat die seltene Gabe, eine Frage zu beantworten und zehn neue aufzuwerfen",
-"en": "Nacho Ares, writer and Egyptologist: “Egypt has the rare virtue of answering one question and raising ten new",
-"it": "Nacho Ares, scrittore ed egittologo: “L'Egitto ha la rara virtù di rispondere a una domanda e porne dieci nuov",
-"fr": "Nacho Ares, écrivain et égyptologue : « L'Égypte a la rare vertu de répondre à une question et d'en poser dix nouv",
-"es": "Nacho Ares, escritor y egiptólogo: “Egipto tiene la rara virtud de responder una pregunta y plantear diez nuev",
-"da": "Nacho Ares, forfatter og egyptolog: “Egypten har den sjældne evne at besvare ét spørgsmål og rejse ti nye",
-"sv": "Nacho Ares, författare och egyptolog: “Egypten har den sällsynta förmågan att besvara en fråga och väcka tio nya",
-"no": "Nacho Ares, forfatter og egyptolog: “Egypt har den sjeldne evnen til å besvare ett spørsmål og reise ti nye"
+"Shuvosangho hosts literary gathering to promote reading habits among youths": {
+"de": "Shuvosangho veranstaltet literarisches Treffen, um die Lesegewohnheiten junger Menschen zu fördern",
+"en": "Shuvosangho hosts literary gathering to promote reading habits among youths",
+"it": "Shuvosangho organizza un incontro letterario per promuovere l’abitudine alla lettura tra i giovani",
+"fr": "Shuvosangho organise une rencontre littéraire pour encourager l’habitude de la lecture chez les jeunes",
+"es": "Shuvosangho organiza un encuentro literario para fomentar el hábito de la lectura entre los jóvenes",
+"da": "Shuvosangho er vært for litterært arrangement for at fremme læsevaner blandt unge",
+"sv": "Shuvosangho arrangerar litterär träff för att främja läsvanor bland unga",
+"no": "Shuvosangho arrangerer litterær samling for å fremme lesevaner blant ungdom"
 },
-"Máximo Huerta, escritor, sobre su desayuno de cada día: \"No me pillaréis con aguacates ni huevos benedict\"": {
-"de": "Máximo Huerta, Schriftsteller, über sein tägliches Frühstück: \"Mich erwischt ihr weder mit Avocados noch mit Eggs Benedict\"",
-"en": "Máximo Huerta, writer, on his daily breakfast: \"You won't catch me with avocados or eggs benedict\"",
-"it": "Máximo Huerta, scrittore, sulla sua colazione di ogni giorno: \"Non mi troverete mai con avocado o uova alla Benedict\"",
-"fr": "Máximo Huerta, écrivain, sur son petit-déjeuner de tous les jours : \"Vous ne me verrez jamais avec des avocats ni des œufs Benedict\"",
-"es": "Máximo Huerta, escritor, sobre su desayuno de cada día: \"No me pillaréis con aguacates ni huevos benedict\"",
-"da": "Máximo Huerta, forfatter, om sin daglige morgenmad: \"I får mig aldrig til at spise avocado eller eggs benedict\"",
-"sv": "Máximo Huerta, författare, om sin dagliga frukost: \"Ni kommer aldrig åt mig med avokado eller eggs benedict\"",
-"no": "Máximo Huerta, forfatter, om sin daglige frokost: \"Dere får meg aldri med avokado eller eggs benedict\""
+"Tim Winton, the Cloudstreet author wary of the love Australia gives it": {
+"de": "Tim Winton, der Cloudstreet-Autor, der der Liebe Australiens mit Vorsicht begegnet",
+"en": "Tim Winton, the Cloudstreet author wary of the love Australia gives it",
+"it": "Tim Winton, l’autore di Cloudstreet diffidente verso l’amore che l’Australia gli riserva",
+"fr": "Tim Winton, l’auteur de Cloudstreet qui se méfie de l’amour que lui porte l’Australie",
+"es": "Tim Winton, el autor de Cloudstreet que desconfía del cariño que le profesa Australia",
+"da": "Tim Winton, forfatteren til Cloudstreet, der er på vagt over for den kærlighed, Australien nærer",
+"sv": "Tim Winton, författaren till Cloudstreet som är misstänksam mot den kärlek Australien visar",
+"no": "Tim Winton, forfatteren av Cloudstreet, som er på vakt mot kjærligheten Australia viser"
 },
-"Jorge Gómez, escritor y exagente del CNI: “Es difícil escribir una novela y elegir qué puedes y qué no puedes": {
-"de": "Jorge Gómez, Schriftsteller und ehemaliger CNI-Agent: „Es ist schwierig, einen Roman zu schreiben und zu entscheiden, was man darf und was nicht",
-"en": "Jorge Gómez, writer and former CNI agent: “It's difficult to write a novel and choose what you can and what you can't",
-"it": "Jorge Gómez, scrittore ed ex agente del CNI: “È difficile scrivere un romanzo e scegliere cosa puoi e cosa non puoi",
-"fr": "Jorge Gómez, écrivain et ancien agent du CNI : « Il est difficile d'écrire un roman et de choisir ce que l'on peut et ce que l'on ne peut pas",
-"es": "Jorge Gómez, escritor y exagente del CNI: “Es difícil escribir una novela y elegir qué puedes y qué no puedes",
-"da": "Jorge Gómez, forfatter og tidligere CNI-agent: “Det er svært at skrive en roman og vælge, hvad man må, og hvad man ikke må",
-"sv": "Jorge Gómez, författare och före detta CNI-agent: “Det är svårt att skriva en roman och välja vad man får och vad man inte får",
-"no": "Jorge Gómez, forfatter og tidligere CNI-agent: “Det er vanskelig å skrive en roman og velge hva man kan og hva man ikke kan"
+"Lifting the fog on local novelist": {
+"de": "Licht ins Dunkel um den heimischen Romanautor bringen",
+"en": "Lifting the fog on local novelist",
+"it": "Fare luce sul romanziere locale",
+"fr": "Lever le voile sur le romancier local",
+"es": "Despejando la niebla sobre el novelista local",
+"da": "Lys over den lokale romanforfatter",
+"sv": "Ljus över den lokala romanförfattaren",
+"no": "Lys over den lokale romanforfatteren"
 },
-"La escritora Charo Barrios reivindica los domingos como día de fiesta gastronómica": {
-"de": "Die Schriftstellerin Charo Barrios würdigt den Sonntag als kulinarischen Festtag",
-"en": "Writer Charo Barrios champions Sundays as a day of gastronomic celebration",
-"it": "La scrittrice Charo Barrios rivendica la domenica come giorno di festa gastronomica",
-"fr": "L'écrivaine Charo Barrios revendique le dimanche comme jour de fête gastronomique",
-"es": "La escritora Charo Barrios reivindica los domingos como día de fiesta gastronómica",
-"da": "Forfatteren Charo Barrios hylder søndagen som en gastronomisk festdag",
-"sv": "Författaren Charo Barrios hyllar söndagen som en gastronomisk festdag",
-"no": "Forfatteren Charo Barrios hyller søndagen som en gastronomisk festdag"
+"Mieko Kawakami Books in English, in Order": {
+"de": "Mieko Kawakamis Bücher auf Englisch in der richtigen Reihenfolge",
+"en": "Mieko Kawakami Books in English, in Order",
+"it": "I libri di Mieko Kawakami in inglese, in ordine",
+"fr": "Les livres de Mieko Kawakami en anglais, dans l’ordre",
+"es": "Los libros de Mieko Kawakami en inglés, en orden",
+"da": "Mieko Kawakamis bøger på engelsk i rækkefølge",
+"sv": "Mieko Kawakamis böcker på engelska, i ordning",
+"no": "Mieko Kawakamis bøker på engelsk, i rekkefølge"
 },
-"USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke": {
-"de": "USA-Experte Jan Arild Snoen über einen Angriff auf Kuba: „Trump will Stärke zeigen“",
-"en": "US expert Jan Arild Snoen on an attack on Cuba: “Trump wants to show strength”",
-"it": "L'esperto di Stati Uniti Jan Arild Snoen su un attacco a Cuba: «Trump vuole mostrare la sua forza»",
-"fr": "L'expert des États-Unis Jan Arild Snoen à propos d'une attaque contre Cuba : « Trump veut montrer sa force »",
-"es": "El experto en EE. UU. Jan Arild Snoen sobre un ataque a Cuba: «Trump quiere mostrar fuerza»",
-"da": "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke",
-"sv": "USA-experten Jan Arild Snoen om ett angrepp mot Kuba: – Trump vill visa styrka",
-"no": "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke"
-},
-"Opptaksprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruke materialer utenfor lærebøker, matematikk vil gi 3 poeng til geometri.": {
-"de": "Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt 2027: Literatur greift auf Materialien außerhalb der Lehrbücher zurück, Mathematik vergibt 3 Punkte für Geometrie.",
-"en": "Grade 10 entrance exam in Ho Chi Minh City in 2027: Literature will use material from outside the textbooks, and mathematics will award 3 points for geometry.",
-"it": "Esame di ammissione alla classe 10 a Ho Chi Minh City nel 2027: letteratura userà materiali esterni ai libri di testo, matematica assegnerà 3 punti alla geometria.",
-"fr": "Concours d'entrée en classe de 10e à Hô Chi Minh-Ville en 2027 : la littérature utilisera des documents extérieurs aux manuels, les mathématiques accorderont 3 points à la géométrie.",
-"es": "Examen de ingreso a 10.º grado en Ciudad Ho Chi Minh en 2027: literatura usará materiales ajenos a los libros de texto y matemáticas otorgará 3 puntos a la geometría.",
-"da": "Optagelsesprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruge materialer uden for lærebøger, matematik vil give 3 point til geometri.",
-"sv": "Antagningsprov till årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböckerna, matematik kommer att ge 3 poäng till geometri.",
-"no": "Opptaksprøve til 10. klasse i Ho Chi Minh-byen i 2027: Litteratur vil bruke materialer utenfor lærebøker, matematikk vil gi 3 poeng til geometri."
-},
-"Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen.": {
-"de": "Ho-Chi-Minh-Stadt, Aufnahmeprüfung für die 10. Klasse: Die Kandidaten legen eine 150-minütige spezialisierte Fachprüfung ab.",
-"en": "Ho Chi Minh City, Grade 10 entrance exam: Candidates take a 150-minute specialized subject exam.",
-"it": "Ho Chi Minh City, esame di ammissione alla classe 10: i candidati sostengono un esame specialistico di 150 minuti.",
-"fr": "Hô Chi Minh-Ville, concours d'entrée en classe de 10e : les candidats passent une épreuve spécialisée de 150 minutes.",
-"es": "Ciudad Ho Chi Minh, examen de ingreso a 10.º grado: los candidatos realizan un examen de materia especializada de 150 minutos.",
-"da": "Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen.",
-"sv": "Ho Chi Minh-staden, antagningsprov till årskurs 10: Kandidaterna skriver ett 150 minuter långt specialiserat ämnesprov.",
-"no": "Ho Chi Minh-byen, opptaksprøve for 10. trinn: Kandidatene tar en 150-minutters spesialisert fageksamen."
-},
-"Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk.": {
-"de": "Ho-Chi-Minh-Stadt gibt die Prüfungsstruktur für die 10. Klasse 2027 in Mathematik, Literatur und Englisch bekannt.",
-"en": "Ho Chi Minh City announces the 2027 Grade 10 exam structure for mathematics, literature and English.",
-"it": "Ho Chi Minh City annuncia la struttura dell'esame per la classe 10 del 2027 in matematica, letteratura e inglese.",
-"fr": "Hô Chi Minh-Ville dévoile la structure de l'examen d'entrée en classe de 10e en 2027 pour les mathématiques, la littérature et l'anglais.",
-"es": "Ciudad Ho Chi Minh anuncia la estructura del examen de 10.º grado de 2027 para matemáticas, literatura e inglés.",
-"da": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk.",
-"sv": "Ho Chi Minh-staden presenterar provstrukturen för årskurs 10 år 2027 i matematik, litteratur och engelska.",
-"no": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk."
-},
-"Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?": {
-"de": "Versteckte Details im ersten Harry-Potter-Buch, 2026: Wird Autorin J.K. Rowling auftauchen?",
-"en": "Hidden details in the first Harry Potter book, 2026: Will author J.K. Rowling appear?",
-"it": "Dettagli nascosti nel primo libro di Harry Potter, 2026: apparirà l'autrice J.K. Rowling?",
-"fr": "Détails cachés dans le premier livre Harry Potter, 2026 : l'autrice J.K. Rowling va-t-elle faire une apparition ?",
-"es": "Detalles ocultos en el primer libro de Harry Potter, 2026: ¿aparecerá la autora J.K. Rowling?",
-"da": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?",
-"sv": "Dolda detaljer i den första Harry Potter-boken, 2026: Dyker författaren J.K. Rowling upp?",
-"no": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?"
-},
-"Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden": {
-"de": "Harstadinger des Jahres 2026, Kultur | Saß mit seinem Sohn beim Zeichnen, als er die Nachricht erhielt",
-"en": "Harstad Resident of the Year 2026, Culture | Was sitting drawing with his son when he got the news",
-"it": "Harstadese dell'anno 2026, Cultura | Stava disegnando con il figlio quando ha ricevuto la notizia",
-"fr": "Habitant de Harstad de l'année 2026, Culture | Il dessinait avec son fils quand il a appris la nouvelle",
-"es": "Habitante de Harstad del año 2026, Cultura | Estaba dibujando con su hijo cuando recibió la noticia",
-"da": "Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden",
-"sv": "Årets Harstadbo 2026, Kultur | Satt och ritade med sonen när han fick beskedet",
-"no": "Årets harstadværing 2026, Kultur | Satt og tegnet med sønnen da han fikk beskjeden"
-},
-"Vi har en bransje der kjøkkensjefer får lov til å være drittsekker": {
-"de": "Wir haben eine Branche, in der Küchenchefs sich als Arschlöcher aufführen dürfen",
-"en": "We have an industry where head chefs are allowed to be jerks",
-"it": "Abbiamo un settore in cui agli chef è permesso comportarsi da stronzi",
-"fr": "Nous avons un secteur où les chefs de cuisine ont le droit d'être des enfoirés",
-"es": "Tenemos un sector en el que a los jefes de cocina se les permite ser unos impresentables",
-"da": "Vi har en bransje der kjøkkensjefer får lov til å være drittsekker",
-"sv": "Vi har en bransch där kökschefer får vara översittare",
-"no": "Vi har en bransje der kjøkkensjefer får lov til å være drittsekker"
-},
-"Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago": {
-"de": "Autor enthüllt bizarres nächtliches Ritual mit Donald Trump in Mar-a-Lago",
-"en": "Author reveals bizarre nighttime ritual with Donald Trump at Mar-a-Lago",
-"it": "Un autore rivela uno strano rituale notturno con Donald Trump a Mar-a-Lago",
-"fr": "Un auteur révèle un étrange rituel nocturne avec Donald Trump à Mar-a-Lago",
-"es": "Un autor revela un extraño ritual nocturno con Donald Trump en Mar-a-Lago",
-"da": "Forfatter afslører bizart natligt ritual med Donald Trump på Mar-a-Lago",
-"sv": "Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago",
-"no": "Forfatter avslører bisarrt nattlig ritual med Donald Trump på Mar-a-Lago"
-},
-"Inträdesprov för årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböcker, matematik kommer att ge 3 poäng till geometri.": {
-"de": "Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt 2027: Literatur greift auf Material außerhalb der Lehrbücher zurück, Mathematik vergibt 3 Punkte für Geometrie.",
-"en": "Grade 10 entrance exam in Ho Chi Minh City 2027: Literature will use material from outside the textbooks, and mathematics will award 3 points to geometry.",
-"it": "Esame di ammissione alla classe 10 a Ho Chi Minh City 2027: Letteratura utilizzerà materiale esterno ai libri di testo, la matematica assegnerà 3 punti alla geometria.",
-"fr": "Examen d'entrée en classe de 10e à Hô Chi Minh-Ville en 2027 : la littérature utilisera des textes extérieurs aux manuels, les mathématiques attribueront 3 points à la géométrie.",
-"es": "Examen de ingreso a 10.º grado en Ciudad Ho Chi Minh 2027: Literatura utilizará material ajeno a los libros de texto y Matemáticas otorgará 3 puntos a la geometría.",
-"da": "Optagelsesprøve til 10. klasse i Ho Chi Minh-byen 2027: Litteratur vil bruge materiale uden for lærebøgerne, matematik vil give 3 point til geometri.",
-"sv": "Inträdesprov för årskurs 10 i Ho Chi Minh-staden 2027: Litteratur kommer att använda material utanför läroböcker, matematik kommer att ge 3 poäng till geometri.",
-"no": "Opptaksprøve til 10. trinn i Ho Chi Minh-byen 2027: Litteratur vil bruke materiale utenfor lærebøkene, matematikk vil gi 3 poeng til geometri."
-},
-"Författare varnar: Trump kommer att möta sin största mardröm innan han dör": {
-"de": "Autor warnt: Trump wird vor seinem Tod seinem größten Albtraum begegnen",
-"en": "Author warns: Trump will face his greatest nightmare before he dies",
-"it": "L'autore avverte: Trump affronterà il suo peggior incubo prima di morire",
-"fr": "Un auteur avertit : Trump affrontera son plus grand cauchemar avant de mourir",
-"es": "Un autor advierte: Trump se enfrentará a su mayor pesadilla antes de morir",
-"da": "Forfatter advarer: Trump vil møde sit største mareridt, før han dør",
-"sv": "Författare varnar: Trump kommer att möta sin största mardröm innan han dör",
-"no": "Forfatter advarer: Trump kommer til å møte sitt største mareritt før han dør"
-},
-"35 verk vann det femte Lai Chau litteratur- och konstpriset.": {
-"de": "35 Werke gewannen den fünften Literatur- und Kunstpreis von Lai Chau.",
-"en": "35 works won the fifth Lai Chau Literature and Arts Award.",
-"it": "35 opere hanno vinto il quinto Premio di letteratura e arte di Lai Chau.",
-"fr": "35 œuvres ont remporté le cinquième prix de littérature et d'art de Lai Chau.",
-"es": "35 obras ganaron el quinto Premio de Literatura y Arte de Lai Chau.",
-"da": "35 værker vandt den femte Lai Chau-pris for litteratur og kunst.",
-"sv": "35 verk vann det femte Lai Chau litteratur- och konstpriset.",
-"no": "35 verk vant den femte Lai Chau-prisen for litteratur og kunst."
-},
-"Emma Watson har tagit examen – satsar på poesi": {
-"de": "Emma Watson hat ihren Abschluss gemacht – und setzt jetzt auf Poesie",
-"en": "Emma Watson has graduated – and is turning to poetry",
-"it": "Emma Watson si è laureata – ora punta sulla poesia",
-"fr": "Emma Watson a obtenu son diplôme – elle se tourne vers la poésie",
-"es": "Emma Watson se ha graduado y apuesta por la poesía",
-"da": "Emma Watson er blevet færdiguddannet – satser på poesi",
-"sv": "Emma Watson har tagit examen – satsar på poesi",
-"no": "Emma Watson har tatt eksamen – satser på poesi"
-},
-"Thi vào lớp 10 ở TPHCM: Thí sinh làm bài chuyên 150 phút": {
-"de": "Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt: Die Prüflinge bearbeiten die Fachprüfung in 150 Minuten",
-"en": "Grade 10 entrance exam in Ho Chi Minh City: Candidates take the specialized subject test in 150 minutes",
-"it": "Esame di ammissione alla classe 10 a Ho Chi Minh City: i candidati svolgono la prova di indirizzo in 150 minuti",
-"fr": "Examen d'entrée en classe de 10e à Hô Chi Minh-Ville : les candidats passent l'épreuve de spécialité en 150 minutes",
-"es": "Examen de ingreso a 10.º grado en Ciudad Ho Chi Minh: los candidatos realizan la prueba de la materia especializada en 150 minutos",
-"da": "Optagelsesprøve til 10. klasse i Ho Chi Minh-byen: Deltagerne har 150 minutter til fagprøven",
-"sv": "Inträdesprov för årskurs 10 i Ho Chi Minh-staden: Deltagarna gör specialiseringsprovet på 150 minuter",
-"no": "Opptaksprøve til 10. trinn i Ho Chi Minh-byen: Deltakerne har 150 minutter på fagprøven"
-},
-"Ho Chi Minh-staden tillkännager examensstrukturen för årskurs 10 år 2027 i matematik, litteratur och engelska.": {
-"de": "Ho-Chi-Minh-Stadt gibt die Prüfungsstruktur für die 10. Klasse 2027 in Mathematik, Literatur und Englisch bekannt.",
-"en": "Ho Chi Minh City announces the Grade 10 exam structure for 2027 in mathematics, literature and English.",
-"it": "Ho Chi Minh City annuncia la struttura dell'esame per la classe 10 del 2027 in matematica, letteratura e inglese.",
-"fr": "Hô Chi Minh-Ville annonce la structure de l'examen de 10e pour 2027 en mathématiques, littérature et anglais.",
-"es": "Ciudad Ho Chi Minh anuncia la estructura del examen de 10.º grado de 2027 en matemáticas, literatura e inglés.",
-"da": "Ho Chi Minh-byen offentliggør eksamensstrukturen for 10. klasse i 2027 i matematik, litteratur og engelsk.",
-"sv": "Ho Chi Minh-staden tillkännager examensstrukturen för årskurs 10 år 2027 i matematik, litteratur och engelska.",
-"no": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 i matematikk, litteratur og engelsk."
-},
-"Ho Chi Minh-staden slutför det tredje ämnet för inträdesprovet för årskurs 10 och tillkännager provstrukturen för 2027.": {
-"de": "Ho-Chi-Minh-Stadt legt das dritte Fach der Aufnahmeprüfung für die 10. Klasse fest und gibt die Prüfungsstruktur für 2027 bekannt.",
-"en": "Ho Chi Minh City finalizes the third subject for the Grade 10 entrance exam and announces the exam structure for 2027.",
-"it": "Ho Chi Minh City definisce la terza materia dell'esame di ammissione alla classe 10 e annuncia la struttura dell'esame per il 2027.",
-"fr": "Hô Chi Minh-Ville arrête la troisième matière de l'examen d'entrée en classe de 10e et annonce la structure de l'épreuve pour 2027.",
-"es": "Ciudad Ho Chi Minh ultima la tercera materia del examen de ingreso a 10.º grado y anuncia la estructura del examen para 2027.",
-"da": "Ho Chi Minh-byen fastlægger det tredje fag til optagelsesprøven til 10. klasse og offentliggør prøvestrukturen for 2027.",
-"sv": "Ho Chi Minh-staden slutför det tredje ämnet för inträdesprovet för årskurs 10 och tillkännager provstrukturen för 2027.",
-"no": "Ho Chi Minh-byen fastsetter det tredje faget til opptaksprøven for 10. trinn og kunngjør prøvestrukturen for 2027."
-},
-"Al Jasra Club hosts talk by Qatari novelist Abdulaziz Al Sheikh": {
-"de": "Der Al Jasra Club veranstaltet einen Vortrag des katarischen Romanautors Abdulaziz Al Sheikh",
-"en": "Al Jasra Club hosts talk by Qatari novelist Abdulaziz Al Sheikh",
-"it": "L'Al Jasra Club ospita un incontro con il romanziere qatariota Abdulaziz Al Sheikh",
-"fr": "L'Al Jasra Club accueille une conférence du romancier qatari Abdulaziz Al Sheikh",
-"es": "El Al Jasra Club acoge una charla del novelista catarí Abdulaziz Al Sheikh",
-"da": "Al Jasra Club er vært for foredrag af den qatariske romanforfatter Abdulaziz Al Sheikh",
-"sv": "Al Jasra Club står värd för ett samtal med den qatariske romanförfattaren Abdulaziz Al Sheikh",
-"no": "Al Jasra Club er vertskap for foredrag av den qatariske romanforfatteren Abdulaziz Al Sheikh"
-},
-"‘Nowhere haunts me quite like the Peak District’ - award-winning novelist Sarah Hilary": {
-"de": "„Kein Ort geht mir so nach wie der Peak District“ – preisgekrönte Schriftstellerin Sarah Hilary",
-"en": "‘Nowhere haunts me quite like the Peak District’ - award-winning novelist Sarah Hilary",
-"it": "«Nessun luogo mi ossessiona quanto il Peak District» – Sarah Hilary, romanziera pluripremiata",
-"fr": "« Aucun endroit ne me hante autant que le Peak District » – la romancière primée Sarah Hilary",
-"es": "«Ningún lugar me obsesiona como el Peak District», afirma la premiada novelista Sarah Hilary",
-"da": "»Intet sted forfølger mig som Peak District« – prisbelønnet forfatter Sarah Hilary",
-"sv": "”Ingen plats förföljer mig som Peak District” – prisbelönta romanförfattaren Sarah Hilary",
-"no": "«Ingen steder hjemsøker meg som Peak District» – prisbelønt romanforfatter Sarah Hilary"
-},
-"Is Emma Watson moving in on JK Rowling's patch?": {
-"de": "Macht Emma Watson JK Rowling jetzt auf deren ureigenem Terrain Konkurrenz?",
-"en": "Is Emma Watson moving in on JK Rowling's patch?",
-"it": "Emma Watson si sta avventurando nel territorio di JK Rowling?",
-"fr": "Emma Watson marche-t-elle sur les plates-bandes de JK Rowling ?",
-"es": "¿Se está metiendo Emma Watson en el terreno de JK Rowling?",
-"da": "Går Emma Watson ind på JK Rowlings territorium?",
-"sv": "Beger sig Emma Watson in på JK Rowlings revir?",
-"no": "Går Emma Watson inn på JK Rowlings territorium?"
-},
-"2026 Literary Year in Review: These Nine Books Shaped the Year": {
-"de": "Das Literaturjahr 2026 im Rückblick: Diese neun Bücher haben das Jahr geprägt",
-"en": "2026 Literary Year in Review: These Nine Books Shaped the Year",
-"it": "Il bilancio dell'anno letterario 2026: i nove libri che hanno segnato l'anno",
-"fr": "Bilan littéraire 2026 : ces neuf livres qui ont marqué l'année",
-"es": "Balance del año literario 2026: los nueve libros que marcaron el año",
-"da": "Det litterære år 2026 i tilbageblik: Disse ni bøger prægede året",
-"sv": "Litteraturåret 2026 i backspegeln: Dessa nio böcker präglade året",
-"no": "Litteråret 2026 i tilbakeblikk: Disse ni bøkene preget året"
-},
-"The Slip by Lucas Schaefer review – does this hit US debut pack a punch?": {
-"de": "Rezension zu The Slip von Lucas Schaefer – hat dieses erfolgreiche US-Debüt Wucht?",
-"en": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
-"it": "Recensione di The Slip di Lucas Schaefer: questo fortunato esordio americano colpisce nel segno?",
-"fr": "Critique de The Slip de Lucas Schaefer : ce premier roman américain à succès frappe-t-il fort ?",
-"es": "Reseña de The Slip, de Lucas Schaefer: ¿tiene fuerza este exitoso debut estadounidense?",
-"da": "Anmeldelse af The Slip af Lucas Schaefer – har denne amerikanske debutsucces slagkraft?",
-"sv": "Recension av The Slip av Lucas Schaefer – har den här amerikanska debutsuccén slagkraft?",
-"no": "Anmeldelse av The Slip av Lucas Schaefer – har denne amerikanske debutsuksessen slagkraft?"
-},
-"Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story": {
-"de": "Rezension zu Birth of a Culture von Grandmaster Flash und Scoop Jackson – die Entstehungsgeschichte des Hip-Hop",
-"en": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
-"it": "Recensione di Birth of a Culture di Grandmaster Flash e Scoop Jackson: la storia delle origini dell'hip-hop",
-"fr": "Critique de Birth of a Culture de Grandmaster Flash et Scoop Jackson : les origines du hip-hop",
-"es": "Reseña de Birth of a Culture, de Grandmaster Flash y Scoop Jackson: la historia de los orígenes del hip-hop",
-"da": "Anmeldelse af Birth of a Culture af Grandmaster Flash og Scoop Jackson – hiphoppens oprindelseshistorie",
-"sv": "Recension av Birth of a Culture av Grandmaster Flash och Scoop Jackson – hiphopens ursprungshistoria",
-"no": "Anmeldelse av Birth of a Culture av Grandmaster Flash og Scoop Jackson – hiphopens opprinnelseshistorie"
-},
-"Book Review: ‘London,’ by Louis-Ferdinand Céline": {
-"de": "Buchbesprechung: „London“ von Louis-Ferdinand Céline",
-"en": "Book Review: ‘London,’ by Louis-Ferdinand Céline",
-"it": "Recensione del libro: «London» di Louis-Ferdinand Céline",
-"fr": "Critique : « London » de Louis-Ferdinand Céline",
-"es": "Reseña: «London», de Louis-Ferdinand Céline",
-"da": "Boganmeldelse: »London« af Louis-Ferdinand Céline",
-"sv": "Bokrecension: ”London” av Louis-Ferdinand Céline",
-"no": "Bokanmeldelse: «London» av Louis-Ferdinand Céline"
-},
-"‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?": {
-"de": "„Diaspora-Schund“: Warum machen asiatisch-amerikanische Einwandererromane die Leute so wütend?",
-"en": "‘Diaspora Slop’: Why Are Asian American Immigrant Novels Making People So Mad?",
-"it": "«Diaspora slop»: perché i romanzi sugli immigrati asioamericani fanno arrabbiare così tanto?",
-"fr": "« Diaspora slop » : pourquoi les romans d'immigrés asio-américains mettent-ils tant de gens en colère ?",
-"es": "«Diaspora slop»: ¿por qué las novelas de inmigrantes asiático-estadounidenses enfurecen tanto a la gente?",
-"da": "»Diaspora-slop«: Hvorfor gør asiatisk-amerikanske immigrantromaner folk så vrede?",
-"sv": "”Diaspora-slop”: Varför gör asiatamerikanska invandrarromaner folk så arga?",
-"no": "«Diaspora-slop»: Hvorfor gjør asiatisk-amerikanske innvandrerromaner folk så sinte?"
-},
-"At LABAF, an Exhibition Commemorates Four Decades of Soyinka’s Nobel Prize": {
-"de": "Auf dem LABAF erinnert eine Ausstellung an vier Jahrzehnte seit Soyinkas Nobelpreis",
-"en": "At LABAF, an Exhibition Commemorates Four Decades of Soyinka’s Nobel Prize",
-"it": "Al LABAF una mostra celebra i quarant'anni del Nobel a Soyinka",
-"fr": "Au LABAF, une exposition commémore les quarante ans du prix Nobel de Soyinka",
-"es": "En el LABAF, una exposición conmemora cuatro décadas del Nobel de Soyinka",
-"da": "På LABAF markerer en udstilling fire årtier siden Soyinkas Nobelpris",
-"sv": "På LABAF högtidlighåller en utställning fyra decennier sedan Soyinkas Nobelpris",
-"no": "På LABAF markerer en utstilling fire tiår siden Soyinkas nobelpris"
-},
-"Fiction books of the year: 2026": {
-"de": "Belletristik-Bücher des Jahres: 2026",
-"en": "Fiction books of the year: 2026",
-"it": "I libri di narrativa dell'anno: 2026",
-"fr": "Les livres de fiction de l'année : 2026",
-"es": "Libros de ficción del año: 2026",
-"da": "Årets skønlitterære bøger: 2026",
-"sv": "Årets skönlitterära böcker: 2026",
-"no": "Årets skjønnlitterære bøker: 2026"
-},
-"Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing": {
-"de": "Warum eine historische chinesische Buchhandlung in Paris Bücher entfernt, die Peking kritisieren",
-"en": "Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing",
-"it": "Perché una storica libreria cinese a Parigi sta rimuovendo i libri critici nei confronti di Pechino",
-"fr": "Pourquoi une librairie chinoise historique à Paris retire des livres critiques envers Pékin",
-"es": "Por qué una histórica librería china de París está retirando libros críticos con Pekín",
-"da": "Hvorfor en historisk kinesisk boghandel i Paris fjerner bøger, der er kritiske over for Beijing",
-"sv": "Varför en historisk kinesisk bokhandel i Paris tar bort böcker som är kritiska mot Peking",
-"no": "Hvorfor en historisk kinesisk bokhandel i Paris fjerner bøker som er kritiske til Beijing"
-},
-"The National Assembly passed the Press Law (1989)": {
-"de": "Die Nationalversammlung verabschiedete das Pressegesetz (1989)",
-"en": "The National Assembly passed the Press Law (1989)",
-"it": "L'Assemblea nazionale approvò la legge sulla stampa (1989)",
-"fr": "L'Assemblée nationale a adopté la loi sur la presse (1989)",
-"es": "La Asamblea Nacional aprobó la Ley de Prensa (1989)",
-"da": "Nationalforsamlingen vedtog presseloven (1989)",
-"sv": "Nationalförsamlingen antog presslagen (1989)",
-"no": "Nasjonalforsamlingen vedtok presseloven (1989)"
-},
-"Nannipieri wins the Sarzanae 2026 Trophy for nonfiction with his book on Guernica": {
-"de": "Nannipieri gewinnt mit seinem Buch über Guernica die Sarzanae-Trophäe 2026 für Sachbuch",
-"en": "Nannipieri wins the Sarzanae 2026 Trophy for nonfiction with his book on Guernica",
-"it": "Nannipieri vince il Trofeo Sarzanae 2026 per la saggistica con il suo libro su Guernica",
-"fr": "Nannipieri remporte le Trophée Sarzanae 2026 de non-fiction avec son livre sur Guernica",
-"es": "Nannipieri gana el Trofeo Sarzanae 2026 de no ficción con su libro sobre Guernica",
-"da": "Nannipieri vinder Sarzanae-trofæet 2026 for faglitteratur med sin bog om Guernica",
-"sv": "Nannipieri vinner Sarzanae-trofén 2026 för facklitteratur med sin bok om Guernica",
-"no": "Nannipieri vinner Sarzanae-trofeet 2026 for sakprosa med boken sin om Guernica"
-},
-"Anna Funk »Zwei«": {
-"de": "Anna Funk »Zwei«",
-"en": "Anna Funk \"Two\"",
-"it": "Anna Funk «Due»",
-"fr": "Anna Funk « Deux »",
-"es": "Anna Funk «Dos»",
-"da": "Anna Funk »To«",
-"sv": "Anna Funk ”Två”",
-"no": "Anna Funk «To»"
-},
-"Hänsel und Gretel am 27.12.2026 in Stralsund": {
-"de": "Hänsel und Gretel am 27.12.2026 in Stralsund",
-"en": "Hansel and Gretel on 27 December 2026 in Stralsund",
-"it": "Hänsel e Gretel il 27.12.2026 a Stralsund",
-"fr": "Hansel et Gretel le 27 décembre 2026 à Stralsund",
-"es": "Hansel y Gretel el 27.12.2026 en Stralsund",
-"da": "Hans og Grete den 27.12.2026 i Stralsund",
-"sv": "Hans och Greta den 27.12.2026 i Stralsund",
-"no": "Hans og Grete 27.12.2026 i Stralsund"
-},
-"Antje Schomaker in Hamburg: „Fun Facts“ und Konzert": {
-"de": "Antje Schomaker in Hamburg: „Fun Facts“ und Konzert",
-"en": "Antje Schomaker in Hamburg: \"Fun Facts\" and concert",
-"it": "Antje Schomaker ad Amburgo: «Fun Facts» e concerto",
-"fr": "Antje Schomaker à Hambourg : « Fun Facts » et concert",
-"es": "Antje Schomaker en Hamburgo: «Fun Facts» y concierto",
-"da": "Antje Schomaker i Hamborg: »Fun Facts« og koncert",
-"sv": "Antje Schomaker i Hamburg: ”Fun Facts” och konsert",
-"no": "Antje Schomaker i Hamburg: «Fun Facts» og konsert"
-},
-"È morto Dario Meneghetti, l’ex tenore 57enne era malato di SLA da 14 anni": {
-"de": "Dario Meneghetti ist tot: Der 57-jährige ehemalige Tenor war seit 14 Jahren an ALS erkrankt",
-"en": "Dario Meneghetti has died: the 57-year-old former tenor had suffered from ALS for 14 years",
-"it": "È morto Dario Meneghetti, l’ex tenore 57enne era malato di SLA da 14 anni",
-"fr": "Dario Meneghetti est mort : l'ancien ténor de 57 ans était atteint de la SLA depuis 14 ans",
-"es": "Ha muerto Dario Meneghetti: el extenor de 57 años padecía ELA desde hacía 14 años",
-"da": "Dario Meneghetti er død: Den 57-årige tidligere tenor havde lidt af ALS i 14 år",
-"sv": "Dario Meneghetti är död: den 57-årige före detta tenoren hade lidit av ALS i 14 år",
-"no": "Dario Meneghetti er død: Den 57 år gamle tidligere tenoren hadde vært syk av ALS i 14 år"
+"“Nativi Artistici”: con DOVE community invitiamo gli under 25 alla scoperta dei tesori della Biblioteca Marciana di Venezia": {
+"de": "„Nativi Artistici“: Mit DOVE community laden wir unter 25-Jährige ein, die Schätze der Biblioteca Marciana in Venedig zu entdecken",
+"en": "“Nativi Artistici”: with DOVE community, we invite under-25s to discover the treasures of the Biblioteca Marciana in Venice",
+"it": "“Nativi Artistici”: con DOVE community invitiamo gli under 25 alla scoperta dei tesori della Biblioteca Marciana di Venezia",
+"fr": "« Nativi Artistici » : avec DOVE community, nous invitons les moins de 25 ans à découvrir les trésors de la Biblioteca Marciana de Venise",
+"es": "«Nativi Artistici»: con DOVE community invitamos a los menores de 25 años a descubrir los tesoros de la Biblioteca Marciana de Venecia",
+"da": "“Nativi Artistici”: Med DOVE community inviterer vi unge under 25 år til at opdage skattene i Biblioteca Marciana i Venedig",
+"sv": "”Nativi Artistici”: Med DOVE community bjuder vi in personer under 25 år att upptäcka skatterna på Biblioteca Marciana i Venedig",
+"no": "«Nativi Artistici»: Med DOVE community inviterer vi unge under 25 år til å oppdage skattene i Biblioteca Marciana i Venezia"
 }
 }
 }
