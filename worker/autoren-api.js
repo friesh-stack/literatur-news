@@ -411,6 +411,12 @@ export default {
         return json(req, { autoren: out }, 200, { "Cache-Control": "public, max-age=120" });
       }
 
+      if (req.method === "GET" && (m = p.match(/^\/werkbild\/([0-9a-z-]{6,40})$/))) {
+        const { value, metadata } = await env.AUTOREN.getWithMetadata("werkbild:" + m[1], "arrayBuffer");
+        if (!value) return new Response("nicht gefunden", { status: 404, headers: cors(req) });
+        return new Response(value, { headers: { "Content-Type": (metadata && metadata.typ) || "image/jpeg", "Cache-Control": "public, max-age=31536000, immutable", ...cors(req) } });
+      }
+
       if (req.method === "GET" && (m = p.match(/^\/bild\/([a-z0-9-]{3,40})\/([a-z0-9]{6,40})$/))) {
         const { value, metadata } = await env.AUTOREN.getWithMetadata("bild:" + m[1] + ":" + m[2], "arrayBuffer");
         if (!value) return new Response("nicht gefunden", { status: 404, headers: cors(req) });
@@ -494,10 +500,24 @@ export default {
         };
         if (!e.name || !e.titel || (!e.text && !e.volltext)) return fehler(req, 400, "daten", "Name, Titel und Text werden gebraucht.");
         if (!b.rechte) return fehler(req, 400, "rechte", "Bitte die Rechte bestätigen.");
+        // optionales Cover: als data-URL (vom Browser verkleinert), höchstens 450 KB
+        let cover = null;
+        const cm = typeof b.cover === "string" && b.cover.match(/^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/);
+        if (b.cover && !cm) return fehler(req, 415, "typ", "Cover bitte als JPEG, PNG oder WebP.");
+        if (cm) {
+          const bin = Uint8Array.from(atob(cm[2]), c => c.charCodeAt(0));
+          if (bin.byteLength > 450 * 1024) return fehler(req, 413, "gross", "Cover zu groß.");
+          cover = { typ: cm[1], bin };
+        }
         const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "erl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
         const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
         if (n >= 3) return fehler(req, 429, "zu_oft", "Heute wurden schon drei Beiträge gesendet.");
-        await env.AUTOREN.put("einr:" + Date.now() + "-" + Math.random().toString(36).slice(2, 7), JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
+        const rid = Date.now() + "-" + Math.random().toString(36).slice(2, 7);
+        if (cover) {
+          await env.AUTOREN.put("werkbild:" + rid, cover.bin, { metadata: { typ: cover.typ }, expirationTtl: 60 * 60 * 24 * 120 });
+          e.cover = basis + "/werkbild/" + rid;
+        }
+        await env.AUTOREN.put("einr:" + rid, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
         return json(req, { ok: true }, 201);
       }
@@ -667,14 +687,21 @@ export default {
           if (!/^einr:[0-9a-z-]+$/.test(key)) return fehler(req, 400, "key", "Unbekannt.");
           const e = await env.AUTOREN.get(key, "json");
           if (!e) return fehler(req, 404, "weg", "Nicht mehr vorhanden.");
+          const bid = e.cover ? String(e.cover).split("/werkbild/")[1] : "";
           if (b.aktion === "freigeben") {
-            const w = { art: e.art === "Werk vorstellen" ? (e.gattung || "Werk") : (e.gattung || e.art), titel: e.titel, autor: e.name, ort: e.ort, satz: e.satz, text: e.text || e.volltext.split(/\s+/).slice(0, 60).join(" ") + " …", volltext: e.volltext || "", stufen: [e.st1, e.st2].filter(Boolean), link: e.link, ki: e.ki, sprache: e.sprache, datum: new Date().toISOString() };
+            // Cover dauerhaft behalten (Einreichungen verfallen sonst nach 120 Tagen)
+            if (bid && /^[0-9a-z-]+$/.test(bid)) { const { value, metadata } = await env.AUTOREN.getWithMetadata("werkbild:" + bid, "arrayBuffer"); if (value) await env.AUTOREN.put("werkbild:" + bid, value, { metadata }); }
+            const w = { art: e.art === "Werk vorstellen" ? (e.gattung || "Werk") : (e.gattung || e.art), titel: e.titel, autor: e.name, ort: e.ort, satz: e.satz, text: e.text || e.volltext.split(/\s+/).slice(0, 60).join(" ") + " …", volltext: e.volltext || "", stufen: [e.st1, e.st2].filter(Boolean), link: e.link, ki: e.ki, sprache: e.sprache, cover: e.cover || "", datum: new Date().toISOString() };
             await env.AUTOREN.put("werkpub:" + werkId(w), JSON.stringify(w));
-          }
+          } else if (bid && /^[0-9a-z-]+$/.test(bid)) await env.AUTOREN.delete("werkbild:" + bid);
           await env.AUTOREN.delete(key);
           return json(req, { ok: true });
         }
-        if (req.method === "DELETE" && (m = p.match(/^\/admin\/werk\/([a-z0-9-]{3,80})$/))) { await env.AUTOREN.delete("werkpub:" + m[1]); return json(req, { ok: true }); }
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/werk\/([a-z0-9-]{3,80})$/))) {
+          const w = await env.AUTOREN.get("werkpub:" + m[1], "json"), bid = w && w.cover ? String(w.cover).split("/werkbild/")[1] : "";
+          if (bid && /^[0-9a-z-]+$/.test(bid)) await env.AUTOREN.delete("werkbild:" + bid);
+          await env.AUTOREN.delete("werkpub:" + m[1]); return json(req, { ok: true });
+        }
         if (req.method === "GET" && p === "/admin/kommentare") {
           const out = [];
           for (const key of (await env.AUTOREN.list({ prefix: "kom:" })).keys) {

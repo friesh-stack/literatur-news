@@ -862,7 +862,12 @@
 "wb_b3": "Jede verkaufte Datei trägt Name und Bestellnummer des Käufers als Wasserzeichen – das schreckt vom Weitergeben ab",
 "wb_b4": "Lesen ohne Internet, auch auf E-Readern mit E-Ink",
 "wb_note": "Beides lässt sich kombinieren: das Web-Buch zum Lesen online, dazu das E-Book zum Herunterladen. Animationen zeigt nur das Web-Buch; E-Reader mit E-Ink zeigen stattdessen ein Standbild.",
-"wb_demo": "Muster-Web-Buch ausprobieren"
+"wb_demo": "Muster-Web-Buch ausprobieren",
+"f_cover": "Cover (optional)",
+"f_cover_btn": "Cover hochladen",
+"f_cover_hint": "JPG, PNG oder WebP, am besten im Hochformat. Das Bild wird automatisch verkleinert.",
+"f_cover_del": "Cover entfernen",
+"f_cover_err": "Das Bild konnte nicht gelesen werden."
 },
 "en": {
 "n_heute": "Today",
@@ -1730,7 +1735,12 @@
 "wb_b3": "Every file sold carries the buyer’s name and order number as a watermark – this discourages sharing",
 "wb_b4": "Read offline, also on e-ink e-readers",
 "wb_note": "Both can be combined: the web book for reading online plus the e-book to download. Only the web book shows animations; e-ink readers show a still image instead.",
-"wb_demo": "Try the sample web book"
+"wb_demo": "Try the sample web book",
+"f_cover": "Cover (optional)",
+"f_cover_btn": "Upload cover",
+"f_cover_hint": "JPG, PNG or WebP, ideally portrait. The image is reduced automatically.",
+"f_cover_del": "Remove cover",
+"f_cover_err": "The image could not be read."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2598,7 +2608,12 @@
 "wb_b3": "Ogni file venduto riporta come filigrana il nome e il numero d’ordine dell’acquirente – scoraggia la condivisione",
 "wb_b4": "Lettura senza internet, anche su e-reader con e-ink",
 "wb_note": "Le due cose si possono combinare: il web-book da leggere online e in più l’e-book da scaricare. Le animazioni le mostra solo il web-book; gli e-reader con e-ink mostrano un’immagine fissa.",
-"wb_demo": "Prova il web-book di esempio"
+"wb_demo": "Prova il web-book di esempio",
+"f_cover": "Copertina (facoltativa)",
+"f_cover_btn": "Carica la copertina",
+"f_cover_hint": "JPG, PNG o WebP, meglio in verticale. L’immagine viene ridotta automaticamente.",
+"f_cover_del": "Rimuovi copertina",
+"f_cover_err": "Impossibile leggere l’immagine."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3466,7 +3481,12 @@
 "wb_b3": "Chaque fichier vendu porte en filigrane le nom et le numéro de commande de l’acheteur – cela dissuade de le partager",
 "wb_b4": "Lecture hors ligne, aussi sur liseuses à encre électronique",
 "wb_note": "Les deux se combinent : le livre web pour lire en ligne, plus l’e-book à télécharger. Seul le livre web affiche les animations ; les liseuses à encre électronique montrent une image fixe.",
-"wb_demo": "Essayer le livre web d’exemple"
+"wb_demo": "Essayer le livre web d’exemple",
+"f_cover": "Couverture (facultative)",
+"f_cover_btn": "Téléverser la couverture",
+"f_cover_hint": "JPG, PNG ou WebP, de préférence au format portrait. L’image est réduite automatiquement.",
+"f_cover_del": "Retirer la couverture",
+"f_cover_err": "L’image n’a pas pu être lue."
 },
 "es": {
 "n_heute": "Hoy",
@@ -4334,7 +4354,12 @@
 "wb_b3": "Cada archivo vendido lleva como marca de agua el nombre y el número de pedido del comprador, lo que disuade de compartirlo",
 "wb_b4": "Lectura sin internet, también en lectores de tinta electrónica",
 "wb_note": "Se pueden combinar: el libro web para leer en línea y además el e-book para descargar. Solo el libro web muestra animaciones; los lectores de tinta electrónica muestran una imagen fija.",
-"wb_demo": "Probar el libro web de ejemplo"
+"wb_demo": "Probar el libro web de ejemplo",
+"f_cover": "Portada (opcional)",
+"f_cover_btn": "Subir la portada",
+"f_cover_hint": "JPG, PNG o WebP, mejor en vertical. La imagen se reduce automáticamente.",
+"f_cover_del": "Quitar la portada",
+"f_cover_err": "No se ha podido leer la imagen."
 },
 "da": {
 "n_heute": "I dag",
@@ -5202,7 +5227,12 @@
 "wb_b3": "Hver solgt fil bærer køberens navn og ordrenummer som vandmærke – det afholder fra at dele den",
 "wb_b4": "Læsning uden internet, også på e-læsere med e-ink",
 "wb_note": "Begge dele kan kombineres: webbogen til at læse online og e-bogen til download. Kun webbogen viser animationer; e-læsere med e-ink viser i stedet et stillbillede.",
-"wb_demo": "Prøv eksempel-webbogen"
+"wb_demo": "Prøv eksempel-webbogen",
+"f_cover": "Forside (valgfri)",
+"f_cover_btn": "Upload forside",
+"f_cover_hint": "JPG, PNG eller WebP, helst i højformat. Billedet bliver automatisk gjort mindre.",
+"f_cover_del": "Fjern forside",
+"f_cover_err": "Billedet kunne ikke læses."
 },
 "sv": {
 "n_heute": "I dag",
@@ -6070,7 +6100,12 @@
 "wb_b3": "Varje såld fil har köparens namn och ordernummer som vattenstämpel – det avskräcker från att dela den",
 "wb_b4": "Läsning utan internet, även på läsplattor med e-ink",
 "wb_note": "Båda går att kombinera: webboken för läsning online och e-boken att ladda ner. Bara webboken visar animationer; läsplattor med e-ink visar en stillbild i stället.",
-"wb_demo": "Prova exempelwebboken"
+"wb_demo": "Prova exempelwebboken",
+"f_cover": "Omslag (valfritt)",
+"f_cover_btn": "Ladda upp omslag",
+"f_cover_hint": "JPG, PNG eller WebP, helst stående. Bilden förminskas automatiskt.",
+"f_cover_del": "Ta bort omslag",
+"f_cover_err": "Bilden kunde inte läsas."
 },
 "no": {
 "n_heute": "I dag",
@@ -6938,6 +6973,11 @@
 "wb_b3": "Hver solgte fil har kjøperens navn og ordrenummer som vannmerke – det avskrekker fra å dele den",
 "wb_b4": "Lesing uten internett, også på lesebrett med e-ink",
 "wb_note": "Begge deler kan kombineres: nettboken for lesing på nett og e-boken til nedlasting. Bare nettboken viser animasjoner; lesebrett med e-ink viser et stillbilde i stedet.",
-"wb_demo": "Prøv eksempel-nettboken"
+"wb_demo": "Prøv eksempel-nettboken",
+"f_cover": "Omslag (valgfritt)",
+"f_cover_btn": "Last opp omslag",
+"f_cover_hint": "JPG, PNG eller WebP, helst stående. Bildet blir automatisk gjort mindre.",
+"f_cover_del": "Fjern omslag",
+"f_cover_err": "Bildet kunne ikke leses."
 }
 }

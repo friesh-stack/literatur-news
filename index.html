@@ -184,6 +184,9 @@ dialog.bd{width:min(760px,94vw);max-height:90vh;border:0;border-radius:14px;padd
 dialog.bd::backdrop{background:#0b2420b3}
 .bd .in{padding:22px;display:grid;gap:14px}
 .bd .top{display:grid;grid-template-columns:110px minmax(0,1fr);gap:18px;align-items:start}
+.fcov .covrow{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}.fcov img{width:90px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 20px -10px #0008}
+.werk.hc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:0 16px}.werk.hc>*{grid-column:2}.werk.hc .wcov{grid-column:1;grid-row:1/span 6;width:96px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 20px -10px #0008}
+@media(max-width:420px){.werk.hc{grid-template-columns:72px minmax(0,1fr)}.werk.hc .wcov{width:72px}}
 .bd .cov{width:110px;aspect-ratio:2/3;border-radius:6px;background:var(--brand-2);object-fit:cover;box-shadow:0 8px 20px -10px #0008}
 .bd h3{font-size:24px}
 .bd .x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:var(--paper);color:var(--ink);font-size:22px;cursor:pointer}
@@ -539,6 +542,10 @@ textarea{resize:vertical;min-height:120px}
         <label class="f"><span data-i18n="aa_st_1">First button after</span> <select id="fSt1"><option value="50">50 Wörter</option><option value="100">100 Wörter</option><option value="300">300 Wörter</option></select></label>
         <label class="f"><span data-i18n="aa_st_2">Second button after</span> <select id="fSt2"><option value="300">300 Wörter</option><option value="500">500 Wörter</option><option value="1000">1000 Wörter</option><option value="0" data-i18n="aa_st_none">no second button</option></select></label>
       </div>
+      <div class="f fcov"><span data-i18n="f_cover">Cover (optional)</span>
+        <div class="covrow"><img id="fCovImg" alt="" hidden><div><label class="btn"><input type="file" accept="image/jpeg,image/png,image/webp" id="fCover" hidden>📷 <span data-i18n="f_cover_btn">Upload cover</span></label>
+        <button class="btn ghost" type="button" id="fCovDel" hidden><span data-i18n="f_cover_del">Remove cover</span></button>
+        <p class="small muted" id="fCovMsg"><span data-i18n="f_cover_hint">JPG, PNG or WebP, ideally portrait. The image is reduced automatically.</span></p></div></div></div>
       <label class="f"><span data-i18n="f_satz">Favourite sentence (optional)</span> <input id="fSatz" maxlength="200"></label>
       <label class="f"><span data-i18n="f_link">Link to publisher, shop or event (optional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="f_ki">AI support</span>
@@ -722,7 +729,7 @@ async function renderWerke(){
   const d=await loadJson("werke.json",{werke:[]});
   let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok){const j=(await r.json()).werke;live=Array.isArray(j)?j:[]}}}catch(e){}
   const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
-  $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk" id="werk-${esc(werkId(x))}">
+  $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk${safeUrl(x.cover)?" hc":""}" id="werk-${esc(werkId(x))}">${safeUrl(x.cover)?`<img class="wcov" src="${esc(safeUrl(x.cover))}" alt="${esc(tx(x.titel))}" loading="lazy">`:""}
     <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
     <div class="muted small">${esc(teaser(tx(x.text||x.volltext)))}</div>
@@ -734,6 +741,14 @@ async function renderWerke(){
 }
 /* Formular */
 const F=["fArt","fName","fOrt","fTitel","fGattung","fText","fVoll","fSt1","fSt2","fSatz","fLink","fKi"];
+/* Cover: im Browser auf höchstens 900 px verkleinern und als JPEG mitschicken */
+let COVER="";
+function covShow(){$("#fCovImg").hidden=!COVER;if(COVER)$("#fCovImg").src=COVER;else $("#fCovImg").removeAttribute("src");$("#fCovDel").hidden=!COVER}
+$("#fCover").addEventListener("change",e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const u=URL.createObjectURL(f),img=new Image();
+  img.onload=()=>{const sc=Math.min(1,900/Math.max(img.width,img.height)),c=document.createElement("canvas");c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext("2d").drawImage(img,0,0,c.width,c.height);URL.revokeObjectURL(u);
+    let q=.85,d=c.toDataURL("image/jpeg",q);while(d.length>560000&&q>.4){q-=.1;d=c.toDataURL("image/jpeg",q)}COVER=d;covShow();$("#fCovMsg").textContent=t("f_cover_hint")};
+  img.onerror=()=>{URL.revokeObjectURL(u);$("#fCovMsg").textContent=t("f_cover_err")};img.src=u});
+$("#fCovDel").addEventListener("click",()=>{COVER="";covShow()});
 $("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
 const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});if(!$("#fKi").value)$("#fKi").value="Keine Angabe";
 function text(){const v=id=>$("#"+id).value.trim();
@@ -753,10 +768,10 @@ $("#sendMail").addEventListener("click",async e=>{e.preventDefault();updLinks();
   if(!$("#fText").value.trim()&&!$("#fVoll").value.trim()){$("#fMsg").textContent=t("fm_miss")+t("f_desc");return}
   const v=id=>$("#"+id).value.trim();$("#fMsg").textContent="…";
   try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)throw 0;
-    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked})});
+    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked,cover:COVER||undefined})});
     if(r.status===429){$("#fMsg").textContent=t("fm_toomany");return}
     if(!r.ok)throw 0;
-    $("#fMsg").textContent=t("fm_sent");F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
+    $("#fMsg").textContent=t("fm_sent");COVER="";covShow();F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
   catch(err){if($("#fVoll").value.length>1500){$("#fMsg").textContent=t("fm_err_long");return}location.href=$("#sendMail").href;$("#fMsg").textContent=t("fm_thanks")}});
 $("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();
