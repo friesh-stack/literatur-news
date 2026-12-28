@@ -25,142 +25,210 @@ a{color:inherit}
 .muster{display:inline-block;margin-bottom:10px;padding:3px 10px;border-radius:999px;background:var(--accent);color:#1d1503;font:600 12px Inter,sans-serif}
 /* Bedienleiste */
 .bar{position:sticky;top:0;z-index:5;background:light-dark(#ffffffee,#0f1715ee);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.bar .in{max-width:760px;margin:0 auto;padding:8px 12px;display:grid;gap:8px}
+.bar .in{max-width:760px;margin:0 auto;padding:8px 12px;display:grid;gap:6px}
 .row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
-.row .lb{font-size:12px;color:var(--muted);margin-right:2px}
+.row .lb{font-size:12px;color:var(--muted);margin-right:2px;min-width:52px}
 .b{min-height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
 .b[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
 .b.sp{min-width:44px;padding:0}
 .b.go{background:var(--accent);border-color:var(--accent);color:#1d1503;min-width:110px}
-.b:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.b:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 /* Buch */
 .book{max-width:680px;margin:0 auto;padding:22px 18px 120px;font:19px/1.8 Georgia,"Times New Roman",serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .book h2{font-size:28px;margin:44px 0 6px}.book .au{font:500 14px Inter,sans-serif;color:var(--muted);margin:0 0 16px}
 .book p{margin:0 0 1em}
-.w{border-radius:3px;transition:background .12s}
+.w{border-radius:3px;transition:background .15s,opacity .25s}
 .w.on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
-.s-on .w{background:light-dark(#fff4d6,#3a2f12)}
-figure{margin:18px 0 24px}
+.s-on .w,.w.s-on{background:light-dark(#fff4d6,#3a2f12)}
+.lm .w{opacity:.32}.lm .w.ln{opacity:1;background:light-dark(#fff4d6,#3a2f12);box-shadow:0 0 0 2px light-dark(#fff4d6,#3a2f12)}
+.lm figure{opacity:.5}
+figure{margin:18px 0 24px;break-inside:avoid}
 figure img,figure svg{display:block;width:100%;height:auto;border-radius:12px}
 figcaption{font:13px Inter,sans-serif;color:var(--muted);margin-top:6px}
-.wz{margin:40px 0 0;padding:12px;border:1px dashed var(--line);border-radius:10px;font:13px Inter,sans-serif;color:var(--muted);text-align:center}
-/* Wort für Wort */
-.rsvp{position:fixed;inset:0;z-index:9;background:light-dark(#fffdf7f5,#0f1715f5);display:none;place-items:center;text-align:center;padding:20px}
-.rsvp.show{display:grid}
-.rsvp .word{font:700 clamp(36px,11vw,64px)/1.1 Georgia,serif}
-.rsvp .word b{color:#c0392b}
-.rsvp .info{font:14px Inter,sans-serif;color:var(--muted);margin-top:18px}
-.rsvp .b{margin-top:16px}
+.wz{margin:40px 0 0;padding:12px;border:1px dashed var(--line);border-radius:10px;font:13px Inter,sans-serif;color:var(--muted);text-align:center;break-inside:avoid}
+/* Seitenansicht */
+.pg .book{overflow:hidden;padding:14px 18px 0}
+.pg #flow{column-fill:auto;transition:transform .35s ease}
+.pg #flow h2{margin-top:0}.pg #flow h2:not(:first-child){break-before:column}
+.pg figure img,.pg figure svg{max-height:var(--imgmax);object-fit:cover}
+.pnav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:none;background:light-dark(#ffffffee,#0f1715ee);backdrop-filter:blur(6px);border-top:1px solid var(--line)}
+.pg .pnav{display:block}
+.pnav .in{max-width:760px;margin:0 auto;padding:8px 8px;display:flex;gap:6px;align-items:center;justify-content:center;flex-wrap:wrap}
+.pnav .num{font:600 14px Inter,sans-serif;min-width:96px;text-align:center}
+.pnav input{width:54px;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-align:center}
+.pg footer{display:none}.pg{padding-bottom:calc(100vh)}
 /* Animation */
-.wave{animation:wv 6s ease-in-out infinite alternate}.wave2{animation:wv 8s ease-in-out infinite alternate-reverse}
-.glit{animation:gl 2.4s ease-in-out infinite}
-.sun{animation:sn 9s ease-in-out infinite alternate}
-@keyframes wv{from{transform:translateX(-40px)}to{transform:translateX(40px)}}
-@keyframes gl{0%,100%{opacity:.15}50%{opacity:.9}}
-@keyframes sn{from{transform:translateY(0)}to{transform:translateY(10px)}}
-.noanim .wave,.noanim .wave2,.noanim .glit,.noanim .sun{animation:none}
-@media (prefers-reduced-motion:reduce){.wave,.wave2,.glit,.sun{animation:none}}
+.wave{animation:wv 3.2s ease-in-out infinite alternate}.wave2{animation:wv 4.4s ease-in-out infinite alternate-reverse}.wave3{animation:wv 2.6s ease-in-out infinite alternate}
+.glit{animation:gl 1.6s ease-in-out infinite}
+.bob{animation:bob 1.8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center bottom}
+@keyframes wv{from{transform:translate(-60px,0)}to{transform:translate(60px,6px)}}
+@keyframes gl{0%,100%{opacity:.1}50%{opacity:1}}
+@keyframes bob{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(5px) rotate(3deg)}}
+.noanim .wave,.noanim .wave2,.noanim .wave3,.noanim .glit,.noanim .bob{animation:none}
+@media (prefers-reduced-motion:reduce){.wave,.wave2,.wave3,.glit,.bob{animation:none}}
 footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px;padding:24px max(5vw,16px)}footer a{color:#f3f1ea}
 </style>
 </head>
 <body>
-<header class="top">
+<header class="top" id="top">
   <nav class="nav"><a class="logo" href="./"><i></i><span class="dm">Lese<b style="color:var(--accent)">zeichen</b></span></a>
     <select class="lang" id="langSel" aria-label="Sprache"><option value="de">Deutsch</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="es">Español</option><option value="da">Dansk</option><option value="sv">Svenska</option><option value="no">Norsk</option></select></nav>
   <div class="hero"><span class="muster" id="tMuster"></span><h1 id="tH"></h1><p id="tP"></p></div>
 </header>
-<div class="bar"><div class="in">
+<div class="bar" id="bar"><div class="in">
   <div class="row" role="group" id="modes"><span class="lb" id="tMode"></span>
-    <button class="b" data-m="lesen"></button><button class="b" data-m="auto"></button><button class="b" data-m="wort"></button><button class="b" data-m="vor"></button></div>
+    <button class="b" data-m="lesen"></button><button class="b" data-m="auto"></button><button class="b" data-m="zeile"></button><button class="b" data-m="vor"></button></div>
   <div class="row" role="group" id="speeds"><span class="lb" id="tTempo"></span>
     <button class="b sp" data-s="1">1</button><button class="b sp" data-s="2">2</button><button class="b sp" data-s="3">3</button><button class="b sp" data-s="4">4</button>
-    <button class="b go" id="go"></button><button class="b" id="anim" aria-pressed="true"></button></div>
+    <button class="b go" id="go"></button></div>
+  <div class="row" role="group" id="views"><span class="lb" id="tView"></span>
+    <button class="b" data-v="scroll"></button><button class="b" data-v="pages"></button><button class="b" id="anim" aria-pressed="true"></button></div>
 </div></div>
-<main class="book" id="book"></main>
-<div class="rsvp" id="rsvp" role="dialog" aria-live="off"><div><div class="word" id="rw"></div><div class="info" id="ri"></div><button class="b" id="rstop"></button></div></div>
+<main class="book" id="book"><div id="flow"></div></main>
+<div class="pnav" id="pnav"><div class="in">
+  <button class="b" id="prev" aria-label="‹">‹</button><span class="num" id="pnum"></span><button class="b" id="next" aria-label="›">›</button>
+  <input id="pin" type="number" inputmode="numeric" min="1" aria-label="Seite"><button class="b" id="pgo"></button></div></div>
 <footer><div><a href="./#webbuch" id="tBack"></a> · Ein friesh-stack Projekt · <a href="rechtliches.html#impressum">Impressum</a> · <a href="rechtliches.html#datenschutz">Datenschutz</a></div></footer>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const UI={
-de:{muster:"Muster",h:"So liest sich ein Web-Buch",p:"Drei kurze Beispieltexte von Lesezeichen – zum Ausprobieren: Lesetempo, Wort für Wort, Vorlesen und Animation.",mode:"Lesen:",lesen:"Selbst lesen",auto:"Läuft von selbst",wort:"Wort für Wort",vor:"Vorlesen",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stopp",kap:"Kapitel",wpm:"Wörter pro Minute",wz:"Leseexemplar · Muster · Dieses Web-Buch kann nur online gelesen werden – Text markieren und kopieren ist gesperrt.",back:"← Zurück zu den Angeboten für Autoren",cap1:"Farbiges Bild in voller Breite",cap2:"Animation – lässt sich oben abschalten",cap3:"Bild zum Kapitel",novoice:"Vorlesen wird von diesem Browser nicht unterstützt."},
-en:{muster:"Sample",h:"How a web book reads",p:"Three short sample texts from Lesezeichen to try out: reading speed, word by word, read aloud and animation.",mode:"Read:",lesen:"Read yourself",auto:"Scrolls by itself",wort:"Word by word",vor:"Read aloud",tempo:"Speed:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stop",kap:"Chapter",wpm:"words per minute",wz:"Reading copy · Sample · This web book can only be read online – selecting and copying text is disabled.",back:"← Back to the offers for authors",cap1:"Colour image in full width",cap2:"Animation – can be switched off above",cap3:"Chapter image",novoice:"This browser does not support reading aloud."},
-it:{muster:"Esempio",h:"Come si legge un web-book",p:"Tre brevi testi di esempio di Lesezeichen da provare: velocità di lettura, parola per parola, lettura ad alta voce e animazione.",mode:"Lettura:",lesen:"Leggi da solo",auto:"Scorre da solo",wort:"Parola per parola",vor:"Ad alta voce",tempo:"Velocità:",start:"▶ Avvia",pause:"❚❚ Pausa",anim:"Animazione",stop:"Stop",kap:"Capitolo",wpm:"parole al minuto",wz:"Copia di lettura · Esempio · Questo web-book si legge solo online – selezionare e copiare il testo è disattivato.",back:"← Torna alle offerte per autori",cap1:"Immagine a colori a tutta larghezza",cap2:"Animazione – si può disattivare in alto",cap3:"Immagine del capitolo",novoice:"Questo browser non supporta la lettura ad alta voce."},
-fr:{muster:"Exemple",h:"Lire un livre web",p:"Trois courts textes d’exemple de Lesezeichen à essayer : vitesse de lecture, mot à mot, lecture à voix haute et animation.",mode:"Lecture :",lesen:"Lire soi-même",auto:"Défile tout seul",wort:"Mot à mot",vor:"À voix haute",tempo:"Vitesse :",start:"▶ Démarrer",pause:"❚❚ Pause",anim:"Animation",stop:"Arrêt",kap:"Chapitre",wpm:"mots par minute",wz:"Exemplaire de lecture · Exemple · Ce livre web se lit uniquement en ligne – la sélection et la copie du texte sont désactivées.",back:"← Retour aux offres pour les auteurs",cap1:"Image en couleur pleine largeur",cap2:"Animation – désactivable en haut",cap3:"Image du chapitre",novoice:"Ce navigateur ne permet pas la lecture à voix haute."},
-es:{muster:"Ejemplo",h:"Así se lee un libro web",p:"Tres textos breves de ejemplo de Lesezeichen para probar: velocidad de lectura, palabra por palabra, lectura en voz alta y animación.",mode:"Leer:",lesen:"Leer uno mismo",auto:"Avanza solo",wort:"Palabra por palabra",vor:"En voz alta",tempo:"Velocidad:",start:"▶ Empezar",pause:"❚❚ Pausa",anim:"Animación",stop:"Parar",kap:"Capítulo",wpm:"palabras por minuto",wz:"Ejemplar de lectura · Ejemplo · Este libro web solo se lee en línea: seleccionar y copiar el texto está desactivado.",back:"← Volver a las ofertas para autores",cap1:"Imagen en color a todo el ancho",cap2:"Animación: se puede desactivar arriba",cap3:"Imagen del capítulo",novoice:"Este navegador no admite la lectura en voz alta."},
-da:{muster:"Eksempel",h:"Sådan læses en webbog",p:"Tre korte eksempeltekster fra Lesezeichen at prøve: læsetempo, ord for ord, oplæsning og animation.",mode:"Læs:",lesen:"Læs selv",auto:"Ruller af sig selv",wort:"Ord for ord",vor:"Oplæsning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animation",stop:"Stop",kap:"Kapitel",wpm:"ord i minuttet",wz:"Læseeksemplar · Eksempel · Denne webbog kan kun læses online – markering og kopiering af tekst er spærret.",back:"← Tilbage til tilbuddene for forfattere",cap1:"Farvebillede i fuld bredde",cap2:"Animation – kan slås fra foroven",cap3:"Billede til kapitlet",novoice:"Denne browser understøtter ikke oplæsning."},
-sv:{muster:"Exempel",h:"Så läser man en webbok",p:"Tre korta exempeltexter från Lesezeichen att prova: lästempo, ord för ord, uppläsning och animation.",mode:"Läs:",lesen:"Läs själv",auto:"Rullar av sig själv",wort:"Ord för ord",vor:"Uppläsning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Paus",anim:"Animation",stop:"Stopp",kap:"Kapitel",wpm:"ord per minut",wz:"Läsexemplar · Exempel · Den här webboken kan bara läsas online – att markera och kopiera text är spärrat.",back:"← Tillbaka till erbjudandena för författare",cap1:"Färgbild i full bredd",cap2:"Animation – kan stängas av ovan",cap3:"Bild till kapitlet",novoice:"Den här webbläsaren stöder inte uppläsning."},
-no:{muster:"Eksempel",h:"Slik leses en nettbok",p:"Tre korte eksempeltekster fra Lesezeichen å prøve: lesetempo, ord for ord, opplesning og animasjon.",mode:"Les:",lesen:"Les selv",auto:"Ruller av seg selv",wort:"Ord for ord",vor:"Opplesning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animasjon",stop:"Stopp",kap:"Kapittel",wpm:"ord i minuttet",wz:"Leseeksemplar · Eksempel · Denne nettboken kan bare leses på nett – markering og kopiering av tekst er sperret.",back:"← Tilbake til tilbudene for forfattere",cap1:"Fargebilde i full bredde",cap2:"Animasjon – kan slås av øverst",cap3:"Bilde til kapittelet",novoice:"Denne nettleseren støtter ikke opplesning."}};
+const UI={"de": {"muster": "Muster", "h": "So liest sich ein Web-Buch", "p": "Drei kurze Beispieltexte von Lesezeichen zum Ausprobieren: Lesetempo, Zeile für Zeile, Vorlesen, Blättern Seite für Seite und Animation.", "mode": "Lesen:", "lesen": "Selbst lesen", "auto": "Läuft von selbst", "zeile": "Zeile für Zeile", "vor": "Vorlesen", "tempo": "Tempo:", "start": "▶ Start", "pause": "❚❚ Pause", "anim": "Animation", "view": "Ansicht:", "scroll": "Scrollen", "pages": "Seiten", "seite": "Seite", "von": "von", "gehe": "Gehe zu", "kap": "Kapitel", "wz": "Leseexemplar · Muster · Dieses Web-Buch kann nur online gelesen werden – Text markieren und kopieren ist gesperrt.", "back": "← Zurück zu den Angeboten für Autoren", "cap1": "Farbiges Bild in voller Breite", "cap2": "Animation – lässt sich oben abschalten", "cap3": "Bild zum Kapitel", "novoice": "Vorlesen wird von diesem Browser nicht unterstützt."}, "en": {"muster": "Sample", "h": "How a web book reads", "p": "Three short sample texts from Lesezeichen to try out: reading speed, line by line, read aloud, page by page and animation.", "mode": "Read:", "lesen": "Read yourself", "auto": "Scrolls by itself", "zeile": "Line by line", "vor": "Read aloud", "tempo": "Speed:", "start": "▶ Start", "pause": "❚❚ Pause", "anim": "Animation", "view": "View:", "scroll": "Scroll", "pages": "Pages", "seite": "Page", "von": "of", "gehe": "Go to", "kap": "Chapter", "wz": "Reading copy · Sample · This web book can only be read online – selecting and copying text is disabled.", "back": "← Back to the offers for authors", "cap1": "Colour image in full width", "cap2": "Animation – can be switched off above", "cap3": "Chapter image", "novoice": "This browser does not support reading aloud."}, "it": {"muster": "Esempio", "h": "Come si legge un web-book", "p": "Tre brevi testi di esempio di Lesezeichen da provare: velocità di lettura, riga per riga, lettura ad alta voce, pagina per pagina e animazione.", "mode": "Lettura:", "lesen": "Leggi da solo", "auto": "Scorre da solo", "zeile": "Riga per riga", "vor": "Ad alta voce", "tempo": "Velocità:", "start": "▶ Avvia", "pause": "❚❚ Pausa", "anim": "Animazione", "view": "Vista:", "scroll": "Scorrere", "pages": "Pagine", "seite": "Pagina", "von": "di", "gehe": "Vai a", "kap": "Capitolo", "wz": "Copia di lettura · Esempio · Questo web-book si legge solo online – selezionare e copiare il testo è disattivato.", "back": "← Torna alle offerte per autori", "cap1": "Immagine a colori a tutta larghezza", "cap2": "Animazione – si può disattivare in alto", "cap3": "Immagine del capitolo", "novoice": "Questo browser non supporta la lettura ad alta voce."}, "fr": {"muster": "Exemple", "h": "Lire un livre web", "p": "Trois courts textes d’exemple de Lesezeichen à essayer : vitesse de lecture, ligne par ligne, lecture à voix haute, page par page et animation.", "mode": "Lecture :", "lesen": "Lire soi-même", "auto": "Défile tout seul", "zeile": "Ligne par ligne", "vor": "À voix haute", "tempo": "Vitesse :", "start": "▶ Démarrer", "pause": "❚❚ Pause", "anim": "Animation", "view": "Affichage :", "scroll": "Défiler", "pages": "Pages", "seite": "Page", "von": "sur", "gehe": "Aller à", "kap": "Chapitre", "wz": "Exemplaire de lecture · Exemple · Ce livre web se lit uniquement en ligne – la sélection et la copie du texte sont désactivées.", "back": "← Retour aux offres pour les auteurs", "cap1": "Image en couleur pleine largeur", "cap2": "Animation – désactivable en haut", "cap3": "Image du chapitre", "novoice": "Ce navigateur ne permet pas la lecture à voix haute."}, "es": {"muster": "Ejemplo", "h": "Así se lee un libro web", "p": "Tres textos breves de ejemplo de Lesezeichen para probar: velocidad de lectura, línea a línea, lectura en voz alta, página a página y animación.", "mode": "Leer:", "lesen": "Leer uno mismo", "auto": "Avanza solo", "zeile": "Línea a línea", "vor": "En voz alta", "tempo": "Velocidad:", "start": "▶ Empezar", "pause": "❚❚ Pausa", "anim": "Animación", "view": "Vista:", "scroll": "Desplazar", "pages": "Páginas", "seite": "Página", "von": "de", "gehe": "Ir a", "kap": "Capítulo", "wz": "Ejemplar de lectura · Ejemplo · Este libro web solo se lee en línea: seleccionar y copiar el texto está desactivado.", "back": "← Volver a las ofertas para autores", "cap1": "Imagen en color a todo el ancho", "cap2": "Animación: se puede desactivar arriba", "cap3": "Imagen del capítulo", "novoice": "Este navegador no admite la lectura en voz alta."}, "da": {"muster": "Eksempel", "h": "Sådan læses en webbog", "p": "Tre korte eksempeltekster fra Lesezeichen at prøve: læsetempo, linje for linje, oplæsning, side for side og animation.", "mode": "Læs:", "lesen": "Læs selv", "auto": "Ruller af sig selv", "zeile": "Linje for linje", "vor": "Oplæsning", "tempo": "Tempo:", "start": "▶ Start", "pause": "❚❚ Pause", "anim": "Animation", "view": "Visning:", "scroll": "Rul", "pages": "Sider", "seite": "Side", "von": "af", "gehe": "Gå til", "kap": "Kapitel", "wz": "Læseeksemplar · Eksempel · Denne webbog kan kun læses online – markering og kopiering af tekst er spærret.", "back": "← Tilbage til tilbuddene for forfattere", "cap1": "Farvebillede i fuld bredde", "cap2": "Animation – kan slås fra foroven", "cap3": "Billede til kapitlet", "novoice": "Denne browser understøtter ikke oplæsning."}, "sv": {"muster": "Exempel", "h": "Så läser man en webbok", "p": "Tre korta exempeltexter från Lesezeichen att prova: lästempo, rad för rad, uppläsning, sida för sida och animation.", "mode": "Läs:", "lesen": "Läs själv", "auto": "Rullar av sig själv", "zeile": "Rad för rad", "vor": "Uppläsning", "tempo": "Tempo:", "start": "▶ Start", "pause": "❚❚ Paus", "anim": "Animation", "view": "Visning:", "scroll": "Rulla", "pages": "Sidor", "seite": "Sida", "von": "av", "gehe": "Gå till", "kap": "Kapitel", "wz": "Läsexemplar · Exempel · Den här webboken kan bara läsas online – att markera och kopiera text är spärrat.", "back": "← Tillbaka till erbjudandena för författare", "cap1": "Färgbild i full bredd", "cap2": "Animation – kan stängas av ovan", "cap3": "Bild till kapitlet", "novoice": "Den här webbläsaren stöder inte uppläsning."}, "no": {"muster": "Eksempel", "h": "Slik leses en nettbok", "p": "Tre korte eksempeltekster fra Lesezeichen å prøve: lesetempo, linje for linje, opplesning, side for side og animasjon.", "mode": "Les:", "lesen": "Les selv", "auto": "Ruller av seg selv", "zeile": "Linje for linje", "vor": "Opplesning", "tempo": "Tempo:", "start": "▶ Start", "pause": "❚❚ Pause", "anim": "Animasjon", "view": "Visning:", "scroll": "Rull", "pages": "Sider", "seite": "Side", "von": "av", "gehe": "Gå til", "kap": "Kapittel", "wz": "Leseeksemplar · Eksempel · Denne nettboken kan bare leses på nett – markering og kopiering av tekst er sperret.", "back": "← Tilbake til tilbudene for forfattere", "cap1": "Fargebilde i full bredde", "cap2": "Animasjon – kan slås av øverst", "cap3": "Bilde til kapittelet", "novoice": "Denne nettleseren støtter ikke opplesning."}};
+
 const VOICE={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
-const SCROLL=[0,22,40,65,100],WPM=[0,150,250,350,450],RATE=[0,.6,.95,1.4,1.9];
+const SCROLL=[0,22,40,65,100],WPM=[0,110,160,220,300],RATE=[0,.6,.95,1.4,1.9],GAP=40;
 const st=(()=>{try{return JSON.parse(localStorage.getItem("lz_wb")||"{}")}catch(e){return{}}})();
 const save=()=>{try{localStorage.setItem("lz_wb",JSON.stringify(st))}catch(e){}};
-st.mode=st.mode||"lesen";st.speed=st.speed||2;if(st.anim===undefined)st.anim=true;
+if(!UI.de[st.mode])st.mode="lesen";st.speed=st.speed||2;if(st.anim===undefined)st.anim=true;st.view=st.view==="pages"?"pages":"scroll";
 const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};if(m)return({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en";const n=(navigator.language||"de").slice(0,2);return UI[n]?n:"de"})();
 let LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;if(!UI[LANG])LANG="en";
-let UE={t:{}},W=[],words=[],run=false,raf=0,timer=0,last=0,pos=null,gen=0;
+let UE={t:{}},W=[],words=[],run=false,raf=0,timer=0,last=0,pos=null,gen=0,page=0,pages=1,PW=0;
 const u=k=>(UI[LANG]||UI.en)[k]||UI.de[k];
 const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const load=async(f,d)=>{try{const r=await fetch(f,{cache:"no-cache"});return r.ok?await r.json():d}catch(e){return d}};
-const SVG=`<svg viewBox="0 0 640 300" role="img" aria-label="Lagune"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset=".55" stop-color="#f9d9a6"/><stop offset="1" stop-color="#9fd3e0"/></linearGradient><linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8fb0"/><stop offset="1" stop-color="#17423b"/></linearGradient></defs><rect width="640" height="300" fill="url(#sk)"/><g class="sun"><circle cx="470" cy="120" r="46" fill="#fff3c4"/></g><path d="M0 170 L80 168 L90 150 L100 168 L210 166 L222 140 L234 166 L330 165 L640 168 V180 H0Z" fill="#7a5a64" opacity=".55"/><rect y="178" width="640" height="122" fill="url(#se)"/><g class="wave"><path d="M-60 200 Q20 192 100 200 T260 200 T420 200 T580 200 T740 200" stroke="#cfe9f1" stroke-width="3" fill="none" opacity=".6"/></g><g class="wave2"><path d="M-60 232 Q20 224 100 232 T260 232 T420 232 T580 232 T740 232" stroke="#cfe9f1" stroke-width="3" fill="none" opacity=".45"/></g><g class="wave"><path d="M-60 266 Q20 258 100 266 T260 266 T420 266 T580 266 T740 266" stroke="#cfe9f1" stroke-width="2" fill="none" opacity=".35"/></g><g fill="#fff6d0"><rect class="glit" x="455" y="196" width="30" height="3" rx="1.5"/><rect class="glit" style="animation-delay:.8s" x="440" y="214" width="60" height="3" rx="1.5"/><rect class="glit" style="animation-delay:1.6s" x="450" y="236" width="40" height="3" rx="1.5"/></g><path d="M150 214 q26 10 60 0 l-8 8 q-22 6 -44 0z" fill="#0f2f2a"/><line x1="182" y1="214" x2="186" y2="188" stroke="#0f2f2a" stroke-width="2"/></svg>`;
+// Lagune: Sonne im Bogen, Boot fährt von links nach rechts, Wellen und Glitzern bewegt
+const SVG=`<svg id="lagune" viewBox="0 0 640 300" role="img" aria-label="Lagune"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b26b"/><stop offset=".55" stop-color="#f9d9a6"/><stop offset="1" stop-color="#9fd3e0"/></linearGradient><linearGradient id="se" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f8fb0"/><stop offset="1" stop-color="#17423b"/></linearGradient><clipPath id="hz"><rect width="640" height="178"/></clipPath></defs>
+<rect width="640" height="300" fill="url(#sk)"/>
+<g clip-path="url(#hz)"><circle r="38" fill="#fff3c4"><animateMotion dur="18s" repeatCount="indefinite" path="M50 176 Q320 -80 590 176" keyPoints="0;1;0" keyTimes="0;.5;1" calcMode="linear"/></circle></g>
+<path d="M0 170 L80 168 L90 150 L100 168 L210 166 L222 140 L234 166 L330 165 L640 168 V180 H0Z" fill="#7a5a64" opacity=".55"/>
+<rect y="178" width="640" height="122" fill="url(#se)"/>
+<g class="wave"><path d="M-80 198 Q0 186 80 198 T240 198 T400 198 T560 198 T720 198" stroke="#cfe9f1" stroke-width="4" fill="none" opacity=".7"/></g>
+<g fill="#fff6d0"><rect class="glit" x="300" y="192" width="40" height="3" rx="1.5"/><rect class="glit" style="animation-delay:.5s" x="270" y="208" width="80" height="3" rx="1.5"/><rect class="glit" style="animation-delay:1s" x="290" y="224" width="50" height="3" rx="1.5"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="-160 0;720 0" dur="20s" repeatCount="indefinite"/><g class="bob"><path d="M0 228 q34 14 80 0 l-10 11 q-30 8 -60 0z" fill="#0f2f2a"/><line x1="40" y1="228" x2="44" y2="186" stroke="#0f2f2a" stroke-width="2.5"/><path d="M44 188 L44 224 L70 222Z" fill="#fff3e0"/><circle cx="30" cy="222" r="4" fill="#0f2f2a"/></g></g>
+<g class="wave2"><path d="M-80 240 Q0 228 80 240 T240 240 T400 240 T560 240 T720 240" stroke="#cfe9f1" stroke-width="4" fill="none" opacity=".55"/></g>
+<g class="wave3"><path d="M-80 274 Q0 264 80 274 T240 274 T400 274 T560 274 T720 274" stroke="#cfe9f1" stroke-width="3" fill="none" opacity=".45"/></g></svg>`;
 const BILD=[["bilder/strand-lesen.jpg","cap1"],[null,"cap2"],["bilder/bibliothek-1000.jpg","cap3"]];
-function render(){
+const animSet=()=>{document.body.classList.toggle("noanim",!st.anim);const sv=$("#lagune");if(sv&&sv.pauseAnimations){st.anim&&!matchMedia("(prefers-reduced-motion: reduce)").matches?sv.unpauseAnimations():sv.pauseAnimations()}};
+function labels(){
   document.documentElement.lang=LANG;$("#langSel").value=LANG;
-  $("#tMuster").textContent=u("muster");$("#tH").textContent=u("h");$("#tP").textContent=u("p");$("#tMode").textContent=u("mode");$("#tTempo").textContent=u("tempo");
+  $("#tMuster").textContent=u("muster");$("#tH").textContent=u("h");$("#tP").textContent=u("p");$("#tMode").textContent=u("mode");$("#tTempo").textContent=u("tempo");$("#tView").textContent=u("view");
   $$("#modes .b").forEach(b=>{b.textContent=u(b.dataset.m);b.setAttribute("aria-pressed",String(b.dataset.m===st.mode))});
+  $$("#views [data-v]").forEach(b=>{b.textContent=u(b.dataset.v);b.setAttribute("aria-pressed",String(b.dataset.v===st.view))});
   $$("#speeds .sp").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.s===st.speed)));
-  $("#anim").textContent=u("anim");$("#anim").setAttribute("aria-pressed",String(st.anim));document.body.classList.toggle("noanim",!st.anim);
-  $("#rstop").textContent=u("stop");$("#tBack").textContent=u("back");setGo();
-  let h="",n=0;
+  $("#anim").textContent=u("anim");$("#anim").setAttribute("aria-pressed",String(st.anim));$("#tBack").textContent=u("back");$("#pgo").textContent=u("gehe");setGo();
+}
+function render(){
+  labels();let h="",n=0;
   W.forEach((x,i)=>{
     const [img,cap]=BILD[i%BILD.length];
     h+=`<h2>${u("kap")} ${i+1} · ${esc(tx(x.titel))}</h2><p class="au">${esc(tx(x.autor))} · ${esc(tx(x.art))}</p>`;
-    h+=`<figure>${img?`<img src="${img}" alt="" loading="lazy">`:SVG}<figcaption>${esc(u(cap))}</figcaption></figure>`;
+    h+=`<figure>${img?`<img src="${img}" alt="" loading="eager">`:SVG}<figcaption>${esc(u(cap))}</figcaption></figure>`;
     String(tx(x.volltext||x.text||"")).split(/\n\s*\n/).forEach(par=>{
       h+="<p>"+par.split(/\n/).map(l=>l.split(/\s+/).filter(Boolean).map(w=>`<span class="w" data-i="${n++}">${esc(w)}</span>`).join(" ")).join("<br>")+"</p>";
     });
   });
   h+=`<div class="wz">${esc(u("wz"))}</div>`;
-  $("#book").innerHTML=h;words=$$("#book .w");
-  if(st.idx&&words[st.idx]){pos=st.idx;requestAnimationFrame(()=>words[st.idx].scrollIntoView({block:"center"}))}
+  $("#flow").innerHTML=h;words=$$("#flow .w");animSet();
+  $$("#flow img").forEach(im=>im.addEventListener("load",()=>{if(st.view==="pages")layout()}));
+  if(st.idx&&words[st.idx])pos=st.idx;
+  setView(false);
 }
+/* ---------- Seiten ---------- */
+function layout(){
+  const fl=$("#flow"),bk=$("#book");
+  if(st.view!=="pages"){document.body.classList.remove("pg");fl.style.cssText="";bk.style.height="";pages=1;return}
+  document.body.classList.add("pg");
+  const H=Math.max(260,innerHeight-$("#bar").offsetHeight-$("#pnav").offsetHeight-6);
+  bk.style.height=H+"px";PW=bk.clientWidth-36;
+  fl.style.cssText=`height:${H-14}px;column-width:${PW}px;column-gap:${GAP}px;--imgmax:${Math.round(H*.45)}px`;
+  pages=Math.max(1,Math.round((fl.scrollWidth+GAP)/(PW+GAP)));
+  goPage(pos!=null&&words[pos]?pageOf(words[pos]):page,true);
+}
+function pageOf(el){const f=$("#flow").getBoundingClientRect(),r=el.getBoundingClientRect();return Math.max(0,Math.min(pages-1,Math.floor((r.left-f.left+2)/(PW+GAP))))}
+function goPage(p,still){
+  page=Math.max(0,Math.min(pages-1,p));const fl=$("#flow");
+  if(still)fl.style.transition="none";fl.style.transform=`translateX(${-page*(PW+GAP)}px)`;if(still){fl.offsetWidth;fl.style.transition=""}
+  $("#pnum").textContent=`${u("seite")} ${page+1} ${u("von")} ${pages}`;$("#pin").max=pages;$("#pin").placeholder=String(page+1);
+  $("#prev").disabled=page===0;$("#next").disabled=page===pages-1;
+}
+function firstOnPage(p){const f=$("#flow").getBoundingClientRect();for(const w of words){const r=w.getBoundingClientRect();if(Math.floor((r.left-f.left+2)/(PW+GAP))>=p)return +w.dataset.i}return 0}
+function userPage(p){if(run)stop();goPage(p);pos=firstOnPage(page);mark(-1);st.idx=pos;save()}
+function setView(scrollTop){
+  layout();
+  if(st.view==="pages"){scrollTo({top:$("#top").offsetHeight,behavior:scrollTop?"smooth":"auto"})}
+  else if(pos!=null&&words[pos])requestAnimationFrame(()=>words[pos].scrollIntoView({block:"center"}));
+}
+function reveal(el,frac){
+  if(!el)return;
+  if(st.view==="pages"){const p=pageOf(el);if(p!==page)goPage(p)}
+  else{const r=el.getBoundingClientRect(),y=innerHeight*(frac||.4);if(r.top<$("#bar").offsetHeight+10||r.bottom>innerHeight-30||Math.abs(r.top-y)>innerHeight*.25)scrollTo({top:scrollY+r.top-y,behavior:"smooth"})}
+}
+/* ---------- Lesen ---------- */
 function setGo(){$("#go").textContent=run?u("pause"):u("start");$("#go").hidden=st.mode==="lesen"}
-function firstVisible(){const y=innerHeight*.25;for(const w of words){const r=w.getBoundingClientRect();if(r.bottom>y)return +w.dataset.i}return 0}
-function mark(i){words.forEach(w=>w.classList.remove("on"));if(words[i])words[i].classList.add("on")}
-function stop(){const war=run;run=false;gen++;cancelAnimationFrame(raf);clearTimeout(timer);try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}$("#rsvp").classList.remove("show");
+function firstVisible(){if(st.view==="pages")return firstOnPage(page);const y=$("#bar").offsetHeight+20;for(const w of words){const r=w.getBoundingClientRect();if(r.bottom>y)return +w.dataset.i}return 0}
+function mark(i){$$(".w.on").forEach(w=>w.classList.remove("on"));if(words[i])words[i].classList.add("on")}
+function lines(from){
+  const L=[];let cur=[],top=null,pg=null;
+  for(let i=from;i<words.length;i++){const r=words[i].getBoundingClientRect(),p=st.view==="pages"?pageOf(words[i]):0;
+    if(top!==null&&(Math.abs(r.top-top)>4||p!==pg)){L.push(cur);cur=[]}cur.push(i);top=r.top;pg=p}
+  if(cur.length)L.push(cur);return L}
+function stop(){const war=run;run=false;gen++;cancelAnimationFrame(raf);clearTimeout(timer);try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}
   if(war&&st.mode==="auto")pos=firstVisible();
-  $$(".s-on").forEach(e=>e.classList.remove("s-on"));if(pos!=null&&st.mode!=="lesen")mark(pos);setGo();st.idx=pos!=null?pos:firstVisible();save()}
+  $("#book").classList.remove("lm");$$(".ln").forEach(e=>e.classList.remove("ln"));$$(".s-on").forEach(e=>e.classList.remove("s-on"));
+  if(pos!=null&&st.mode!=="lesen"&&st.mode!=="auto")mark(pos);setGo();st.idx=pos!=null?pos:firstVisible();save()}
 function start(){
   stop();run=true;setGo();const g=gen,i0=pos!=null?pos:firstVisible();mark(-1);
-  if(st.mode==="auto"){last=performance.now();const step=t=>{if(!run)return;const dt=(t-last)/1000;last=t;scrollBy(0,SCROLL[st.speed]*dt);if(innerHeight+scrollY>=document.body.scrollHeight-2){stop();return}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
-  else if(st.mode==="wort"){$("#rsvp").classList.add("show");let i=i0;const show=()=>{if(!run)return;if(i>=words.length){stop();return}const w=words[i].textContent,p=Math.max(0,Math.min(w.length-1,Math.floor((w.length-1)/3)));$("#rw").innerHTML=esc(w.slice(0,p))+"<b>"+esc(w[p]||"")+"</b>"+esc(w.slice(p+1));$("#ri").textContent=`${u("tempo")} ${st.speed} · ${WPM[st.speed]} ${u("wpm")}`;st.idx=pos=i;const ms=60000/WPM[st.speed]*(/[.!?…]$/.test(w)?2:/[,;:–]$/.test(w)?1.5:1);i++;timer=setTimeout(show,ms)};show()}
+  if(st.mode==="auto"){
+    if(st.view==="pages"){const turn=()=>{if(!run||g!==gen)return;const n=words.filter(w=>pageOf(w)===page).length||40;timer=setTimeout(()=>{if(!run||g!==gen)return;if(page>=pages-1){stop();return}goPage(page+1);pos=firstOnPage(page);turn()},Math.max(3000,n/WPM[st.speed]*60000))};turn()}
+    else{last=performance.now();const step=t=>{if(!run)return;const dt=(t-last)/1000;last=t;scrollBy(0,SCROLL[st.speed]*dt);if(innerHeight+scrollY>=document.body.scrollHeight-2){stop();return}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}}
+  else if(st.mode==="zeile"){
+    const L=lines(i0);let k=0;$("#book").classList.add("lm");
+    const show=()=>{if(!run||g!==gen)return;if(k>=L.length){stop();return}const ids=L[k];
+      $$(".ln").forEach(e=>e.classList.remove("ln"));ids.forEach(i=>words[i].classList.add("ln"));reveal(words[ids[0]],.38);pos=st.idx=ids[0];
+      const ms=Math.max(700,ids.length/WPM[st.speed]*60000*(/[.!?…]$/.test(words[ids[ids.length-1]].textContent)?1.25:1));k++;timer=setTimeout(show,ms)};show()}
   else if(st.mode==="vor"){
     if(!("speechSynthesis" in window)){alert(u("novoice"));stop();return}
-    // Sätze bilden (Wortindizes), Satz für Satz sprechen und markieren
-    const S=[];let cur=[];for(let i=i0;i<words.length;i++){cur.push(i);if(/[.!?…»«"]$/.test(words[i].textContent)&&/[.!?…]/.test(words[i].textContent)){S.push(cur);cur=[]}}if(cur.length)S.push(cur);
+    const S=[];let cur=[];for(let i=i0;i<words.length;i++){cur.push(i);if(/[.!?…]["»«”]?$/.test(words[i].textContent)){S.push(cur);cur=[]}}if(cur.length)S.push(cur);
     let k=0;const voices=speechSynthesis.getVoices(),vo=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(VOICE[LANG].slice(0,2)));
     const say=()=>{if(!run||g!==gen)return;if(k>=S.length){stop();return}const ids=S[k],txt=ids.map(i=>words[i].textContent).join(" ");pos=ids[0];
-      $$(".s-on").forEach(e=>e.classList.remove("s-on"));ids.forEach(i=>words[i].classList.add("s-on"));words[ids[0]].scrollIntoView({block:"center",behavior:"smooth"});
+      $$(".s-on").forEach(e=>e.classList.remove("s-on"));ids.forEach(i=>words[i].classList.add("s-on"));reveal(words[ids[0]]);
       const ut=new SpeechSynthesisUtterance(txt);ut.lang=VOICE[LANG];if(vo)ut.voice=vo;ut.rate=RATE[st.speed];
       const off=[];let p=0;ids.forEach(i=>{off.push(p);p+=words[i].textContent.length+1});
-      ut.onboundary=e=>{if(g!==gen||(e.name&&e.name!=="word"))return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=pos=ids[j]};
-      ut.onend=()=>{if(g!==gen)return;words[ids[ids.length-1]].classList.remove("on");k++;say()};ut.onerror=e=>{if(g!==gen||e.error==="interrupted"||e.error==="canceled")return;k++;say()};
+      ut.onboundary=e=>{if(g!==gen||(e.name&&e.name!=="word"))return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=pos=ids[j];reveal(words[ids[j]])};
+      ut.onend=()=>{if(g!==gen)return;mark(-1);k++;say()};ut.onerror=e=>{if(g!==gen||e.error==="interrupted"||e.error==="canceled")return;k++;say()};
       speechSynthesis.speak(ut);
-      // Android: Sprachausgabe startet manchmal nicht – nach 2,5 s ohne Ton erneut anstoßen
       const kk=k;clearTimeout(timer);timer=setTimeout(()=>{if(run&&g===gen&&k===kk&&!speechSynthesis.speaking){try{speechSynthesis.cancel()}catch(e){}setTimeout(()=>{if(run&&g===gen)speechSynthesis.speak(ut)},300)}},2500)};
     setTimeout(say,350)}
 }
+/* ---------- Bedienung ---------- */
 $("#modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;stop();st.mode=b.dataset.m;save();$$("#modes .b").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));setGo()});
-$("#speeds").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const was=run;st.speed=+b.dataset.s;save();$$("#speeds .sp").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(was&&st.mode!=="auto")start()});
+$("#speeds").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const was=run;st.speed=+b.dataset.s;save();$$("#speeds .sp").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(was&&st.mode!=="auto")start();else if(was&&st.view==="pages")start()});
+$("#views").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;if(run)stop();if(pos==null)pos=firstVisible();st.view=b.dataset.v;save();$$("#views [data-v]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));setView(true)});
 $("#go").addEventListener("click",()=>run?stop():start());
-$("#anim").addEventListener("click",()=>{st.anim=!st.anim;save();$("#anim").setAttribute("aria-pressed",String(st.anim));document.body.classList.toggle("noanim",!st.anim)});
-$("#rstop").addEventListener("click",stop);
-$("#book").addEventListener("click",()=>{if(run&&st.mode==="auto")stop()});
-addEventListener("touchstart",e=>{if(run&&st.mode==="auto"&&!e.target.closest(".bar"))stop()},{passive:true});
+$("#anim").addEventListener("click",()=>{st.anim=!st.anim;save();$("#anim").setAttribute("aria-pressed",String(st.anim));animSet()});
+$("#prev").addEventListener("click",()=>userPage(page-1));$("#next").addEventListener("click",()=>userPage(page+1));
+const jump=()=>{const n=parseInt($("#pin").value,10);if(n>=1){userPage(Math.min(pages,n)-1);$("#pin").value=""}};
+$("#pgo").addEventListener("click",jump);$("#pin").addEventListener("keydown",e=>{if(e.key==="Enter")jump()});
+let tx0=null,ty0=0;
+$("#book").addEventListener("touchstart",e=>{if(st.view!=="pages")return;tx0=e.touches[0].clientX;ty0=e.touches[0].clientY},{passive:true});
+$("#book").addEventListener("touchend",e=>{if(tx0===null)return;const dx=e.changedTouches[0].clientX-tx0,dy=e.changedTouches[0].clientY-ty0;tx0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy))userPage(page+(dx<0?1:-1))},{passive:true});
+$("#book").addEventListener("click",e=>{if(st.view==="pages"&&!run){const r=$("#book").getBoundingClientRect(),x=(e.clientX-r.left)/r.width;if(x<.25)userPage(page-1);else if(x>.75)userPage(page+1)}else if(run&&st.mode==="auto")stop()});
+addEventListener("keydown",e=>{if(st.view!=="pages"||e.target.tagName==="INPUT")return;if(e.key==="ArrowRight"||e.key==="PageDown")userPage(page+1);if(e.key==="ArrowLeft"||e.key==="PageUp")userPage(page-1)});
+addEventListener("touchstart",e=>{if(run&&st.mode==="auto"&&st.view==="scroll"&&!e.target.closest(".bar"))stop()},{passive:true});
 $("#langSel").addEventListener("change",e=>{stop();LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}render()});
 ["copy","cut","contextmenu","dragstart"].forEach(ev=>$("#book").addEventListener(ev,e=>e.preventDefault()));
-let sv=0,hand=false;["touchmove","wheel"].forEach(ev=>addEventListener(ev,()=>{hand=true},{passive:true}));addEventListener("keydown",e=>{if(["ArrowDown","ArrowUp","PageDown","PageUp","Space"," "].includes(e.key))hand=true});
-addEventListener("scroll",()=>{if(run||!hand)return;clearTimeout(sv);sv=setTimeout(()=>{hand=false;pos=null;mark(-1);st.idx=firstVisible();save()},400)},{passive:true});
+let rs=0;addEventListener("resize",()=>{clearTimeout(rs);rs=setTimeout(()=>{if(st.view==="pages"){if(run)stop();layout()}},250)});
+let sv=0,hand=false;["touchmove","wheel"].forEach(ev=>addEventListener(ev,()=>{hand=true},{passive:true}));addEventListener("keydown",e=>{if(["ArrowDown","ArrowUp","PageDown","PageUp"," "].includes(e.key))hand=true});
+addEventListener("scroll",()=>{if(run||!hand||st.view==="pages")return;clearTimeout(sv);sv=setTimeout(()=>{hand=false;pos=null;mark(-1);st.idx=firstVisible();save()},400)},{passive:true});
 (async()=>{UE=await load("uebersetzung.json",{t:{}});W=((await load("werke.json",{werke:[]})).werke||[]).slice(0,3);render()})();
 </script>
 </body>
