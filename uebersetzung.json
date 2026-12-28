@@ -2,6 +2,26 @@
 "stand": "2026-12-28",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"China KI-Gesetz: Entwurf in erster Lesung – Was heißt das für die Alibaba Aktie?": {
+"de": "China KI-Gesetz: Entwurf in erster Lesung – Was heißt das für die Alibaba Aktie?",
+"en": "China's AI Law: Draft Passes First Reading – What Does It Mean for Alibaba Stock?",
+"it": "Legge cinese sull'IA: bozza in prima lettura – Che cosa significa per le azioni Alibaba?",
+"fr": "Loi chinoise sur l'IA : projet en première lecture – Qu'est-ce que cela signifie pour l'action Alibaba ?",
+"es": "Ley china de IA: borrador en primera lectura – ¿Qué significa para las acciones de Alibaba?",
+"da": "Kinas AI-lov: udkast i første behandling – Hvad betyder det for Alibaba-aktien?",
+"sv": "Kinas AI-lag: utkast i första behandlingen – Vad betyder det för Alibaba-aktien?",
+"no": "Kinas KI-lov: utkast i første lesning – Hva betyr det for Alibaba-aksjen?"
+},
+"Juli Zehs ZDF-Serie \"Die falsche Tochter\": hölzernes Moral-TV": {
+"de": "Juli Zehs ZDF-Serie \"Die falsche Tochter\": hölzernes Moral-TV",
+"en": "Juli Zeh's ZDF series \"Die falsche Tochter\": wooden moralizing TV",
+"it": "La serie ZDF di Juli Zeh \"Die falsche Tochter\": una tv moralista e legnosa",
+"fr": "La série ZDF de Juli Zeh « Die falsche Tochter » : une télévision moralisatrice et raide",
+"es": "La serie de ZDF de Juli Zeh \"Die falsche Tochter\": televisión moralista y acartonada",
+"da": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stivnet moralsk tv",
+"sv": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stelbent moralteve",
+"no": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stiv moralsk TV"
+},
 "Emma Watson: Masterabschluss in Oxford und neues Institut": {
 "de": "Emma Watson: Masterabschluss in Oxford und neues Institut",
 "en": "Emma Watson: Master's degree from Oxford and a new institute",
@@ -62,6 +82,46 @@
 "sv": "Författaren till \"Den röda blomman\" hedras med ett Lifetime Literary Achievement Award.",
 "no": "Forfatteren av «Den røde blomsten» hedres med en Lifetime Literary Achievement Award."
 },
+"A Co-Ro la Transmondanza di Antonio Bevacqua tra letteratura, migrazioni e musica internazionale": {
+"de": "Im Co-Ro die Transmondanza von Antonio Bevacqua zwischen Literatur, Migration und internationaler Musik",
+"en": "At Co-Ro, Antonio Bevacqua's Transmondanza blends literature, migration and international music",
+"it": "A Co-Ro la Transmondanza di Antonio Bevacqua tra letteratura, migrazioni e musica internazionale",
+"fr": "À Co-Ro, la Transmondanza d'Antonio Bevacqua entre littérature, migrations et musique internationale",
+"es": "En Co-Ro, la Transmondanza de Antonio Bevacqua entre literatura, migraciones y música internacional",
+"da": "I Co-Ro: Antonio Bevacquas Transmondanza mellem litteratur, migration og international musik",
+"sv": "På Co-Ro: Antonio Bevacquas Transmondanza mellan litteratur, migration och internationell musik",
+"no": "På Co-Ro: Antonio Bevacquas Transmondanza mellom litteratur, migrasjon og internasjonal musikk"
+},
+"Corrado Alvaro, la Calabria e il mondo: su RaiPlay Sound il podcast che racconta la vita dello scrittore": {
+"de": "Corrado Alvaro, Kalabrien und die Welt: auf RaiPlay Sound der Podcast über das Leben des Schriftstellers",
+"en": "Corrado Alvaro, Calabria and the world: the podcast on the writer's life is on RaiPlay Sound",
+"it": "Corrado Alvaro, la Calabria e il mondo: su RaiPlay Sound il podcast che racconta la vita dello scrittore",
+"fr": "Corrado Alvaro, la Calabre et le monde : sur RaiPlay Sound, le podcast qui raconte la vie de l'écrivain",
+"es": "Corrado Alvaro, Calabria y el mundo: en RaiPlay Sound, el pódcast que cuenta la vida del escritor",
+"da": "Corrado Alvaro, Calabrien og verden: på RaiPlay Sound findes podcasten om forfatterens liv",
+"sv": "Corrado Alvaro, Kalabrien och världen: på RaiPlay Sound finns podden om författarens liv",
+"no": "Corrado Alvaro, Calabria og verden: på RaiPlay Sound finner du podkasten om forfatterens liv"
+},
+"La letteratura per stare bene, le poesie contro la solitudine di Tagore per il benessere mentale": {
+"de": "Literatur für das Wohlbefinden: Tagores Gedichte gegen die Einsamkeit für die psychische Gesundheit",
+"en": "Literature for well-being: Tagore's poems against loneliness for mental health",
+"it": "La letteratura per stare bene, le poesie contro la solitudine di Tagore per il benessere mentale",
+"fr": "La littérature pour aller bien : les poèmes de Tagore contre la solitude au service du bien-être mental",
+"es": "La literatura para sentirse bien: los poemas de Tagore contra la soledad para el bienestar mental",
+"da": "Litteratur for velvære: Tagores digte mod ensomhed til gavn for den mentale sundhed",
+"sv": "Litteratur för att må bra: Tagores dikter mot ensamhet för det psykiska välbefinnandet",
+"no": "Litteratur for å ha det bra: Tagores dikt mot ensomhet for mental helse"
+},
+"«Le ceneri nel cuore», il nuovo romanzo di Vincenzo Idà": {
+"de": "„Le ceneri nel cuore“, der neue Roman von Vincenzo Idà",
+"en": "\"Le ceneri nel cuore\", the new novel by Vincenzo Idà",
+"it": "«Le ceneri nel cuore», il nuovo romanzo di Vincenzo Idà",
+"fr": "« Le ceneri nel cuore », le nouveau roman de Vincenzo Idà",
+"es": "«Le ceneri nel cuore», la nueva novela de Vincenzo Idà",
+"da": "\"Le ceneri nel cuore\", Vincenzo Idàs nye roman",
+"sv": "\"Le ceneri nel cuore\", Vincenzo Idàs nya roman",
+"no": "«Le ceneri nel cuore», Vincenzo Idàs nye roman"
+},
 "Quando l’intelligenza artificiale minaccia l’identità umana: il nuovo romanzo di Patrizia Mauro": {
 "de": "Wenn künstliche Intelligenz die menschliche Identität bedroht: der neue Roman von Patrizia Mauro",
 "en": "When artificial intelligence threatens human identity: the new novel by Patrizia Mauro",
@@ -82,15 +142,35 @@
 "sv": "Litteraturpriset Emanuele Morganti blir regionalt. På tioårsdagen av den unge mannens död stärks och institutionaliseras tävlingen",
 "no": "Litteraturprisen Emanuele Morganti blir regional. På tiårsdagen for den unge mannens død styrkes og institusjonaliseres konkurransen"
 },
-"Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”": {
-"de": "Ein Thriller am Monte Carmo: Der neue Solidaritätsroman zugunsten der „Amici del Carmo“ geht in den Druck",
-"en": "A thriller set on Monte Carmo: the new charity novel in support of the “Amici del Carmo” goes to print",
-"it": "Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”",
-"fr": "Un thriller sur le Monte Carmo : le nouveau roman solidaire au profit des « Amici del Carmo » part à l'impression",
-"es": "Un thriller ambientado en el Monte Carmo: se imprime la nueva novela solidaria en apoyo de los «Amici del Carmo»",
-"da": "En thriller med Monte Carmo som skueplads: den nye velgørenhedsroman til støtte for „Amici del Carmo“ er sendt i trykken",
-"sv": "En thriller på Monte Carmo: den nya välgörenhetsromanen till stöd för ”Amici del Carmo” går i tryck",
-"no": "En thriller satt til Monte Carmo: den nye veldedighetsromanen til støtte for «Amici del Carmo» går i trykken"
+"Cailloux-sur-Fontaines. Le village participe au prix littéraire international de manga SaYonne’ara": {
+"de": "Cailloux-sur-Fontaines. Das Dorf nimmt am internationalen Manga-Literaturpreis SaYonne’ara teil",
+"en": "Cailloux-sur-Fontaines. The village takes part in the international manga literary prize SaYonne’ara",
+"it": "Cailloux-sur-Fontaines. Il villaggio partecipa al premio letterario internazionale di manga SaYonne’ara",
+"fr": "Cailloux-sur-Fontaines. Le village participe au prix littéraire international de manga SaYonne’ara",
+"es": "Cailloux-sur-Fontaines. El pueblo participa en el premio literario internacional de manga SaYonne’ara",
+"da": "Cailloux-sur-Fontaines. Landsbyen deltager i den internationale litterære mangapris SaYonne’ara",
+"sv": "Cailloux-sur-Fontaines. Byn deltar i det internationella litteraturpriset för manga SaYonne’ara",
+"no": "Cailloux-sur-Fontaines. Landsbyen deltar i den internasjonale litterære manga-prisen SaYonne’ara"
+},
+"“C’est minable et infantile” : un prix littéraire trop insoumis au goût du maire de Pessac": {
+"de": "„Jämmerlich und infantil“: Ein Literaturpreis, der dem Bürgermeister von Pessac zu aufmüpfig ist",
+"en": "“Pathetic and childish”: a literary prize too rebellious for the mayor of Pessac's taste",
+"it": "«Miserabile e infantile»: un premio letterario troppo ribelle per il gusto del sindaco di Pessac",
+"fr": "“C’est minable et infantile” : un prix littéraire trop insoumis au goût du maire de Pessac",
+"es": "«Es lamentable e infantil»: un premio literario demasiado rebelde para el gusto del alcalde de Pessac",
+"da": "“Det er ynkeligt og barnligt”: en litteraturpris, der er for oprørsk for borgmesteren i Pessac",
+"sv": "”Det är eländigt och barnsligt”: ett litteraturpris som är för upproriskt för Pessacs borgmästare",
+"no": "«Det er ynkelig og barnslig»: en litteraturpris som er for opprørsk for ordføreren i Pessac"
+},
+"“La meilleure littérature française est toujours un peu bizarre”": {
+"de": "„Die beste französische Literatur ist immer ein bisschen schräg“",
+"en": "“The best French literature is always a little strange”",
+"it": "«La migliore letteratura francese è sempre un po’ bizzarra»",
+"fr": "“La meilleure littérature française est toujours un peu bizarre”",
+"es": "«La mejor literatura francesa siempre es un poco rara»",
+"da": "“Den bedste franske litteratur er altid lidt mærkelig”",
+"sv": "”Den bästa franska litteraturen är alltid lite konstig”",
+"no": "«Den beste franske litteraturen er alltid litt merkelig»"
 },
 "Alès : Chantal Roux, écrivaine publique d’une plume à l’encre de l’autre": {
 "de": "Alès: Chantal Roux, öffentliche Schreiberin, die ihre Feder in fremde Tinte taucht",
@@ -101,6 +181,16 @@
 "da": "Alès: Chantal Roux, offentlig skribent, der dypper sin pen i andres blæk",
 "sv": "Alès: Chantal Roux, offentlig skrivare som doppar pennan i andras bläck",
 "no": "Alès: Chantal Roux, offentlig skriver som dypper pennen i andres blekk"
+},
+"« Adolescent, je n’avais qu’une envie : que ce régime tombe » : les frappes à Cuba ravivent le fol espoir d’un écrivain franco-cubain en exil": {
+"de": "„Als Jugendlicher wünschte ich mir nur eines: dass dieses Regime stürzt“: Die Angriffe auf Kuba wecken die kühne Hoffnung eines franko-kubanischen Schriftstellers im Exil neu",
+"en": "“As a teenager, all I wanted was for this regime to fall”: the strikes on Cuba rekindle the wild hope of a French-Cuban writer in exile",
+"it": "«Da adolescente desideravo solo una cosa: che questo regime cadesse»: gli attacchi a Cuba riaccendono la folle speranza di uno scrittore franco-cubano in esilio",
+"fr": "« Adolescent, je n’avais qu’une envie : que ce régime tombe » : les frappes à Cuba ravivent le fol espoir d’un écrivain franco-cubain en exil",
+"es": "«De adolescente, solo deseaba una cosa: que este régimen cayera»: los ataques a Cuba reavivan la loca esperanza de un escritor francocubano en el exilio",
+"da": "“Som teenager ønskede jeg kun én ting: at dette regime ville falde”: angrebene på Cuba genopliver håbet hos en fransk-cubansk forfatter i eksil",
+"sv": "”Som tonåring önskade jag mig bara en sak: att den här regimen skulle falla”: attackerna mot Kuba väcker till liv den vilda förhoppningen hos en fransk-kubansk författare i exil",
+"no": "«Som tenåring ønsket jeg meg bare én ting: at dette regimet skulle falle»: angrepene på Cuba gjenoppliver det dristige håpet hos en fransk-kubansk forfatter i eksil"
 },
 "Dans \"Et soudain, la nuit\", Titiou Lecoq questionne avec humour notre rapport à la réalité": {
 "de": "In „Et soudain, la nuit“ hinterfragt Titiou Lecoq mit Humor unser Verhältnis zur Realität",
@@ -122,15 +212,25 @@
 "sv": "En legendarisk sann historia som har inspirerat film och litteratur i hög grad: den eftertraktade franska skådespelaren får huvudrollen i en ny bearbetning",
 "no": "En legendarisk sann historie som har inspirert film og litteratur i stor grad: denne ettertraktede franske skuespilleren får hovedrollen i en ny bearbeidelse"
 },
-"« L’Homme qui s’envola » au cinéma : chef d’entreprise, écrivain, recenseur du monde entier… Les trois vies d’Antoine Bello": {
-"de": "„L’Homme qui s’envola“ im Kino: Unternehmer, Schriftsteller, Erfasser der ganzen Welt … Die drei Leben des Antoine Bello",
-"en": "\"L’Homme qui s’envola\" on the big screen: business owner, writer, census-taker of the whole world… The three lives of Antoine Bello",
-"it": "«L’Homme qui s’envola» al cinema: imprenditore, scrittore, censitore del mondo intero… Le tre vite di Antoine Bello",
-"fr": "« L’Homme qui s’envola » au cinéma : chef d’entreprise, écrivain, recenseur du monde entier… Les trois vies d’Antoine Bello",
-"es": "«L’Homme qui s’envola» en el cine: empresario, escritor, censador del mundo entero… Las tres vidas de Antoine Bello",
-"da": "«L’Homme qui s’envola» på film: virksomhedsleder, forfatter, tæller af hele verden … Antoine Bellos tre liv",
-"sv": "”L’Homme qui s’envola” på bio: företagsledare, författare, folkräknare för hela världen … Antoine Bellos tre liv",
-"no": "«L’Homme qui s’envola» på kino: bedriftsleder, forfatter, teller av hele verden … Antoine Bellos tre liv"
+"Fiscalía de Jalisco libera al escritor Sergio Rodríguez por no relación en caso de feminicidio": {
+"de": "Staatsanwaltschaft von Jalisco lässt den Schriftsteller Sergio Rodríguez frei, da kein Zusammenhang mit dem Femizid-Fall besteht",
+"en": "Jalisco prosecutors release writer Sergio Rodríguez, finding no link to femicide case",
+"it": "La procura di Jalisco libera lo scrittore Sergio Rodríguez: nessun legame con il caso di femminicidio",
+"fr": "Le parquet de Jalisco libère l’écrivain Sergio Rodríguez, aucun lien n’étant établi avec l’affaire de féminicide",
+"es": "Fiscalía de Jalisco libera al escritor Sergio Rodríguez por no relación en caso de feminicidio",
+"da": "Anklagemyndigheden i Jalisco løslader forfatteren Sergio Rodríguez, da der ikke er nogen forbindelse til drabssagen om feminicid",
+"sv": "Åklagarmyndigheten i Jalisco frigör författaren Sergio Rodríguez eftersom han inte har någon koppling till fallet med kvinnomord",
+"no": "Påtalemyndigheten i Jalisco løslater forfatteren Sergio Rodríguez, da han ikke har noen forbindelse til feminicid-saken"
+},
+"Escritor cubano Vicente Echevarría se pronuncia sobre ataque de EE.UU. a la isla": {
+"de": "Der kubanische Schriftsteller Vicente Echevarría äußert sich zum US-Angriff auf die Insel",
+"en": "Cuban writer Vicente Echevarría speaks out on US attack on the island",
+"it": "Lo scrittore cubano Vicente Echevarría si pronuncia sull'attacco degli Stati Uniti all'isola",
+"fr": "L’écrivain cubain Vicente Echevarría s’exprime sur l’attaque des États-Unis contre l’île",
+"es": "Escritor cubano Vicente Echevarría se pronuncia sobre ataque de EE.UU. a la isla",
+"da": "Den cubanske forfatter Vicente Echevarría udtaler sig om USA's angreb på øen",
+"sv": "Den kubanske författaren Vicente Echevarría uttalar sig om USA:s attack mot ön",
+"no": "Den cubanske forfatteren Vicente Echevarría uttaler seg om USAs angrep på øya"
 },
 "Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar": {
 "de": "Reinaldo Arenas und die Hölle der Homosexuellen im Kuba Castros: Der Schriftsteller änderte einen Buchstaben seines Nachnamens, um zu entkommen",
@@ -182,16 +282,6 @@
 "sv": "En pipa, en skärmmössa och ett manuskript: Juan Eduardo Zúñigas arv som inte öppnas förrän 2069",
 "no": "En pipe, en skygge og et manuskript: Juan Eduardo Zúñigas arv som ikke åpnes før i 2069"
 },
-"El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña": {
-"de": "Der Schriftsteller Paco Peña veröffentlicht ‚Los casos de Patrick López‘, eine Sammlung von Kurzgeschichten im Krimi-Noir-Genre, die in Salobreña spielen",
-"en": "Writer Paco Peña publishes ‘Los casos de Patrick López’, a collection of short noir stories set in Salobreña",
-"it": "Lo scrittore Paco Peña pubblica ‘Los casos de Patrick López’, una raccolta di racconti brevi noir ambientati a Salobreña",
-"fr": "L'écrivain Paco Peña publie ‘Los casos de Patrick López’, un recueil de nouvelles noires se déroulant à Salobreña",
-"es": "El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña",
-"da": "Forfatteren Paco Peña udgiver ‘Los casos de Patrick López’, en samling noir-noveller, der foregår i Salobreña",
-"sv": "Författaren Paco Peña ger ut ‘Los casos de Patrick López’, en samling noir-noveller som utspelar sig i Salobreña",
-"no": "Forfatteren Paco Peña gir ut ‘Los casos de Patrick López’, en samling noir-noveller som er lagt til Salobreña"
-},
 "Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet.": {
 "de": "Der Autor von «Den røde blomsten» wurde mit einem Preis für sein literarisches Lebenswerk geehrt.",
 "en": "The author of «Den røde blomsten» has been honored with a lifetime achievement award for literary work.",
@@ -222,26 +312,6 @@
 "sv": "Vietnam motsätter sig maktanvändning som kränker Kubas suveränitet.",
 "no": "Vietnam motsetter seg bruk av makt som krenker Cubas suverenitet."
 },
-"Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk.": {
-"de": "Die Ausstellung umfasst 45 Gemälde, die anhand literarischer Werke die Seele eines Soldaten darstellen.",
-"en": "The exhibition features 45 paintings that portray a soldier's soul through literary works.",
-"it": "La mostra comprende 45 dipinti che raffigurano l'anima di un soldato attraverso opere letterarie.",
-"fr": "L'exposition réunit 45 peintures qui dépeignent l'âme d'un soldat à travers des œuvres littéraires.",
-"es": "La exposición incluye 45 pinturas que retratan el alma de un soldado a través de obras literarias.",
-"da": "Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk.",
-"sv": "Utställningen innehåller 45 målningar som skildrar en soldats själ genom litterära verk.",
-"no": "Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk."
-},
-"Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn.": {
-"de": "Das Bildungsministerium passt die Methode der Punktevergabe bei der Aufnahmeprüfung für die 10. Klasse an.",
-"en": "The Ministry of Education is adjusting the method of awarding points on the entrance exam for 10th grade.",
-"it": "Il Ministero dell'Istruzione modifica il metodo di assegnazione dei punteggi nel test di ammissione alla 10ª classe.",
-"fr": "Le ministère de l'Éducation ajuste la méthode d'attribution des points à l'examen d'admission en 10e année.",
-"es": "El Ministerio de Educación ajusta el método de asignación de puntos en la prueba de acceso al 10.º curso.",
-"da": "Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn.",
-"sv": "Kunskapsdepartementet justerar metoden för poängtilldelning vid antagningsprovet till årskurs 10.",
-"no": "Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn."
-},
 "Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner.": {
 "de": "Ho-Chi-Minh-Stadt überprüft und reorganisiert weiterhin spezialisierte Behörden und Verwaltungsorganisationen.",
 "en": "Ho Chi Minh City continues to review and reorganize specialized agencies and administrative organizations.",
@@ -261,16 +331,6 @@
 "da": "(+) Forskinga som historieprofessoren frå Dalen har gjort om norsk litteratur i Nazi-Tyskland, blir lagt merke til",
 "sv": "(+) Historieprofessorn från Dalens forskning om norsk litteratur i nazistiska Tyskland uppmärksammas",
 "no": "(+) Forskningen som historieprofessoren fra Dalen har gjort om norsk litteratur i Nazi-Tyskland, blir lagt merke til"
-},
-"Hanoi bys jobbportal er midlertidig suspendert.": {
-"de": "Das Jobportal der Stadt Hanoi ist vorübergehend gesperrt.",
-"en": "The Hanoi city job portal is temporarily suspended.",
-"it": "Il portale del lavoro della città di Hanoi è temporaneamente sospeso.",
-"fr": "Le portail de l'emploi de la ville de Hanoï est temporairement suspendu.",
-"es": "El portal de empleo de la ciudad de Hanói está suspendido temporalmente.",
-"da": "Hanoi bys jobbportal er midlertidig suspendert.",
-"sv": "Hanoi stads jobbportal är tillfälligt avstängd.",
-"no": "Hanoi bys jobbportal er midlertidig suspendert."
 },
 "Författaren till \"Den röda blomman\" hedras med ett pris för litteraturprestanda för livet.": {
 "de": "Der Autor von „Den röda blomman“ wird mit einem Preis für sein literarisches Lebenswerk geehrt.",
@@ -412,15 +472,15 @@
 "sv": "Ny utredning av mordet på Pier Paolo Pasolini väcker hopp",
 "no": "Ny etterforskning av drapssaken mot Pier Paolo Pasolini vekker håp"
 },
-"Donald Antrim’s New Novel Revisits the Strangeness of Childhood": {
-"de": "Donald Antrims neuer Roman kehrt zur Seltsamkeit der Kindheit zurück",
-"en": "Donald Antrim’s New Novel Revisits the Strangeness of Childhood",
-"it": "Il nuovo romanzo di Donald Antrim torna a esplorare la stranezza dell’infanzia",
-"fr": "Le nouveau roman de Donald Antrim revient sur l’étrangeté de l’enfance",
-"es": "La nueva novela de Donald Antrim vuelve a la extrañeza de la infancia",
-"da": "Donald Antrims nye roman vender tilbage til barndommens mærkelighed",
-"sv": "Donald Antrims nya roman återvänder till barndomens märklighet",
-"no": "Donald Antrims nye roman vender tilbake til barndommens underlighet"
+"From Sheriff Kimbrough to novelist Virginia Evans, 5 people who shaped Forsyth’s 2026": {
+"de": "Von Sheriff Kimbrough bis zur Romanautorin Virginia Evans: 5 Menschen, die Forsyth 2026 geprägt haben",
+"en": "From Sheriff Kimbrough to novelist Virginia Evans, 5 people who shaped Forsyth’s 2026",
+"it": "Dallo sceriffo Kimbrough alla romanziera Virginia Evans: 5 persone che hanno segnato il 2026 di Forsyth",
+"fr": "Du shérif Kimbrough à la romancière Virginia Evans : 5 personnalités qui ont marqué l’année 2026 à Forsyth",
+"es": "Del sheriff Kimbrough a la novelista Virginia Evans: 5 personas que marcaron el 2026 de Forsyth",
+"da": "Fra sheriff Kimbrough til romanforfatteren Virginia Evans: 5 personer, der prægede Forsyths 2026",
+"sv": "Från sheriff Kimbrough till romanförfattaren Virginia Evans: 5 personer som präglade Forsyths 2026",
+"no": "Fra sheriff Kimbrough til romanforfatteren Virginia Evans: 5 personer som preget Forsyths 2026"
 },
 "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?": {
 "de": "Rezension zu The Slip von Lucas Schaefer – hat dieses erfolgreiche US-Debüt Wucht?",
@@ -572,6 +632,16 @@
 "sv": "Årets skönlitterära böcker: 2026",
 "no": "Årets skjønnlitterære bøker: 2026"
 },
+"Woman of The Week/ Grace Nichols: Giving poetry a voice of its own": {
+"de": "Frau der Woche / Grace Nichols: Der Poesie eine eigene Stimme geben",
+"en": "Woman of The Week/ Grace Nichols: Giving poetry a voice of its own",
+"it": "Donna della settimana / Grace Nichols: dare alla poesia una voce propria",
+"fr": "Femme de la semaine / Grace Nichols : donner à la poésie une voix bien à elle",
+"es": "Mujer de la semana / Grace Nichols: darle a la poesía una voz propia",
+"da": "Ugens kvinde / Grace Nichols: Giver poesien en stemme af egen kraft",
+"sv": "Veckans kvinna / Grace Nichols: Att ge poesin en alldeles egen röst",
+"no": "Ukens kvinne / Grace Nichols: Gir poesien en egen stemme"
+},
 "The National Assembly passed the Press Law (1989)": {
 "de": "Die Nationalversammlung verabschiedete das Pressegesetz (1989)",
 "en": "The National Assembly passed the Press Law (1989)",
@@ -591,16 +661,6 @@
 "da": "Mieko Kawakamis bøger på engelsk i rækkefølge",
 "sv": "Mieko Kawakamis böcker på engelska, i ordning",
 "no": "Mieko Kawakamis bøker på engelsk, i rekkefølge"
-},
-"Gavaskar, Perumal Murugan and Alka Saraogi Head Back to KaLaM": {
-"de": "Gavaskar, Perumal Murugan und Alka Saraogi kehren zum KaLaM zurück",
-"en": "Gavaskar, Perumal Murugan and Alka Saraogi Head Back to KaLaM",
-"it": "Gavaskar, Perumal Murugan e Alka Saraogi tornano al KaLaM",
-"fr": "Gavaskar, Perumal Murugan et Alka Saraogi de retour au KaLaM",
-"es": "Gavaskar, Perumal Murugan y Alka Saraogi vuelven al KaLaM",
-"da": "Gavaskar, Perumal Murugan og Alka Saraogi vender tilbage til KaLaM",
-"sv": "Gavaskar, Perumal Murugan och Alka Saraogi återvänder till KaLaM",
-"no": "Gavaskar, Perumal Murugan og Alka Saraogi vender tilbake til KaLaM"
 },
 "Anna Funk »Zwei«": {
 "de": "Anna Funk »Zwei«",
@@ -641,6 +701,16 @@
 "da": "Forfatteroplæsning: Da vi gik på gaden",
 "sv": "Författarläsning: När vi gick ut på gatorna",
 "no": "Forfatterlesning: Da vi gikk ut i gatene"
+},
+"Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders": {
+"de": "Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders",
+"en": "New Books 2027: Eight Novels We’re Especially Looking Forward To",
+"it": "Nuovi libri 2027: gli otto romanzi che attendiamo con più impazienza",
+"fr": "Nouveaux livres 2027 : les huit romans que nous attendons avec le plus d’impatience",
+"es": "Libros nuevos 2027: las ocho novelas que más esperamos",
+"da": "Nye bøger 2027 – otte romaner, vi særligt glæder os til",
+"sv": "Nya böcker 2027 – åtta romaner vi särskilt ser fram emot",
+"no": "Nye bøker 2027 – åtte romaner vi gleder oss ekstra til"
 },
 "Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres": {
 "de": "Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres",
@@ -2702,165 +2772,95 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"China KI-Gesetz: Entwurf in erster Lesung – Was heißt das für die Alibaba Aktie?": {
-"de": "China KI-Gesetz: Entwurf in erster Lesung – Was heißt das für die Alibaba Aktie?",
-"en": "China's AI Law: Draft Passes First Reading – What Does It Mean for Alibaba Stock?",
-"it": "Legge cinese sull'IA: bozza in prima lettura – Che cosa significa per le azioni Alibaba?",
-"fr": "Loi chinoise sur l'IA : projet en première lecture – Qu'est-ce que cela signifie pour l'action Alibaba ?",
-"es": "Ley china de IA: borrador en primera lectura – ¿Qué significa para las acciones de Alibaba?",
-"da": "Kinas AI-lov: udkast i første behandling – Hvad betyder det for Alibaba-aktien?",
-"sv": "Kinas AI-lag: utkast i första behandlingen – Vad betyder det för Alibaba-aktien?",
-"no": "Kinas KI-lov: utkast i første lesning – Hva betyr det for Alibaba-aksjen?"
+"Di Pietrantonio: «Racconto la crisi di coppia, nata da abitudine e silenzi»": {
+"de": "Di Pietrantonio: „Ich erzähle von der Beziehungskrise, die aus Gewohnheit und Schweigen entstanden ist“",
+"en": "Di Pietrantonio: “I write about a couple’s crisis born of habit and silence”",
+"it": "Di Pietrantonio: «Racconto la crisi di coppia, nata da abitudine e silenzi»",
+"fr": "Di Pietrantonio : « Je raconte la crise d’un couple, née de l’habitude et des silences »",
+"es": "Di Pietrantonio: «Cuento la crisis de pareja, nacida de la costumbre y los silencios»",
+"da": "Di Pietrantonio: »Jeg fortæller om et par i krise, opstået af vane og tavshed«",
+"sv": "Di Pietrantonio: ”Jag berättar om en parkris som uppstått ur vana och tystnad”",
+"no": "Di Pietrantonio: «Jeg forteller om parkrisen som oppsto av vane og taushet»"
 },
-"Juli Zehs ZDF-Serie \"Die falsche Tochter\": hölzernes Moral-TV": {
-"de": "Juli Zehs ZDF-Serie \"Die falsche Tochter\": hölzernes Moral-TV",
-"en": "Juli Zeh's ZDF series \"Die falsche Tochter\": wooden moralizing TV",
-"it": "La serie ZDF di Juli Zeh \"Die falsche Tochter\": una tv moralista e legnosa",
-"fr": "La série ZDF de Juli Zeh « Die falsche Tochter » : une télévision moralisatrice et raide",
-"es": "La serie de ZDF de Juli Zeh \"Die falsche Tochter\": televisión moralista y acartonada",
-"da": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stivnet moralsk tv",
-"sv": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stelbent moralteve",
-"no": "Juli Zehs ZDF-serie \"Die falsche Tochter\": stiv moralsk TV"
+"Sue Nyathi, la scrittrice che stampò da sola il romanzo poi diventato un caso Netflix": {
+"de": "Sue Nyathi, die Schriftstellerin, die ihren Roman selbst druckte, aus dem später ein Netflix-Erfolg wurde",
+"en": "Sue Nyathi, the writer who self-published the novel that later became a Netflix hit",
+"it": "Sue Nyathi, la scrittrice che stampò da sola il romanzo poi diventato un caso Netflix",
+"fr": "Sue Nyathi, l’écrivaine qui a imprimé elle-même le roman devenu ensuite un phénomène Netflix",
+"es": "Sue Nyathi, la escritora que imprimió por su cuenta la novela que luego se convirtió en un fenómeno de Netflix",
+"da": "Sue Nyathi, forfatteren der selv trykte den roman, som siden blev en Netflix-succes",
+"sv": "Sue Nyathi, författaren som själv tryckte romanen som sedan blev en Netflix-succé",
+"no": "Sue Nyathi, forfatteren som selv trykket romanen som senere ble en Netflix-suksess"
 },
-"A Co-Ro la Transmondanza di Antonio Bevacqua tra letteratura, migrazioni e musica internazionale": {
-"de": "Im Co-Ro die Transmondanza von Antonio Bevacqua zwischen Literatur, Migration und internationaler Musik",
-"en": "At Co-Ro, Antonio Bevacqua's Transmondanza blends literature, migration and international music",
-"it": "A Co-Ro la Transmondanza di Antonio Bevacqua tra letteratura, migrazioni e musica internazionale",
-"fr": "À Co-Ro, la Transmondanza d'Antonio Bevacqua entre littérature, migrations et musique internationale",
-"es": "En Co-Ro, la Transmondanza de Antonio Bevacqua entre literatura, migraciones y música internacional",
-"da": "I Co-Ro: Antonio Bevacquas Transmondanza mellem litteratur, migration og international musik",
-"sv": "På Co-Ro: Antonio Bevacquas Transmondanza mellan litteratur, migration och internationell musik",
-"no": "På Co-Ro: Antonio Bevacquas Transmondanza mellom litteratur, migrasjon og internasjonal musikk"
+"Haïti – Le poète et magistrat Yves Martial, lauréat du Prix littéraire Joseph D. Charles 2026 pour l’ensemble de son œuvre": {
+"de": "Haiti – Der Dichter und Richter Yves Martial erhält den Literaturpreis Joseph D. Charles 2026 für sein Gesamtwerk",
+"en": "Haiti – Poet and magistrate Yves Martial wins the 2026 Joseph D. Charles Literary Prize for his body of work",
+"it": "Haiti – Il poeta e magistrato Yves Martial vince il Premio letterario Joseph D. Charles 2026 per l’insieme della sua opera",
+"fr": "Haïti – Le poète et magistrat Yves Martial, lauréat du Prix littéraire Joseph D. Charles 2026 pour l’ensemble de son œuvre",
+"es": "Haití – El poeta y magistrado Yves Martial, ganador del Premio Literario Joseph D. Charles 2026 por el conjunto de su obra",
+"da": "Haiti – Digteren og dommeren Yves Martial modtager Joseph D. Charles litteraturpris 2026 for hele sit forfatterskab",
+"sv": "Haiti – Poeten och domaren Yves Martial tilldelas Joseph D. Charles litteraturpris 2026 för hela sitt författarskap",
+"no": "Haiti – Dikteren og dommeren Yves Martial får Joseph D. Charles litteraturpris 2026 for hele forfatterskapet"
 },
-"Corrado Alvaro, la Calabria e il mondo: su RaiPlay Sound il podcast che racconta la vita dello scrittore": {
-"de": "Corrado Alvaro, Kalabrien und die Welt: auf RaiPlay Sound der Podcast über das Leben des Schriftstellers",
-"en": "Corrado Alvaro, Calabria and the world: the podcast on the writer's life is on RaiPlay Sound",
-"it": "Corrado Alvaro, la Calabria e il mondo: su RaiPlay Sound il podcast che racconta la vita dello scrittore",
-"fr": "Corrado Alvaro, la Calabre et le monde : sur RaiPlay Sound, le podcast qui raconte la vie de l'écrivain",
-"es": "Corrado Alvaro, Calabria y el mundo: en RaiPlay Sound, el pódcast que cuenta la vida del escritor",
-"da": "Corrado Alvaro, Calabrien og verden: på RaiPlay Sound findes podcasten om forfatterens liv",
-"sv": "Corrado Alvaro, Kalabrien och världen: på RaiPlay Sound finns podden om författarens liv",
-"no": "Corrado Alvaro, Calabria og verden: på RaiPlay Sound finner du podkasten om forfatterens liv"
+"Cita del día de Maya Angelou, escritora, sobre lo que la conducta revela en los vínculos: “Cuando alguien te muestra cómo es en realidad, créelo a la primera”": {
+"de": "Zitat des Tages von der Schriftstellerin Maya Angelou darüber, was Verhalten in Beziehungen offenbart: „Wenn dir jemand zeigt, wer er wirklich ist, glaub ihm gleich beim ersten Mal“",
+"en": "Quote of the day from writer Maya Angelou on what behavior reveals in relationships: “When someone shows you who they really are, believe them the first time”",
+"it": "Citazione del giorno della scrittrice Maya Angelou su ciò che il comportamento rivela nei rapporti: «Quando qualcuno ti mostra chi è davvero, credigli la prima volta»",
+"fr": "Citation du jour de l’écrivaine Maya Angelou sur ce que le comportement révèle dans les relations : « Quand quelqu’un te montre qui il est vraiment, crois-le dès la première fois »",
+"es": "Cita del día de Maya Angelou, escritora, sobre lo que la conducta revela en los vínculos: “Cuando alguien te muestra cómo es en realidad, créelo a la primera”",
+"da": "Dagens citat fra forfatteren Maya Angelou om, hvad adfærd afslører i relationer: »Når nogen viser dig, hvem de virkelig er, så tro på dem første gang«",
+"sv": "Dagens citat av författaren Maya Angelou om vad beteendet avslöjar i relationer: ”När någon visar dig vem de egentligen är, tro dem första gången”",
+"no": "Dagens sitat fra forfatteren Maya Angelou om hva atferd avslører i relasjoner: «Når noen viser deg hvem de egentlig er, tro dem første gang»"
 },
-"La letteratura per stare bene, le poesie contro la solitudine di Tagore per il benessere mentale": {
-"de": "Literatur für das Wohlbefinden: Tagores Gedichte gegen die Einsamkeit für die psychische Gesundheit",
-"en": "Literature for well-being: Tagore's poems against loneliness for mental health",
-"it": "La letteratura per stare bene, le poesie contro la solitudine di Tagore per il benessere mentale",
-"fr": "La littérature pour aller bien : les poèmes de Tagore contre la solitude au service du bien-être mental",
-"es": "La literatura para sentirse bien: los poemas de Tagore contra la soledad para el bienestar mental",
-"da": "Litteratur for velvære: Tagores digte mod ensomhed til gavn for den mentale sundhed",
-"sv": "Litteratur för att må bra: Tagores dikter mot ensamhet för det psykiska välbefinnandet",
-"no": "Litteratur for å ha det bra: Tagores dikt mot ensomhet for mental helse"
+"Hva er de viktigste nyhetsartiklene 28. desember 2026?": {
+"de": "Was sind die wichtigsten Nachrichtenartikel vom 28. Dezember 2026?",
+"en": "What are the most important news articles on December 28, 2026?",
+"it": "Quali sono le notizie più importanti del 28 dicembre 2026?",
+"fr": "Quels sont les articles d’actualité les plus importants du 28 décembre 2026 ?",
+"es": "¿Cuáles son las noticias más importantes del 28 de diciembre de 2026?",
+"da": "Hva er de viktigste nyhetsartiklene 28. desember 2026?",
+"sv": "Vilka är de viktigaste nyhetsartiklarna den 28 december 2026?",
+"no": "Hva er de viktigste nyhetsartiklene 28. desember 2026?"
 },
-"«Le ceneri nel cuore», il nuovo romanzo di Vincenzo Idà": {
-"de": "„Le ceneri nel cuore“, der neue Roman von Vincenzo Idà",
-"en": "\"Le ceneri nel cuore\", the new novel by Vincenzo Idà",
-"it": "«Le ceneri nel cuore», il nuovo romanzo di Vincenzo Idà",
-"fr": "« Le ceneri nel cuore », le nouveau roman de Vincenzo Idà",
-"es": "«Le ceneri nel cuore», la nueva novela de Vincenzo Idà",
-"da": "\"Le ceneri nel cuore\", Vincenzo Idàs nye roman",
-"sv": "\"Le ceneri nel cuore\", Vincenzo Idàs nya roman",
-"no": "«Le ceneri nel cuore», Vincenzo Idàs nye roman"
+"Ni personlighetstrekk som er felles for mennesker som trives alene": {
+"de": "Neun Persönlichkeitsmerkmale, die Menschen gemeinsam haben, die gern allein sind",
+"en": "Nine personality traits shared by people who thrive on their own",
+"it": "Nove tratti della personalità comuni a chi sta bene da solo",
+"fr": "Neuf traits de personnalité communs aux personnes qui s’épanouissent seules",
+"es": "Nueve rasgos de personalidad comunes a las personas que se sienten bien estando solas",
+"da": "Ni personlighetstrekk som er felles for mennesker som trives alene",
+"sv": "Nio personlighetsdrag som är gemensamma för människor som trivs på egen hand",
+"no": "Ni personlighetstrekk som er felles for mennesker som trives alene"
 },
-"\"Il delitto del Dragone\": la letteratura diventa teatro e mistero dal vivo": {
-"de": "„Il delitto del Dragone“: Literatur wird zu Theater und Rätsel live",
-"en": "\"Il delitto del Dragone\": literature becomes theater and live mystery",
-"it": "\"Il delitto del Dragone\": la letteratura diventa teatro e mistero dal vivo",
-"fr": "« Il delitto del Dragone » : la littérature devient théâtre et mystère en direct",
-"es": "\"Il delitto del Dragone\": la literatura se convierte en teatro y misterio en directo",
-"da": "\"Il delitto del Dragone\": litteraturen bliver til teater og levende mysterium",
-"sv": "\"Il delitto del Dragone\": litteraturen blir teater och mysterium live",
-"no": "\"Il delitto del Dragone\": litteraturen blir teater og mysterium live"
+"Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.": {
+"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung zur 10. Klasse gewählt.",
+"en": "Many provinces and cities have chosen a foreign language as the third subject for the 10th-grade entrance exam.",
+"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l’esame di ammissione alla decima classe.",
+"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière de l’examen d’entrée en 10e année.",
+"es": "Muchas provincias y ciudades han elegido una lengua extranjera como tercera asignatura del examen de acceso a 10.º curso.",
+"da": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.",
+"sv": "Många provinser och städer har valt ett främmande språk som tredje ämne i antagningsprovet till årskurs 10.",
+"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse."
 },
-"Cailloux-sur-Fontaines. Le village participe au prix littéraire international de manga SaYonne’ara": {
-"de": "Cailloux-sur-Fontaines. Das Dorf nimmt am internationalen Manga-Literaturpreis SaYonne’ara teil",
-"en": "Cailloux-sur-Fontaines. The village takes part in the international manga literary prize SaYonne’ara",
-"it": "Cailloux-sur-Fontaines. Il villaggio partecipa al premio letterario internazionale di manga SaYonne’ara",
-"fr": "Cailloux-sur-Fontaines. Le village participe au prix littéraire international de manga SaYonne’ara",
-"es": "Cailloux-sur-Fontaines. El pueblo participa en el premio literario internacional de manga SaYonne’ara",
-"da": "Cailloux-sur-Fontaines. Landsbyen deltager i den internationale litterære mangapris SaYonne’ara",
-"sv": "Cailloux-sur-Fontaines. Byn deltar i det internationella litteraturpriset för manga SaYonne’ara",
-"no": "Cailloux-sur-Fontaines. Landsbyen deltar i den internasjonale litterære manga-prisen SaYonne’ara"
+"Sue Nyathi, the novelist who paid to print The Polygamist and landed a Netflix hit": {
+"de": "Sue Nyathi, die Romanautorin, die den Druck von The Polygamist selbst bezahlte und einen Netflix-Hit landete",
+"en": "Sue Nyathi, the novelist who paid to print The Polygamist and landed a Netflix hit",
+"it": "Sue Nyathi, la romanziera che pagò di tasca propria la stampa di The Polygamist e ottenne un successo su Netflix",
+"fr": "Sue Nyathi, la romancière qui a financé elle-même l’impression de The Polygamist et décroché un succès sur Netflix",
+"es": "Sue Nyathi, la novelista que pagó de su bolsillo la impresión de The Polygamist y logró un éxito en Netflix",
+"da": "Sue Nyathi, romanforfatteren der selv betalte for at trykke The Polygamist og fik et hit på Netflix",
+"sv": "Sue Nyathi, romanförfattaren som själv betalade för tryckningen av The Polygamist och fick en Netflix-hit",
+"no": "Sue Nyathi, romanforfatteren som selv betalte for å trykke The Polygamist og fikk en Netflix-hit"
 },
-"“C’est minable et infantile” : un prix littéraire trop insoumis au goût du maire de Pessac": {
-"de": "„Jämmerlich und infantil“: Ein Literaturpreis, der dem Bürgermeister von Pessac zu aufmüpfig ist",
-"en": "“Pathetic and childish”: a literary prize too rebellious for the mayor of Pessac's taste",
-"it": "«Miserabile e infantile»: un premio letterario troppo ribelle per il gusto del sindaco di Pessac",
-"fr": "“C’est minable et infantile” : un prix littéraire trop insoumis au goût du maire de Pessac",
-"es": "«Es lamentable e infantil»: un premio literario demasiado rebelde para el gusto del alcalde de Pessac",
-"da": "“Det er ynkeligt og barnligt”: en litteraturpris, der er for oprørsk for borgmesteren i Pessac",
-"sv": "”Det är eländigt och barnsligt”: ett litteraturpris som är för upproriskt för Pessacs borgmästare",
-"no": "«Det er ynkelig og barnslig»: en litteraturpris som er for opprørsk for ordføreren i Pessac"
-},
-"“La meilleure littérature française est toujours un peu bizarre”": {
-"de": "„Die beste französische Literatur ist immer ein bisschen schräg“",
-"en": "“The best French literature is always a little strange”",
-"it": "«La migliore letteratura francese è sempre un po’ bizzarra»",
-"fr": "“La meilleure littérature française est toujours un peu bizarre”",
-"es": "«La mejor literatura francesa siempre es un poco rara»",
-"da": "“Den bedste franske litteratur er altid lidt mærkelig”",
-"sv": "”Den bästa franska litteraturen är alltid lite konstig”",
-"no": "«Den beste franske litteraturen er alltid litt merkelig»"
-},
-"« Adolescent, je n’avais qu’une envie : que ce régime tombe » : les frappes à Cuba ravivent le fol espoir d’un écrivain franco-cubain en exil": {
-"de": "„Als Jugendlicher wünschte ich mir nur eines: dass dieses Regime stürzt“: Die Angriffe auf Kuba wecken die kühne Hoffnung eines franko-kubanischen Schriftstellers im Exil neu",
-"en": "“As a teenager, all I wanted was for this regime to fall”: the strikes on Cuba rekindle the wild hope of a French-Cuban writer in exile",
-"it": "«Da adolescente desideravo solo una cosa: che questo regime cadesse»: gli attacchi a Cuba riaccendono la folle speranza di uno scrittore franco-cubano in esilio",
-"fr": "« Adolescent, je n’avais qu’une envie : que ce régime tombe » : les frappes à Cuba ravivent le fol espoir d’un écrivain franco-cubain en exil",
-"es": "«De adolescente, solo deseaba una cosa: que este régimen cayera»: los ataques a Cuba reavivan la loca esperanza de un escritor francocubano en el exilio",
-"da": "“Som teenager ønskede jeg kun én ting: at dette regime ville falde”: angrebene på Cuba genopliver håbet hos en fransk-cubansk forfatter i eksil",
-"sv": "”Som tonåring önskade jag mig bara en sak: att den här regimen skulle falla”: attackerna mot Kuba väcker till liv den vilda förhoppningen hos en fransk-kubansk författare i exil",
-"no": "«Som tenåring ønsket jeg meg bare én ting: at dette regimet skulle falle»: angrepene på Cuba gjenoppliver det dristige håpet hos en fransk-kubansk forfatter i eksil"
-},
-"Fiscalía de Jalisco libera al escritor Sergio Rodríguez por no relación en caso de feminicidio": {
-"de": "Staatsanwaltschaft von Jalisco lässt den Schriftsteller Sergio Rodríguez frei, da kein Zusammenhang mit dem Femizid-Fall besteht",
-"en": "Jalisco prosecutors release writer Sergio Rodríguez, finding no link to femicide case",
-"it": "La procura di Jalisco libera lo scrittore Sergio Rodríguez: nessun legame con il caso di femminicidio",
-"fr": "Le parquet de Jalisco libère l’écrivain Sergio Rodríguez, aucun lien n’étant établi avec l’affaire de féminicide",
-"es": "Fiscalía de Jalisco libera al escritor Sergio Rodríguez por no relación en caso de feminicidio",
-"da": "Anklagemyndigheden i Jalisco løslader forfatteren Sergio Rodríguez, da der ikke er nogen forbindelse til drabssagen om feminicid",
-"sv": "Åklagarmyndigheten i Jalisco frigör författaren Sergio Rodríguez eftersom han inte har någon koppling till fallet med kvinnomord",
-"no": "Påtalemyndigheten i Jalisco løslater forfatteren Sergio Rodríguez, da han ikke har noen forbindelse til feminicid-saken"
-},
-"Escritor cubano Vicente Echevarría se pronuncia sobre ataque de EE.UU. a la isla": {
-"de": "Der kubanische Schriftsteller Vicente Echevarría äußert sich zum US-Angriff auf die Insel",
-"en": "Cuban writer Vicente Echevarría speaks out on US attack on the island",
-"it": "Lo scrittore cubano Vicente Echevarría si pronuncia sull'attacco degli Stati Uniti all'isola",
-"fr": "L’écrivain cubain Vicente Echevarría s’exprime sur l’attaque des États-Unis contre l’île",
-"es": "Escritor cubano Vicente Echevarría se pronuncia sobre ataque de EE.UU. a la isla",
-"da": "Den cubanske forfatter Vicente Echevarría udtaler sig om USA's angreb på øen",
-"sv": "Den kubanske författaren Vicente Echevarría uttalar sig om USA:s attack mot ön",
-"no": "Den cubanske forfatteren Vicente Echevarría uttaler seg om USAs angrep på øya"
-},
-"From Sheriff Kimbrough to novelist Virginia Evans, 5 people who shaped Forsyth’s 2026": {
-"de": "Von Sheriff Kimbrough bis zur Romanautorin Virginia Evans: 5 Menschen, die Forsyth 2026 geprägt haben",
-"en": "From Sheriff Kimbrough to novelist Virginia Evans, 5 people who shaped Forsyth’s 2026",
-"it": "Dallo sceriffo Kimbrough alla romanziera Virginia Evans: 5 persone che hanno segnato il 2026 di Forsyth",
-"fr": "Du shérif Kimbrough à la romancière Virginia Evans : 5 personnalités qui ont marqué l’année 2026 à Forsyth",
-"es": "Del sheriff Kimbrough a la novelista Virginia Evans: 5 personas que marcaron el 2026 de Forsyth",
-"da": "Fra sheriff Kimbrough til romanforfatteren Virginia Evans: 5 personer, der prægede Forsyths 2026",
-"sv": "Från sheriff Kimbrough till romanförfattaren Virginia Evans: 5 personer som präglade Forsyths 2026",
-"no": "Fra sheriff Kimbrough til romanforfatteren Virginia Evans: 5 personer som preget Forsyths 2026"
-},
-"Woman of The Week/ Grace Nichols: Giving poetry a voice of its own": {
-"de": "Frau der Woche / Grace Nichols: Der Poesie eine eigene Stimme geben",
-"en": "Woman of The Week/ Grace Nichols: Giving poetry a voice of its own",
-"it": "Donna della settimana / Grace Nichols: dare alla poesia una voce propria",
-"fr": "Femme de la semaine / Grace Nichols : donner à la poésie une voix bien à elle",
-"es": "Mujer de la semana / Grace Nichols: darle a la poesía una voz propia",
-"da": "Ugens kvinde / Grace Nichols: Giver poesien en stemme af egen kraft",
-"sv": "Veckans kvinna / Grace Nichols: Att ge poesin en alldeles egen röst",
-"no": "Ukens kvinne / Grace Nichols: Gir poesien en egen stemme"
-},
-"Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders": {
-"de": "Neue Bücher 2027 – auf diese acht Romane freuen wir uns besonders",
-"en": "New Books 2027: Eight Novels We’re Especially Looking Forward To",
-"it": "Nuovi libri 2027: gli otto romanzi che attendiamo con più impazienza",
-"fr": "Nouveaux livres 2027 : les huit romans que nous attendons avec le plus d’impatience",
-"es": "Libros nuevos 2027: las ocho novelas que más esperamos",
-"da": "Nye bøger 2027 – otte romaner, vi særligt glæder os til",
-"sv": "Nya böcker 2027 – åtta romaner vi särskilt ser fram emot",
-"no": "Nye bøker 2027 – åtte romaner vi gleder oss ekstra til"
+"Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing": {
+"de": "Warum eine historische chinesische Buchhandlung in Paris Bücher entfernt, die Peking kritisch sehen",
+"en": "Why a Historic Chinese Bookshop In Paris Is Removing Books Critical Of Beijing",
+"it": "Perché una storica libreria cinese di Parigi sta rimuovendo i libri critici nei confronti di Pechino",
+"fr": "Pourquoi une librairie chinoise historique de Paris retire les livres critiques envers Pékin",
+"es": "Por qué una histórica librería china de París está retirando los libros críticos con Pekín",
+"da": "Hvorfor en historisk kinesisk boghandel i Paris fjerner bøger, der er kritiske over for Beijing",
+"sv": "Varför en historisk kinesisk bokhandel i Paris tar bort böcker som är kritiska mot Peking",
+"no": "Hvorfor en historisk kinesisk bokhandel i Paris fjerner bøker som er kritiske til Beijing"
 }
 }
 }
