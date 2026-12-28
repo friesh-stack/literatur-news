@@ -796,7 +796,7 @@
 "o_lesung": "Lesung / Veranstaltung",
 "o_tipp": "Buchtipp",
 "o_wett": "Schreibwettbewerb",
-"f_name": "Ihr Name",
+"f_name": "Name oder Spitzname",
 "f_ort": "Ort / Region",
 "f_titel": "Titel",
 "f_gatt": "Gattung / Datum",
@@ -917,7 +917,9 @@
 "ev_platz_ok": "Ihr Platz ist reserviert!",
 "ev_platz_ok_p": "Die Bestätigung kommt per E-Mail. Bitte kommen Sie ein paar Minuten früher.",
 "ev_danke_zahl": "Danke für Ihre Zahlung! Die Bestätigung mit allen Angaben kommt in wenigen Minuten per E-Mail.",
-"ev_adresse": "Adresse"
+"ev_adresse": "Adresse",
+"f_name_ph": "z. B. Bücherwurm_HH",
+"f_regel": "Ein Spitzname genügt – Ihr echter Name ist nicht nötig. Wir behalten uns vor, unpassende Beiträge, Beleidigungen und Hassnachrichten ohne Ankündigung zu löschen."
 },
 "en": {
 "n_heute": "Today",
@@ -996,7 +998,7 @@
 "o_ohne": "Written without AI",
 "o_mit": "With AI support",
 "o_keine": "Not stated",
-"f_name": "Your name",
+"f_name": "Name or nickname",
 "f_ort": "Place / region",
 "f_titel": "Title",
 "f_gatt": "Genre / date",
@@ -1840,7 +1842,9 @@
 "ev_platz_ok": "Your seat is reserved!",
 "ev_platz_ok_p": "Your confirmation is on its way by e-mail. Please arrive a few minutes early.",
 "ev_danke_zahl": "Thank you for your payment! Your confirmation with all details arrives by e-mail in a few minutes.",
-"ev_adresse": "Address"
+"ev_adresse": "Address",
+"f_name_ph": "e.g. Bookworm_HH",
+"f_regel": "A nickname is enough – your real name is not required. We reserve the right to delete unsuitable posts, insults and hate messages without notice."
 },
 "it": {
 "n_heute": "Oggi",
@@ -1919,7 +1923,7 @@
 "o_ohne": "Scritto senza IA",
 "o_mit": "Con il supporto dell'IA",
 "o_keine": "Non specificato",
-"f_name": "Il tuo nome",
+"f_name": "Nome o soprannome",
 "f_ort": "Luogo / regione",
 "f_titel": "Titolo",
 "f_gatt": "Genere / data",
@@ -2763,7 +2767,9 @@
 "ev_platz_ok": "Il tuo posto è prenotato!",
 "ev_platz_ok_p": "La conferma arriva via e-mail. Ti chiediamo di arrivare qualche minuto prima.",
 "ev_danke_zahl": "Grazie per il pagamento! La conferma con tutti i dettagli arriva via e-mail tra pochi minuti.",
-"ev_adresse": "Indirizzo"
+"ev_adresse": "Indirizzo",
+"f_name_ph": "es. Topo_di_biblioteca",
+"f_regel": "Basta un soprannome: il tuo vero nome non è necessario. Ci riserviamo di cancellare senza preavviso contributi inappropriati, insulti e messaggi d’odio."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -2842,7 +2848,7 @@
 "o_ohne": "Écrit sans IA",
 "o_mit": "Avec l’aide de l’IA",
 "o_keine": "Non précisé",
-"f_name": "Votre nom",
+"f_name": "Nom ou pseudo",
 "f_ort": "Lieu / région",
 "f_titel": "Titre",
 "f_gatt": "Genre / date",
@@ -3686,7 +3692,9 @@
 "ev_platz_ok": "Votre place est réservée !",
 "ev_platz_ok_p": "La confirmation arrive par e-mail. Merci d’arriver quelques minutes en avance.",
 "ev_danke_zahl": "Merci pour votre paiement ! La confirmation avec tous les détails arrive par e-mail dans quelques minutes.",
-"ev_adresse": "Adresse"
+"ev_adresse": "Adresse",
+"f_name_ph": "p. ex. Rat_de_bibliothèque",
+"f_regel": "Un pseudo suffit – votre vrai nom n’est pas nécessaire. Nous nous réservons le droit de supprimer sans préavis les contributions inappropriées, les insultes et les messages haineux."
 },
 "es": {
 "n_heute": "Hoy",
@@ -3765,7 +3773,7 @@
 "o_ohne": "Escrito sin IA",
 "o_mit": "Con ayuda de IA",
 "o_keine": "Sin indicar",
-"f_name": "Tu nombre",
+"f_name": "Nombre o apodo",
 "f_ort": "Lugar / región",
 "f_titel": "Título",
 "f_gatt": "Género / fecha",
@@ -4609,7 +4617,9 @@
 "ev_platz_ok": "¡Tu plaza está reservada!",
 "ev_platz_ok_p": "La confirmación llega por correo. Llega unos minutos antes, por favor.",
 "ev_danke_zahl": "¡Gracias por tu pago! La confirmación con todos los datos llega por correo en unos minutos.",
-"ev_adresse": "Dirección"
+"ev_adresse": "Dirección",
+"f_name_ph": "p. ej. Ratón_de_biblioteca",
+"f_regel": "Basta un apodo: tu nombre real no es necesario. Nos reservamos el derecho de borrar sin aviso aportaciones inadecuadas, insultos y mensajes de odio."
 },
 "da": {
 "n_heute": "I dag",
@@ -4688,7 +4698,7 @@
 "o_ohne": "Skrevet uden AI",
 "o_mit": "Med AI-hjælp",
 "o_keine": "Ikke oplyst",
-"f_name": "Dit navn",
+"f_name": "Navn eller kaldenavn",
 "f_ort": "Sted / region",
 "f_titel": "Titel",
 "f_gatt": "Genre / dato",
@@ -5532,7 +5542,9 @@
 "ev_platz_ok": "Din plads er reserveret!",
 "ev_platz_ok_p": "Bekræftelsen kommer på e-mail. Kom gerne et par minutter før.",
 "ev_danke_zahl": "Tak for din betaling! Bekræftelsen med alle oplysninger kommer på e-mail om få minutter.",
-"ev_adresse": "Adresse"
+"ev_adresse": "Adresse",
+"f_name_ph": "f.eks. Bogorm_KBH",
+"f_regel": "Et kaldenavn er nok – dit rigtige navn er ikke nødvendigt. Vi forbeholder os ret til uden varsel at slette upassende indlæg, fornærmelser og hadbeskeder."
 },
 "sv": {
 "n_heute": "I dag",
@@ -5611,7 +5623,7 @@
 "o_ohne": "Skrivet utan AI",
 "o_mit": "Med AI-stöd",
 "o_keine": "Ej angivet",
-"f_name": "Ditt namn",
+"f_name": "Namn eller smeknamn",
 "f_ort": "Ort / region",
 "f_titel": "Titel",
 "f_gatt": "Genre / datum",
@@ -6455,7 +6467,9 @@
 "ev_platz_ok": "Din plats är reserverad!",
 "ev_platz_ok_p": "Bekräftelsen kommer via e-post. Kom gärna några minuter tidigare.",
 "ev_danke_zahl": "Tack för din betalning! Bekräftelsen med alla uppgifter kommer via e-post om några minuter.",
-"ev_adresse": "Adress"
+"ev_adresse": "Adress",
+"f_name_ph": "t.ex. Bokmal_STHLM",
+"f_regel": "Ett smeknamn räcker – ditt riktiga namn behövs inte. Vi förbehåller oss rätten att utan förvarning radera olämpliga inlägg, förolämpningar och hatmeddelanden."
 },
 "no": {
 "n_heute": "I dag",
@@ -6534,7 +6548,7 @@
 "o_ohne": "Skrevet uten KI",
 "o_mit": "Med KI-hjelp",
 "o_keine": "Ikke oppgitt",
-"f_name": "Navnet ditt",
+"f_name": "Navn eller kallenavn",
 "f_ort": "Sted / region",
 "f_titel": "Tittel",
 "f_gatt": "Sjanger / dato",
@@ -7378,6 +7392,8 @@
 "ev_platz_ok": "Plassen din er reservert!",
 "ev_platz_ok_p": "Bekreftelsen kommer på e-post. Kom gjerne noen minutter før.",
 "ev_danke_zahl": "Takk for betalingen! Bekreftelsen med alle detaljer kommer på e-post om noen minutter.",
-"ev_adresse": "Adresse"
+"ev_adresse": "Adresse",
+"f_name_ph": "f.eks. Bokorm_OSL",
+"f_regel": "Et kallenavn holder – ditt ekte navn er ikke nødvendig. Vi forbeholder oss retten til uten varsel å slette upassende innlegg, fornærmelser og hatmeldinger."
 }
 }
