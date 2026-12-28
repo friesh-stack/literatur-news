@@ -1,0 +1,61 @@
+name: Speicher prüfen (nur Zahlen)
+# Zeigt, was im Speicher des Autoren-Dienstes liegt – ohne Namen, Titel, E-Mails oder Schlüssel (das Protokoll ist öffentlich). Ändert nichts.
+on:
+  workflow_dispatch:
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Speicher auswerten
+        env:
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.parse, collections
+          T, A = os.environ["CF_API_TOKEN"], os.environ["CF_ACCOUNT_ID"]
+          def api(path, raw=False):
+              r = urllib.request.urlopen(urllib.request.Request("https://api.cloudflare.com/client/v4/accounts/" + A + path, headers={"Authorization": "Bearer " + T}), timeout=30)
+              b = r.read()
+              return b if raw else json.loads(b)
+          try:
+              s = api("/workers/scripts/autoren-api/settings")
+          except Exception as ex:
+              print("Einstellungen nicht lesbar:", ex); raise SystemExit(1)
+          ns = [b["namespace_id"] for b in (s.get("result") or {}).get("bindings", []) if b.get("type") == "kv_namespace" and b.get("name") == "AUTOREN"]
+          if not ns:
+              print("KV-Bindung AUTOREN nicht gefunden"); raise SystemExit(1)
+          N = ns[0]
+          keys, cur = [], ""
+          while True:
+              try:
+                  d = api(f"/storage/kv/namespaces/{N}/keys?limit=1000" + (f"&cursor={cur}" if cur else ""))
+              except Exception as ex:
+                  print("Schlüsselliste nicht lesbar (Token ohne KV-Leserecht?):", ex); raise SystemExit(1)
+              keys += d.get("result", [])
+              cur = (d.get("result_info") or {}).get("cursor") or ""
+              if not cur: break
+          print("Schlüssel gesamt:", len(keys))
+          print("Nach Art:", dict(collections.Counter(k["name"].split(":")[0] for k in keys)))
+          val = lambda k: json.loads(api(f"/storage/kv/namespaces/{N}/values/{urllib.parse.quote(k, safe='')}", raw=True))
+          print("\n--- Offene Einreichungen (Formular) ---")
+          for k in [k for k in keys if k["name"].startswith("einr:")]:
+              try:
+                  e = val(k["name"])
+                  print(f'{e.get("datum","")[:16]} · Art: {e.get("art","")} · Beschreibung: {len(e.get("text",""))} Zeichen · Volltext: {len((e.get("volltext") or "").split())} Wörter · Cover: {"ja" if e.get("cover") else "nein"} · über: {e.get("seite","")}')
+              except Exception as ex: print("nicht lesbar", ex)
+          print("Cover aus dem Formular:", len([k for k in keys if k["name"].startswith("werkbild:")]))
+          print("Veröffentlichte Werke:", len([k for k in keys if k["name"].startswith("werkpub:")]))
+          print("\n--- Autorenkonten (Autoren-App) ---")
+          bilder = collections.Counter(k["name"].split(":")[1] for k in keys if k["name"].startswith("bild:"))
+          seiten = {k["name"].split(":", 1)[1] for k in keys if k["name"].startswith("seite:")}
+          for i, k in enumerate([k for k in keys if k["name"].startswith("konto:")], 1):
+              try:
+                  c = val(k["name"]); slug = k["name"].split(":", 1)[1]
+                  zeit = {x: str(c.get(x))[:16] for x in ("erstellt", "angelegt", "seit", "test_bis", "bis", "aktualisiert") if c.get(x)}
+                  print(f'Konto {i}: {zeit} · Bilder gespeichert: {bilder.get(slug, 0)} · Seite veröffentlicht: {"ja" if slug in seiten else "nein"}')
+              except Exception as ex: print("Konto nicht lesbar", ex)
+          for pre in ("erl:", "krl:"):
+              n = [k for k in keys if k["name"].startswith(pre)]
+              if n: print("Ratenzähler", pre, len(n))
+          PY
