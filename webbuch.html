@@ -91,13 +91,13 @@ da:{muster:"Eksempel",h:"Sådan læses en webbog",p:"Tre korte eksempeltekster f
 sv:{muster:"Exempel",h:"Så läser man en webbok",p:"Tre korta exempeltexter från Lesezeichen att prova: lästempo, ord för ord, uppläsning och animation.",mode:"Läs:",lesen:"Läs själv",auto:"Rullar av sig själv",wort:"Ord för ord",vor:"Uppläsning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Paus",anim:"Animation",stop:"Stopp",kap:"Kapitel",wpm:"ord per minut",wz:"Läsexemplar · Exempel · Den här webboken kan bara läsas online – att markera och kopiera text är spärrat.",back:"← Tillbaka till erbjudandena för författare",cap1:"Färgbild i full bredd",cap2:"Animation – kan stängas av ovan",cap3:"Bild till kapitlet",novoice:"Den här webbläsaren stöder inte uppläsning."},
 no:{muster:"Eksempel",h:"Slik leses en nettbok",p:"Tre korte eksempeltekster fra Lesezeichen å prøve: lesetempo, ord for ord, opplesning og animasjon.",mode:"Les:",lesen:"Les selv",auto:"Ruller av seg selv",wort:"Ord for ord",vor:"Opplesning",tempo:"Tempo:",start:"▶ Start",pause:"❚❚ Pause",anim:"Animasjon",stop:"Stopp",kap:"Kapittel",wpm:"ord i minuttet",wz:"Leseeksemplar · Eksempel · Denne nettboken kan bare leses på nett – markering og kopiering av tekst er sperret.",back:"← Tilbake til tilbudene for forfattere",cap1:"Fargebilde i full bredde",cap2:"Animasjon – kan slås av øverst",cap3:"Bilde til kapittelet",novoice:"Denne nettleseren støtter ikke opplesning."}};
 const VOICE={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"};
-const SCROLL=[0,22,40,65,100],WPM=[0,150,250,350,450],RATE=[0,.8,1,1.25,1.5];
+const SCROLL=[0,22,40,65,100],WPM=[0,150,250,350,450],RATE=[0,.6,.95,1.4,1.9];
 const st=(()=>{try{return JSON.parse(localStorage.getItem("lz_wb")||"{}")}catch(e){return{}}})();
 const save=()=>{try{localStorage.setItem("lz_wb",JSON.stringify(st))}catch(e){}};
 st.mode=st.mode||"lesen";st.speed=st.speed||2;if(st.anim===undefined)st.anim=true;
 const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),T={de:"de",at:"de",ch:["fr","it"].includes((navigator.language||"").slice(0,2))?(navigator.language||"").slice(0,2):"de",it:"it",fr:"fr",es:"es",dk:"da",se:"sv",no:"no"};if(m)return({"se-":"sv","dk-":"da","at-":"de","no-":"no"}[m[1]]||T[m[2]])||"en";const n=(navigator.language||"de").slice(0,2);return UI[n]?n:"de"})();
 let LANG=(()=>{try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG;if(!UI[LANG])LANG="en";
-let UE={t:{}},W=[],words=[],run=false,raf=0,timer=0,last=0;
+let UE={t:{}},W=[],words=[],run=false,raf=0,timer=0,last=0,pos=null,gen=0;
 const u=k=>(UI[LANG]||UI.en)[k]||UI.de[k];
 const tx=s=>s&&UE.t&&UE.t[s]&&UE.t[s][LANG]||s;
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -122,30 +122,35 @@ function render(){
   });
   h+=`<div class="wz">${esc(u("wz"))}</div>`;
   $("#book").innerHTML=h;words=$$("#book .w");
-  if(st.idx&&words[st.idx])requestAnimationFrame(()=>words[st.idx].scrollIntoView({block:"center"}));
+  if(st.idx&&words[st.idx]){pos=st.idx;requestAnimationFrame(()=>words[st.idx].scrollIntoView({block:"center"}))}
 }
 function setGo(){$("#go").textContent=run?u("pause"):u("start");$("#go").hidden=st.mode==="lesen"}
 function firstVisible(){const y=innerHeight*.25;for(const w of words){const r=w.getBoundingClientRect();if(r.bottom>y)return +w.dataset.i}return 0}
 function mark(i){words.forEach(w=>w.classList.remove("on"));if(words[i])words[i].classList.add("on")}
-function stop(){run=false;cancelAnimationFrame(raf);clearTimeout(timer);try{speechSynthesis.cancel()}catch(e){}$("#rsvp").classList.remove("show");$$(".s-on").forEach(e=>e.classList.remove("s-on"));setGo();st.idx=firstVisible();save()}
+function stop(){const war=run;run=false;gen++;cancelAnimationFrame(raf);clearTimeout(timer);try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}$("#rsvp").classList.remove("show");
+  if(war&&st.mode==="auto")pos=firstVisible();
+  $$(".s-on").forEach(e=>e.classList.remove("s-on"));if(pos!=null&&st.mode!=="lesen")mark(pos);setGo();st.idx=pos!=null?pos:firstVisible();save()}
 function start(){
-  stop();run=true;setGo();const i0=firstVisible();
+  stop();run=true;setGo();const g=gen,i0=pos!=null?pos:firstVisible();mark(-1);
   if(st.mode==="auto"){last=performance.now();const step=t=>{if(!run)return;const dt=(t-last)/1000;last=t;scrollBy(0,SCROLL[st.speed]*dt);if(innerHeight+scrollY>=document.body.scrollHeight-2){stop();return}raf=requestAnimationFrame(step)};raf=requestAnimationFrame(step)}
-  else if(st.mode==="wort"){$("#rsvp").classList.add("show");let i=i0;const show=()=>{if(!run)return;if(i>=words.length){stop();return}const w=words[i].textContent,p=Math.max(0,Math.min(w.length-1,Math.floor((w.length-1)/3)));$("#rw").innerHTML=esc(w.slice(0,p))+"<b>"+esc(w[p]||"")+"</b>"+esc(w.slice(p+1));$("#ri").textContent=`${u("tempo")} ${st.speed} · ${WPM[st.speed]} ${u("wpm")}`;st.idx=i;const ms=60000/WPM[st.speed]*(/[.!?…]$/.test(w)?2:/[,;:–]$/.test(w)?1.5:1);i++;timer=setTimeout(show,ms)};show()}
+  else if(st.mode==="wort"){$("#rsvp").classList.add("show");let i=i0;const show=()=>{if(!run)return;if(i>=words.length){stop();return}const w=words[i].textContent,p=Math.max(0,Math.min(w.length-1,Math.floor((w.length-1)/3)));$("#rw").innerHTML=esc(w.slice(0,p))+"<b>"+esc(w[p]||"")+"</b>"+esc(w.slice(p+1));$("#ri").textContent=`${u("tempo")} ${st.speed} · ${WPM[st.speed]} ${u("wpm")}`;st.idx=pos=i;const ms=60000/WPM[st.speed]*(/[.!?…]$/.test(w)?2:/[,;:–]$/.test(w)?1.5:1);i++;timer=setTimeout(show,ms)};show()}
   else if(st.mode==="vor"){
     if(!("speechSynthesis" in window)){alert(u("novoice"));stop();return}
     // Sätze bilden (Wortindizes), Satz für Satz sprechen und markieren
     const S=[];let cur=[];for(let i=i0;i<words.length;i++){cur.push(i);if(/[.!?…»«"]$/.test(words[i].textContent)&&/[.!?…]/.test(words[i].textContent)){S.push(cur);cur=[]}}if(cur.length)S.push(cur);
     let k=0;const voices=speechSynthesis.getVoices(),vo=voices.find(v=>v.lang&&v.lang.toLowerCase().startsWith(VOICE[LANG].slice(0,2)));
-    const say=()=>{if(!run||k>=S.length){if(run)stop();return}const ids=S[k],txt=ids.map(i=>words[i].textContent).join(" ");
+    const say=()=>{if(!run||g!==gen)return;if(k>=S.length){stop();return}const ids=S[k],txt=ids.map(i=>words[i].textContent).join(" ");pos=ids[0];
       $$(".s-on").forEach(e=>e.classList.remove("s-on"));ids.forEach(i=>words[i].classList.add("s-on"));words[ids[0]].scrollIntoView({block:"center",behavior:"smooth"});
       const ut=new SpeechSynthesisUtterance(txt);ut.lang=VOICE[LANG];if(vo)ut.voice=vo;ut.rate=RATE[st.speed];
       const off=[];let p=0;ids.forEach(i=>{off.push(p);p+=words[i].textContent.length+1});
-      ut.onboundary=e=>{if(e.name&&e.name!=="word")return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=ids[j]};
-      ut.onend=()=>{words[ids[ids.length-1]].classList.remove("on");k++;say()};ut.onerror=()=>{k++;say()};speechSynthesis.speak(ut)};
-    say()}
+      ut.onboundary=e=>{if(g!==gen||(e.name&&e.name!=="word"))return;let j=0;while(j+1<off.length&&off[j+1]<=e.charIndex)j++;mark(ids[j]);st.idx=pos=ids[j]};
+      ut.onend=()=>{if(g!==gen)return;words[ids[ids.length-1]].classList.remove("on");k++;say()};ut.onerror=e=>{if(g!==gen||e.error==="interrupted"||e.error==="canceled")return;k++;say()};
+      speechSynthesis.speak(ut);
+      // Android: Sprachausgabe startet manchmal nicht – nach 2,5 s ohne Ton erneut anstoßen
+      const kk=k;clearTimeout(timer);timer=setTimeout(()=>{if(run&&g===gen&&k===kk&&!speechSynthesis.speaking){try{speechSynthesis.cancel()}catch(e){}setTimeout(()=>{if(run&&g===gen)speechSynthesis.speak(ut)},300)}},2500)};
+    setTimeout(say,350)}
 }
-$("#modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;stop();st.mode=b.dataset.m;save();render()});
+$("#modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;stop();st.mode=b.dataset.m;save();$$("#modes .b").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));setGo()});
 $("#speeds").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const was=run;st.speed=+b.dataset.s;save();$$("#speeds .sp").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(was&&st.mode!=="auto")start()});
 $("#go").addEventListener("click",()=>run?stop():start());
 $("#anim").addEventListener("click",()=>{st.anim=!st.anim;save();$("#anim").setAttribute("aria-pressed",String(st.anim));document.body.classList.toggle("noanim",!st.anim)});
@@ -154,7 +159,8 @@ $("#book").addEventListener("click",()=>{if(run&&st.mode==="auto")stop()});
 addEventListener("touchstart",e=>{if(run&&st.mode==="auto"&&!e.target.closest(".bar"))stop()},{passive:true});
 $("#langSel").addEventListener("change",e=>{stop();LANG=e.target.value;try{localStorage.setItem("lz_sprache",JSON.stringify(LANG))}catch(err){}render()});
 ["copy","cut","contextmenu","dragstart"].forEach(ev=>$("#book").addEventListener(ev,e=>e.preventDefault()));
-let sv=0;addEventListener("scroll",()=>{if(run)return;clearTimeout(sv);sv=setTimeout(()=>{st.idx=firstVisible();save()},400)},{passive:true});
+let sv=0,hand=false;["touchmove","wheel"].forEach(ev=>addEventListener(ev,()=>{hand=true},{passive:true}));addEventListener("keydown",e=>{if(["ArrowDown","ArrowUp","PageDown","PageUp","Space"," "].includes(e.key))hand=true});
+addEventListener("scroll",()=>{if(run||!hand)return;clearTimeout(sv);sv=setTimeout(()=>{hand=false;pos=null;mark(-1);st.idx=firstVisible();save()},400)},{passive:true});
 (async()=>{UE=await load("uebersetzung.json",{t:{}});W=((await load("werke.json",{werke:[]})).werke||[]).slice(0,3);render()})();
 </script>
 </body>
