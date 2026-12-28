@@ -878,7 +878,13 @@
 "aa_mn_big": "Die Datei ist größer als 20 MB. Bitte als PDF ohne große Bilder speichern oder per E-Mail anfragen.",
 "aa_mn_typ": "Dieses Dateiformat geht leider nicht. Bitte PDF, Word, EPUB, ODT, RTF oder TXT.",
 "aa_mn_del": "Löschen",
-"aa_mn_save": "Bitte das Werk unten noch speichern."
+"aa_mn_save": "Bitte das Werk unten noch speichern.",
+"f_datei": "Datei (optional): Manuskript, Kapitel oder Gedichte",
+"f_datei_btn": "Datei hochladen",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF oder TXT, bis 20 MB. Die Datei sieht nur die Redaktion.",
+"f_datei_del": "Datei entfernen",
+"fm_datei_busy": "Datei wird hochgeladen … {p} %",
+"fm_datei_err": "Ihr Beitrag ist angekommen, die Datei aber nicht. Bitte schicken Sie sie per E-Mail."
 },
 "en": {
 "n_heute": "Today",
@@ -1762,7 +1768,13 @@
 "aa_mn_big": "The file is larger than 20 MB. Please save it as a PDF without large images or ask us by e-mail.",
 "aa_mn_typ": "This file format is not supported. Please use PDF, Word, EPUB, ODT, RTF or TXT.",
 "aa_mn_del": "Delete",
-"aa_mn_save": "Please save the work below."
+"aa_mn_save": "Please save the work below.",
+"f_datei": "File (optional): manuscript, chapter or poems",
+"f_datei_btn": "Upload file",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF or TXT, up to 20 MB. Only the editors see the file.",
+"f_datei_del": "Remove file",
+"fm_datei_busy": "Uploading file … {p} %",
+"fm_datei_err": "Your contribution arrived, but the file did not. Please send it by e-mail."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2646,7 +2658,13 @@
 "aa_mn_big": "Il file supera i 20 MB. Salvalo come PDF senza immagini grandi o scrivici per e-mail.",
 "aa_mn_typ": "Questo formato non è supportato. Usa PDF, Word, EPUB, ODT, RTF o TXT.",
 "aa_mn_del": "Elimina",
-"aa_mn_save": "Salva l’opera qui sotto."
+"aa_mn_save": "Salva l’opera qui sotto.",
+"f_datei": "File (facoltativo): manoscritto, capitolo o poesie",
+"f_datei_btn": "Carica file",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF o TXT, fino a 20 MB. Il file lo vede solo la redazione.",
+"f_datei_del": "Rimuovi file",
+"fm_datei_busy": "Caricamento del file … {p} %",
+"fm_datei_err": "Il tuo contributo è arrivato, il file no. Invialo per e-mail."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3530,7 +3548,13 @@
 "aa_mn_big": "Le fichier dépasse 20 Mo. Enregistrez-le en PDF sans grandes images ou écrivez-nous par e-mail.",
 "aa_mn_typ": "Ce format n’est pas pris en charge. Utilisez PDF, Word, EPUB, ODT, RTF ou TXT.",
 "aa_mn_del": "Supprimer",
-"aa_mn_save": "Enregistrez l’œuvre ci-dessous."
+"aa_mn_save": "Enregistrez l’œuvre ci-dessous.",
+"f_datei": "Fichier (facultatif) : manuscrit, chapitre ou poèmes",
+"f_datei_btn": "Téléverser un fichier",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF ou TXT, jusqu’à 20 Mo. Seule la rédaction voit le fichier.",
+"f_datei_del": "Retirer le fichier",
+"fm_datei_busy": "Téléversement du fichier … {p} %",
+"fm_datei_err": "Votre contribution est arrivée, mais pas le fichier. Envoyez-le par e-mail."
 },
 "es": {
 "n_heute": "Hoy",
@@ -4414,7 +4438,13 @@
 "aa_mn_big": "El archivo supera los 20 MB. Guárdalo como PDF sin imágenes grandes o escríbenos por correo.",
 "aa_mn_typ": "Este formato no es compatible. Usa PDF, Word, EPUB, ODT, RTF o TXT.",
 "aa_mn_del": "Eliminar",
-"aa_mn_save": "Guarda la obra abajo."
+"aa_mn_save": "Guarda la obra abajo.",
+"f_datei": "Archivo (opcional): manuscrito, capítulo o poemas",
+"f_datei_btn": "Subir archivo",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF o TXT, hasta 20 MB. Solo la redacción ve el archivo.",
+"f_datei_del": "Quitar archivo",
+"fm_datei_busy": "Subiendo el archivo … {p} %",
+"fm_datei_err": "Tu aportación ha llegado, pero el archivo no. Envíalo por correo."
 },
 "da": {
 "n_heute": "I dag",
@@ -5298,7 +5328,13 @@
 "aa_mn_big": "Filen er større end 20 MB. Gem den som PDF uden store billeder, eller skriv til os.",
 "aa_mn_typ": "Dette filformat understøttes ikke. Brug PDF, Word, EPUB, ODT, RTF eller TXT.",
 "aa_mn_del": "Slet",
-"aa_mn_save": "Gem værket nedenfor."
+"aa_mn_save": "Gem værket nedenfor.",
+"f_datei": "Fil (valgfri): manuskript, kapitel eller digte",
+"f_datei_btn": "Upload fil",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, op til 20 MB. Kun redaktionen ser filen.",
+"f_datei_del": "Fjern fil",
+"fm_datei_busy": "Filen uploades … {p} %",
+"fm_datei_err": "Dit bidrag er kommet frem, men filen ikke. Send den venligst på e-mail."
 },
 "sv": {
 "n_heute": "I dag",
@@ -6182,7 +6218,13 @@
 "aa_mn_big": "Filen är större än 20 MB. Spara den som PDF utan stora bilder eller mejla oss.",
 "aa_mn_typ": "Det här filformatet stöds inte. Använd PDF, Word, EPUB, ODT, RTF eller TXT.",
 "aa_mn_del": "Ta bort",
-"aa_mn_save": "Spara verket nedan."
+"aa_mn_save": "Spara verket nedan.",
+"f_datei": "Fil (valfritt): manus, kapitel eller dikter",
+"f_datei_btn": "Ladda upp fil",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, upp till 20 MB. Bara redaktionen ser filen.",
+"f_datei_del": "Ta bort fil",
+"fm_datei_busy": "Filen laddas upp … {p} %",
+"fm_datei_err": "Ditt bidrag har kommit fram, men inte filen. Skicka den via e-post."
 },
 "no": {
 "n_heute": "I dag",
@@ -7066,6 +7108,12 @@
 "aa_mn_big": "Filen er større enn 20 MB. Lagre den som PDF uten store bilder, eller send oss en e-post.",
 "aa_mn_typ": "Dette filformatet støttes ikke. Bruk PDF, Word, EPUB, ODT, RTF eller TXT.",
 "aa_mn_del": "Slett",
-"aa_mn_save": "Lagre verket nedenfor."
+"aa_mn_save": "Lagre verket nedenfor.",
+"f_datei": "Fil (valgfritt): manus, kapittel eller dikt",
+"f_datei_btn": "Last opp fil",
+"f_datei_hint": "PDF, Word, EPUB, ODT, RTF eller TXT, opptil 20 MB. Bare redaksjonen ser filen.",
+"f_datei_del": "Fjern fil",
+"fm_datei_busy": "Filen lastes opp … {p} %",
+"fm_datei_err": "Bidraget ditt er kommet fram, men ikke filen. Send den på e-post."
 }
 }

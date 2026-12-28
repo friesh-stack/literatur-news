@@ -62,7 +62,7 @@ function cors(req) {
   return {
     "Access-Control-Allow-Origin": ERLAUBT.test(o) ? o : "https://eu-b2r.com",
     "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
-    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key, X-Dateiname, X-Werk",
+    "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key, X-Dateiname, X-Werk, X-Token",
     "Access-Control-Expose-Headers": "Content-Disposition",
     "Access-Control-Max-Age": "86400",
     "Vary": "Origin",
@@ -502,7 +502,7 @@ export default {
           ki: S(b.ki, 40), st1: [50, 100, 300].includes(+b.st1) ? +b.st1 : 50, st2: [0, 300, 500, 1000].includes(+b.st2) ? +b.st2 : 300,
           sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", seite: S((req.headers.get("Origin") || "").replace(/^https?:\/\//, ""), 60), datum: new Date().toISOString(),
         };
-        if (!e.name || !e.titel || (!e.text && !e.volltext)) return fehler(req, 400, "daten", "Name, Titel und Text werden gebraucht.");
+        if (!e.name || !e.titel || (!e.text && !e.volltext && !b.mitDatei)) return fehler(req, 400, "daten", "Name, Titel und Text werden gebraucht.");
         if (!b.rechte) return fehler(req, 400, "rechte", "Bitte die Rechte bestätigen.");
         // optionales Cover: als data-URL (vom Browser verkleinert), höchstens 450 KB
         let cover = null;
@@ -523,7 +523,29 @@ export default {
         }
         await env.AUTOREN.put("einr:" + rid, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
-        return json(req, { ok: true }, 201);
+        // Schlüssel für das anschließende Hochladen einer Datei (gilt nur für diese Einreichung, nur einmal)
+        const token = b.mitDatei ? (await hmacHex(env.ADMIN_KEY || "x", "datei:" + rid)).slice(0, 32) : undefined;
+        return json(req, { ok: true, id: rid, token }, 201);
+      }
+
+      /* Datei (PDF, Word, EPUB …) zu einer Einreichung – nicht öffentlich, nur für die Verwaltung */
+      if (req.method === "POST" && (m = p.match(/^\/einreichen\/([0-9]{10,16}-[a-z0-9]{3,8})\/datei$/))) {
+        const rid = m[1], key = "einr:" + rid;
+        const soll = (await hmacHex(env.ADMIN_KEY || "x", "datei:" + rid)).slice(0, 32);
+        if (!gleich(req.headers.get("X-Token") || "", soll)) return fehler(req, 403, "token", "Kein Zugriff.");
+        const e = await env.AUTOREN.get(key, "json");
+        if (!e) return fehler(req, 404, "weg", "Einreichung nicht gefunden.");
+        if (e.datei) return fehler(req, 409, "schon", "Datei schon vorhanden.");
+        const typ = (req.headers.get("Content-Type") || "").split(";")[0].trim().toLowerCase();
+        if (!MANU_TYPEN[typ]) return fehler(req, 415, "typ", "Bitte PDF, Word, EPUB, ODT, RTF oder TXT.");
+        if (parseInt(req.headers.get("Content-Length") || "0", 10) > MAX_MANU) return fehler(req, 413, "gross", "Datei zu groß (höchstens 20 MB).");
+        const buf = await req.arrayBuffer();
+        if (!buf.byteLength) return fehler(req, 400, "leer", "Leere Datei.");
+        if (buf.byteLength > MAX_MANU) return fehler(req, 413, "gross", "Datei zu groß (höchstens 20 MB).");
+        e.datei = { typ, name: S(decodeURIComponent(req.headers.get("X-Dateiname") || "datei." + MANU_TYPEN[typ]), 140), groesse: buf.byteLength };
+        await env.AUTOREN.put("einrdatei:" + rid, buf, { metadata: e.datei, expirationTtl: 60 * 60 * 24 * 120 });
+        await env.AUTOREN.put(key, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
+        return json(req, { ok: true, ...e.datei }, 201);
       }
 
       if (req.method === "GET" && p === "/kommentare") {
@@ -680,12 +702,17 @@ export default {
       /* ----- Verwaltung ----- */
       if (p.startsWith("/admin")) {
         if (!env.ADMIN_KEY || !gleich(req.headers.get("X-Admin-Key") || "", env.ADMIN_KEY)) return fehler(req, 401, "admin", "Kein Zugriff.");
+        if (req.method === "GET" && (m = p.match(/^\/admin\/einrdatei\/([0-9]{10,16}-[a-z0-9]{3,8})$/))) {
+          const { value, metadata } = await env.AUTOREN.getWithMetadata("einrdatei:" + m[1], "arrayBuffer");
+          if (!value) return fehler(req, 404, "weg", "Nicht vorhanden.");
+          return new Response(value, { headers: { "Content-Type": (metadata && metadata.typ) || "application/octet-stream", "Content-Disposition": "attachment; filename*=UTF-8''" + encodeURIComponent((metadata && metadata.name) || "datei"), "Cache-Control": "no-store", ...cors(req) } });
+        }
         if (req.method === "GET" && p === "/admin/manuskripte") {
           const out = (await env.AUTOREN.list({ prefix: "manu:" })).keys.map(x => { const [, slug, id] = x.name.split(":"); return { slug, id, ...(x.metadata || {}) }; });
           out.sort((a, b) => String(b.datum).localeCompare(String(a.datum)));
           return json(req, { manuskripte: out });
         }
-        if ((m = p.match(/^\/admin\/manuskript\/([a-z0-9-]{3,40})\/([a-z0-9]{6,40})$/))) {
+        if ((m = p.match(/^\/admin\/manuskript\/([a-z0-9-]{3,40})\/([a-z0-9-]{6,40})$/))) {
           const key = "manu:" + m[1] + ":" + m[2];
           if (req.method === "DELETE") { await env.AUTOREN.delete(key); return json(req, { ok: true }); }
           const { value, metadata } = await env.AUTOREN.getWithMetadata(key, "arrayBuffer");
@@ -730,7 +757,11 @@ export default {
           if (!/^einr:[0-9a-z-]+$/.test(key)) return fehler(req, 400, "key", "Unbekannt.");
           const e = await env.AUTOREN.get(key, "json");
           if (!e) return fehler(req, 404, "weg", "Nicht mehr vorhanden.");
-          const bid = e.cover ? String(e.cover).split("/werkbild/")[1] : "";
+          const bid = e.cover ? String(e.cover).split("/werkbild/")[1] : "", rid = key.slice(5);
+          if (e.datei) {
+            if (b.aktion === "freigeben") { const { value, metadata } = await env.AUTOREN.getWithMetadata("einrdatei:" + rid, "arrayBuffer"); if (value) await env.AUTOREN.put("manu:einreichung:" + rid, value, { metadata: { ...(metadata || {}), werk: e.titel, datum: new Date().toISOString() } }); }
+            await env.AUTOREN.delete("einrdatei:" + rid);
+          }
           if (b.aktion === "freigeben") {
             // Cover dauerhaft behalten (Einreichungen verfallen sonst nach 120 Tagen)
             if (bid && /^[0-9a-z-]+$/.test(bid)) { const { value, metadata } = await env.AUTOREN.getWithMetadata("werkbild:" + bid, "arrayBuffer"); if (value) await env.AUTOREN.put("werkbild:" + bid, value, { metadata }); }

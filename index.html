@@ -546,6 +546,10 @@ textarea{resize:vertical;min-height:120px}
         <div class="covrow"><img id="fCovImg" alt="" hidden><div><label class="btn"><input type="file" accept="image/jpeg,image/png,image/webp" id="fCover" hidden>📷 <span data-i18n="f_cover_btn">Upload cover</span></label>
         <button class="btn ghost" type="button" id="fCovDel" hidden><span data-i18n="f_cover_del">Remove cover</span></button>
         <p class="small muted" id="fCovMsg"><span data-i18n="f_cover_hint">JPG, PNG or WebP, ideally portrait. The image is reduced automatically.</span></p></div></div></div>
+      <div class="f fcov"><span data-i18n="f_datei">File (optional): manuscript, chapter or poems</span>
+        <div><label class="btn"><input type="file" id="fDatei" hidden accept=".pdf,.doc,.docx,.epub,.odt,.rtf,.txt,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/epub+zip,application/vnd.oasis.opendocument.text,application/rtf,text/plain">📄 <span data-i18n="f_datei_btn">Upload file</span></label>
+        <button class="btn ghost" type="button" id="fDateiDel" hidden><span data-i18n="f_datei_del">Remove file</span></button>
+        <p class="small" id="fDateiName" hidden></p><p class="small muted" id="fDateiMsg"><span data-i18n="f_datei_hint">PDF, Word, EPUB, ODT, RTF or TXT, up to 20 MB. Only the editors see the file.</span></p></div></div>
       <label class="f"><span data-i18n="f_satz">Favourite sentence (optional)</span> <input id="fSatz" maxlength="200"></label>
       <label class="f"><span data-i18n="f_link">Link to publisher, shop or event (optional)</span> <input id="fLink" type="url" inputmode="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="f_ki">AI support</span>
@@ -749,6 +753,16 @@ $("#fCover").addEventListener("change",e=>{const f=e.target.files[0];e.target.va
     let q=.85,d=c.toDataURL("image/jpeg",q);while(d.length>560000&&q>.4){q-=.1;d=c.toDataURL("image/jpeg",q)}COVER=d;covShow();$("#fCovMsg").textContent=t("f_cover_hint")};
   img.onerror=()=>{URL.revokeObjectURL(u);$("#fCovMsg").textContent=t("f_cover_err")};img.src=u});
 $("#fCovDel").addEventListener("click",()=>{COVER="";covShow()});
+/* Datei zur Einreichung (PDF, Word, EPUB …): wird nach dem Absenden einzeln hochgeladen */
+const DEXT={pdf:"application/pdf",doc:"application/msword",docx:"application/vnd.openxmlformats-officedocument.wordprocessingml.document",epub:"application/epub+zip",odt:"application/vnd.oasis.opendocument.text",rtf:"application/rtf",txt:"text/plain"};
+let DATEI=null;
+function dateiShow(){$("#fDateiName").hidden=!DATEI;$("#fDateiDel").hidden=!DATEI;if(DATEI)$("#fDateiName").textContent="📄 "+DATEI.f.name+" · "+(DATEI.f.size/1048576).toFixed(1).replace(".",LANG==="en"?".":",")+" MB"}
+$("#fDatei").addEventListener("change",e=>{const f=e.target.files[0];e.target.value="";if(!f)return;const ext=(f.name.split(".").pop()||"").toLowerCase(),typ=DEXT[ext]||(Object.values(DEXT).includes(f.type)?f.type:"");
+  if(!typ){$("#fDateiMsg").textContent=t("aa_mn_typ");return}if(f.size>20*1048576){$("#fDateiMsg").textContent=t("aa_mn_big");return}
+  DATEI={f,typ};dateiShow();$("#fDateiMsg").textContent=t("f_datei_hint")});
+$("#fDateiDel").addEventListener("click",()=>{DATEI=null;dateiShow()});
+const dateiSenden=(api,id,token)=>new Promise(ok=>{const x=new XMLHttpRequest();x.open("POST",api+"/einreichen/"+id+"/datei");x.setRequestHeader("Content-Type",DATEI.typ);x.setRequestHeader("X-Token",token);x.setRequestHeader("X-Dateiname",encodeURIComponent(DATEI.f.name));
+  x.upload.onprogress=ev=>{if(ev.lengthComputable)$("#fMsg").textContent=t("fm_datei_busy",{p:Math.round(ev.loaded/ev.total*100)})};x.onload=()=>ok(x.status===201);x.onerror=()=>ok(false);x.send(DATEI.f)});
 $("#coachBtn").addEventListener("click",()=>{$("#fArt").value="Coaching anfragen";updLinks()});
 const draft=store.get("draft",{});F.forEach(id=>{if(draft[id])$("#"+id).value=draft[id]});if(!$("#fKi").value)$("#fKi").value="Keine Angabe";
 function text(){const v=id=>$("#"+id).value.trim();
@@ -765,13 +779,14 @@ function updLinks(){
 $("#form").addEventListener("input",updLinks);
 $("#form").addEventListener("submit",e=>e.preventDefault());
 $("#sendMail").addEventListener("click",async e=>{e.preventDefault();updLinks();if(!valid())return;
-  if(!$("#fText").value.trim()&&!$("#fVoll").value.trim()){$("#fMsg").textContent=t("fm_miss")+t("f_desc");return}
+  if(!$("#fText").value.trim()&&!$("#fVoll").value.trim()&&!DATEI){$("#fMsg").textContent=t("fm_miss")+t("f_desc");return}
   const v=id=>$("#"+id).value.trim();$("#fMsg").textContent="…";
   try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(!api)throw 0;
-    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked,cover:COVER||undefined})});
+    const r=await fetch(api+"/einreichen",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({art:v("fArt"),name:v("fName"),ort:v("fOrt"),titel:v("fTitel"),gattung:v("fGattung"),text:v("fText"),volltext:v("fVoll"),st1:+v("fSt1"),st2:+v("fSt2"),satz:v("fSatz"),link:v("fLink"),ki:v("fKi"),sprache:LANG,rechte:$("#fOk").checked,cover:COVER||undefined,mitDatei:!!DATEI})});
     if(r.status===429){$("#fMsg").textContent=t("fm_toomany");return}
     if(!r.ok)throw 0;
-    $("#fMsg").textContent=t("fm_sent");COVER="";covShow();F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
+    const jr=await r.json().catch(()=>({}));let dok=true;if(DATEI&&jr.id&&jr.token)dok=await dateiSenden(api,jr.id,jr.token);
+    $("#fMsg").textContent=dok?t("fm_sent"):t("fm_datei_err");COVER="";covShow();DATEI=null;dateiShow();F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
   catch(err){if($("#fVoll").value.length>1500){$("#fMsg").textContent=t("fm_err_long");return}location.href=$("#sendMail").href;$("#fMsg").textContent=t("fm_thanks")}});
 $("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();
