@@ -213,7 +213,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <label class="f"><span data-i18n="aa_w_seiten">Pages</span> <input data-w="seiten" inputmode="numeric"></label>
       <label class="f"><span data-i18n="aa_w_cover">Link to cover image (optional)</span> <input data-w="cover" type="url" placeholder="https://"></label>
     </div>
-    <div class="acts"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Upload cover</span></label></div>
+    <div class="acts"><img id="wCovPrev" alt="" hidden style="width:72px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 20px -10px #0008"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Upload cover</span></label></div>
     <p class="msg" data-upmsg="cover" role="status"></p>
     <div class="kibox"><h3>✨ <span data-i18n="aa_ki_h">Write it with our AI</span></h3><label class="f"><span data-i18n="aa_ki_w_lbl">Keywords about the book (plot, characters, setting, mood, audience)</span><textarea id="kiW" maxlength="2000"></textarea></label><div class="acts"><button class="btn gold" type="button" id="kiWBtn">✨ <span data-i18n="aa_ki_go">Suggest texts</span></button></div><p class="muted small" style="margin:0"><span data-i18n="aa_ki_note">Only these keywords are sent to our AI. The suggestions go into the fields below – please check and edit them.</span></p><p class="msg" id="kiWMsg" role="status"></p></div>
     <label class="f"><span data-i18n="aa_w_text">Short description</span> <textarea data-w="text" maxlength="800"></textarea></label>
@@ -422,7 +422,7 @@ function renderWerke(){
   $("#wDl").innerHTML=D.werke.map(w=>`<option value="${esc(w.titel)}">`).join("");
 }
 function editWerk(i){wIdx=i;const w=i>=0?D.werke[i]:{};$("#wEdit").hidden=false;$("#wEditH").textContent=i>=0?(w.titel||""):t("aa_w_new");
-  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");covPrev();$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
 $("#wList").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(b)editWerk(+b.dataset.wi)});
 $("#wNew").addEventListener("click",()=>editWerk(-1));
 $("#wCancel").addEventListener("click",()=>{$("#wEdit").hidden=true});
@@ -466,7 +466,7 @@ $("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="
 function probeStufen(w){const s1=+w.st1||50,s2=w.st2==="0"?0:(+w.st2||300),st=[s1,s2].filter(n=>n>0).sort((a,b)=>a-b),bez=w.restArt==="bezahlt"&&/^https:\/\//i.test(w.restUrl||"");
   let probe=w.leseprobe||"",gek=false;if(bez&&window.Stufen){const g=st[st.length-1],c=Stufen.schneiden(probe,g);if(c.gekuerzt){probe=c.abs.join("\n\n").replace(/ …$/,"");gek=true}}
   return{leseprobe:probe,stufen:st,rest:{art:bez?"bezahlt":"frei",preis:bez?(w.restPreis||""):"",url:bez?w.restUrl:""},gekuerzt:gek,video:/^https:\/\/(www\.)?(youtube\.com|youtu\.be|vimeo\.com)\//i.test(w.video||"")?w.video:""}}
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:p.foto||"",ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:/^lokal:/.test(p.foto||"")?"":(p.foto||""),ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:/^lokal:/.test(w.cover||"")?"":w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
@@ -582,7 +582,7 @@ $("#kOut").addEventListener("click",()=>{const b=$("#kOut");if(b.dataset.c!=="1"
 $("#autoPub").addEventListener("change",e=>{D.auto=e.target.checked;save(true)});
 let pubT=null;function autoPublish(){clearTimeout(pubT);pubT=setTimeout(()=>publish(false),4000)}
 async function publish(manual){
-  if(!D.konto)return false;const m=$("#pubMsg");if(manual)m.textContent=t("aa_ms_pubbusy");
+  if(!D.konto)return false;const m=$("#pubMsg");if(manual)m.textContent=t("aa_ms_pubbusy");await offenHochladen();
   try{const j=await api("/seite",{method:"PUT",body:JSON.stringify(pub())});D.konto.letzte=j.aktualisiert;KONTO=j.konto||KONTO;save(true);m.textContent=t("aa_ms_pubok",{d:new Date(j.aktualisiert).toLocaleTimeString(LOCN[LANG])});renderSeite();return true}
   catch(e){if(e.code==="abgelaufen"||e.code==="gesperrt"){if(KONTO)KONTO.status=e.code;renderSeite()}m.textContent=e.code==="abgelaufen"?t("aa_ms_abgel"):e.code==="gesperrt"?t("aa_ms_gesperrt",{m:DIENST.kontakt||MAIL}):e.code==="offline"?t("aa_ms_offline"):t("aa_err")+" ("+e.message+")";return false}}
 $("#pkGo").addEventListener("click",async()=>{const m=$("#pkMsg"),c=$("#pkCode").value.trim();if(!c)return;m.textContent="…";
@@ -601,8 +601,18 @@ async function upload(fileOrBlob,maxW){if(!D.konto)throw Object.assign(new Error
   const blob=fileOrBlob.type==="image/jpeg"&&fileOrBlob.size<500*1024&&!(fileOrBlob instanceof File)?fileOrBlob:await shrink(fileOrBlob,maxW||1200,.82);
   const r=await fetch(DIENST.autoren_api.replace(/\/$/,"")+"/bild",{method:"POST",headers:{Authorization:"Bearer "+D.konto.schluessel,"Content-Type":"image/jpeg"},body:blob});
   const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.text||("HTTP "+r.status));return j.url}
+/* Bilder ohne Konto: verkleinert auf dem Gerät merken („lokal:…“) und beim Anlegen des Kontos bzw. Veröffentlichen hochladen */
+const bildSrc=u=>/^lokal:/.test(u||"")?((D.offen||{})[u.slice(6)]||""):(/^https:\/\//.test(u||"")?u:"");
+function covPrev(){const u=bildSrc($("[data-w=cover]").value.trim()),im=$("#wCovPrev");im.hidden=!u;if(u)im.src=u;else im.removeAttribute("src")}
+$("[data-w=cover]").addEventListener("input",covPrev);
+async function lokalMerken(f,maxW){const b=await shrink(f,maxW,.82),d="data:image/jpeg;base64,"+await blobB64(b),id="o"+Date.now().toString(36);D.offen=D.offen||{};D.offen[id]=d;return"lokal:"+id}
+async function offenHochladen(){if(!D.konto||!D.offen)return;const ids=Object.keys(D.offen);if(!ids.length)return;
+  for(const id of ids){try{const blob=await (await fetch(D.offen[id])).blob(),url=await upload(blob,1200),ref="lokal:"+id;
+    D.werke.forEach(w=>{if(w.cover===ref)w.cover=url});if(D.p.foto===ref){D.p.foto=url;const fk=$("[data-k=foto]");if(fk)fk.value=url}
+    if($("[data-w=cover]").value===ref)$("[data-w=cover]").value=url;delete D.offen[id];save(true)}catch(e){}}}
 $$("[data-up]").forEach(inp=>inp.addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const k=inp.dataset.up,m=$(`[data-upmsg="${k}"]`);m.textContent=t("aa_up_busy");
-  try{const url=await upload(f,k==="cover"?900:800);if(k==="foto"){D.p.foto=url;$("[data-k=foto]").value=url;save()}else{$("[data-w=cover]").value=url}m.textContent=t(k==="cover"?"aa_up_okc":"aa_up_ok")}catch(err){m.textContent=err.code==="konto"?t("aa_ms_needacc"):t("aa_err")+" ("+err.message+")"}e.target.value=""}));
+  if(!D.konto){try{const ref=await lokalMerken(f,k==="cover"?900:800);if(k==="foto"){D.p.foto=ref;$("[data-k=foto]").value=ref}else{$("[data-w=cover]").value=ref;covPrev()}save(true);m.textContent=storeOk?t("aa_up_lokal"):t("aa_up_voll")}catch(err){m.textContent=t("aa_err")}e.target.value="";return}
+  try{const url=await upload(f,k==="cover"?900:800);if(k==="foto"){D.p.foto=url;$("[data-k=foto]").value=url;save()}else{$("[data-w=cover]").value=url;covPrev()}m.textContent=t(k==="cover"?"aa_up_okc":"aa_up_ok")}catch(err){m.textContent=err.code==="konto"?t("aa_ms_needacc"):t("aa_err")+" ("+err.message+")"}e.target.value=""}));
 
 /* ================= Handschrift ================= */
 let HW=[];

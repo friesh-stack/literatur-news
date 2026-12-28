@@ -867,7 +867,9 @@
 "f_cover_btn": "Cover hochladen",
 "f_cover_hint": "JPG, PNG oder WebP, am besten im Hochformat. Das Bild wird automatisch verkleinert.",
 "f_cover_del": "Cover entfernen",
-"f_cover_err": "Das Bild konnte nicht gelesen werden."
+"f_cover_err": "Das Bild konnte nicht gelesen werden.",
+"aa_up_lokal": "Bild gespeichert. Es wird automatisch hochgeladen, sobald Sie ein Konto anlegen und veröffentlichen.",
+"aa_up_voll": "Der Speicher auf diesem Gerät ist voll – bitte zuerst ein Konto anlegen, dann das Bild erneut wählen."
 },
 "en": {
 "n_heute": "Today",
@@ -1740,7 +1742,9 @@
 "f_cover_btn": "Upload cover",
 "f_cover_hint": "JPG, PNG or WebP, ideally portrait. The image is reduced automatically.",
 "f_cover_del": "Remove cover",
-"f_cover_err": "The image could not be read."
+"f_cover_err": "The image could not be read.",
+"aa_up_lokal": "Image saved. It will be uploaded automatically as soon as you create an account and publish.",
+"aa_up_voll": "The storage on this device is full – please create an account first, then choose the image again."
 },
 "it": {
 "n_heute": "Oggi",
@@ -2613,7 +2617,9 @@
 "f_cover_btn": "Carica la copertina",
 "f_cover_hint": "JPG, PNG o WebP, meglio in verticale. L’immagine viene ridotta automaticamente.",
 "f_cover_del": "Rimuovi copertina",
-"f_cover_err": "Impossibile leggere l’immagine."
+"f_cover_err": "Impossibile leggere l’immagine.",
+"aa_up_lokal": "Immagine salvata. Verrà caricata automaticamente non appena crei un account e pubblichi.",
+"aa_up_voll": "La memoria di questo dispositivo è piena – crea prima un account, poi scegli di nuovo l’immagine."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3486,7 +3492,9 @@
 "f_cover_btn": "Téléverser la couverture",
 "f_cover_hint": "JPG, PNG ou WebP, de préférence au format portrait. L’image est réduite automatiquement.",
 "f_cover_del": "Retirer la couverture",
-"f_cover_err": "L’image n’a pas pu être lue."
+"f_cover_err": "L’image n’a pas pu être lue.",
+"aa_up_lokal": "Image enregistrée. Elle sera téléversée automatiquement dès que vous créez un compte et publiez.",
+"aa_up_voll": "La mémoire de cet appareil est pleine – créez d’abord un compte, puis choisissez à nouveau l’image."
 },
 "es": {
 "n_heute": "Hoy",
@@ -4359,7 +4367,9 @@
 "f_cover_btn": "Subir la portada",
 "f_cover_hint": "JPG, PNG o WebP, mejor en vertical. La imagen se reduce automáticamente.",
 "f_cover_del": "Quitar la portada",
-"f_cover_err": "No se ha podido leer la imagen."
+"f_cover_err": "No se ha podido leer la imagen.",
+"aa_up_lokal": "Imagen guardada. Se subirá automáticamente en cuanto crees una cuenta y publiques.",
+"aa_up_voll": "La memoria de este dispositivo está llena: crea primero una cuenta y vuelve a elegir la imagen."
 },
 "da": {
 "n_heute": "I dag",
@@ -5232,7 +5242,9 @@
 "f_cover_btn": "Upload forside",
 "f_cover_hint": "JPG, PNG eller WebP, helst i højformat. Billedet bliver automatisk gjort mindre.",
 "f_cover_del": "Fjern forside",
-"f_cover_err": "Billedet kunne ikke læses."
+"f_cover_err": "Billedet kunne ikke læses.",
+"aa_up_lokal": "Billedet er gemt. Det uploades automatisk, så snart du opretter en konto og udgiver.",
+"aa_up_voll": "Lageret på denne enhed er fuldt – opret først en konto, og vælg derefter billedet igen."
 },
 "sv": {
 "n_heute": "I dag",
@@ -6105,7 +6117,9 @@
 "f_cover_btn": "Ladda upp omslag",
 "f_cover_hint": "JPG, PNG eller WebP, helst stående. Bilden förminskas automatiskt.",
 "f_cover_del": "Ta bort omslag",
-"f_cover_err": "Bilden kunde inte läsas."
+"f_cover_err": "Bilden kunde inte läsas.",
+"aa_up_lokal": "Bilden är sparad. Den laddas upp automatiskt så snart du skapar ett konto och publicerar.",
+"aa_up_voll": "Lagringen på den här enheten är full – skapa först ett konto och välj sedan bilden igen."
 },
 "no": {
 "n_heute": "I dag",
@@ -6978,6 +6992,8 @@
 "f_cover_btn": "Last opp omslag",
 "f_cover_hint": "JPG, PNG eller WebP, helst stående. Bildet blir automatisk gjort mindre.",
 "f_cover_del": "Fjern omslag",
-"f_cover_err": "Bildet kunne ikke leses."
+"f_cover_err": "Bildet kunne ikke leses.",
+"aa_up_lokal": "Bildet er lagret. Det lastes opp automatisk så snart du oppretter en konto og publiserer.",
+"aa_up_voll": "Lagringen på denne enheten er full – opprett først en konto, og velg deretter bildet på nytt."
 }
 }
