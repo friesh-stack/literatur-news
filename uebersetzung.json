@@ -2,6 +2,26 @@
 "stand": "2026-12-28",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"Die Zeitschrift „Army Literature and Arts Magazine“ eröffnet die Ausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“.": {
+"de": "Die Zeitschrift „Army Literature and Arts Magazine“ eröffnet die Ausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“.",
+"en": "The magazine “Army Literature and Arts Magazine” opens the exhibition “The Soul of Literature in the Brushstrokes of Painting.”",
+"it": "La rivista «Army Literature and Arts Magazine» inaugura la mostra «L'anima della letteratura nelle pennellate della pittura».",
+"fr": "La revue « Army Literature and Arts Magazine » ouvre l'exposition « L'âme de la littérature dans les coups de pinceau de la peinture ».",
+"es": "La revista «Army Literature and Arts Magazine» inaugura la exposición «El alma de la literatura en las pinceladas de la pintura».",
+"da": "Tidsskriftet \"Army Literature and Arts Magazine\" åbner udstillingen \"Litteraturens sjæl i maleriets penselstrøg\".",
+"sv": "Tidskriften \"Army Literature and Arts Magazine\" öppnar utställningen \"Litteraturens själ i målningens penseldrag\".",
+"no": "Tidsskriftet «Army Literature and Arts Magazine» åpner utstillingen «Litteraturens sjel i maleriets penselstrøk»."
+},
+"Lesung, Rundgang, Ausstellung: Diese Veranstaltungen gibt es in Lage rund um den Gedenktag": {
+"de": "Lesung, Rundgang, Ausstellung: Diese Veranstaltungen gibt es in Lage rund um den Gedenktag",
+"en": "Reading, tour, exhibition: these are the events taking place in Lage around Remembrance Day",
+"it": "Lettura, visita guidata, mostra: ecco gli eventi a Lage in occasione della giornata commemorativa",
+"fr": "Lecture, visite guidée, exposition : voici les événements organisés à Lage autour de la journée du souvenir",
+"es": "Lectura, recorrido, exposición: estos son los actos que habrá en Lage en torno al día de la conmemoración",
+"da": "Oplæsning, rundvisning, udstilling: Disse arrangementer finder sted i Lage omkring mindedagen",
+"sv": "Uppläsning, rundvandring, utställning: Det här är evenemangen i Lage kring minnesdagen",
+"no": "Opplesning, rundvandring, utstilling: Dette er arrangementene i Lage rundt minnedagen"
+},
 "„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News": {
 "de": "„Gauckeltasche“: Ein Barockwort für die Zeit der Fake News",
 "en": "\"Gauckeltasche\": A Baroque Word for the Age of Fake News",
@@ -22,16 +42,6 @@
 "sv": "Är Ebenezer en bra filmatisering? Dickens' En julsaga genom tiderna",
 "no": "Er Ebenezer en god filmatisering? Dickens' Et juleeventyr i endring"
 },
-"Analyse: Zensur der Literatur und politische Vereinnahmung der Musik": {
-"de": "Analyse: Zensur der Literatur und politische Vereinnahmung der Musik",
-"en": "Analysis: The Censorship of Literature and the Political Co-optation of Music",
-"it": "Analisi: la censura della letteratura e la strumentalizzazione politica della musica",
-"fr": "Analyse : la censure de la littérature et la récupération politique de la musique",
-"es": "Análisis: la censura de la literatura y la apropiación política de la música",
-"da": "Analyse: Censur af litteraturen og politisk tilegnelse af musikken",
-"sv": "Analys: Censur av litteraturen och politisk kapning av musiken",
-"no": "Analyse: Sensur av litteraturen og politisk overtakelse av musikken"
-},
 "Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag": {
 "de": "Burgpreppach: Ein Leben zwischen Ladenkasse, Liebe und Literatur: Vera Müller feiert ihren 90. Geburtstag",
 "en": "Burgpreppach: A Life Between Cash Register, Love and Literature: Vera Müller Celebrates Her 90th Birthday",
@@ -42,6 +52,16 @@
 "sv": "Burgpreppach: Ett liv mellan kassaapparat, kärlek och litteratur: Vera Müller firar sin 90-årsdag",
 "no": "Burgpreppach: Et liv mellom kasseapparat, kjærlighet og litteratur: Vera Müller feirer sin 90-årsdag"
 },
+"Analyse: Zensur der Literatur und politische Vereinnahmung der Musik": {
+"de": "Analyse: Zensur der Literatur und politische Vereinnahmung der Musik",
+"en": "Analysis: The Censorship of Literature and the Political Co-optation of Music",
+"it": "Analisi: la censura della letteratura e la strumentalizzazione politica della musica",
+"fr": "Analyse : la censure de la littérature et la récupération politique de la musique",
+"es": "Análisis: la censura de la literatura y la apropiación política de la música",
+"da": "Analyse: Censur af litteraturen og politisk tilegnelse af musikken",
+"sv": "Analys: Censur av litteraturen och politisk kapning av musiken",
+"no": "Analyse: Sensur av litteraturen og politisk overtakelse av musikken"
+},
 "HTV und der Verband der Literatur- und Kunstvereinigungen von Ho-Chi-Minh-Stadt haben einen gemeinsamen Plan für den Zeitraum 2026-2030 unterzeichnet.": {
 "de": "HTV und der Verband der Literatur- und Kunstvereinigungen von Ho-Chi-Minh-Stadt haben einen gemeinsamen Plan für den Zeitraum 2026-2030 unterzeichnet.",
 "en": "HTV and the Union of Literature and Arts Associations of Ho Chi Minh City have signed a joint plan for the period 2026-2030.",
@@ -51,6 +71,46 @@
 "da": "HTV og Forbundet af Litteratur- og Kunstforeninger i Ho Chi Minh-byen har underskrevet en fælles plan for perioden 2026-2030.",
 "sv": "HTV och Förbundet för litteratur- och konstföreningar i Ho Chi Minh-staden har undertecknat en gemensam plan för perioden 2026-2030.",
 "no": "HTV og Forbundet av litteratur- og kunstforeninger i Ho Chi Minh-byen har undertegnet en felles plan for perioden 2026-2030."
+},
+"„Gauckeltasche“ ist das erste „Literarische Wort des Jahres“": {
+"de": "„Gauckeltasche“ ist das erste „Literarische Wort des Jahres“",
+"en": "“Gauckeltasche” is the first “Literary Word of the Year”",
+"it": "«Gauckeltasche» è la prima «Parola letteraria dell'anno»",
+"fr": "« Gauckeltasche » est le premier « Mot littéraire de l'année »",
+"es": "«Gauckeltasche» es la primera «Palabra literaria del año»",
+"da": "\"Gauckeltasche\" er det første \"Årets litterære ord\"",
+"sv": "\"Gauckeltasche\" är det första \"Årets litterära ord\"",
+"no": "«Gauckeltasche» er det første «Årets litterære ord»"
+},
+"Il manoscritto di Fischer Zinger, nuovo romanzo di Rapino": {
+"de": "Il manoscritto di Fischer Zinger, Rapinos neuer Roman",
+"en": "Il manoscritto di Fischer Zinger, Rapino's new novel",
+"it": "Il manoscritto di Fischer Zinger, nuovo romanzo di Rapino",
+"fr": "Il manoscritto di Fischer Zinger, le nouveau roman de Rapino",
+"es": "Il manoscritto di Fischer Zinger, la nueva novela de Rapino",
+"da": "Il manoscritto di Fischer Zinger, Rapinos nye roman",
+"sv": "Il manoscritto di Fischer Zinger, Rapinos nya roman",
+"no": "Il manoscritto di Fischer Zinger, Rapinos nye roman"
+},
+"Intelligenza artificiale e letteratura: chi giudica chi?": {
+"de": "Künstliche Intelligenz und Literatur: Wer beurteilt wen?",
+"en": "Artificial intelligence and literature: who judges whom?",
+"it": "Intelligenza artificiale e letteratura: chi giudica chi?",
+"fr": "Intelligence artificielle et littérature : qui juge qui ?",
+"es": "Inteligencia artificial y literatura: ¿quién juzga a quién?",
+"da": "Kunstig intelligens og litteratur: Hvem bedømmer hvem?",
+"sv": "Artificiell intelligens och litteratur: vem bedömer vem?",
+"no": "Kunstig intelligens og litteratur: Hvem bedømmer hvem?"
+},
+"Carlo Rossetti morto a 92 anni, Quarrata in lutto per lo scrittore ed ex operatore Rai: tre mesi fa le nozze di diamante": {
+"de": "Carlo Rossetti mit 92 Jahren gestorben, Quarrata trauert um den Schriftsteller und ehemaligen Rai-Kameramann: Vor drei Monaten feierte er noch diamantene Hochzeit",
+"en": "Carlo Rossetti dies at 92, Quarrata in mourning for the writer and former Rai camera operator: three months ago he celebrated his diamond wedding anniversary",
+"it": "Carlo Rossetti morto a 92 anni, Quarrata in lutto per lo scrittore ed ex operatore Rai: tre mesi fa le nozze di diamante",
+"fr": "Carlo Rossetti est mort à 92 ans, Quarrata en deuil pour l'écrivain et ancien opérateur de la Rai : il y a trois mois, il fêtait ses noces de diamant",
+"es": "Muere Carlo Rossetti a los 92 años, Quarrata está de luto por el escritor y antiguo operador de la Rai: hace tres meses celebró sus bodas de diamante",
+"da": "Carlo Rossetti er død, 92 år gammel, Quarrata sørger over forfatteren og tidligere Rai-fotograf: For tre måneder siden fejrede han diamantbryllup",
+"sv": "Carlo Rossetti död, 92 år gammal, Quarrata sörjer författaren och före detta Rai-fotografen: för tre månader sedan firade han diamantbröllop",
+"no": "Carlo Rossetti er død, 92 år gammel, Quarrata sørger over forfatteren og tidligere Rai-fotografen: For tre måneder siden feiret han diamantbryllup"
 },
 "Telese Terme, Maria Pia Selvaggio porta la letteratura glocale a Città del Capo": {
 "de": "Telese Terme: Maria Pia Selvaggio bringt glokale Literatur nach Kapstadt",
@@ -92,45 +152,65 @@
 "sv": "Niccolò Ammaniti, författaren som kritikerna avfärdade men som nu belönas av kritikerna",
 "no": "Niccolò Ammaniti, forfatteren som kritikerne avfeide, og som nå hedres av kritikerne"
 },
-"Fabio Mauri scrittore, al MUSPAC il volume curato da Franco Fiorillo": {
-"de": "Fabio Mauri als Schriftsteller: Im MUSPAC wird der von Franco Fiorillo herausgegebene Band vorgestellt",
-"en": "Fabio Mauri the writer: MUSPAC presents the volume edited by Franco Fiorillo",
-"it": "Fabio Mauri scrittore, al MUSPAC il volume curato da Franco Fiorillo",
-"fr": "Fabio Mauri écrivain : le MUSPAC présente le volume dirigé par Franco Fiorillo",
-"es": "Fabio Mauri escritor: el MUSPAC presenta el volumen editado por Franco Fiorillo",
-"da": "Fabio Mauri som forfatter: MUSPAC præsenterer bogen redigeret af Franco Fiorillo",
-"sv": "Fabio Mauri som författare: MUSPAC presenterar volymen redigerad av Franco Fiorillo",
-"no": "Fabio Mauri som forfatter: MUSPAC presenterer boken redigert av Franco Fiorillo"
+"Juana Tinelli se lanzó como escritora y sorprendió con su presentación: “Me animé a ser Borges”": {
+"de": "Juana Tinelli startete als Schriftstellerin durch und überraschte mit ihrer Präsentation: „Ich habe mich getraut, Borges zu sein“",
+"en": "Juana Tinelli launched herself as a writer and surprised everyone with her presentation: “I dared to be Borges”",
+"it": "Juana Tinelli si è lanciata come scrittrice e ha sorpreso con la sua presentazione: «Ho osato essere Borges»",
+"fr": "Juana Tinelli s'est lancée comme écrivaine et a surpris par sa présentation : « J'ai osé être Borges »",
+"es": "Juana Tinelli se lanzó como escritora y sorprendió con su presentación: “Me animé a ser Borges”",
+"da": "Juana Tinelli har lanceret sig som forfatter og overraskede med sin præsentation: \"Jeg turde være Borges\"",
+"sv": "Juana Tinelli har slagit sig fram som författare och överraskade med sin presentation: \"Jag vågade vara Borges\"",
+"no": "Juana Tinelli har lansert seg som forfatter og overrasket med presentasjonen sin: «Jeg våget å være Borges»"
 },
-"J.K. Rowling (61 años), escritora: “La cantidad de melanina en la piel es irrelevante”": {
-"de": "J.K. Rowling (61 Jahre), Schriftstellerin: „Die Menge an Melanin in der Haut ist irrelevant“",
-"en": "J.K. Rowling (61), writer: “The amount of melanin in the skin is irrelevant”",
-"it": "J.K. Rowling (61 anni), scrittrice: «La quantità di melanina nella pelle è irrilevante»",
-"fr": "J.K. Rowling (61 ans), écrivaine : « La quantité de mélanine dans la peau est sans importance »",
-"es": "J.K. Rowling (61 años), escritora: “La cantidad de melanina en la piel es irrelevante”",
-"da": "J.K. Rowling (61 år), forfatter: “Mængden af melanin i huden er irrelevant”",
-"sv": "J.K. Rowling (61 år), författare: ”Mängden melanin i huden är irrelevant”",
-"no": "J.K. Rowling (61 år), forfatter: «Mengden melanin i huden er irrelevant»"
+"Hallar alquimia en la literatura": {
+"de": "Alchemie in der Literatur finden",
+"en": "Finding alchemy in literature",
+"it": "Trovare l'alchimia nella letteratura",
+"fr": "Trouver l'alchimie dans la littérature",
+"es": "Hallar alquimia en la literatura",
+"da": "At finde alkymi i litteraturen",
+"sv": "Att hitta alkemi i litteraturen",
+"no": "Å finne alkymi i litteraturen"
 },
-"La energía de las palabras que son literatura": {
-"de": "Die Energie der Worte, die Literatur sind",
-"en": "The energy of the words that are literature",
-"it": "L'energia delle parole che sono letteratura",
-"fr": "L'énergie des mots qui font la littérature",
-"es": "La energía de las palabras que son literatura",
-"da": "Energien i de ord, der er litteratur",
-"sv": "Energin i de ord som är litteratur",
-"no": "Energien i ordene som er litteratur"
+"Juana Tinelli sorprendió con su nueva faceta como escritora: “Me animé a ser Borges”": {
+"de": "Juana Tinelli überraschte mit ihrer neuen Seite als Schriftstellerin: „Ich habe mich getraut, Borges zu sein“",
+"en": "Juana Tinelli surprised everyone with her new side as a writer: “I dared to be Borges”",
+"it": "Juana Tinelli ha sorpreso con la sua nuova veste di scrittrice: «Ho osato essere Borges»",
+"fr": "Juana Tinelli a surpris avec sa nouvelle facette d'écrivaine : « J'ai osé être Borges »",
+"es": "Juana Tinelli sorprendió con su nueva faceta como escritora: “Me animé a ser Borges”",
+"da": "Juana Tinelli overraskede med sin nye side som forfatter: \"Jeg turde være Borges\"",
+"sv": "Juana Tinelli överraskade med sin nya sida som författare: ”Jag vågade vara Borges”",
+"no": "Juana Tinelli overrasket med sin nye side som forfatter: «Jeg våget å være Borges»"
 },
-"Juan Manuel de Prada, escritor: “Vale más el plano final de ‘Centauros del desierto’ que la filmografía entera": {
-"de": "Juan Manuel de Prada, Schriftsteller: „Die Schlusseinstellung von ‚Der schwarze Falke‘ ist mehr wert als die gesamte Filmografie",
-"en": "Juan Manuel de Prada, writer: “The final shot of ‘The Searchers’ is worth more than the entire filmography",
-"it": "Juan Manuel de Prada, scrittore: «L'inquadratura finale di ‘Sentieri selvaggi’ vale più dell'intera filmografia",
-"fr": "Juan Manuel de Prada, écrivain : « Le plan final de ‘La Prisonnière du désert’ vaut plus que toute la filmographie",
-"es": "Juan Manuel de Prada, escritor: “Vale más el plano final de ‘Centauros del desierto’ que la filmografía entera",
-"da": "Juan Manuel de Prada, forfatter: “Det sidste billede i ‘The Searchers’ er mere værd end hele filmografien",
-"sv": "Juan Manuel de Prada, författare: ”Slutbilden i ‘The Searchers’ är värd mer än hela filmografin",
-"no": "Juan Manuel de Prada, forfatter: «Sluttbildet i ‘The Searchers’ er mer verdt enn hele filmografien"
+"Gabriel García Márquez tenía claro que en México había posibilidad de ampliar su trabajo intelectual": {
+"de": "Gabriel García Márquez war sich sicher, dass er in Mexiko die Möglichkeit hatte, seine intellektuelle Arbeit auszuweiten",
+"en": "Gabriel García Márquez was clear that in Mexico there was scope to expand his intellectual work",
+"it": "Gabriel García Márquez era convinto che in Messico ci fosse la possibilità di ampliare il suo lavoro intellettuale",
+"fr": "Gabriel García Márquez était convaincu qu'au Mexique il y avait la possibilité d'élargir son travail intellectuel",
+"es": "Gabriel García Márquez tenía claro que en México había posibilidad de ampliar su trabajo intelectual",
+"da": "Gabriel García Márquez var klar over, at der i Mexico var mulighed for at udvide hans intellektuelle arbejde",
+"sv": "Gabriel García Márquez var övertygad om att det i Mexiko fanns möjlighet att utvidga hans intellektuella arbete",
+"no": "Gabriel García Márquez var klar over at det i Mexico var mulighet til å utvide det intellektuelle arbeidet hans"
+},
+"Máximo Huerta, escritor, sobre la felicidad en la infancia: \"Un niño no debe ser responsable de la felicidad de sus padres\"": {
+"de": "Máximo Huerta, Schriftsteller, über das Glück in der Kindheit: „Ein Kind darf nicht für das Glück seiner Eltern verantwortlich sein“",
+"en": "Máximo Huerta, writer, on happiness in childhood: \"A child must not be responsible for his parents' happiness\"",
+"it": "Máximo Huerta, scrittore, sulla felicità nell'infanzia: \"Un bambino non deve essere responsabile della felicità dei suoi genitori\"",
+"fr": "Máximo Huerta, écrivain, sur le bonheur dans l'enfance : « Un enfant ne doit pas être responsable du bonheur de ses parents »",
+"es": "Máximo Huerta, escritor, sobre la felicidad en la infancia: \"Un niño no debe ser responsable de la felicidad de sus padres\"",
+"da": "Máximo Huerta, forfatter, om lykke i barndommen: \"Et barn må ikke være ansvarlig for sine forældres lykke\"",
+"sv": "Máximo Huerta, författare, om lycka i barndomen: ”Ett barn ska inte vara ansvarigt för sina föräldrars lycka”",
+"no": "Máximo Huerta, forfatter, om lykke i barndommen: «Et barn skal ikke være ansvarlig for foreldrenes lykke»"
+},
+"Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»": {
+"de": "Eröffnung der Kunstausstellung «Die Seele der Literatur im Pinselstrich der Malerei»",
+"en": "Opening of the art exhibition “The Soul of Literature in the Strokes of Painting”",
+"it": "Inaugurazione della mostra d'arte «L'anima della letteratura nelle pennellate della pittura»",
+"fr": "Vernissage de l'exposition d'art « L'âme de la littérature dans les coups de pinceau de la peinture »",
+"es": "Inauguración de la exposición de arte «El alma de la literatura en las pinceladas de la pintura»",
+"da": "Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»",
+"sv": "Vernissage för konstutställningen «Litteraturens själ i målningens penseldrag»",
+"no": "Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»"
 },
 "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke": {
 "de": "USA-Experte Jan Arild Snoen über einen Angriff auf Kuba: „Trump will Stärke zeigen“",
@@ -172,36 +252,6 @@
 "sv": "Ho Chi Minh-staden presenterar provstrukturen för årskurs 10 år 2027 i matematik, litteratur och engelska.",
 "no": "Ho Chi Minh-byen kunngjør eksamensstrukturen for 10. trinn i 2027 for matematikk, litteratur og engelsk."
 },
-"Presidentvalg i Frankrike – Han har truffet en nerve": {
-"de": "Präsidentschaftswahl in Frankreich – Er hat einen Nerv getroffen",
-"en": "French presidential election – He has struck a nerve",
-"it": "Elezioni presidenziali in Francia – Ha toccato un nervo scoperto",
-"fr": "Présidentielle en France – Il a touché une corde sensible",
-"es": "Elecciones presidenciales en Francia: ha tocado un nervio sensible",
-"da": "Præsidentvalg i Frankrig – Han har ramt en nerve",
-"sv": "Presidentval i Frankrike – Han har träffat en nerv",
-"no": "Presidentvalg i Frankrike – Han har truffet en nerve"
-},
-"Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?": {
-"de": "Versteckte Details im ersten Harry-Potter-Buch, 2026: Wird Autorin J.K. Rowling auftauchen?",
-"en": "Hidden details in the first Harry Potter book, 2026: Will author J.K. Rowling appear?",
-"it": "Dettagli nascosti nel primo libro di Harry Potter, 2026: apparirà l'autrice J.K. Rowling?",
-"fr": "Détails cachés dans le premier livre Harry Potter, 2026 : l'autrice J.K. Rowling va-t-elle faire une apparition ?",
-"es": "Detalles ocultos en el primer libro de Harry Potter, 2026: ¿aparecerá la autora J.K. Rowling?",
-"da": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?",
-"sv": "Dolda detaljer i den första Harry Potter-boken, 2026: Dyker författaren J.K. Rowling upp?",
-"no": "Skjulte detaljer i den første Harry Potter-boken, 2026: Vil forfatter J.K. Rowling dukke opp?"
-},
-"Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel.": {
-"de": "Mittel- und Oberstufe Chi Lang: Innovationsschwung schaffen, indem man dem Vorbild von Präsident Ho Chi Minh lernend folgt.",
-"en": "Chi Lang Secondary and High School: Creating momentum for innovation by learning from and following President Ho Chi Minh's example.",
-"it": "Scuola secondaria di primo e secondo grado Chi Lang: creare slancio per l'innovazione imparando dall'esempio del presidente Ho Chi Minh e seguendolo.",
-"fr": "Collège et lycée de Chi Lang : créer une dynamique d'innovation en s'inspirant de l'exemple du président Hô Chi Minh et en le suivant.",
-"es": "Instituto de educación secundaria Chi Lang: generar impulso para la innovación aprendiendo del ejemplo del presidente Ho Chi Minh y siguiéndolo.",
-"da": "Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel.",
-"sv": "Chi Lang högstadie- och gymnasieskola: Skapar drivkraft för innovation genom att lära av och följa president Ho Chi Minhs exempel.",
-"no": "Chi Lang ungdomsskole og videregående skole: Skaper momentum for innovasjon ved å lære av og følge president Ho Chi Minhs eksempel."
-},
 "Donald Antrim’s New Novel Revisits the Strangeness of Childhood": {
 "de": "Donald Antrims neuer Roman kehrt zur Seltsamkeit der Kindheit zurück",
 "en": "Donald Antrim’s New Novel Revisits the Strangeness of Childhood",
@@ -211,6 +261,16 @@
 "da": "Donald Antrims nye roman vender tilbage til barndommens mærkelighed",
 "sv": "Donald Antrims nya roman återvänder till barndomens märklighet",
 "no": "Donald Antrims nye roman vender tilbake til barndommens underlighet"
+},
+"Niccolò Ammaniti, the novelist whose first book began as a lie to his father": {
+"de": "Niccolò Ammaniti, der Romanautor, dessen erstes Buch als Lüge gegenüber seinem Vater begann",
+"en": "Niccolò Ammaniti, the novelist whose first book began as a lie to his father",
+"it": "Niccolò Ammaniti, il romanziere il cui primo libro nacque da una bugia detta a suo padre",
+"fr": "Niccolò Ammaniti, le romancier dont le premier livre est né d'un mensonge fait à son père",
+"es": "Niccolò Ammaniti, el novelista cuyo primer libro comenzó como una mentira a su padre",
+"da": "Niccolò Ammaniti, romanforfatteren, hvis første bog begyndte som en løgn til hans far",
+"sv": "Niccolò Ammaniti, romanförfattaren vars första bok började som en lögn till hans far",
+"no": "Niccolò Ammaniti, romanforfatteren hvis første bok begynte som en løgn til faren"
 },
 "Tim Winton, the Cloudstreet author wary of the love Australia gives it": {
 "de": "Tim Winton, der Cloudstreet-Autor, der der Liebe Australiens mit Vorsicht begegnet",
@@ -262,25 +322,15 @@
 "sv": "UB40 – Unstoppable (album)",
 "no": "UB40 – Unstoppable (album)"
 },
-"Lifting the fog on local novelist": {
-"de": "Licht ins Dunkel um den heimischen Romanautor bringen",
-"en": "Lifting the fog on local novelist",
-"it": "Fare luce sul romanziere locale",
-"fr": "Lever le voile sur le romancier local",
-"es": "Despejando la niebla sobre el novelista local",
-"da": "Lys over den lokale romanforfatter",
-"sv": "Ljus över den lokala romanförfattaren",
-"no": "Lys over den lokale romanforfatteren"
-},
-"2026 Literary Year in Review: These Nine Books Shaped the Year": {
-"de": "Das Literaturjahr 2026 im Rückblick: Diese neun Bücher haben das Jahr geprägt",
-"en": "2026 Literary Year in Review: These Nine Books Shaped the Year",
-"it": "Il bilancio dell'anno letterario 2026: i nove libri che hanno segnato l'anno",
-"fr": "Bilan littéraire 2026 : ces neuf livres qui ont marqué l'année",
-"es": "Balance del año literario 2026: los nueve libros que marcaron el año",
-"da": "Det litterære år 2026 i tilbageblik: Disse ni bøger prægede året",
-"sv": "Litteraturåret 2026 i backspegeln: Dessa nio böcker präglade året",
-"no": "Litteråret 2026 i tilbakeblikk: Disse ni bøkene preget året"
+"Reacher's New Book Is Already Dividing Longtime Fans": {
+"de": "Reachers neues Buch spaltet schon jetzt langjährige Fans",
+"en": "Reacher's New Book Is Already Dividing Longtime Fans",
+"it": "Il nuovo libro di Reacher divide già i fan di lunga data",
+"fr": "Le nouveau livre de Reacher divise déjà les fans de longue date",
+"es": "El nuevo libro de Reacher ya divide a los fans de siempre",
+"da": "Reachers nye bog deler allerede mangeårige fans",
+"sv": "Reachers nya bok splittrar redan långvariga fans",
+"no": "Reachers nye bok splitter allerede mangeårige fans"
 },
 "Shuvosangho hosts literary gathering to promote reading habits among youths": {
 "de": "Shuvosangho veranstaltet literarisches Treffen, um die Lesegewohnheiten junger Menschen zu fördern",
@@ -482,16 +532,6 @@
 "sv": "Japanska barnboksförfattare besöker Indien för världsbokmässan",
 "no": "Japanske barnebokforfattere besøker India for verdensbokmessen"
 },
-"‘We Have Never Had A Plan For Global Domination’: Jaipur Literature Festival Co-Director William Dalrymple": {
-"de": "„Wir hatten nie einen Plan zur Weltherrschaft“: William Dalrymple, Co-Direktor des Jaipur Literature Festival",
-"en": "‘We Have Never Had A Plan For Global Domination’: Jaipur Literature Festival Co-Director William Dalrymple",
-"it": "«Non abbiamo mai avuto un piano di dominio globale»: William Dalrymple, co-direttore del Jaipur Literature Festival",
-"fr": "« Nous n'avons jamais eu de plan de domination mondiale » : William Dalrymple, codirecteur du Jaipur Literature Festival",
-"es": "«Nunca hemos tenido un plan de dominación global»: William Dalrymple, codirector del Jaipur Literature Festival",
-"da": "»Vi har aldrig haft en plan om global dominans«: William Dalrymple, medleder af Jaipur Literature Festival",
-"sv": "”Vi har aldrig haft någon plan på global dominans”: William Dalrymple, medchef för Jaipur Literature Festival",
-"no": "«Vi har aldri hatt en plan om global dominans»: William Dalrymple, medleder for Jaipur Literature Festival"
-},
 "Anna Funk »Zwei«": {
 "de": "Anna Funk »Zwei«",
 "en": "Anna Funk \"Two\"",
@@ -561,6 +601,16 @@
 "da": "Dario Meneghetti er død: Den 57-årige tidligere tenor havde lidt af ALS i 14 år",
 "sv": "Dario Meneghetti är död: den 57-årige före detta tenoren hade lidit av ALS i 14 år",
 "no": "Dario Meneghetti er død: Den 57 år gamle tidligere tenoren hadde vært syk av ALS i 14 år"
+},
+"È morto a 56 anni Dario Meneghetti, tenore lirico della Fenice: era immobilizzato a letto e lottava contro la Sla": {
+"de": "Dario Meneghetti, lyrischer Tenor der Fenice, ist mit 56 Jahren gestorben: Er war ans Bett gefesselt und kämpfte gegen ALS",
+"en": "Dario Meneghetti, lyric tenor of the Fenice, has died at 56: he was bedridden and fighting ALS",
+"it": "È morto a 56 anni Dario Meneghetti, tenore lirico della Fenice: era immobilizzato a letto e lottava contro la Sla",
+"fr": "Dario Meneghetti, ténor lyrique de la Fenice, est mort à 56 ans : il était cloué au lit et luttait contre la SLA",
+"es": "Muere a los 56 años Dario Meneghetti, tenor lírico de la Fenice: estaba inmovilizado en la cama y luchaba contra la ELA",
+"da": "Dario Meneghetti, lyrisk tenor ved Fenice, er død som 56-årig: Han var sengebundet og kæmpede mod ALS",
+"sv": "Dario Meneghetti, lyrisk tenor vid Fenice, har dött 56 år gammal: han var sängliggande och kämpade mot ALS",
+"no": "Dario Meneghetti, lyrisk tenor ved Fenice, er død i en alder av 56 år: han var sengeliggende og kjempet mot ALS"
 },
 "Etnabook 2026: i libri tornano protagonisti del settembre catanese": {
 "de": "Etnabook 2026: Bücher stehen im Catania-September wieder im Mittelpunkt",
@@ -2572,165 +2622,255 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"Die Zeitschrift „Army Literature and Arts Magazine“ eröffnet die Ausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“.": {
-"de": "Die Zeitschrift „Army Literature and Arts Magazine“ eröffnet die Ausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“.",
-"en": "The magazine “Army Literature and Arts Magazine” opens the exhibition “The Soul of Literature in the Brushstrokes of Painting.”",
-"it": "La rivista «Army Literature and Arts Magazine» inaugura la mostra «L'anima della letteratura nelle pennellate della pittura».",
-"fr": "La revue « Army Literature and Arts Magazine » ouvre l'exposition « L'âme de la littérature dans les coups de pinceau de la peinture ».",
-"es": "La revista «Army Literature and Arts Magazine» inaugura la exposición «El alma de la literatura en las pinceladas de la pintura».",
-"da": "Tidsskriftet \"Army Literature and Arts Magazine\" åbner udstillingen \"Litteraturens sjæl i maleriets penselstrøg\".",
-"sv": "Tidskriften \"Army Literature and Arts Magazine\" öppnar utställningen \"Litteraturens själ i målningens penseldrag\".",
-"no": "Tidsskriftet «Army Literature and Arts Magazine» åpner utstillingen «Litteraturens sjel i maleriets penselstrøk»."
-},
-"Lesung, Rundgang, Ausstellung: Diese Veranstaltungen gibt es in Lage rund um den Gedenktag": {
-"de": "Lesung, Rundgang, Ausstellung: Diese Veranstaltungen gibt es in Lage rund um den Gedenktag",
-"en": "Reading, tour, exhibition: these are the events taking place in Lage around Remembrance Day",
-"it": "Lettura, visita guidata, mostra: ecco gli eventi a Lage in occasione della giornata commemorativa",
-"fr": "Lecture, visite guidée, exposition : voici les événements organisés à Lage autour de la journée du souvenir",
-"es": "Lectura, recorrido, exposición: estos son los actos que habrá en Lage en torno al día de la conmemoración",
-"da": "Oplæsning, rundvisning, udstilling: Disse arrangementer finder sted i Lage omkring mindedagen",
-"sv": "Uppläsning, rundvandring, utställning: Det här är evenemangen i Lage kring minnesdagen",
-"no": "Opplesning, rundvandring, utstilling: Dette er arrangementene i Lage rundt minnedagen"
-},
-"„Gauckeltasche“ ist das erste „Literarische Wort des Jahres“": {
-"de": "„Gauckeltasche“ ist das erste „Literarische Wort des Jahres“",
-"en": "“Gauckeltasche” is the first “Literary Word of the Year”",
-"it": "«Gauckeltasche» è la prima «Parola letteraria dell'anno»",
-"fr": "« Gauckeltasche » est le premier « Mot littéraire de l'année »",
-"es": "«Gauckeltasche» es la primera «Palabra literaria del año»",
-"da": "\"Gauckeltasche\" er det første \"Årets litterære ord\"",
-"sv": "\"Gauckeltasche\" är det första \"Årets litterära ord\"",
-"no": "«Gauckeltasche» er det første «Årets litterære ord»"
-},
-"Il manoscritto di Fischer Zinger, nuovo romanzo di Rapino": {
-"de": "Il manoscritto di Fischer Zinger, Rapinos neuer Roman",
-"en": "Il manoscritto di Fischer Zinger, Rapino's new novel",
-"it": "Il manoscritto di Fischer Zinger, nuovo romanzo di Rapino",
-"fr": "Il manoscritto di Fischer Zinger, le nouveau roman de Rapino",
-"es": "Il manoscritto di Fischer Zinger, la nueva novela de Rapino",
-"da": "Il manoscritto di Fischer Zinger, Rapinos nye roman",
-"sv": "Il manoscritto di Fischer Zinger, Rapinos nya roman",
-"no": "Il manoscritto di Fischer Zinger, Rapinos nye roman"
-},
-"Intelligenza artificiale e letteratura: chi giudica chi?": {
-"de": "Künstliche Intelligenz und Literatur: Wer beurteilt wen?",
-"en": "Artificial intelligence and literature: who judges whom?",
-"it": "Intelligenza artificiale e letteratura: chi giudica chi?",
-"fr": "Intelligence artificielle et littérature : qui juge qui ?",
-"es": "Inteligencia artificial y literatura: ¿quién juzga a quién?",
-"da": "Kunstig intelligens og litteratur: Hvem bedømmer hvem?",
-"sv": "Artificiell intelligens och litteratur: vem bedömer vem?",
-"no": "Kunstig intelligens og litteratur: Hvem bedømmer hvem?"
-},
-"Carlo Rossetti morto a 92 anni, Quarrata in lutto per lo scrittore ed ex operatore Rai: tre mesi fa le nozze di diamante": {
-"de": "Carlo Rossetti mit 92 Jahren gestorben, Quarrata trauert um den Schriftsteller und ehemaligen Rai-Kameramann: Vor drei Monaten feierte er noch diamantene Hochzeit",
-"en": "Carlo Rossetti dies at 92, Quarrata in mourning for the writer and former Rai camera operator: three months ago he celebrated his diamond wedding anniversary",
-"it": "Carlo Rossetti morto a 92 anni, Quarrata in lutto per lo scrittore ed ex operatore Rai: tre mesi fa le nozze di diamante",
-"fr": "Carlo Rossetti est mort à 92 ans, Quarrata en deuil pour l'écrivain et ancien opérateur de la Rai : il y a trois mois, il fêtait ses noces de diamant",
-"es": "Muere Carlo Rossetti a los 92 años, Quarrata está de luto por el escritor y antiguo operador de la Rai: hace tres meses celebró sus bodas de diamante",
-"da": "Carlo Rossetti er død, 92 år gammel, Quarrata sørger over forfatteren og tidligere Rai-fotograf: For tre måneder siden fejrede han diamantbryllup",
-"sv": "Carlo Rossetti död, 92 år gammal, Quarrata sörjer författaren och före detta Rai-fotografen: för tre månader sedan firade han diamantbröllop",
-"no": "Carlo Rossetti er død, 92 år gammel, Quarrata sørger over forfatteren og tidligere Rai-fotografen: For tre måneder siden feiret han diamantbryllup"
-},
-"Juana Tinelli se lanzó como escritora y sorprendió con su presentación: “Me animé a ser Borges”": {
-"de": "Juana Tinelli startete als Schriftstellerin durch und überraschte mit ihrer Präsentation: „Ich habe mich getraut, Borges zu sein“",
-"en": "Juana Tinelli launched herself as a writer and surprised everyone with her presentation: “I dared to be Borges”",
-"it": "Juana Tinelli si è lanciata come scrittrice e ha sorpreso con la sua presentazione: «Ho osato essere Borges»",
-"fr": "Juana Tinelli s'est lancée comme écrivaine et a surpris par sa présentation : « J'ai osé être Borges »",
-"es": "Juana Tinelli se lanzó como escritora y sorprendió con su presentación: “Me animé a ser Borges”",
-"da": "Juana Tinelli har lanceret sig som forfatter og overraskede med sin præsentation: \"Jeg turde være Borges\"",
-"sv": "Juana Tinelli har slagit sig fram som författare och överraskade med sin presentation: \"Jag vågade vara Borges\"",
-"no": "Juana Tinelli har lansert seg som forfatter og overrasket med presentasjonen sin: «Jeg våget å være Borges»"
-},
-"Hallar alquimia en la literatura": {
-"de": "Alchemie in der Literatur finden",
-"en": "Finding alchemy in literature",
-"it": "Trovare l'alchimia nella letteratura",
-"fr": "Trouver l'alchimie dans la littérature",
-"es": "Hallar alquimia en la literatura",
-"da": "At finde alkymi i litteraturen",
-"sv": "Att hitta alkemi i litteraturen",
-"no": "Å finne alkymi i litteraturen"
-},
-"Juana Tinelli sorprendió con su nueva faceta como escritora: “Me animé a ser Borges”": {
-"de": "Juana Tinelli überraschte mit ihrer neuen Seite als Schriftstellerin: „Ich habe mich getraut, Borges zu sein“",
-"en": "Juana Tinelli surprised everyone with her new side as a writer: “I dared to be Borges”",
-"it": "Juana Tinelli ha sorpreso con la sua nuova veste di scrittrice: «Ho osato essere Borges»",
-"fr": "Juana Tinelli a surpris avec sa nouvelle facette d'écrivaine : « J'ai osé être Borges »",
-"es": "Juana Tinelli sorprendió con su nueva faceta como escritora: “Me animé a ser Borges”",
-"da": "Juana Tinelli overraskede med sin nye side som forfatter: \"Jeg turde være Borges\"",
-"sv": "Juana Tinelli överraskade med sin nya sida som författare: ”Jag vågade vara Borges”",
-"no": "Juana Tinelli overrasket med sin nye side som forfatter: «Jeg våget å være Borges»"
-},
-"Gabriel García Márquez tenía claro que en México había posibilidad de ampliar su trabajo intelectual": {
-"de": "Gabriel García Márquez war sich sicher, dass er in Mexiko die Möglichkeit hatte, seine intellektuelle Arbeit auszuweiten",
-"en": "Gabriel García Márquez was clear that in Mexico there was scope to expand his intellectual work",
-"it": "Gabriel García Márquez era convinto che in Messico ci fosse la possibilità di ampliare il suo lavoro intellettuale",
-"fr": "Gabriel García Márquez était convaincu qu'au Mexique il y avait la possibilité d'élargir son travail intellectuel",
-"es": "Gabriel García Márquez tenía claro que en México había posibilidad de ampliar su trabajo intelectual",
-"da": "Gabriel García Márquez var klar over, at der i Mexico var mulighed for at udvide hans intellektuelle arbejde",
-"sv": "Gabriel García Márquez var övertygad om att det i Mexiko fanns möjlighet att utvidga hans intellektuella arbete",
-"no": "Gabriel García Márquez var klar over at det i Mexico var mulighet til å utvide det intellektuelle arbeidet hans"
-},
-"Máximo Huerta, escritor, sobre la felicidad en la infancia: \"Un niño no debe ser responsable de la felicidad de sus padres\"": {
-"de": "Máximo Huerta, Schriftsteller, über das Glück in der Kindheit: „Ein Kind darf nicht für das Glück seiner Eltern verantwortlich sein“",
-"en": "Máximo Huerta, writer, on happiness in childhood: \"A child must not be responsible for his parents' happiness\"",
-"it": "Máximo Huerta, scrittore, sulla felicità nell'infanzia: \"Un bambino non deve essere responsabile della felicità dei suoi genitori\"",
-"fr": "Máximo Huerta, écrivain, sur le bonheur dans l'enfance : « Un enfant ne doit pas être responsable du bonheur de ses parents »",
-"es": "Máximo Huerta, escritor, sobre la felicidad en la infancia: \"Un niño no debe ser responsable de la felicidad de sus padres\"",
-"da": "Máximo Huerta, forfatter, om lykke i barndommen: \"Et barn må ikke være ansvarlig for sine forældres lykke\"",
-"sv": "Máximo Huerta, författare, om lycka i barndomen: ”Ett barn ska inte vara ansvarigt för sina föräldrars lycka”",
-"no": "Máximo Huerta, forfatter, om lykke i barndommen: «Et barn skal ikke være ansvarlig for foreldrenes lykke»"
-},
-"Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»": {
-"de": "Eröffnung der Kunstausstellung «Die Seele der Literatur im Pinselstrich der Malerei»",
-"en": "Opening of the art exhibition “The Soul of Literature in the Strokes of Painting”",
+"Eröffnung der Kunstausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“": {
+"de": "Eröffnung der Kunstausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“",
+"en": "Opening of the art exhibition “The Soul of Literature in the Brushstrokes of Painting”",
 "it": "Inaugurazione della mostra d'arte «L'anima della letteratura nelle pennellate della pittura»",
 "fr": "Vernissage de l'exposition d'art « L'âme de la littérature dans les coups de pinceau de la peinture »",
 "es": "Inauguración de la exposición de arte «El alma de la literatura en las pinceladas de la pintura»",
-"da": "Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»",
-"sv": "Vernissage för konstutställningen «Litteraturens själ i målningens penseldrag»",
-"no": "Åpning av kunstutstillingen «Litteraturens sjel i maleriets strøk»"
+"da": "Åbning af kunstudstillingen »Litteraturens sjæl i malerikunstens penselstrøg«",
+"sv": "Vernissage för konstutställningen ”Litteraturens själ i målarkonstens penseldrag”",
+"no": "Åpning av kunstutstillingen «Litteraturens sjel i maleriets penselstrøk»"
 },
-"Why Author Audrey Niffenegger Hates Deadlines": {
-"de": "Warum die Autorin Audrey Niffenegger Deadlines hasst",
-"en": "Why Author Audrey Niffenegger Hates Deadlines",
-"it": "Perché l'autrice Audrey Niffenegger odia le scadenze",
-"fr": "Pourquoi l'autrice Audrey Niffenegger déteste les délais",
-"es": "Por qué la autora Audrey Niffenegger odia las fechas de entrega",
-"da": "Derfor hader forfatteren Audrey Niffenegger deadlines",
-"sv": "Därför hatar författaren Audrey Niffenegger deadlines",
-"no": "Derfor hater forfatteren Audrey Niffenegger frister"
+"Lucida e onesta mappa di Céline. Prima del pubblico dominio": {
+"de": "Klare und ehrliche Landkarte Célines. Vor dem Gemeinfreiwerden",
+"en": "A lucid and honest map of Céline. Before the public domain",
+"it": "Lucida e onesta mappa di Céline. Prima del pubblico dominio",
+"fr": "Carte lucide et honnête de Céline. Avant le domaine public",
+"es": "Mapa lúcido y honesto de Céline. Antes del dominio público",
+"da": "Et klarsynet og ærligt kort over Céline. Før public domain",
+"sv": "En klarsynt och ärlig karta över Céline. Före public domain",
+"no": "Et klarsynt og ærlig kart over Céline. Før det blir allemannseie"
 },
-"Reacher's New Book Is Already Dividing Longtime Fans": {
-"de": "Reachers neues Buch spaltet schon jetzt langjährige Fans",
-"en": "Reacher's New Book Is Already Dividing Longtime Fans",
-"it": "Il nuovo libro di Reacher divide già i fan di lunga data",
-"fr": "Le nouveau livre de Reacher divise déjà les fans de longue date",
-"es": "El nuevo libro de Reacher ya divide a los fans de siempre",
-"da": "Reachers nye bog deler allerede mangeårige fans",
-"sv": "Reachers nya bok splittrar redan långvariga fans",
-"no": "Reachers nye bok splitter allerede mangeårige fans"
+"Vernissage de l'exposition d'art « L'âme de la littérature dans les traits de la peinture »": {
+"de": "Vernissage der Kunstausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“",
+"en": "Opening of the art exhibition “The Soul of Literature in the Brushstrokes of Painting”",
+"it": "Vernissage della mostra d'arte «L'anima della letteratura nelle pennellate della pittura»",
+"fr": "Vernissage de l'exposition d'art « L'âme de la littérature dans les traits de la peinture »",
+"es": "Inauguración de la exposición de arte «El alma de la literatura en los trazos de la pintura»",
+"da": "Fernisering på kunstudstillingen »Litteraturens sjæl i malerkunstens penselstrøg«",
+"sv": "Vernissage för konstutställningen ”Litteraturens själ i målarkonstens penseldrag”",
+"no": "Vernissasje på kunstutstillingen «Litteraturens sjel i maleriets penselstrøk»"
 },
-"Niccolò Ammaniti, the novelist whose first book began as a lie to his father": {
-"de": "Niccolò Ammaniti, der Romanautor, dessen erstes Buch als Lüge gegenüber seinem Vater begann",
-"en": "Niccolò Ammaniti, the novelist whose first book began as a lie to his father",
-"it": "Niccolò Ammaniti, il romanziere il cui primo libro nacque da una bugia detta a suo padre",
-"fr": "Niccolò Ammaniti, le romancier dont le premier livre est né d'un mensonge fait à son père",
-"es": "Niccolò Ammaniti, el novelista cuyo primer libro comenzó como una mentira a su padre",
-"da": "Niccolò Ammaniti, romanforfatteren, hvis første bog begyndte som en løgn til hans far",
-"sv": "Niccolò Ammaniti, romanförfattaren vars första bok började som en lögn till hans far",
-"no": "Niccolò Ammaniti, romanforfatteren hvis første bok begynte som en løgn til faren"
+"Gabriel Katz publie un roman sur l'après-guerre": {
+"de": "Gabriel Katz veröffentlicht einen Roman über die Nachkriegszeit",
+"en": "Gabriel Katz publishes a novel about the post-war era",
+"it": "Gabriel Katz pubblica un romanzo sul dopoguerra",
+"fr": "Gabriel Katz publie un roman sur l'après-guerre",
+"es": "Gabriel Katz publica una novela sobre la posguerra",
+"da": "Gabriel Katz udgiver en roman om efterkrigstiden",
+"sv": "Gabriel Katz ger ut en roman om efterkrigstiden",
+"no": "Gabriel Katz utgir en roman om etterkrigstiden"
 },
-"È morto a 56 anni Dario Meneghetti, tenore lirico della Fenice: era immobilizzato a letto e lottava contro la Sla": {
-"de": "Dario Meneghetti, lyrischer Tenor der Fenice, ist mit 56 Jahren gestorben: Er war ans Bett gefesselt und kämpfte gegen ALS",
-"en": "Dario Meneghetti, lyric tenor of the Fenice, has died at 56: he was bedridden and fighting ALS",
-"it": "È morto a 56 anni Dario Meneghetti, tenore lirico della Fenice: era immobilizzato a letto e lottava contro la Sla",
-"fr": "Dario Meneghetti, ténor lyrique de la Fenice, est mort à 56 ans : il était cloué au lit et luttait contre la SLA",
-"es": "Muere a los 56 años Dario Meneghetti, tenor lírico de la Fenice: estaba inmovilizado en la cama y luchaba contra la ELA",
-"da": "Dario Meneghetti, lyrisk tenor ved Fenice, er død som 56-årig: Han var sengebundet og kæmpede mod ALS",
-"sv": "Dario Meneghetti, lyrisk tenor vid Fenice, har dött 56 år gammal: han var sängliggande och kämpade mot ALS",
-"no": "Dario Meneghetti, lyrisk tenor ved Fenice, er død i en alder av 56 år: han var sengeliggende og kjempet mot ALS"
+"« Être écrivaine ? Ce n’était pas prévu au programme » : Anna Adella, de l’histoire personnelle à la passion de l’écriture": {
+"de": "„Schriftstellerin werden? Das stand nicht auf dem Programm“: Anna Adella, von der persönlichen Geschichte zur Leidenschaft für das Schreiben",
+"en": "“Become a writer? It wasn’t part of the plan”: Anna Adella, from personal history to a passion for writing",
+"it": "«Diventare scrittrice? Non era nei programmi»: Anna Adella, dalla storia personale alla passione per la scrittura",
+"fr": "« Être écrivaine ? Ce n’était pas prévu au programme » : Anna Adella, de l’histoire personnelle à la passion de l’écriture",
+"es": "«¿Ser escritora? No estaba previsto»: Anna Adella, de la historia personal a la pasión por la escritura",
+"da": "»At blive forfatter? Det stod ikke på programmet«: Anna Adella, fra personlig historie til passion for at skrive",
+"sv": "”Bli författare? Det stod inte på programmet”: Anna Adella, från personlig historia till passion för skrivandet",
+"no": "«Å bli forfatter? Det sto ikke på programmet»: Anna Adella, fra personlig historie til lidenskap for skriving"
+},
+"Exposition, littérature et cinéma, en janvier, au centre culturel de la Haute Sambre": {
+"de": "Ausstellung, Literatur und Kino im Januar im Kulturzentrum der Haute Sambre",
+"en": "Exhibition, literature and cinema in January at the cultural centre of the Haute Sambre",
+"it": "Mostra, letteratura e cinema, a gennaio, al centro culturale dell'Haute Sambre",
+"fr": "Exposition, littérature et cinéma, en janvier, au centre culturel de la Haute Sambre",
+"es": "Exposición, literatura y cine, en enero, en el centro cultural del Haute Sambre",
+"da": "Udstilling, litteratur og film i januar i kulturcentret i Haute Sambre",
+"sv": "Utställning, litteratur och film i januari i kulturcentret i Haute Sambre",
+"no": "Utstilling, litteratur og film i januar på kultursenteret i Haute Sambre"
+},
+"Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide": {
+"de": "In Mexiko wird ein Schriftsteller festgenommen, nachdem einer seiner Vampirromane einen Femizid inspiriert haben soll",
+"en": "In Mexico, a writer is arrested after one of his vampire novels allegedly inspired a femicide",
+"it": "In Messico arrestato uno scrittore dopo che uno dei suoi romanzi di vampiri avrebbe ispirato un femminicidio",
+"fr": "Au Mexique, un écrivain arrêté après qu'un de ses romans de vampires ait inspiré un féminicide",
+"es": "En México, detienen a un escritor después de que una de sus novelas de vampiros presuntamente inspirara un feminicidio",
+"da": "I Mexico er en forfatter blevet anholdt, efter at en af hans vampyrromaner angiveligt skulle have inspireret til et kvindedrab",
+"sv": "I Mexiko grips en författare efter att en av hans vampyrromaner ska ha inspirerat till ett kvinnomord",
+"no": "I Mexico er en forfatter pågrepet etter at en av vampyrromanene hans skal ha inspirert til et feminicid"
+},
+"35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.": {
+"de": "35 Werke gewannen den 5. Literatur- und Kunstpreis von Lai Chau.",
+"en": "35 works won the 5th Lai Chau Literary and Artistic Prize.",
+"it": "35 opere hanno vinto la 5ª edizione del premio letterario e artistico di Lai Chau.",
+"fr": "35 œuvres ont remporté le 5e prix littéraire et artistique de Lai Chau.",
+"es": "35 obras ganaron el 5.º premio literario y artístico de Lai Chau.",
+"da": "35 værker vandt den 5. litteratur- og kunstpris i Lai Chau.",
+"sv": "35 verk vann den 5:e litteratur- och konstpriset i Lai Chau.",
+"no": "35 verk vant den 5. litteratur- og kunstprisen i Lai Chau."
+},
+"Iran, un an après : « La population a été sacrifiée », explique l'écrivaine Fariba Hachtroudi": {
+"de": "Iran, ein Jahr danach: „Die Bevölkerung wurde geopfert“, erklärt die Schriftstellerin Fariba Hachtroudi",
+"en": "Iran, one year on: \"The population has been sacrificed,\" says writer Fariba Hachtroudi",
+"it": "Iran, un anno dopo: «La popolazione è stata sacrificata», spiega la scrittrice Fariba Hachtroudi",
+"fr": "Iran, un an après : « La population a été sacrifiée », explique l'écrivaine Fariba Hachtroudi",
+"es": "Irán, un año después: «La población ha sido sacrificada», explica la escritora Fariba Hachtroudi",
+"da": "Iran, et år efter: «Befolkningen er blevet ofret», forklarer forfatteren Fariba Hachtroudi",
+"sv": "Iran ett år senare: ”Befolkningen har offrats”, förklarar författaren Fariba Hachtroudi",
+"no": "Iran, ett år etter: «Befolkningen er blitt ofret», forklarer forfatteren Fariba Hachtroudi"
+},
+"VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles": {
+"de": "VIDEO – Champagner, der von Balzac am häufigsten erwähnte Wein: Eine Ausstellung zeichnet die Verbindung zwischen dem Schriftsteller und den Weinbergen nach",
+"en": "VIDEO – Champagne, the wine most often cited by Balzac: an exhibition traces the link between the writer and the vineyards",
+"it": "VIDEO - Lo champagne, il vino più citato da Balzac: una mostra ripercorre il legame tra lo scrittore e i vigneti",
+"fr": "VIDÉO - Le champagne, le vin le plus cité par Balzac : une exposition retrace le lien entre l'écrivain et les vignobles",
+"es": "VÍDEO - El champán, el vino más citado por Balzac: una exposición recorre el vínculo entre el escritor y los viñedos",
+"da": "VIDEO – Champagne, den vin Balzac oftest nævner: en udstilling følger forbindelsen mellem forfatteren og vinmarkerne",
+"sv": "VIDEO – Champagne, det vin som Balzac nämner oftast: en utställning följer kopplingen mellan författaren och vingårdarna",
+"no": "VIDEO – Champagne, vinen Balzac oftest nevner: en utstilling følger forbindelsen mellom forfatteren og vinmarkene"
+},
+"Albert Camus, Nobel de Literatura: “Algunas personas gastan una energía tremenda simplemente en ser normales”": {
+"de": "Albert Camus, Literaturnobelpreisträger: „Manche Menschen verwenden enorm viel Energie darauf, einfach nur normal zu sein“",
+"en": "Albert Camus, Nobel Prize in Literature: \"Some people spend a tremendous amount of energy simply on being normal\"",
+"it": "Albert Camus, Premio Nobel per la letteratura: «Alcune persone spendono un'energia tremenda semplicemente per essere normali»",
+"fr": "Albert Camus, prix Nobel de littérature : « Certaines personnes dépensent une énergie considérable simplement pour être normales »",
+"es": "Albert Camus, Nobel de Literatura: “Algunas personas gastan una energía tremenda simplemente en ser normales”",
+"da": "Albert Camus, nobelprismodtager i litteratur: «Nogle mennesker bruger en enorm energi på bare at være normale»",
+"sv": "Albert Camus, nobelpristagare i litteratur: ”Vissa människor lägger enorm energi på att bara vara normala”",
+"no": "Albert Camus, nobelprisvinner i litteratur: «Noen mennesker bruker enormt mye energi på bare å være normale»"
+},
+"Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.": {
+"de": "Eduardo Mendoza, Schriftsteller: „Es hat mir ungeheuer gefallen. Eine Parade von Figuren, die mir sehr ans Herz gewachsen und längst verschwunden sind.",
+"en": "Eduardo Mendoza, writer: \"I enjoyed it enormously. A parade of characters who are very dear to me and who have long since disappeared.",
+"it": "Eduardo Mendoza, scrittore: «Mi è piaciuto moltissimo. Una sfilata di personaggi per me molto cari e ormai scomparsi.",
+"fr": "Eduardo Mendoza, écrivain : « Cela m'a énormément plu. Un défilé de personnages pour moi très attachants et aujourd'hui disparus.",
+"es": "Eduardo Mendoza, escritor: «Me ha gustado una barbaridad. Un desfile de personajes para mí muy entrañables y ya desaparecidos.",
+"da": "Eduardo Mendoza, forfatter: «Jeg har holdt umådelig meget af det. En parade af personer, der er mig meget kære, og som for længst er forsvundet.",
+"sv": "Eduardo Mendoza, författare: ”Jag har gillat det enormt. En parad av gestalter som är mig mycket kära och som sedan länge är borta.",
+"no": "Eduardo Mendoza, forfatter: «Jeg har likt det umåtelig godt. En parade av personer som er meg veldig kjære, og som for lengst er borte."
+},
+"Julia Navarro, escritora: \"El hombre tiene el síndrome de la eternidad\"": {
+"de": "Julia Navarro, Schriftstellerin: „Der Mensch hat das Ewigkeitssyndrom“",
+"en": "Julia Navarro, writer: \"Man has the eternity syndrome\"",
+"it": "Julia Navarro, scrittrice: «L'uomo ha la sindrome dell'eternità»",
+"fr": "Julia Navarro, écrivaine : « L'homme a le syndrome de l'éternité »",
+"es": "Julia Navarro, escritora: \"El hombre tiene el síndrome de la eternidad\"",
+"da": "Julia Navarro, forfatter: «Mennesket har evighedssyndromet»",
+"sv": "Julia Navarro, författare: ”Människan har evighetssyndromet”",
+"no": "Julia Navarro, forfatter: «Mennesket har evighetssyndromet»"
+},
+"Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.": {
+"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung zur 10. Klasse gewählt.",
+"en": "Many provinces and cities have chosen a foreign language as the third subject for the Grade 10 entrance exam.",
+"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l'esame di ammissione alla 10ª classe.",
+"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière de l'examen d'entrée en 10e année.",
+"es": "Muchas provincias y ciudades han elegido una lengua extranjera como tercera materia de la prueba de acceso a 10.º curso.",
+"da": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.",
+"sv": "Många provinser och städer har valt ett främmande språk som tredje ämne i antagningsprovet till årskurs 10.",
+"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse."
+},
+"Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig": {
+"de": "Das Jahr 2026, Neujahrsvorsätze | – Es beunruhigt mich, falls diese alten Männer sich weiterhin schlecht benehmen",
+"en": "The year 2026, New Year's resolutions | – It worries me if these old men keep behaving badly",
+"it": "L'anno 2026, propositi per il nuovo anno | – Mi preoccupa se questi vecchi continuano a comportarsi male",
+"fr": "L'année 2026, résolutions du Nouvel An | – Cela m'inquiète si ces vieux messieurs continuent à se comporter mal",
+"es": "El año 2026, propósitos de Año Nuevo | – Me preocupa que estos viejos sigan comportándose mal",
+"da": "Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig",
+"sv": "Året 2026, nyårslöften | – Det oroar mig om de här gamla männen fortsätter att bete sig illa",
+"no": "Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig"
+},
+"Ho Chi Minh-byen kunngjør strukturen for opptaksprøven for 10. trinn i 2027.": {
+"de": "Ho-Chi-Minh-Stadt gibt die Struktur der Aufnahmeprüfung für die 10. Klasse im Jahr 2027 bekannt.",
+"en": "Ho Chi Minh City announces the structure of the Grade 10 entrance exam for 2027.",
+"it": "Ho Chi Minh City annuncia la struttura dell'esame di ammissione alla 10ª classe per il 2027.",
+"fr": "Hô Chi Minh-Ville annonce la structure de l'examen d'entrée en 10e année pour 2027.",
+"es": "Ciudad Ho Chi Minh anuncia la estructura de la prueba de acceso a 10.º curso para 2027.",
+"da": "Ho Chi Minh-byen kunngjør strukturen for opptaksprøven for 10. trinn i 2027.",
+"sv": "Ho Chi Minh-staden tillkännager strukturen för antagningsprovet till årskurs 10 år 2027.",
+"no": "Ho Chi Minh-byen kunngjør strukturen for opptaksprøven for 10. trinn i 2027."
+},
+"NINA LEKANDER: Barnet drar – då kokar hon kaffe": {
+"de": "NINA LEKANDER: Das Kind geht – dann kocht sie Kaffee",
+"en": "NINA LEKANDER: The child leaves – then she makes coffee",
+"it": "NINA LEKANDER: Il bambino se ne va – allora lei prepara il caffè",
+"fr": "NINA LEKANDER : L'enfant part – alors elle fait du café",
+"es": "NINA LEKANDER: El niño se va – entonces ella prepara café",
+"da": "NINA LEKANDER: Barnet tager af sted – så laver hun kaffe",
+"sv": "NINA LEKANDER: Barnet drar – då kokar hon kaffe",
+"no": "NINA LEKANDER: Barnet drar – da koker hun kaffe"
+},
+"Sammanfattning och prisutdelning av det 20:e Phan Ngoc Hien-journalistpriset i Can Tho City, 2026": {
+"de": "Zusammenfassung und Preisverleihung des 20. Phan-Ngoc-Hien-Journalistenpreises in der Stadt Can Tho, 2026",
+"en": "Review and Award Ceremony of the 20th Phan Ngoc Hien Journalism Award in Can Tho City, 2026",
+"it": "Bilancio e cerimonia di premiazione della 20ª edizione del Premio giornalistico Phan Ngoc Hien nella città di Can Tho, 2026",
+"fr": "Bilan et remise des prix de la 20e édition du Prix de journalisme Phan Ngoc Hien dans la ville de Can Tho, 2026",
+"es": "Balance y ceremonia de entrega de la 20.ª edición del Premio de Periodismo Phan Ngoc Hien en la ciudad de Can Tho, 2026",
+"da": "Opsummering og prisuddeling af den 20. Phan Ngoc Hien-journalistpris i Can Tho City, 2026",
+"sv": "Sammanfattning och prisutdelning av det 20:e Phan Ngoc Hien-journalistpriset i Can Tho City, 2026",
+"no": "Oppsummering og prisutdeling for den 20. Phan Ngoc Hien-journalistprisen i Can Tho City, 2026"
+},
+"Med det tredje ämnet för inträdesprovet för årskurs 10 tillkännagivet tidigt planerar eleverna i Hanoi proaktivt sin repetition.": {
+"de": "Nachdem das dritte Fach der Aufnahmeprüfung für die 10. Klasse frühzeitig bekannt gegeben wurde, planen die Schülerinnen und Schüler in Hanoi ihre Wiederholung proaktiv.",
+"en": "With the third subject of the Grade 10 entrance exam announced early, students in Hanoi are proactively planning their revision.",
+"it": "Con la terza materia dell'esame di ammissione alla classe 10 annunciata in anticipo, gli studenti di Hanoi pianificano in modo proattivo il loro ripasso.",
+"fr": "La troisième matière du concours d'entrée en classe de 10e ayant été annoncée tôt, les élèves de Hanoï planifient leurs révisions de manière proactive.",
+"es": "Con la tercera asignatura del examen de ingreso a 10.º grado anunciada con antelación, los estudiantes de Hanói planifican de forma proactiva su repaso.",
+"da": "Nu da det tredje fag til optagelsesprøven til 10. klasse er blevet offentliggjort tidligt, planlægger eleverne i Hanoi proaktivt deres repetition.",
+"sv": "Med det tredje ämnet för inträdesprovet för årskurs 10 tillkännagivet tidigt planerar eleverna i Hanoi proaktivt sin repetition.",
+"no": "Nå som det tredje faget til opptaksprøven til 10. årstrinn er kunngjort tidlig, planlegger elevene i Hanoi repetisjonen sin proaktivt."
+},
+"Hon var heroinist - och väktare": {
+"de": "Sie war heroinabhängig – und Wächterin",
+"en": "She was a heroin addict – and a guardian",
+"it": "Era un'eroinomane – e una custode",
+"fr": "Elle était héroïnomane – et gardienne",
+"es": "Era heroinómana – y guardiana",
+"da": "Hun var heroinmisbruger – og vogter",
+"sv": "Hon var heroinist - och väktare",
+"no": "Hun var heroinavhengig – og vokter"
+},
+"Många provinser och städer har valt ett främmande språk som tredjeämne för inträdesprovet för årskurs 10.": {
+"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung für die 10. Klasse gewählt.",
+"en": "Many provinces and cities have chosen a foreign language as the third subject for the entrance exam for Grade 10.",
+"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l'esame di ammissione alla classe 10.",
+"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière pour l'examen d'entrée en classe de 10e année.",
+"es": "Muchas provincias y ciudades han elegido un idioma extranjero como tercera asignatura para el examen de ingreso al décimo curso.",
+"da": "Mange provinser og byer har valgt et fremmedsprog som tredje fag til optagelsesprøven til 10. klasse.",
+"sv": "Många provinser och städer har valt ett främmande språk som tredjeämne för inträdesprovet för årskurs 10.",
+"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. trinn."
+},
+"Här är Talang-juryn": {
+"de": "Das ist die Talang-Jury",
+"en": "Meet the Talang jury",
+"it": "Ecco la giuria di Talang",
+"fr": "Voici le jury de Talang",
+"es": "Este es el jurado de Talang",
+"da": "Her er Talang-juryen",
+"sv": "Här är Talang-juryn",
+"no": "Her er Talang-juryen"
+},
+"Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago": {
+"de": "Autor enthüllt bizarres nächtliches Ritual mit Donald Trump in Mar-a-Lago",
+"en": "Author reveals bizarre nightly ritual with Donald Trump at Mar-a-Lago",
+"it": "Un autore rivela uno strano rituale notturno con Donald Trump a Mar-a-Lago",
+"fr": "Un auteur révèle un étrange rituel nocturne avec Donald Trump à Mar-a-Lago",
+"es": "Un autor revela un extraño ritual nocturno con Donald Trump en Mar-a-Lago",
+"da": "Forfatter afslører bizart natligt ritual med Donald Trump på Mar-a-Lago",
+"sv": "Författare avslöjar bisarr nattlig ritual med Donald Trump på Mar-a-Lago",
+"no": "Forfatter avslører bisarrt nattlig ritual med Donald Trump på Mar-a-Lago"
+},
+"Jane Wagner, the playwright who put the words in Lily Tomlin’s mouth": {
+"de": "Jane Wagner, die Dramatikerin, die Lily Tomlin ihre Worte in den Mund legte",
+"en": "Jane Wagner, the playwright who put the words in Lily Tomlin’s mouth",
+"it": "Jane Wagner, la drammaturga che mise le parole in bocca a Lily Tomlin",
+"fr": "Jane Wagner, la dramaturge qui a mis les mots dans la bouche de Lily Tomlin",
+"es": "Jane Wagner, la dramaturga que puso las palabras en boca de Lily Tomlin",
+"da": "Jane Wagner, dramatikeren, der lagde ordene i munden på Lily Tomlin",
+"sv": "Jane Wagner, dramatikern som lade orden i munnen på Lily Tomlin",
+"no": "Jane Wagner, dramatikeren som la ordene i munnen på Lily Tomlin"
+},
+"Eight women of colour redrawing the literary map": {
+"de": "Acht Women of Colour, die die literarische Landkarte neu zeichnen",
+"en": "Eight women of colour redrawing the literary map",
+"it": "Otto donne di colore che ridisegnano la mappa letteraria",
+"fr": "Huit femmes de couleur qui redessinent la carte littéraire",
+"es": "Ocho mujeres de color que redibujan el mapa literario",
+"da": "Otte kvinder af farve, der tegner det litterære landkort om",
+"sv": "Åtta färgade kvinnor som ritar om den litterära kartan",
+"no": "Åtte fargede kvinner som tegner om det litterære kartet"
 }
 }
 }
