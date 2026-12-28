@@ -2,6 +2,36 @@
 "stand": "2026-12-28",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"Emma Watson: Masterabschluss in Oxford und neues Institut": {
+"de": "Emma Watson: Masterabschluss in Oxford und neues Institut",
+"en": "Emma Watson: Master's degree from Oxford and a new institute",
+"it": "Emma Watson: master a Oxford e nuovo istituto",
+"fr": "Emma Watson : master à Oxford et nouvel institut",
+"es": "Emma Watson: máster en Oxford y nuevo instituto",
+"da": "Emma Watson: kandidatgrad fra Oxford og nyt institut",
+"sv": "Emma Watson: masterexamen från Oxford och nytt institut",
+"no": "Emma Watson: mastergrad fra Oxford og nytt institutt"
+},
+"Musik- und Literaturkreis Alpen: Lesung mit Diana Ahrabian wird nachgeholt": {
+"de": "Musik- und Literaturkreis Alpen: Lesung mit Diana Ahrabian wird nachgeholt",
+"en": "Alpen Music and Literature Circle: reading with Diana Ahrabian to be rescheduled",
+"it": "Circolo di musica e letteratura di Alpen: la lettura con Diana Ahrabian verrà recuperata",
+"fr": "Cercle de musique et de littérature d'Alpen : la lecture avec Diana Ahrabian sera reportée",
+"es": "Círculo de música y literatura de Alpen: la lectura con Diana Ahrabian se recuperará en una nueva fecha",
+"da": "Musik- og litteraturkredsen i Alpen: oplæsning med Diana Ahrabian bliver afholdt på et nyt tidspunkt",
+"sv": "Musik- och litteraturkretsen i Alpen: uppläsningen med Diana Ahrabian hålls vid ett senare tillfälle",
+"no": "Musikk- og litteraturkretsen i Alpen: opplesning med Diana Ahrabian blir tatt igjen på et senere tidspunkt"
+},
+"Literatur-Café in der Bücherei im Pfarrstadel": {
+"de": "Literatur-Café in der Bücherei im Pfarrstadel",
+"en": "Literature café at the library in the Pfarrstadel",
+"it": "Caffè letterario nella biblioteca del Pfarrstadel",
+"fr": "Café littéraire à la bibliothèque du Pfarrstadel",
+"es": "Café literario en la biblioteca del Pfarrstadel",
+"da": "Litteraturcafé i biblioteket i Pfarrstadel",
+"sv": "Litteraturcafé i biblioteket i Pfarrstadel",
+"no": "Litteraturcafé i biblioteket i Pfarrstadel"
+},
 "Alpen: Lesung mit Diana Ahrabian": {
 "de": "Alpen: Lesung mit Diana Ahrabian",
 "en": "Alpen: Reading with Diana Ahrabian",
@@ -11,6 +41,16 @@
 "da": "Alpen: Oplæsning med Diana Ahrabian",
 "sv": "Alpen: Uppläsning med Diana Ahrabian",
 "no": "Alpen: Opplesning med Diana Ahrabian"
+},
+"Kaffee, Kuchen, Bücher: Lesung und Treffen in Mendig Bücherei": {
+"de": "Kaffee, Kuchen, Bücher: Lesung und Treffen in Mendig Bücherei",
+"en": "Coffee, cake, books: reading and get-together at the Mendig library",
+"it": "Caffè, torta, libri: lettura e incontro nella biblioteca di Mendig",
+"fr": "Café, gâteau, livres : lecture et rencontre à la bibliothèque de Mendig",
+"es": "Café, tarta, libros: lectura y encuentro en la biblioteca de Mendig",
+"da": "Kaffe, kage, bøger: oplæsning og møde på biblioteket i Mendig",
+"sv": "Kaffe, tårta, böcker: uppläsning och träff på biblioteket i Mendig",
+"no": "Kaffe, kake, bøker: opplesning og treff på biblioteket i Mendig"
 },
 "Die Autorin von „Die rote Blume“ wird mit einem Lifetime Literary Achievement Award geehrt.": {
 "de": "Die Autorin von „Die rote Blume“ wird mit einem Lifetime Literary Achievement Award geehrt.",
@@ -42,6 +82,46 @@
 "sv": "Är Ebenezer en bra filmatisering? Dickens' En julsaga genom tiderna",
 "no": "Er Ebenezer en god filmatisering? Dickens' Et juleeventyr i endring"
 },
+"Quando l’intelligenza artificiale minaccia l’identità umana: il nuovo romanzo di Patrizia Mauro": {
+"de": "Wenn künstliche Intelligenz die menschliche Identität bedroht: der neue Roman von Patrizia Mauro",
+"en": "When artificial intelligence threatens human identity: the new novel by Patrizia Mauro",
+"it": "Quando l’intelligenza artificiale minaccia l’identità umana: il nuovo romanzo di Patrizia Mauro",
+"fr": "Quand l'intelligence artificielle menace l'identité humaine : le nouveau roman de Patrizia Mauro",
+"es": "Cuando la inteligencia artificial amenaza la identidad humana: la nueva novela de Patrizia Mauro",
+"da": "Når kunstig intelligens truer den menneskelige identitet: Patrizia Mauros nye roman",
+"sv": "När artificiell intelligens hotar den mänskliga identiteten: Patrizia Mauros nya roman",
+"no": "Når kunstig intelligens truer den menneskelige identiteten: Patrizia Mauros nye roman"
+},
+"Il Premio Letterario Emanuele Morganti diventa regionale. Nell’anno del decennale dalla morte del giovane, il concorso si rafforza e si istituzionalizza": {
+"de": "Der Literaturpreis Emanuele Morganti wird regional. Im zehnten Jahr nach dem Tod des jungen Mannes wird der Wettbewerb gestärkt und institutionalisiert",
+"en": "The Emanuele Morganti Literary Prize goes regional. In the tenth year since the young man's death, the competition grows stronger and becomes institutionalized",
+"it": "Il Premio Letterario Emanuele Morganti diventa regionale. Nell’anno del decennale dalla morte del giovane, il concorso si rafforza e si istituzionalizza",
+"fr": "Le Prix littéraire Emanuele Morganti devient régional. À l'occasion des dix ans de la mort du jeune homme, le concours se renforce et s'institutionnalise",
+"es": "El Premio Literario Emanuele Morganti se vuelve regional. En el décimo aniversario de la muerte del joven, el concurso se refuerza y se institucionaliza",
+"da": "Litteraturprisen Emanuele Morganti bliver regional. På tiårsdagen for den unge mands død styrkes og institutionaliseres konkurrencen",
+"sv": "Litteraturpriset Emanuele Morganti blir regionalt. På tioårsdagen av den unge mannens död stärks och institutionaliseras tävlingen",
+"no": "Litteraturprisen Emanuele Morganti blir regional. På tiårsdagen for den unge mannens død styrkes og institusjonaliseres konkurransen"
+},
+"Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”": {
+"de": "Ein Thriller am Monte Carmo: Der neue Solidaritätsroman zugunsten der „Amici del Carmo“ geht in den Druck",
+"en": "A thriller set on Monte Carmo: the new charity novel in support of the “Amici del Carmo” goes to print",
+"it": "Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”",
+"fr": "Un thriller sur le Monte Carmo : le nouveau roman solidaire au profit des « Amici del Carmo » part à l'impression",
+"es": "Un thriller ambientado en el Monte Carmo: se imprime la nueva novela solidaria en apoyo de los «Amici del Carmo»",
+"da": "En thriller med Monte Carmo som skueplads: den nye velgørenhedsroman til støtte for „Amici del Carmo“ er sendt i trykken",
+"sv": "En thriller på Monte Carmo: den nya välgörenhetsromanen till stöd för ”Amici del Carmo” går i tryck",
+"no": "En thriller satt til Monte Carmo: den nye veldedighetsromanen til støtte for «Amici del Carmo» går i trykken"
+},
+"Tenace e attuale, la forza di un destino": {
+"de": "Zäh und aktuell: die Kraft eines Schicksals",
+"en": "Tenacious and timely: the power of a destiny",
+"it": "Tenace e attuale, la forza di un destino",
+"fr": "Tenace et actuelle, la force d'un destin",
+"es": "Tenaz y actual, la fuerza de un destino",
+"da": "Sejlivet og aktuel: skæbnens kraft",
+"sv": "Seg och aktuell: ödets kraft",
+"no": "Seigt og aktuelt: skjebnens kraft"
+},
 "La mostra presenta 45 dipinti che ritraggono l'anima di un soldato attraverso opere letterarie.": {
 "de": "Die Ausstellung zeigt 45 Gemälde, die die Seele eines Soldaten anhand literarischer Werke darstellen.",
 "en": "The exhibition features 45 paintings that portray the soul of a soldier through literary works.",
@@ -51,6 +131,16 @@
 "da": "Udstillingen præsenterer 45 malerier, der skildrer en soldats sjæl gennem litterære værker.",
 "sv": "Utställningen visar 45 målningar som skildrar en soldats själ genom litterära verk.",
 "no": "Utstillingen presenterer 45 malerier som skildrer sjelen til en soldat gjennom litterære verk."
+},
+"J.K. Rowling, la cronistoria delle accuse di transfobia che hanno investito la nuova serie su Harry Potter": {
+"de": "J.K. Rowling: die Chronik der Transfeindlichkeitsvorwürfe, die die neue Harry-Potter-Serie überschattet haben",
+"en": "J.K. Rowling: a timeline of the transphobia accusations engulfing the new Harry Potter series",
+"it": "J.K. Rowling, la cronistoria delle accuse di transfobia che hanno investito la nuova serie su Harry Potter",
+"fr": "J.K. Rowling, la chronologie des accusations de transphobie qui visent la nouvelle série Harry Potter",
+"es": "J.K. Rowling, la cronología de las acusaciones de transfobia que han golpeado a la nueva serie de Harry Potter",
+"da": "J.K. Rowling: kronologien over anklagerne om transfobi, der har ramt den nye Harry Potter-serie",
+"sv": "J.K. Rowling: kronologin över anklagelserna om transfobi som har drabbat den nya Harry Potter-serien",
+"no": "J.K. Rowling: kronologien over anklagene om transfobi som har rammet den nye Harry Potter-serien"
 },
 "L'autrice di \"Il fiore rosso\" è stata insignita di un premio alla carriera per i suoi meriti letterari.": {
 "de": "Die Autorin von „Die rote Blume“ wurde für ihre literarischen Verdienste mit einem Preis für ihr Lebenswerk ausgezeichnet.",
@@ -71,6 +161,36 @@
 "da": "Ciminna: Forfatteren Giovanni Vergas grandnieces besøger «Gattopardo»-museet og bliver modtaget af BCsicilia",
 "sv": "Ciminna: Författaren Giovanni Vergas systerdotterdöttrar besöker «Gattopardo»-museet och tas emot av BCsicilia",
 "no": "Ciminna: Forfatteren Giovanni Vergas grandnieser besøker «Gattopardo»-museet og blir tatt imot av BCsicilia"
+},
+"Alès : Chantal Roux, écrivaine publique d’une plume à l’encre de l’autre": {
+"de": "Alès: Chantal Roux, öffentliche Schreiberin, die ihre Feder in fremde Tinte taucht",
+"en": "Alès: Chantal Roux, a public writer dipping her pen in other people's ink",
+"it": "Alès: Chantal Roux, scrivana pubblica che intinge la penna nell'inchiostro altrui",
+"fr": "Alès : Chantal Roux, écrivaine publique d’une plume à l’encre de l’autre",
+"es": "Alès: Chantal Roux, escritora pública que moja su pluma en la tinta de otros",
+"da": "Alès: Chantal Roux, offentlig skribent, der dypper sin pen i andres blæk",
+"sv": "Alès: Chantal Roux, offentlig skrivare som doppar pennan i andras bläck",
+"no": "Alès: Chantal Roux, offentlig skriver som dypper pennen i andres blekk"
+},
+"Dans \"Et soudain, la nuit\", Titiou Lecoq questionne avec humour notre rapport à la réalité": {
+"de": "In „Et soudain, la nuit“ hinterfragt Titiou Lecoq mit Humor unser Verhältnis zur Realität",
+"en": "In \"Et soudain, la nuit\", Titiou Lecoq humorously questions our relationship to reality",
+"it": "In \"Et soudain, la nuit\", Titiou Lecoq mette in discussione con umorismo il nostro rapporto con la realtà",
+"fr": "Dans \"Et soudain, la nuit\", Titiou Lecoq questionne avec humour notre rapport à la réalité",
+"es": "En \"Et soudain, la nuit\", Titiou Lecoq cuestiona con humor nuestra relación con la realidad",
+"da": "I \"Et soudain, la nuit\" sætter Titiou Lecoq med humor spørgsmålstegn ved vores forhold til virkeligheden",
+"sv": "I \"Et soudain, la nuit\" ifrågasätter Titiou Lecoq med humor vårt förhållande till verkligheten",
+"no": "I \"Et soudain, la nuit\" stiller Titiou Lecoq med humor spørsmål ved forholdet vårt til virkeligheten"
+},
+"Une histoire vraie légendaire qui a beaucoup inspiré le cinéma et la littérature : cet acteur français très demandé tiendra le premier rôle d'une nouvelle adaptation": {
+"de": "Eine legendäre wahre Geschichte, die Film und Literatur vielfach inspiriert hat: Dieser gefragte französische Schauspieler übernimmt die Hauptrolle in einer neuen Adaption",
+"en": "A legendary true story that has inspired cinema and literature time and again: this much-in-demand French actor will take the lead role in a new adaptation",
+"it": "Una storia vera leggendaria che ha ispirato molto il cinema e la letteratura: questo attore francese molto richiesto sarà il protagonista di un nuovo adattamento",
+"fr": "Une histoire vraie légendaire qui a beaucoup inspiré le cinéma et la littérature : cet acteur français très demandé tiendra le premier rôle d'une nouvelle adaptation",
+"es": "Una historia real legendaria que ha inspirado mucho al cine y a la literatura: este actor francés muy solicitado protagonizará una nueva adaptación",
+"da": "En legendarisk sand historie, der har inspireret både film og litteratur: Denne efterspurgte franske skuespiller får hovedrollen i en ny bearbejdelse",
+"sv": "En legendarisk sann historia som har inspirerat film och litteratur i hög grad: den eftertraktade franska skådespelaren får huvudrollen i en ny bearbetning",
+"no": "En legendarisk sann historie som har inspirert film og litteratur i stor grad: denne ettertraktede franske skuespilleren får hovedrollen i en ny bearbeidelse"
 },
 "« L’Homme qui s’envola » au cinéma : chef d’entreprise, écrivain, recenseur du monde entier… Les trois vies d’Antoine Bello": {
 "de": "„L’Homme qui s’envola“ im Kino: Unternehmer, Schriftsteller, Erfasser der ganzen Welt … Die drei Leben des Antoine Bello",
@@ -122,6 +242,96 @@
 "sv": "Bidragen till ett litteraturpris dras in efter uppmaningar att rösta på LFI",
 "no": "Tilskuddene til en litteraturpris kuttes etter oppfordringer om å stemme på LFI"
 },
+"Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar": {
+"de": "Reinaldo Arenas und die Hölle der Homosexuellen im Kuba Castros: Der Schriftsteller änderte einen Buchstaben seines Nachnamens, um zu entkommen",
+"en": "Reinaldo Arenas and the hell endured by homosexuals in Castro's Cuba: the writer changed one letter of his surname to escape",
+"it": "Reinaldo Arenas e l'inferno degli omosessuali nella Cuba castrista: lo scrittore cambiò una lettera del suo cognome per fuggire",
+"fr": "Reinaldo Arenas et l'enfer des homosexuels dans la Cuba de Castro : l'écrivain a changé une lettre de son nom pour s'échapper",
+"es": "Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar",
+"da": "Reinaldo Arenas og homoseksuelles helvede i Castros Cuba: forfatteren ændrede ét bogstav i sit efternavn for at slippe væk",
+"sv": "Reinaldo Arenas och homosexuellas helvete i Castros Kuba: författaren ändrade en bokstav i sitt efternamn för att fly",
+"no": "Reinaldo Arenas og homofiles helvete i Castros Cuba: forfatteren endret én bokstav i etternavnet sitt for å slippe unna"
+},
+"Purificació Mascarell: “Estoy transmitiendo a mi hija una postura incómoda en la sociedad”": {
+"de": "Purificació Mascarell: „Ich gebe meiner Tochter eine in der Gesellschaft unbequeme Haltung weiter“",
+"en": "Purificació Mascarell: \"I am passing on to my daughter a stance that is uncomfortable in society\"",
+"it": "Purificació Mascarell: \"Sto trasmettendo a mia figlia una posizione scomoda nella società\"",
+"fr": "Purificació Mascarell : « Je transmets à ma fille une position inconfortable dans la société »",
+"es": "Purificació Mascarell: “Estoy transmitiendo a mi hija una postura incómoda en la sociedad”",
+"da": "Purificació Mascarell: \"Jeg giver min datter en holdning videre, som er ubekvem i samfundet\"",
+"sv": "Purificació Mascarell: \"Jag för vidare till min dotter en hållning som är obekväm i samhället\"",
+"no": "Purificació Mascarell: «Jeg gir videre til datteren min en holdning som er ubehagelig i samfunnet»"
+},
+"ESCRITOR: EL VIOLENTO OFICIO DE ESCRIBIR CONTRA LA MUERTE, POR CARLA LEONARDI.": {
+"de": "SCHRIFTSTELLER: DAS GEWALTSAME HANDWERK, GEGEN DEN TOD ANZUSCHREIBEN, VON CARLA LEONARDI.",
+"en": "WRITER: THE VIOLENT CRAFT OF WRITING AGAINST DEATH, BY CARLA LEONARDI.",
+"it": "SCRITTORE: IL VIOLENTO MESTIERE DI SCRIVERE CONTRO LA MORTE, DI CARLA LEONARDI.",
+"fr": "ÉCRIVAIN : LE VIOLENT MÉTIER D'ÉCRIRE CONTRE LA MORT, PAR CARLA LEONARDI.",
+"es": "ESCRITOR: EL VIOLENTO OFICIO DE ESCRIBIR CONTRA LA MUERTE, POR CARLA LEONARDI.",
+"da": "FORFATTER: DET VOLDSOMME HÅNDVÆRK AT SKRIVE MOD DØDEN, AF CARLA LEONARDI.",
+"sv": "FÖRFATTARE: DET VÅLDSAMMA HANTVERKET ATT SKRIVA MOT DÖDEN, AV CARLA LEONARDI.",
+"no": "FORFATTER: DET VOLDSOMME HÅNDVERKET Å SKRIVE MOT DØDEN, AV CARLA LEONARDI."
+},
+"El escritor Vicente Echerri ve el futuro de su país entre la esperanza y el escepticismo": {
+"de": "Der Schriftsteller Vicente Echerri sieht die Zukunft seines Landes zwischen Hoffnung und Skepsis",
+"en": "Writer Vicente Echerri sees his country's future somewhere between hope and skepticism",
+"it": "Lo scrittore Vicente Echerri vede il futuro del suo paese tra speranza e scetticismo",
+"fr": "L'écrivain Vicente Echerri voit l'avenir de son pays entre espoir et scepticisme",
+"es": "El escritor Vicente Echerri ve el futuro de su país entre la esperanza y el escepticismo",
+"da": "Forfatteren Vicente Echerri ser sit lands fremtid mellem håb og skepsis",
+"sv": "Författaren Vicente Echerri ser sitt lands framtid mellan hopp och skepsis",
+"no": "Forfatteren Vicente Echerri ser landets framtid mellom håp og skepsis"
+},
+"Rosa Montero, escritora: \"Con la edad aprendemos que ser feliz no va de alcanzar metas, sino con vivir sin sufrimiento y apreciar lo cotidiano\"": {
+"de": "Die Schriftstellerin Rosa Montero: „Mit dem Alter lernen wir, dass Glücklichsein nicht darin besteht, Ziele zu erreichen, sondern ohne Leid zu leben und das Alltägliche zu schätzen“",
+"en": "Writer Rosa Montero: \"With age we learn that being happy is not about reaching goals, but about living without suffering and appreciating everyday life\"",
+"it": "La scrittrice Rosa Montero: «Con l'età impariamo che essere felici non significa raggiungere traguardi, ma vivere senza sofferenza e apprezzare la quotidianità»",
+"fr": "L'écrivaine Rosa Montero : « Avec l'âge, nous apprenons que être heureux ne consiste pas à atteindre des objectifs, mais à vivre sans souffrance et à apprécier le quotidien »",
+"es": "Rosa Montero, escritora: \"Con la edad aprendemos que ser feliz no va de alcanzar metas, sino con vivir sin sufrimiento y apreciar lo cotidiano\"",
+"da": "Forfatteren Rosa Montero: \"Med alderen lærer vi, at lykke ikke handler om at nå mål, men om at leve uden lidelse og værdsætte hverdagen\"",
+"sv": "Författaren Rosa Montero: ”Med åldern lär vi oss att lycka inte handlar om att nå mål, utan om att leva utan lidande och uppskatta vardagen”",
+"no": "Forfatteren Rosa Montero: «Med alderen lærer vi at det å være lykkelig ikke handler om å nå mål, men om å leve uten lidelse og sette pris på hverdagen»"
+},
+"El periodista Francisco Romero debuta en la literatura con una novela coral": {
+"de": "Der Journalist Francisco Romero debütiert mit einem Episodenroman in der Literatur",
+"en": "Journalist Francisco Romero makes his literary debut with an ensemble novel",
+"it": "Il giornalista Francisco Romero debutta nella letteratura con un romanzo corale",
+"fr": "Le journaliste Francisco Romero fait ses débuts en littérature avec un roman choral",
+"es": "El periodista Francisco Romero debuta en la literatura con una novela coral",
+"da": "Journalisten Francisco Romero debuterer som forfatter med en flerstemmig roman",
+"sv": "Journalisten Francisco Romero debuterar som författare med en flerstämmig roman",
+"no": "Journalisten Francisco Romero debuterer som forfatter med en flerstemmig roman"
+},
+"Una pipa, una visera y un manuscrito: el legado de Juan Eduardo Zúñiga que no se abrirá hasta 2069": {
+"de": "Eine Pfeife, ein Schirm und ein Manuskript: das Vermächtnis von Juan Eduardo Zúñiga, das erst 2069 geöffnet wird",
+"en": "A pipe, a visor and a manuscript: Juan Eduardo Zúñiga's legacy, which will not be opened until 2069",
+"it": "Una pipa, una visiera e un manoscritto: l'eredità di Juan Eduardo Zúñiga che non verrà aperta prima del 2069",
+"fr": "Une pipe, une visière et un manuscrit : l'héritage de Juan Eduardo Zúñiga qui ne sera ouvert qu'en 2069",
+"es": "Una pipa, una visera y un manuscrito: el legado de Juan Eduardo Zúñiga que no se abrirá hasta 2069",
+"da": "En pibe, et visir og et manuskript: Juan Eduardo Zúñigas arv, som først åbnes i 2069",
+"sv": "En pipa, en skärmmössa och ett manuskript: Juan Eduardo Zúñigas arv som inte öppnas förrän 2069",
+"no": "En pipe, en skygge og et manuskript: Juan Eduardo Zúñigas arv som ikke åpnes før i 2069"
+},
+"El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña": {
+"de": "Der Schriftsteller Paco Peña veröffentlicht ‚Los casos de Patrick López‘, eine Sammlung von Kurzgeschichten im Krimi-Noir-Genre, die in Salobreña spielen",
+"en": "Writer Paco Peña publishes ‘Los casos de Patrick López’, a collection of short noir stories set in Salobreña",
+"it": "Lo scrittore Paco Peña pubblica ‘Los casos de Patrick López’, una raccolta di racconti brevi noir ambientati a Salobreña",
+"fr": "L'écrivain Paco Peña publie ‘Los casos de Patrick López’, un recueil de nouvelles noires se déroulant à Salobreña",
+"es": "El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña",
+"da": "Forfatteren Paco Peña udgiver ‘Los casos de Patrick López’, en samling noir-noveller, der foregår i Salobreña",
+"sv": "Författaren Paco Peña ger ut ‘Los casos de Patrick López’, en samling noir-noveller som utspelar sig i Salobreña",
+"no": "Forfatteren Paco Peña gir ut ‘Los casos de Patrick López’, en samling noir-noveller som er lagt til Salobreña"
+},
+"Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet.": {
+"de": "Der Autor von «Den røde blomsten» wurde mit einem Preis für sein literarisches Lebenswerk geehrt.",
+"en": "The author of «Den røde blomsten» has been honored with a lifetime achievement award for literary work.",
+"it": "L'autore di «Den røde blomsten» è stato premiato con un riconoscimento alla carriera per il suo lavoro letterario.",
+"fr": "L'auteur de «Den røde blomsten» a reçu un prix pour l'ensemble de son œuvre littéraire.",
+"es": "El autor de «Den røde blomsten» ha sido homenajeado con un premio a su trayectoria literaria.",
+"da": "Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet.",
+"sv": "Författaren till «Den røde blomsten» har hedrats med ett pris för sitt litterära livsverk.",
+"no": "Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet."
+},
 "Statsminister Le Minh Hung uttrykte ønske om at Yuchai skal forske på og produsere neste generasjons motorer i Vietnam.": {
 "de": "Premierminister Le Minh Hung äußerte den Wunsch, dass Yuchai in Vietnam Motoren der nächsten Generation erforscht und produziert.",
 "en": "Prime Minister Le Minh Hung expressed the wish that Yuchai research and produce next-generation engines in Vietnam.",
@@ -142,6 +352,16 @@
 "sv": "Vietnam motsätter sig maktanvändning som kränker Kubas suveränitet.",
 "no": "Vietnam motsetter seg bruk av makt som krenker Cubas suverenitet."
 },
+"Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner.": {
+"de": "Ho-Chi-Minh-Stadt überprüft und reorganisiert weiterhin spezialisierte Behörden und Verwaltungsorganisationen.",
+"en": "Ho Chi Minh City continues to review and reorganize specialized agencies and administrative organizations.",
+"it": "La città di Ho Chi Minh continua a rivedere e riorganizzare gli enti specializzati e le organizzazioni amministrative.",
+"fr": "Hô Chi Minh-Ville poursuit l'examen et la réorganisation des organismes spécialisés et des organisations administratives.",
+"es": "La ciudad de Ho Chi Minh continúa revisando y reorganizando los organismos especializados y las organizaciones administrativas.",
+"da": "Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner.",
+"sv": "Ho Chi Minh-staden fortsätter att se över och omorganisera specialiserade myndigheter och administrativa organisationer.",
+"no": "Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner."
+},
 "(+) Forskinga som historieprofessoren frå Dalen har gjort om norsk litteratur i Nazi-Tyskland, blir lagt merke til": {
 "de": "(+) Die Forschung des Geschichtsprofessors aus Dalen zur norwegischen Literatur im nationalsozialistischen Deutschland findet Beachtung",
 "en": "(+) The history professor from Dalen's research on Norwegian literature in Nazi Germany is getting noticed",
@@ -152,15 +372,25 @@
 "sv": "(+) Historieprofessorn från Dalens forskning om norsk litteratur i nazistiska Tyskland uppmärksammas",
 "no": "(+) Forskningen som historieprofessoren fra Dalen har gjort om norsk litteratur i Nazi-Tyskland, blir lagt merke til"
 },
-"Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.": {
-"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung zur 10. Klasse gewählt.",
-"en": "Many provinces and cities have chosen a foreign language as the third subject for the Grade 10 entrance exam.",
-"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l'esame di ammissione alla 10ª classe.",
-"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière de l'examen d'entrée en 10e année.",
-"es": "Muchas provincias y ciudades han elegido una lengua extranjera como tercera materia de la prueba de acceso a 10.º curso.",
-"da": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.",
-"sv": "Många provinser och städer har valt ett främmande språk som tredje ämne i antagningsprovet till årskurs 10.",
-"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse."
+"Hanoi bys jobbportal er midlertidig suspendert.": {
+"de": "Das Jobportal der Stadt Hanoi ist vorübergehend gesperrt.",
+"en": "The Hanoi city job portal is temporarily suspended.",
+"it": "Il portale del lavoro della città di Hanoi è temporaneamente sospeso.",
+"fr": "Le portail de l'emploi de la ville de Hanoï est temporairement suspendu.",
+"es": "El portal de empleo de la ciudad de Hanói está suspendido temporalmente.",
+"da": "Hanoi bys jobbportal er midlertidig suspendert.",
+"sv": "Hanoi stads jobbportal är tillfälligt avstängd.",
+"no": "Hanoi bys jobbportal er midlertidig suspendert."
+},
+"Författaren till \"Den röda blomman\" hedras med ett pris för litteraturprestanda för livet.": {
+"de": "Der Autor von „Den röda blomman“ wird mit einem Preis für sein literarisches Lebenswerk geehrt.",
+"en": "The author of \"Den röda blomman\" is honored with a lifetime achievement award in literature.",
+"it": "L'autore di \"Den röda blomman\" viene premiato con un riconoscimento alla carriera letteraria.",
+"fr": "L'auteur de « Den röda blomman » reçoit un prix pour l'ensemble de son œuvre littéraire.",
+"es": "El autor de «Den röda blomman» recibe un premio a su trayectoria literaria.",
+"da": "Forfatteren til \"Den röda blomman\" hædres med en pris for sit livslange forfatterskab.",
+"sv": "Författaren till \"Den röda blomman\" hedras med ett pris för litteraturprestanda för livet.",
+"no": "Forfatteren av «Den röda blomman» hedres med en pris for et livslangt litterært forfatterskap."
 },
 "Grundliga och högtidliga förberedelser inför Vietnams poesidag på thailändska Nguyen.": {
 "de": "Gründliche und feierliche Vorbereitungen für den vietnamesischen Tag der Poesie in Thai Nguyen.",
@@ -222,25 +452,45 @@
 "sv": "NINA LEKANDER: Barnet drar – då kokar hon kaffe",
 "no": "NINA LEKANDER: Barnet drar – da koker hun kaffe"
 },
-"Vernissage för konstutställningen \"Litteraturens själ i måleriets penseldrag\"": {
-"de": "Vernissage der Kunstausstellung „Die Seele der Literatur in den Pinselstrichen der Malerei“",
-"en": "Opening of the art exhibition \"The Soul of Literature in the Brushstrokes of Painting\"",
-"it": "Vernissage della mostra d'arte «L'anima della letteratura nelle pennellate della pittura»",
-"fr": "Vernissage de l'exposition d'art « L'âme de la littérature dans les coups de pinceau de la peinture »",
-"es": "Inauguración de la exposición de arte «El alma de la literatura en las pinceladas de la pintura»",
-"da": "Fernisering på kunstudstillingen \"Litteraturens sjæl i malerkunstens penselstrøg\"",
-"sv": "Vernissage för konstutställningen \"Litteraturens själ i måleriets penseldrag\"",
-"no": "Vernissage for kunstutstillingen «Litteraturens sjel i malerkunstens penselstrøk»"
+"Ni personlighetstrekk som er felles for mennesker som trives alene": {
+"de": "Neun Persönlichkeitsmerkmale, die Menschen gemeinsam haben, die gern allein sind",
+"en": "Nine personality traits shared by people who thrive on their own",
+"it": "Nove tratti della personalità comuni a chi sta bene da solo",
+"fr": "Neuf traits de personnalité communs aux personnes qui s'épanouissent dans la solitude",
+"es": "Nueve rasgos de personalidad comunes a las personas que disfrutan de la soledad",
+"da": "Ni personlighetstrekk som er felles for mennesker som trives alene",
+"sv": "Nio personlighetsdrag som är gemensamma för människor som trivs på egen hand",
+"no": "Ni personlighetstrekk som er felles for mennesker som trives alene"
 },
-"Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig": {
-"de": "Das Jahr 2026, Neujahrsvorsätze | – Es beunruhigt mich, falls diese alten Männer sich weiterhin schlecht benehmen",
-"en": "The year 2026, New Year's resolutions | – It worries me if these old men keep behaving badly",
-"it": "L'anno 2026, propositi per il nuovo anno | – Mi preoccupa se questi vecchi continuano a comportarsi male",
-"fr": "L'année 2026, résolutions du Nouvel An | – Cela m'inquiète si ces vieux messieurs continuent à se comporter mal",
-"es": "El año 2026, propósitos de Año Nuevo | – Me preocupa que estos viejos sigan comportándose mal",
-"da": "Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig",
-"sv": "Året 2026, nyårslöften | – Det oroar mig om de här gamla männen fortsätter att bete sig illa",
-"no": "Året 2026, Nyttårsforsetter | – Det bekymrer meg om disse gamle mennene fortsetter å oppføre seg dårlig"
+"Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.": {
+"de": "Viele Provinzen und Städte haben eine Fremdsprache als drittes Fach für die Aufnahmeprüfung zur 10. Klasse gewählt.",
+"en": "Many provinces and cities have chosen a foreign language as the third subject for the Grade 10 entrance exam.",
+"it": "Molte province e città hanno scelto una lingua straniera come terza materia per l'esame di ammissione alla 10ª classe.",
+"fr": "De nombreuses provinces et villes ont choisi une langue étrangère comme troisième matière de l'examen d'entrée en 10e année.",
+"es": "Muchas provincias y ciudades han elegido una lengua extranjera como tercera materia de la prueba de acceso a 10.º curso.",
+"da": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse.",
+"sv": "Många provinser och städer har valt ett främmande språk som tredje ämne i antagningsprovet till årskurs 10.",
+"no": "Mange provinser og byer har valgt et fremmedspråk som tredjefag til opptaksprøven til 10. klasse."
+},
+"Danganronpa 2×2 Team Says Slayhem’s Mystery Tricks Were Matched to Its Existing Cast": {
+"de": "Das Team von Danganronpa 2×2 sagt, die Mystery-Tricks von Slayhem seien auf die bestehende Figurenriege abgestimmt worden",
+"en": "Danganronpa 2×2 Team Says Slayhem’s Mystery Tricks Were Matched to Its Existing Cast",
+"it": "Il team di Danganronpa 2×2 afferma che i trucchi del mistero di Slayhem sono stati calibrati sul cast di personaggi già esistente",
+"fr": "L'équipe de Danganronpa 2×2 explique que les astuces de mystère de Slayhem ont été adaptées à sa distribution de personnages existante",
+"es": "El equipo de Danganronpa 2×2 afirma que los trucos de misterio de Slayhem se adaptaron a su reparto de personajes existente",
+"da": "Danganronpa 2×2-holdet siger, at Slayhems mysterietricks blev tilpasset dets eksisterende rollebesætning",
+"sv": "Danganronpa 2×2-teamet säger att Slayhems mysterietrick anpassades efter dess befintliga rollista",
+"no": "Danganronpa 2×2-teamet sier at Slayhems mysterietriks ble tilpasset den eksisterende rollebesetningen"
+},
+"Kazuo Ishiguro, Kwon Yeo-sun, Shin Kyung-sook Lead Next Year's Novel Wave": {
+"de": "Kazuo Ishiguro, Kwon Yeo-sun und Shin Kyung-sook führen die Romanwelle des kommenden Jahres an",
+"en": "Kazuo Ishiguro, Kwon Yeo-sun, Shin Kyung-sook Lead Next Year's Novel Wave",
+"it": "Kazuo Ishiguro, Kwon Yeo-sun e Shin Kyung-sook guidano l'ondata di romanzi del prossimo anno",
+"fr": "Kazuo Ishiguro, Kwon Yeo-sun et Shin Kyung-sook en tête de la vague de romans de l'année prochaine",
+"es": "Kazuo Ishiguro, Kwon Yeo-sun y Shin Kyung-sook encabezan la oleada de novelas del próximo año",
+"da": "Kazuo Ishiguro, Kwon Yeo-sun og Shin Kyung-sook fører næste års romanbølge an",
+"sv": "Kazuo Ishiguro, Kwon Yeo-sun och Shin Kyung-sook leder nästa års romanvåg",
+"no": "Kazuo Ishiguro, Kwon Yeo-sun og Shin Kyung-sook leder neste års romanbølge"
 },
 "How LA and Ojai fuel Nick Harkaway’s John le Carré-inspired ‘Taper Man’": {
 "de": "Wie LA und Ojai Nick Harkaways von John le Carré inspirierten „Taper Man“ befeuern",
@@ -262,6 +512,16 @@
 "sv": "Ny utredning av mordet på Pier Paolo Pasolini väcker hopp",
 "no": "Ny etterforskning av drapssaken mot Pier Paolo Pasolini vekker håp"
 },
+"Abi Morgan, the playwright whose partner woke from a coma and didn’t know her": {
+"de": "Abi Morgan, die Dramatikerin, deren Partner aus dem Koma erwachte und sie nicht erkannte",
+"en": "Abi Morgan, the playwright whose partner woke from a coma and didn’t know her",
+"it": "Abi Morgan, la drammaturga il cui compagno si svegliò dal coma senza riconoscerla",
+"fr": "Abi Morgan, la dramaturge dont le compagnon s'est réveillé du coma sans la reconnaître",
+"es": "Abi Morgan, la dramaturga cuya pareja despertó del coma y no la reconoció",
+"da": "Abi Morgan, dramatikeren, hvis partner vågnede fra koma og ikke kendte hende",
+"sv": "Abi Morgan, dramatikern vars partner vaknade ur en koma och inte kände igen henne",
+"no": "Abi Morgan, dramatikeren hvis partner våknet fra koma og ikke kjente henne igjen"
+},
 "Donald Antrim’s New Novel Revisits the Strangeness of Childhood": {
 "de": "Donald Antrims neuer Roman kehrt zur Seltsamkeit der Kindheit zurück",
 "en": "Donald Antrim’s New Novel Revisits the Strangeness of Childhood",
@@ -281,6 +541,16 @@
 "da": "Niccolò Ammaniti, romanforfatteren, hvis første bog begyndte som en løgn til hans far",
 "sv": "Niccolò Ammaniti, romanförfattaren vars första bok började som en lögn till hans far",
 "no": "Niccolò Ammaniti, romanforfatteren hvis første bok begynte som en løgn til faren"
+},
+"Story Impact Magazine Celebrates Platinum MarCom Award With ‘Dreams’ Issue": {
+"de": "Story Impact Magazine feiert den Platin-MarCom-Award mit der Ausgabe „Dreams“",
+"en": "Story Impact Magazine Celebrates Platinum MarCom Award With ‘Dreams’ Issue",
+"it": "Story Impact Magazine festeggia il Platinum MarCom Award con il numero «Dreams»",
+"fr": "Story Impact Magazine fête son Platinum MarCom Award avec le numéro « Dreams »",
+"es": "Story Impact Magazine celebra el Platinum MarCom Award con el número «Dreams»",
+"da": "Story Impact Magazine fejrer Platinum MarCom Award med nummeret »Dreams«",
+"sv": "Story Impact Magazine firar Platinum MarCom Award med numret ”Dreams”",
+"no": "Story Impact Magazine feirer Platinum MarCom Award med «Dreams»-utgaven"
 },
 "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?": {
 "de": "Rezension zu The Slip von Lucas Schaefer – hat dieses erfolgreiche US-Debüt Wucht?",
@@ -511,6 +781,16 @@
 "da": "Forfatteroplæsning: Da vi gik på gaden",
 "sv": "Författarläsning: När vi gick ut på gatorna",
 "no": "Forfatterlesning: Da vi gikk ut i gatene"
+},
+"Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres": {
+"de": "Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres",
+"en": "Hamburg's Cultural Year 2026: Our Highs and Lows – and the Annoyance of the Year",
+"it": "L'anno culturale di Amburgo 2026: i nostri successi e fiaschi – e il disappunto dell'anno",
+"fr": "L'année culturelle 2026 à Hambourg : nos réussites et nos échecs – et l'agacement de l'année",
+"es": "El año cultural de Hamburgo en 2026: nuestros aciertos y fracasos – y la irritación del año",
+"da": "Hamborgs kulturår 2026: Vores tops og flops – og årets irritationsmoment",
+"sv": "Hamburgs kulturår 2026: Våra toppar och floppar – och årets irritationsmoment",
+"no": "Hamburgs kulturår 2026: Våre topper og flopper – og årets irritasjon"
 },
 "Antje Schomaker in Hamburg: „Fun Facts“ und Konzert": {
 "de": "Antje Schomaker in Hamburg: „Fun Facts“ und Konzert",
@@ -2562,305 +2842,45 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"Emma Watson: Masterabschluss in Oxford und neues Institut": {
-"de": "Emma Watson: Masterabschluss in Oxford und neues Institut",
-"en": "Emma Watson: Master's degree from Oxford and a new institute",
-"it": "Emma Watson: master a Oxford e nuovo istituto",
-"fr": "Emma Watson : master à Oxford et nouvel institut",
-"es": "Emma Watson: máster en Oxford y nuevo instituto",
-"da": "Emma Watson: kandidatgrad fra Oxford og nyt institut",
-"sv": "Emma Watson: masterexamen från Oxford och nytt institut",
-"no": "Emma Watson: mastergrad fra Oxford og nytt institutt"
+"Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk.": {
+"de": "Die Ausstellung umfasst 45 Gemälde, die anhand literarischer Werke die Seele eines Soldaten darstellen.",
+"en": "The exhibition features 45 paintings that portray a soldier's soul through literary works.",
+"it": "La mostra comprende 45 dipinti che raffigurano l'anima di un soldato attraverso opere letterarie.",
+"fr": "L'exposition réunit 45 peintures qui dépeignent l'âme d'un soldat à travers des œuvres littéraires.",
+"es": "La exposición incluye 45 pinturas que retratan el alma de un soldado a través de obras literarias.",
+"da": "Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk.",
+"sv": "Utställningen innehåller 45 målningar som skildrar en soldats själ genom litterära verk.",
+"no": "Utstillingen inneholder 45 malerier som skildrer en soldats sjel gjennom litterære verk."
 },
-"Musik- und Literaturkreis Alpen: Lesung mit Diana Ahrabian wird nachgeholt": {
-"de": "Musik- und Literaturkreis Alpen: Lesung mit Diana Ahrabian wird nachgeholt",
-"en": "Alpen Music and Literature Circle: reading with Diana Ahrabian to be rescheduled",
-"it": "Circolo di musica e letteratura di Alpen: la lettura con Diana Ahrabian verrà recuperata",
-"fr": "Cercle de musique et de littérature d'Alpen : la lecture avec Diana Ahrabian sera reportée",
-"es": "Círculo de música y literatura de Alpen: la lectura con Diana Ahrabian se recuperará en una nueva fecha",
-"da": "Musik- og litteraturkredsen i Alpen: oplæsning med Diana Ahrabian bliver afholdt på et nyt tidspunkt",
-"sv": "Musik- och litteraturkretsen i Alpen: uppläsningen med Diana Ahrabian hålls vid ett senare tillfälle",
-"no": "Musikk- og litteraturkretsen i Alpen: opplesning med Diana Ahrabian blir tatt igjen på et senere tidspunkt"
+"Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn.": {
+"de": "Das Bildungsministerium passt die Methode der Punktevergabe bei der Aufnahmeprüfung für die 10. Klasse an.",
+"en": "The Ministry of Education is adjusting the method of awarding points on the entrance exam for 10th grade.",
+"it": "Il Ministero dell'Istruzione modifica il metodo di assegnazione dei punteggi nel test di ammissione alla 10ª classe.",
+"fr": "Le ministère de l'Éducation ajuste la méthode d'attribution des points à l'examen d'admission en 10e année.",
+"es": "El Ministerio de Educación ajusta el método de asignación de puntos en la prueba de acceso al 10.º curso.",
+"da": "Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn.",
+"sv": "Kunskapsdepartementet justerar metoden för poängtilldelning vid antagningsprovet till årskurs 10.",
+"no": "Kunnskapsdepartementet justerer metoden for poengtildeling ved opptaksprøven til 10. trinn."
 },
-"Literatur-Café in der Bücherei im Pfarrstadel": {
-"de": "Literatur-Café in der Bücherei im Pfarrstadel",
-"en": "Literature café at the library in the Pfarrstadel",
-"it": "Caffè letterario nella biblioteca del Pfarrstadel",
-"fr": "Café littéraire à la bibliothèque du Pfarrstadel",
-"es": "Café literario en la biblioteca del Pfarrstadel",
-"da": "Litteraturcafé i biblioteket i Pfarrstadel",
-"sv": "Litteraturcafé i biblioteket i Pfarrstadel",
-"no": "Litteraturcafé i biblioteket i Pfarrstadel"
+"Utställningen visar 45 målningar som genom litterära verk skildrar en soldats själ.": {
+"de": "Die Ausstellung zeigt 45 Gemälde, die anhand literarischer Werke die Seele eines Soldaten darstellen.",
+"en": "The exhibition presents 45 paintings that portray a soldier's soul through literary works.",
+"it": "La mostra presenta 45 dipinti che raffigurano l'anima di un soldato attraverso opere letterarie.",
+"fr": "L'exposition présente 45 peintures qui dépeignent l'âme d'un soldat à travers des œuvres littéraires.",
+"es": "La exposición presenta 45 pinturas que retratan el alma de un soldado a través de obras literarias.",
+"da": "Udstillingen viser 45 malerier, der gennem litterære værker skildrer en soldats sjæl.",
+"sv": "Utställningen visar 45 målningar som genom litterära verk skildrar en soldats själ.",
+"no": "Utstillingen viser 45 malerier som gjennom litterære verk skildrer en soldats sjel."
 },
-"Kaffee, Kuchen, Bücher: Lesung und Treffen in Mendig Bücherei": {
-"de": "Kaffee, Kuchen, Bücher: Lesung und Treffen in Mendig Bücherei",
-"en": "Coffee, cake, books: reading and get-together at the Mendig library",
-"it": "Caffè, torta, libri: lettura e incontro nella biblioteca di Mendig",
-"fr": "Café, gâteau, livres : lecture et rencontre à la bibliothèque de Mendig",
-"es": "Café, tarta, libros: lectura y encuentro en la biblioteca de Mendig",
-"da": "Kaffe, kage, bøger: oplæsning og møde på biblioteket i Mendig",
-"sv": "Kaffe, tårta, böcker: uppläsning och träff på biblioteket i Mendig",
-"no": "Kaffe, kake, bøker: opplesning og treff på biblioteket i Mendig"
-},
-"Quando l’intelligenza artificiale minaccia l’identità umana: il nuovo romanzo di Patrizia Mauro": {
-"de": "Wenn künstliche Intelligenz die menschliche Identität bedroht: der neue Roman von Patrizia Mauro",
-"en": "When artificial intelligence threatens human identity: the new novel by Patrizia Mauro",
-"it": "Quando l’intelligenza artificiale minaccia l’identità umana: il nuovo romanzo di Patrizia Mauro",
-"fr": "Quand l'intelligence artificielle menace l'identité humaine : le nouveau roman de Patrizia Mauro",
-"es": "Cuando la inteligencia artificial amenaza la identidad humana: la nueva novela de Patrizia Mauro",
-"da": "Når kunstig intelligens truer den menneskelige identitet: Patrizia Mauros nye roman",
-"sv": "När artificiell intelligens hotar den mänskliga identiteten: Patrizia Mauros nya roman",
-"no": "Når kunstig intelligens truer den menneskelige identiteten: Patrizia Mauros nye roman"
-},
-"Il Premio Letterario Emanuele Morganti diventa regionale. Nell’anno del decennale dalla morte del giovane, il concorso si rafforza e si istituzionalizza": {
-"de": "Der Literaturpreis Emanuele Morganti wird regional. Im zehnten Jahr nach dem Tod des jungen Mannes wird der Wettbewerb gestärkt und institutionalisiert",
-"en": "The Emanuele Morganti Literary Prize goes regional. In the tenth year since the young man's death, the competition grows stronger and becomes institutionalized",
-"it": "Il Premio Letterario Emanuele Morganti diventa regionale. Nell’anno del decennale dalla morte del giovane, il concorso si rafforza e si istituzionalizza",
-"fr": "Le Prix littéraire Emanuele Morganti devient régional. À l'occasion des dix ans de la mort du jeune homme, le concours se renforce et s'institutionnalise",
-"es": "El Premio Literario Emanuele Morganti se vuelve regional. En el décimo aniversario de la muerte del joven, el concurso se refuerza y se institucionaliza",
-"da": "Litteraturprisen Emanuele Morganti bliver regional. På tiårsdagen for den unge mands død styrkes og institutionaliseres konkurrencen",
-"sv": "Litteraturpriset Emanuele Morganti blir regionalt. På tioårsdagen av den unge mannens död stärks och institutionaliseras tävlingen",
-"no": "Litteraturprisen Emanuele Morganti blir regional. På tiårsdagen for den unge mannens død styrkes og institusjonaliseres konkurransen"
-},
-"Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”": {
-"de": "Ein Thriller am Monte Carmo: Der neue Solidaritätsroman zugunsten der „Amici del Carmo“ geht in den Druck",
-"en": "A thriller set on Monte Carmo: the new charity novel in support of the “Amici del Carmo” goes to print",
-"it": "Un thriller ambientato sul Monte Carmo: in stampa il nuovo romanzo solidale a sostegno degli “Amici del Carmo”",
-"fr": "Un thriller sur le Monte Carmo : le nouveau roman solidaire au profit des « Amici del Carmo » part à l'impression",
-"es": "Un thriller ambientado en el Monte Carmo: se imprime la nueva novela solidaria en apoyo de los «Amici del Carmo»",
-"da": "En thriller med Monte Carmo som skueplads: den nye velgørenhedsroman til støtte for „Amici del Carmo“ er sendt i trykken",
-"sv": "En thriller på Monte Carmo: den nya välgörenhetsromanen till stöd för ”Amici del Carmo” går i tryck",
-"no": "En thriller satt til Monte Carmo: den nye veldedighetsromanen til støtte for «Amici del Carmo» går i trykken"
-},
-"Tenace e attuale, la forza di un destino": {
-"de": "Zäh und aktuell: die Kraft eines Schicksals",
-"en": "Tenacious and timely: the power of a destiny",
-"it": "Tenace e attuale, la forza di un destino",
-"fr": "Tenace et actuelle, la force d'un destin",
-"es": "Tenaz y actual, la fuerza de un destino",
-"da": "Sejlivet og aktuel: skæbnens kraft",
-"sv": "Seg och aktuell: ödets kraft",
-"no": "Seigt og aktuelt: skjebnens kraft"
-},
-"J.K. Rowling, la cronistoria delle accuse di transfobia che hanno investito la nuova serie su Harry Potter": {
-"de": "J.K. Rowling: die Chronik der Transfeindlichkeitsvorwürfe, die die neue Harry-Potter-Serie überschattet haben",
-"en": "J.K. Rowling: a timeline of the transphobia accusations engulfing the new Harry Potter series",
-"it": "J.K. Rowling, la cronistoria delle accuse di transfobia che hanno investito la nuova serie su Harry Potter",
-"fr": "J.K. Rowling, la chronologie des accusations de transphobie qui visent la nouvelle série Harry Potter",
-"es": "J.K. Rowling, la cronología de las acusaciones de transfobia que han golpeado a la nueva serie de Harry Potter",
-"da": "J.K. Rowling: kronologien over anklagerne om transfobi, der har ramt den nye Harry Potter-serie",
-"sv": "J.K. Rowling: kronologin över anklagelserna om transfobi som har drabbat den nya Harry Potter-serien",
-"no": "J.K. Rowling: kronologien over anklagene om transfobi som har rammet den nye Harry Potter-serien"
-},
-"Alès : Chantal Roux, écrivaine publique d’une plume à l’encre de l’autre": {
-"de": "Alès: Chantal Roux, öffentliche Schreiberin, die ihre Feder in fremde Tinte taucht",
-"en": "Alès: Chantal Roux, a public writer dipping her pen in other people's ink",
-"it": "Alès: Chantal Roux, scrivana pubblica che intinge la penna nell'inchiostro altrui",
-"fr": "Alès : Chantal Roux, écrivaine publique d’une plume à l’encre de l’autre",
-"es": "Alès: Chantal Roux, escritora pública que moja su pluma en la tinta de otros",
-"da": "Alès: Chantal Roux, offentlig skribent, der dypper sin pen i andres blæk",
-"sv": "Alès: Chantal Roux, offentlig skrivare som doppar pennan i andras bläck",
-"no": "Alès: Chantal Roux, offentlig skriver som dypper pennen i andres blekk"
-},
-"Dans \"Et soudain, la nuit\", Titiou Lecoq questionne avec humour notre rapport à la réalité": {
-"de": "In „Et soudain, la nuit“ hinterfragt Titiou Lecoq mit Humor unser Verhältnis zur Realität",
-"en": "In \"Et soudain, la nuit\", Titiou Lecoq humorously questions our relationship to reality",
-"it": "In \"Et soudain, la nuit\", Titiou Lecoq mette in discussione con umorismo il nostro rapporto con la realtà",
-"fr": "Dans \"Et soudain, la nuit\", Titiou Lecoq questionne avec humour notre rapport à la réalité",
-"es": "En \"Et soudain, la nuit\", Titiou Lecoq cuestiona con humor nuestra relación con la realidad",
-"da": "I \"Et soudain, la nuit\" sætter Titiou Lecoq med humor spørgsmålstegn ved vores forhold til virkeligheden",
-"sv": "I \"Et soudain, la nuit\" ifrågasätter Titiou Lecoq med humor vårt förhållande till verkligheten",
-"no": "I \"Et soudain, la nuit\" stiller Titiou Lecoq med humor spørsmål ved forholdet vårt til virkeligheten"
-},
-"Une histoire vraie légendaire qui a beaucoup inspiré le cinéma et la littérature : cet acteur français très demandé tiendra le premier rôle d'une nouvelle adaptation": {
-"de": "Eine legendäre wahre Geschichte, die Film und Literatur vielfach inspiriert hat: Dieser gefragte französische Schauspieler übernimmt die Hauptrolle in einer neuen Adaption",
-"en": "A legendary true story that has inspired cinema and literature time and again: this much-in-demand French actor will take the lead role in a new adaptation",
-"it": "Una storia vera leggendaria che ha ispirato molto il cinema e la letteratura: questo attore francese molto richiesto sarà il protagonista di un nuovo adattamento",
-"fr": "Une histoire vraie légendaire qui a beaucoup inspiré le cinéma et la littérature : cet acteur français très demandé tiendra le premier rôle d'une nouvelle adaptation",
-"es": "Una historia real legendaria que ha inspirado mucho al cine y a la literatura: este actor francés muy solicitado protagonizará una nueva adaptación",
-"da": "En legendarisk sand historie, der har inspireret både film og litteratur: Denne efterspurgte franske skuespiller får hovedrollen i en ny bearbejdelse",
-"sv": "En legendarisk sann historia som har inspirerat film och litteratur i hög grad: den eftertraktade franska skådespelaren får huvudrollen i en ny bearbetning",
-"no": "En legendarisk sann historie som har inspirert film og litteratur i stor grad: denne ettertraktede franske skuespilleren får hovedrollen i en ny bearbeidelse"
-},
-"Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar": {
-"de": "Reinaldo Arenas und die Hölle der Homosexuellen im Kuba Castros: Der Schriftsteller änderte einen Buchstaben seines Nachnamens, um zu entkommen",
-"en": "Reinaldo Arenas and the hell endured by homosexuals in Castro's Cuba: the writer changed one letter of his surname to escape",
-"it": "Reinaldo Arenas e l'inferno degli omosessuali nella Cuba castrista: lo scrittore cambiò una lettera del suo cognome per fuggire",
-"fr": "Reinaldo Arenas et l'enfer des homosexuels dans la Cuba de Castro : l'écrivain a changé une lettre de son nom pour s'échapper",
-"es": "Reinaldo Arenas y el infierno de los homosexuales en la Cuba castrista: el escritor cambió una letra de su apellido para escapar",
-"da": "Reinaldo Arenas og homoseksuelles helvede i Castros Cuba: forfatteren ændrede ét bogstav i sit efternavn for at slippe væk",
-"sv": "Reinaldo Arenas och homosexuellas helvete i Castros Kuba: författaren ändrade en bokstav i sitt efternamn för att fly",
-"no": "Reinaldo Arenas og homofiles helvete i Castros Cuba: forfatteren endret én bokstav i etternavnet sitt for å slippe unna"
-},
-"Purificació Mascarell: “Estoy transmitiendo a mi hija una postura incómoda en la sociedad”": {
-"de": "Purificació Mascarell: „Ich gebe meiner Tochter eine in der Gesellschaft unbequeme Haltung weiter“",
-"en": "Purificació Mascarell: \"I am passing on to my daughter a stance that is uncomfortable in society\"",
-"it": "Purificació Mascarell: \"Sto trasmettendo a mia figlia una posizione scomoda nella società\"",
-"fr": "Purificació Mascarell : « Je transmets à ma fille une position inconfortable dans la société »",
-"es": "Purificació Mascarell: “Estoy transmitiendo a mi hija una postura incómoda en la sociedad”",
-"da": "Purificació Mascarell: \"Jeg giver min datter en holdning videre, som er ubekvem i samfundet\"",
-"sv": "Purificació Mascarell: \"Jag för vidare till min dotter en hållning som är obekväm i samhället\"",
-"no": "Purificació Mascarell: «Jeg gir videre til datteren min en holdning som er ubehagelig i samfunnet»"
-},
-"ESCRITOR: EL VIOLENTO OFICIO DE ESCRIBIR CONTRA LA MUERTE, POR CARLA LEONARDI.": {
-"de": "SCHRIFTSTELLER: DAS GEWALTSAME HANDWERK, GEGEN DEN TOD ANZUSCHREIBEN, VON CARLA LEONARDI.",
-"en": "WRITER: THE VIOLENT CRAFT OF WRITING AGAINST DEATH, BY CARLA LEONARDI.",
-"it": "SCRITTORE: IL VIOLENTO MESTIERE DI SCRIVERE CONTRO LA MORTE, DI CARLA LEONARDI.",
-"fr": "ÉCRIVAIN : LE VIOLENT MÉTIER D'ÉCRIRE CONTRE LA MORT, PAR CARLA LEONARDI.",
-"es": "ESCRITOR: EL VIOLENTO OFICIO DE ESCRIBIR CONTRA LA MUERTE, POR CARLA LEONARDI.",
-"da": "FORFATTER: DET VOLDSOMME HÅNDVÆRK AT SKRIVE MOD DØDEN, AF CARLA LEONARDI.",
-"sv": "FÖRFATTARE: DET VÅLDSAMMA HANTVERKET ATT SKRIVA MOT DÖDEN, AV CARLA LEONARDI.",
-"no": "FORFATTER: DET VOLDSOMME HÅNDVERKET Å SKRIVE MOT DØDEN, AV CARLA LEONARDI."
-},
-"El escritor Vicente Echerri ve el futuro de su país entre la esperanza y el escepticismo": {
-"de": "Der Schriftsteller Vicente Echerri sieht die Zukunft seines Landes zwischen Hoffnung und Skepsis",
-"en": "Writer Vicente Echerri sees his country's future somewhere between hope and skepticism",
-"it": "Lo scrittore Vicente Echerri vede il futuro del suo paese tra speranza e scetticismo",
-"fr": "L'écrivain Vicente Echerri voit l'avenir de son pays entre espoir et scepticisme",
-"es": "El escritor Vicente Echerri ve el futuro de su país entre la esperanza y el escepticismo",
-"da": "Forfatteren Vicente Echerri ser sit lands fremtid mellem håb og skepsis",
-"sv": "Författaren Vicente Echerri ser sitt lands framtid mellan hopp och skepsis",
-"no": "Forfatteren Vicente Echerri ser landets framtid mellom håp og skepsis"
-},
-"Rosa Montero, escritora: \"Con la edad aprendemos que ser feliz no va de alcanzar metas, sino con vivir sin sufrimiento y apreciar lo cotidiano\"": {
-"de": "Die Schriftstellerin Rosa Montero: „Mit dem Alter lernen wir, dass Glücklichsein nicht darin besteht, Ziele zu erreichen, sondern ohne Leid zu leben und das Alltägliche zu schätzen“",
-"en": "Writer Rosa Montero: \"With age we learn that being happy is not about reaching goals, but about living without suffering and appreciating everyday life\"",
-"it": "La scrittrice Rosa Montero: «Con l'età impariamo che essere felici non significa raggiungere traguardi, ma vivere senza sofferenza e apprezzare la quotidianità»",
-"fr": "L'écrivaine Rosa Montero : « Avec l'âge, nous apprenons que être heureux ne consiste pas à atteindre des objectifs, mais à vivre sans souffrance et à apprécier le quotidien »",
-"es": "Rosa Montero, escritora: \"Con la edad aprendemos que ser feliz no va de alcanzar metas, sino con vivir sin sufrimiento y apreciar lo cotidiano\"",
-"da": "Forfatteren Rosa Montero: \"Med alderen lærer vi, at lykke ikke handler om at nå mål, men om at leve uden lidelse og værdsætte hverdagen\"",
-"sv": "Författaren Rosa Montero: ”Med åldern lär vi oss att lycka inte handlar om att nå mål, utan om att leva utan lidande och uppskatta vardagen”",
-"no": "Forfatteren Rosa Montero: «Med alderen lærer vi at det å være lykkelig ikke handler om å nå mål, men om å leve uten lidelse og sette pris på hverdagen»"
-},
-"El periodista Francisco Romero debuta en la literatura con una novela coral": {
-"de": "Der Journalist Francisco Romero debütiert mit einem Episodenroman in der Literatur",
-"en": "Journalist Francisco Romero makes his literary debut with an ensemble novel",
-"it": "Il giornalista Francisco Romero debutta nella letteratura con un romanzo corale",
-"fr": "Le journaliste Francisco Romero fait ses débuts en littérature avec un roman choral",
-"es": "El periodista Francisco Romero debuta en la literatura con una novela coral",
-"da": "Journalisten Francisco Romero debuterer som forfatter med en flerstemmig roman",
-"sv": "Journalisten Francisco Romero debuterar som författare med en flerstämmig roman",
-"no": "Journalisten Francisco Romero debuterer som forfatter med en flerstemmig roman"
-},
-"Una pipa, una visera y un manuscrito: el legado de Juan Eduardo Zúñiga que no se abrirá hasta 2069": {
-"de": "Eine Pfeife, ein Schirm und ein Manuskript: das Vermächtnis von Juan Eduardo Zúñiga, das erst 2069 geöffnet wird",
-"en": "A pipe, a visor and a manuscript: Juan Eduardo Zúñiga's legacy, which will not be opened until 2069",
-"it": "Una pipa, una visiera e un manoscritto: l'eredità di Juan Eduardo Zúñiga che non verrà aperta prima del 2069",
-"fr": "Une pipe, une visière et un manuscrit : l'héritage de Juan Eduardo Zúñiga qui ne sera ouvert qu'en 2069",
-"es": "Una pipa, una visera y un manuscrito: el legado de Juan Eduardo Zúñiga que no se abrirá hasta 2069",
-"da": "En pibe, et visir og et manuskript: Juan Eduardo Zúñigas arv, som først åbnes i 2069",
-"sv": "En pipa, en skärmmössa och ett manuskript: Juan Eduardo Zúñigas arv som inte öppnas förrän 2069",
-"no": "En pipe, en skygge og et manuskript: Juan Eduardo Zúñigas arv som ikke åpnes før i 2069"
-},
-"El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña": {
-"de": "Der Schriftsteller Paco Peña veröffentlicht ‚Los casos de Patrick López‘, eine Sammlung von Kurzgeschichten im Krimi-Noir-Genre, die in Salobreña spielen",
-"en": "Writer Paco Peña publishes ‘Los casos de Patrick López’, a collection of short noir stories set in Salobreña",
-"it": "Lo scrittore Paco Peña pubblica ‘Los casos de Patrick López’, una raccolta di racconti brevi noir ambientati a Salobreña",
-"fr": "L'écrivain Paco Peña publie ‘Los casos de Patrick López’, un recueil de nouvelles noires se déroulant à Salobreña",
-"es": "El escritor Paco Peña publica ‘Los casos de Patrick López’, una colección de relatos cortos de género negro ambientados en Salobreña",
-"da": "Forfatteren Paco Peña udgiver ‘Los casos de Patrick López’, en samling noir-noveller, der foregår i Salobreña",
-"sv": "Författaren Paco Peña ger ut ‘Los casos de Patrick López’, en samling noir-noveller som utspelar sig i Salobreña",
-"no": "Forfatteren Paco Peña gir ut ‘Los casos de Patrick López’, en samling noir-noveller som er lagt til Salobreña"
-},
-"Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet.": {
-"de": "Der Autor von «Den røde blomsten» wurde mit einem Preis für sein literarisches Lebenswerk geehrt.",
-"en": "The author of «Den røde blomsten» has been honored with a lifetime achievement award for literary work.",
-"it": "L'autore di «Den røde blomsten» è stato premiato con un riconoscimento alla carriera per il suo lavoro letterario.",
-"fr": "L'auteur de «Den røde blomsten» a reçu un prix pour l'ensemble de son œuvre littéraire.",
-"es": "El autor de «Den røde blomsten» ha sido homenajeado con un premio a su trayectoria literaria.",
-"da": "Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet.",
-"sv": "Författaren till «Den røde blomsten» har hedrats med ett pris för sitt litterära livsverk.",
-"no": "Forfatteren av «Den røde blomsten» er hedret med en pris for litterært arbeid for livet."
-},
-"Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner.": {
-"de": "Ho-Chi-Minh-Stadt überprüft und reorganisiert weiterhin spezialisierte Behörden und Verwaltungsorganisationen.",
-"en": "Ho Chi Minh City continues to review and reorganize specialized agencies and administrative organizations.",
-"it": "La città di Ho Chi Minh continua a rivedere e riorganizzare gli enti specializzati e le organizzazioni amministrative.",
-"fr": "Hô Chi Minh-Ville poursuit l'examen et la réorganisation des organismes spécialisés et des organisations administratives.",
-"es": "La ciudad de Ho Chi Minh continúa revisando y reorganizando los organismos especializados y las organizaciones administrativas.",
-"da": "Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner.",
-"sv": "Ho Chi Minh-staden fortsätter att se över och omorganisera specialiserade myndigheter och administrativa organisationer.",
-"no": "Ho Chi Minh-byen fortsetter å gjennomgå og omorganisere spesialiserte etater og administrative organisasjoner."
-},
-"Hanoi bys jobbportal er midlertidig suspendert.": {
-"de": "Das Jobportal der Stadt Hanoi ist vorübergehend gesperrt.",
-"en": "The Hanoi city job portal is temporarily suspended.",
-"it": "Il portale del lavoro della città di Hanoi è temporaneamente sospeso.",
-"fr": "Le portail de l'emploi de la ville de Hanoï est temporairement suspendu.",
-"es": "El portal de empleo de la ciudad de Hanói está suspendido temporalmente.",
-"da": "Hanoi bys jobbportal er midlertidig suspendert.",
-"sv": "Hanoi stads jobbportal är tillfälligt avstängd.",
-"no": "Hanoi bys jobbportal er midlertidig suspendert."
-},
-"Ni personlighetstrekk som er felles for mennesker som trives alene": {
-"de": "Neun Persönlichkeitsmerkmale, die Menschen gemeinsam haben, die gern allein sind",
-"en": "Nine personality traits shared by people who thrive on their own",
-"it": "Nove tratti della personalità comuni a chi sta bene da solo",
-"fr": "Neuf traits de personnalité communs aux personnes qui s'épanouissent dans la solitude",
-"es": "Nueve rasgos de personalidad comunes a las personas que disfrutan de la soledad",
-"da": "Ni personlighetstrekk som er felles for mennesker som trives alene",
-"sv": "Nio personlighetsdrag som är gemensamma för människor som trivs på egen hand",
-"no": "Ni personlighetstrekk som er felles for mennesker som trives alene"
-},
-"Författaren till \"Den röda blomman\" hedras med ett pris för litteraturprestanda för livet.": {
-"de": "Der Autor von „Den röda blomman“ wird mit einem Preis für sein literarisches Lebenswerk geehrt.",
-"en": "The author of \"Den röda blomman\" is honored with a lifetime achievement award in literature.",
-"it": "L'autore di \"Den röda blomman\" viene premiato con un riconoscimento alla carriera letteraria.",
-"fr": "L'auteur de « Den röda blomman » reçoit un prix pour l'ensemble de son œuvre littéraire.",
-"es": "El autor de «Den röda blomman» recibe un premio a su trayectoria literaria.",
-"da": "Forfatteren til \"Den röda blomman\" hædres med en pris for sit livslange forfatterskab.",
-"sv": "Författaren till \"Den röda blomman\" hedras med ett pris för litteraturprestanda för livet.",
-"no": "Forfatteren av «Den röda blomman» hedres med en pris for et livslangt litterært forfatterskap."
-},
-"Story Impact Magazine Celebrates Platinum MarCom Award With ‘Dreams’ Issue": {
-"de": "Story Impact Magazine feiert den Platin-MarCom-Award mit der Ausgabe „Dreams“",
-"en": "Story Impact Magazine Celebrates Platinum MarCom Award With ‘Dreams’ Issue",
-"it": "Story Impact Magazine festeggia il Platinum MarCom Award con il numero «Dreams»",
-"fr": "Story Impact Magazine fête son Platinum MarCom Award avec le numéro « Dreams »",
-"es": "Story Impact Magazine celebra el Platinum MarCom Award con el número «Dreams»",
-"da": "Story Impact Magazine fejrer Platinum MarCom Award med nummeret »Dreams«",
-"sv": "Story Impact Magazine firar Platinum MarCom Award med numret ”Dreams”",
-"no": "Story Impact Magazine feirer Platinum MarCom Award med «Dreams»-utgaven"
-},
-"Danganronpa 2×2 Team Says Slayhem’s Mystery Tricks Were Matched to Its Existing Cast": {
-"de": "Das Team von Danganronpa 2×2 sagt, die Mystery-Tricks von Slayhem seien auf die bestehende Figurenriege abgestimmt worden",
-"en": "Danganronpa 2×2 Team Says Slayhem’s Mystery Tricks Were Matched to Its Existing Cast",
-"it": "Il team di Danganronpa 2×2 afferma che i trucchi del mistero di Slayhem sono stati calibrati sul cast di personaggi già esistente",
-"fr": "L'équipe de Danganronpa 2×2 explique que les astuces de mystère de Slayhem ont été adaptées à sa distribution de personnages existante",
-"es": "El equipo de Danganronpa 2×2 afirma que los trucos de misterio de Slayhem se adaptaron a su reparto de personajes existente",
-"da": "Danganronpa 2×2-holdet siger, at Slayhems mysterietricks blev tilpasset dets eksisterende rollebesætning",
-"sv": "Danganronpa 2×2-teamet säger att Slayhems mysterietrick anpassades efter dess befintliga rollista",
-"no": "Danganronpa 2×2-teamet sier at Slayhems mysterietriks ble tilpasset den eksisterende rollebesetningen"
-},
-"Kazuo Ishiguro, Kwon Yeo-sun, Shin Kyung-sook Lead Next Year's Novel Wave": {
-"de": "Kazuo Ishiguro, Kwon Yeo-sun und Shin Kyung-sook führen die Romanwelle des kommenden Jahres an",
-"en": "Kazuo Ishiguro, Kwon Yeo-sun, Shin Kyung-sook Lead Next Year's Novel Wave",
-"it": "Kazuo Ishiguro, Kwon Yeo-sun e Shin Kyung-sook guidano l'ondata di romanzi del prossimo anno",
-"fr": "Kazuo Ishiguro, Kwon Yeo-sun et Shin Kyung-sook en tête de la vague de romans de l'année prochaine",
-"es": "Kazuo Ishiguro, Kwon Yeo-sun y Shin Kyung-sook encabezan la oleada de novelas del próximo año",
-"da": "Kazuo Ishiguro, Kwon Yeo-sun og Shin Kyung-sook fører næste års romanbølge an",
-"sv": "Kazuo Ishiguro, Kwon Yeo-sun och Shin Kyung-sook leder nästa års romanvåg",
-"no": "Kazuo Ishiguro, Kwon Yeo-sun og Shin Kyung-sook leder neste års romanbølge"
-},
-"Abi Morgan, the playwright whose partner woke from a coma and didn’t know her": {
-"de": "Abi Morgan, die Dramatikerin, deren Partner aus dem Koma erwachte und sie nicht erkannte",
-"en": "Abi Morgan, the playwright whose partner woke from a coma and didn’t know her",
-"it": "Abi Morgan, la drammaturga il cui compagno si svegliò dal coma senza riconoscerla",
-"fr": "Abi Morgan, la dramaturge dont le compagnon s'est réveillé du coma sans la reconnaître",
-"es": "Abi Morgan, la dramaturga cuya pareja despertó del coma y no la reconoció",
-"da": "Abi Morgan, dramatikeren, hvis partner vågnede fra koma og ikke kendte hende",
-"sv": "Abi Morgan, dramatikern vars partner vaknade ur en koma och inte kände igen henne",
-"no": "Abi Morgan, dramatikeren hvis partner våknet fra koma og ikke kjente henne igjen"
-},
-"Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres": {
-"de": "Hamburgs Kulturjahr 2026: Unsere Tops und Flops – und das Ärgernis des Jahres",
-"en": "Hamburg's Cultural Year 2026: Our Highs and Lows – and the Annoyance of the Year",
-"it": "L'anno culturale di Amburgo 2026: i nostri successi e fiaschi – e il disappunto dell'anno",
-"fr": "L'année culturelle 2026 à Hambourg : nos réussites et nos échecs – et l'agacement de l'année",
-"es": "El año cultural de Hamburgo en 2026: nuestros aciertos y fracasos – y la irritación del año",
-"da": "Hamborgs kulturår 2026: Vores tops og flops – og årets irritationsmoment",
-"sv": "Hamburgs kulturår 2026: Våra toppar och floppar – och årets irritationsmoment",
-"no": "Hamburgs kulturår 2026: Våre topper og flopper – og årets irritasjon"
+"Mario Pombert, Puerto Vallarta Bartender and Novelist, Dies at 60": {
+"de": "Mario Pombert, Barkeeper und Romanautor aus Puerto Vallarta, mit 60 Jahren gestorben",
+"en": "Mario Pombert, Puerto Vallarta Bartender and Novelist, Dies at 60",
+"it": "Morto a 60 anni Mario Pombert, barman e romanziere di Puerto Vallarta",
+"fr": "Mario Pombert, barman et romancier de Puerto Vallarta, est mort à 60 ans",
+"es": "Muere a los 60 años Mario Pombert, barman y novelista de Puerto Vallarta",
+"da": "Mario Pombert, bartender og romanforfatter fra Puerto Vallarta, er død som 60-årig",
+"sv": "Mario Pombert, bartender och romanförfattare i Puerto Vallarta, död vid 60 års ålder",
+"no": "Mario Pombert, bartender og romanforfatter fra Puerto Vallarta, er død, 60 år gammel"
 }
 }
 }
