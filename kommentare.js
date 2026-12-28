@@ -4,7 +4,7 @@
    kurz:false → Liste und Formular (Werkseite) */
 (function () {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  window.werkId = w => (String(w.autor || "") + "-" + String(w.titel || "")).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
+  window.werkId = w => w.id || (String(w.autor || "") + "-" + String(w.titel || "")).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
   const sterne = n => "★★★★★".slice(0, Math.round(n)) + "☆☆☆☆☆".slice(0, 5 - Math.round(n));
   let API = "", KOM = {}, O = { t: k => k, lang: "de", kurz: false };
 

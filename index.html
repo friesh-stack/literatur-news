@@ -552,7 +552,7 @@ textarea{resize:vertical;min-height:120px}
     <form id="form" novalidate>
       <h3><span data-i18n="f_h">Submit a contribution</span></h3>
       <label class="f"><span data-i18n="f_art">Type of contribution</span>
-        <select id="fArt"><option value="Werk vorstellen" data-i18n="o_werk">Present a work</option><option value="Lesung / Veranstaltung" data-i18n="o_lesung">Reading / event</option><option value="Buchtipp" data-i18n="o_tipp">Book tip</option><option value="Schreibwettbewerb" data-i18n="o_wett">Writing contest</option><option value="Coaching anfragen" data-i18n="co_btn">Request coaching</option></select></label>
+        <select id="fArt"><option value="Werk vorstellen" data-i18n="o_werk">Present a work</option><option value="Neuerscheinung" data-i18n="o_neu">New release (my own book)</option><option value="Lesung / Veranstaltung" data-i18n="o_lesung">Reading / event</option><option value="Buchtipp" data-i18n="o_tipp">Book tip</option><option value="Schreibwettbewerb" data-i18n="o_wett">Writing contest</option><option value="Coaching anfragen" data-i18n="co_btn">Request coaching</option></select></label>
       <div class="two">
         <label class="f"><span data-i18n="f_name">Name or nickname</span> <input id="fName" autocomplete="nickname" required maxlength="80" placeholder="e.g. Bookworm_HH" data-i18n-ph="f_name_ph"></label>
         <label class="f"><span data-i18n="f_ort">Place / region</span> <input id="fOrt" placeholder="e.g. Thiessow, Rügen" data-i18n-ph="f_ort_ph"></label>
@@ -762,7 +762,7 @@ async function renderWerke(){
   let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok){const j=(await r.json()).werke;live=Array.isArray(j)?j:[]}}}catch(e){}
   const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
   $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk${safeUrl(x.cover)?" hc":""}" id="werk-${esc(werkId(x))}">${safeUrl(x.cover)?`<img class="wcov" src="${esc(safeUrl(x.cover))}" alt="${esc(tx(x.titel))}" loading="lazy">`:""}
-    <div class="meta"><span class="tag">${esc(tx(x.art)||t("w_werk"))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
+    <div class="meta"><span class="tag">${esc(x.art==="Neuerscheinung"?"📗 "+t("w_neu"):(tx(x.art)||t("w_werk")))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
     <div class="muted small">${esc(teaser(tx(x.text||x.volltext)))}</div>
     <a class="btn ghost wmore" href="werk.html?id=${encodeURIComponent(werkId(x))}">${esc(t("st_more"))} →</a>
@@ -814,7 +814,7 @@ $("#sendMail").addEventListener("click",async e=>{e.preventDefault();updLinks();
     if(r.status===429){$("#fMsg").textContent=t("fm_toomany");return}
     if(!r.ok)throw 0;
     const jr=await r.json().catch(()=>({}));let dok=true;if(DATEI&&jr.id&&jr.token)dok=await dateiSenden(api,jr.id,jr.token);
-    $("#fMsg").textContent=dok?t("fm_sent"):t("fm_datei_err");COVER="";covShow();DATEI=null;dateiShow();F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
+    $("#fMsg").textContent=dok?t("fm_sent"):t("fm_datei_err");try{renderWerke()}catch(err){}COVER="";covShow();DATEI=null;dateiShow();F.forEach(id=>{if(!/^f(Art|Ki|St1|St2)$/.test(id))$("#"+id).value=""});store.set("draft",{});updLinks()}
   catch(err){if($("#fVoll").value.length>1500){$("#fMsg").textContent=t("fm_err_long");return}location.href=$("#sendMail").href;$("#fMsg").textContent=t("fm_thanks")}});
 $("#copyBtn").addEventListener("click",async()=>{if(!valid())return;try{await navigator.clipboard.writeText(text());$("#fMsg").textContent=t("fm_copied",{m:CFG.mail})}catch(e){$("#fMsg").textContent=t("fm_nocopy")}});
 updLinks();

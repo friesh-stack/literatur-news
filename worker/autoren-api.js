@@ -561,14 +561,23 @@ export default {
         if (n >= 3) return fehler(req, 429, "zu_oft", "Heute wurden schon drei Beiträge gesendet.");
         const rid = Date.now() + "-" + Math.random().toString(36).slice(2, 7);
         if (cover) {
-          await env.AUTOREN.put("werkbild:" + rid, cover.bin, { metadata: { typ: cover.typ }, expirationTtl: 60 * 60 * 24 * 120 });
+          await env.AUTOREN.put("werkbild:" + rid, cover.bin, { metadata: { typ: cover.typ } });
           e.cover = basis + "/werkbild/" + rid;
         }
-        await env.AUTOREN.put("einr:" + rid, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
+        // sofort veröffentlichen – die Verwaltung löscht Unpassendes nachträglich
+        const w = { art: e.art === "Neuerscheinung" ? "Neuerscheinung" : e.art === "Werk vorstellen" ? (e.gattung || "Werk") : (e.gattung || e.art), titel: e.titel, autor: e.name, ort: e.ort, satz: e.satz,
+          text: e.text || (e.volltext ? e.volltext.split(/\s+/).slice(0, 60).join(" ") + " …" : ""), volltext: e.volltext || "", stufen: [e.st1, e.st2].filter(Boolean), link: e.link, ki: e.ki, sprache: e.sprache, cover: e.cover || "", datum: e.datum, rid };
+        let wid = werkId(w);
+        if (!wid || await env.AUTOREN.get("werkpub:" + wid)) wid = (wid ? wid.slice(0, 70) + "-" : "werk-") + rid.split("-")[1];
+        w.id = wid;
+        await env.AUTOREN.put("werkpub:" + wid, JSON.stringify(w));
+        e.live = true; e.werk = wid;
+        // kurzlebiger Eintrag nur für das anschließende Hochladen einer Datei
+        await env.AUTOREN.put("einr:" + rid, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 2 });
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
         // Schlüssel für das anschließende Hochladen einer Datei (gilt nur für diese Einreichung, nur einmal)
         const token = b.mitDatei ? (await hmacHex(env.ADMIN_KEY || "x", "datei:" + rid)).slice(0, 32) : undefined;
-        return json(req, { ok: true, id: rid, token }, 201);
+        return json(req, { ok: true, id: rid, token, werk: wid, live: true }, 201);
       }
 
       /* Datei (PDF, Word, EPUB …) zu einer Einreichung – nicht öffentlich, nur für die Verwaltung */
@@ -586,7 +595,8 @@ export default {
         if (!buf.byteLength) return fehler(req, 400, "leer", "Leere Datei.");
         if (buf.byteLength > MAX_MANU) return fehler(req, 413, "gross", "Datei zu groß (höchstens 20 MB).");
         e.datei = { typ, name: S(decodeURIComponent(req.headers.get("X-Dateiname") || "datei." + MANU_TYPEN[typ]), 140), groesse: buf.byteLength };
-        await env.AUTOREN.put("einrdatei:" + rid, buf, { metadata: e.datei, expirationTtl: 60 * 60 * 24 * 120 });
+        if (e.live) await env.AUTOREN.put("manu:einreichung:" + rid, buf, { metadata: { ...e.datei, werk: e.titel, datum: new Date().toISOString() } });
+        else await env.AUTOREN.put("einrdatei:" + rid, buf, { metadata: e.datei, expirationTtl: 60 * 60 * 24 * 120 });
         await env.AUTOREN.put(key, JSON.stringify(e), { expirationTtl: 60 * 60 * 24 * 120 });
         return json(req, { ok: true, ...e.datei }, 201);
       }
@@ -808,7 +818,7 @@ export default {
         }
         if (req.method === "GET" && p === "/admin/einreichungen") {
           const out = [];
-          for (const key of (await env.AUTOREN.list({ prefix: "einr:" })).keys) out.push({ key: key.name, ...(await env.AUTOREN.get(key.name, "json")) });
+          for (const key of (await env.AUTOREN.list({ prefix: "einr:" })).keys) { const e = await env.AUTOREN.get(key.name, "json"); if (e && !e.live) out.push({ key: key.name, ...e }); }
           return json(req, { einreichungen: out.reverse(), veroeffentlicht: await werkeVeroeffentlicht(env) });
         }
         if (req.method === "POST" && p === "/admin/einreichung") {
