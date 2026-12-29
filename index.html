@@ -44,6 +44,7 @@ a{color:inherit}.wrap{max-width:1240px;margin:0 auto}
 .scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px;scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 .ausg{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;margin:10px 0 4px;padding:8px 10px;border-radius:12px;border:1px solid var(--accent,#e9a42a);background:#e9a42a1a;text-decoration:none;color:inherit;font-size:14px;line-height:1.35}.ausg img,.werk .ausg img{position:static!important;inset:auto!important;width:44px!important;height:auto!important;max-height:none!important;aspect-ratio:auto!important;margin:0!important;float:none!important;border-radius:3px;box-shadow:none!important;transform:none!important}
+.werke{align-items:start}.wgrp{display:flex;flex-direction:column;gap:14px}.wausg{border-color:var(--accent);border-style:dashed}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
@@ -838,14 +839,20 @@ let AUSG={};async function renderWerke(){
   let live=[];try{const dn=await loadJson("dienste.json",{}),api=String(dn.autoren_api||"").replace(/\/$/,"");if(api){const r=await fetch(api+"/werke");if(r.ok){const j=(await r.json()).werke;live=Array.isArray(j)?j:[]}}}catch(e){}
   AUSG=await loadJson("ausgaben.json",{});
   const w=[...live,...(live.length&&d.beispiel?[]:(d.werke||[]))];
-  $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`<article class="werk${safeUrl(x.cover)?" hc":""}" id="werk-${esc(werkId(x))}">${safeUrl(x.cover)?`<img class="wcov" src="${esc(safeUrl(x.cover))}" alt="${esc(tx(x.titel))}" loading="lazy">`:""}
+  const ausgKarte=(x,a)=>{const sp=(()=>{try{return new Intl.DisplayNames([LANG],{type:"language"}).of(a.sprache)}catch(e){return a.sprache}})();return `<article class="werk hc wausg" lang="${esc(a.sprache)}"><img class="wcov" src="${esc(a.cover)}" alt="${esc(a.titel)}" loading="lazy">
+    <div class="meta"><span class="tag">${esc(a.flagge||"")} ${esc(sp)}</span><span class="tag">🌍 ${esc(t("w_ueb"))}</span></div>
+    <h3>${esc(a.titel)}</h3>${a.satz?`<blockquote>„${esc(a.satz)}“</blockquote>`:""}
+    <div class="muted small">${esc(teaser(a.text||a.untertitel||""))}</div>
+    <a class="btn ghost wmore" href="${esc(a.url)}">${esc(t("w_aus_les"))} →</a>
+    <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))} · ${esc(t("w_ueb_von",{t:tx(x.titel)}))}</div></article>`};
+  $("#werkGrid").innerHTML=w.length?w.map((x,i)=>`${(AUSG[werkId(x)]||[]).length?'<div class="wgrp">':""}<article class="werk${safeUrl(x.cover)?" hc":""}" id="werk-${esc(werkId(x))}">${safeUrl(x.cover)?`<img class="wcov" src="${esc(safeUrl(x.cover))}" alt="${esc(tx(x.titel))}" loading="lazy">`:""}
     <div class="meta"><span class="tag">${esc(x.art==="Neuerscheinung"?"📗 "+t("w_neu"):(tx(x.art)||t("w_werk")))}</span>${x.ort?`<span>${esc(x.ort)}</span>`:""}${/mit ki/i.test(x.ki||"")?`<span class="tag">${esc(t("w_ki"))}</span>`:""}</div>
     <h3>${esc(tx(x.titel))}</h3>${x.satz?`<blockquote>„${esc(tx(x.satz))}“</blockquote>`:""}
     <div class="muted small">${esc(teaser(tx(x.text||x.volltext)))}</div>
-    ${(AUSG[werkId(x)]||[]).map(a=>`<a class="ausg" href="${esc(a.url)}"><img src="${esc(a.cover)}" alt=""><span><b>${esc(a.flagge||"")} ${esc(t("w_aus"))} ${esc((()=>{try{return new Intl.DisplayNames([LANG],{type:"language"}).of(a.sprache)}catch(e){return a.sprache}})())}</b><br><i>${esc(a.titel)}</i> · ${esc(t("w_aus_les"))} →</span></a>`).join("")}
+    
     <a class="btn ghost wmore" href="werk.html?id=${encodeURIComponent(werkId(x))}">${esc(t("st_more"))} →</a>
     <div class="by">${esc(t("w_by"))} ${esc(tx(x.autor))}${x.link?` · <a href="${esc(safeUrl(x.link))}" target="_blank" rel="noopener">${esc(t("w_more"))}</a>`:""}</div>
-    <div class="kom" data-werk="${esc(werkId(x))}"></div></article>`).join(""):`<div class="empty">${t("w_none")}</div>`;
+    <div class="kom" data-werk="${esc(werkId(x))}"></div></article>${(AUSG[werkId(x)]||[]).length?(AUSG[werkId(x)].map(a=>ausgKarte(x,a)).join("")+"</div>"):""}`).join(""):`<div class="empty">${t("w_none")}</div>`;
   $("#werkNote").textContent=d.beispiel&&!live.length?t("w_sample"):"";
   Kom.laden(w.map(werkId),{t,lang:LANG,kurz:true});
 }

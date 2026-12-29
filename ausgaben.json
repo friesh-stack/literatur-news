@@ -1,6 +1,15 @@
 {
  "_hinweis": "Übersetzte Ausgaben eines Werks: Schlüssel = Werk-ID (aus /werke), Liste der Sprachen. Erscheinen unter dem Original.",
  "alfredo-schafer-klare-kante-leise-starke": [
-  {"sprache": "es", "flagge": "🇪🇸", "titel": "Firmeza sin alzar la voz", "url": "uebersetzung/firmeza-sin-alzar-la-voz/", "cover": "bilder/firmeza-sin-alzar-la-voz.jpg"}
+  {
+   "sprache": "es",
+   "flagge": "🇪🇸",
+   "titel": "Firmeza sin alzar la voz",
+   "url": "uebersetzung/firmeza-sin-alzar-la-voz/",
+   "cover": "bilder/firmeza-sin-alzar-la-voz.jpg",
+   "untertitel": "Autoestima, posicionamiento y comunicación para el hombre en la empresa moderna",
+   "text": "Una guía de trabajo y comunicación para hombres que viven el día a día de la empresa moderna y que no quieren esperar a que les asignen un lugar, sino ganárselo con claridad, autoestima y convicción.",
+   "satz": "Ni lo uno ni lo otro te hará avanzar un solo milímetro en tu trabajo."
+  }
  ]
 }

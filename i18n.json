@@ -1024,7 +1024,9 @@
 "ue_pr_n": "Professionelle Übersetzung in die Standardsprachen. Längere Bücher und weitere Sprachen auf Anfrage.",
 "ue_foto": "Inklusive: Umwandlung von bis zu 20 Schwarz-Weiß-Fotos aus Ihrem Buch in eine farbige Darstellung.",
 "w_aus": "Auch auf",
-"w_aus_les": "Leseprobe"
+"w_aus_les": "Leseprobe",
+"w_ueb": "Übersetzung",
+"w_ueb_von": "Übersetzung von „{t}“"
 },
 "en": {
 "n_heute": "Today",
@@ -2054,7 +2056,9 @@
 "ue_pr_n": "Professional translation into the standard languages. Longer books and other languages on request.",
 "ue_foto": "Included: colourisation of up to 20 black-and-white photos from your book.",
 "w_aus": "Also in",
-"w_aus_les": "Sample"
+"w_aus_les": "Sample",
+"w_ueb": "Translation",
+"w_ueb_von": "translation of “{t}”"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3084,7 +3088,9 @@
 "ue_pr_n": "Traduzione professionale nelle lingue standard. Libri più lunghi e altre lingue su richiesta.",
 "ue_foto": "Incluso: colorazione di fino a 20 foto in bianco e nero del tuo libro.",
 "w_aus": "Anche in",
-"w_aus_les": "Estratto"
+"w_aus_les": "Estratto",
+"w_ueb": "Traduzione",
+"w_ueb_von": "traduzione di «{t}»"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4114,7 +4120,9 @@
 "ue_pr_n": "Traduction professionnelle dans les langues standard. Livres plus longs et autres langues sur demande.",
 "ue_foto": "Inclus : mise en couleur de jusqu’à 20 photos en noir et blanc de votre livre.",
 "w_aus": "Aussi en",
-"w_aus_les": "Extrait"
+"w_aus_les": "Extrait",
+"w_ueb": "Traduction",
+"w_ueb_von": "traduction de « {t} »"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5144,7 +5152,9 @@
 "ue_pr_n": "Traducción profesional a los idiomas estándar. Libros más largos y otros idiomas, bajo consulta.",
 "ue_foto": "Incluido: coloreado de hasta 20 fotos en blanco y negro de tu libro.",
 "w_aus": "También en",
-"w_aus_les": "Fragmento"
+"w_aus_les": "Fragmento",
+"w_ueb": "Traducción",
+"w_ueb_von": "traducción de «{t}»"
 },
 "da": {
 "n_heute": "I dag",
@@ -6174,7 +6184,9 @@
 "ue_pr_n": "Professionel oversættelse til standardsprogene. Længere bøger og andre sprog efter aftale.",
 "ue_foto": "Inklusive: farvelægning af op til 20 sort-hvide fotos fra din bog.",
 "w_aus": "Også på",
-"w_aus_les": "Læseprøve"
+"w_aus_les": "Læseprøve",
+"w_ueb": "Oversættelse",
+"w_ueb_von": "oversættelse af »{t}«"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7204,7 +7216,9 @@
 "ue_pr_n": "Professionell översättning till standardspråken. Längre böcker och andra språk på förfrågan.",
 "ue_foto": "Ingår: färgläggning av upp till 20 svartvita foton i din bok.",
 "w_aus": "Även på",
-"w_aus_les": "Läsprov"
+"w_aus_les": "Läsprov",
+"w_ueb": "Översättning",
+"w_ueb_von": "översättning av ”{t}”"
 },
 "no": {
 "n_heute": "I dag",
@@ -8234,6 +8248,8 @@
 "ue_pr_n": "Profesjonell oversettelse til standardspråkene. Lengre bøker og andre språk etter avtale.",
 "ue_foto": "Inkludert: fargelegging av opptil 20 svart-hvitt-bilder fra boken din.",
 "w_aus": "Også på",
-"w_aus_les": "Leseprøve"
+"w_aus_les": "Leseprøve",
+"w_ueb": "Oversettelse",
+"w_ueb_von": "oversettelse av «{t}»"
 }
 }
