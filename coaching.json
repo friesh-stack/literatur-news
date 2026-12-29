@@ -1,5 +1,15 @@
 {
   "_hinweis": "Bild = Dateiname im Repo (z. B. coach-claudia.jpg, Hochformat 9:16) oder https-Link. youtube = Video-Link (youtu.be/… oder youtube.com/watch?v=…). Leer lassen, solange nichts da ist.",
-  "avatar":  { "bild": "", "youtube": "" },
-  "claudia": { "bild": "", "youtube": "" }
+  "avatar": {
+    "bild": "",
+    "youtube": ""
+  },
+  "claudia": {
+    "bild": "",
+    "youtube": ""
+  },
+  "alfredo": {
+    "bild": "",
+    "youtube": ""
+  }
 }
