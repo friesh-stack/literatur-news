@@ -1022,7 +1022,9 @@
 "ue_pr1": "bis 150 Seiten",
 "ue_pr2": "bis 400 Seiten",
 "ue_pr_n": "Professionelle Übersetzung in die Standardsprachen. Längere Bücher und weitere Sprachen auf Anfrage.",
-"ue_foto": "Inklusive: Umwandlung von bis zu 20 Schwarz-Weiß-Fotos aus Ihrem Buch in eine farbige Darstellung."
+"ue_foto": "Inklusive: Umwandlung von bis zu 20 Schwarz-Weiß-Fotos aus Ihrem Buch in eine farbige Darstellung.",
+"w_aus": "Auch auf",
+"w_aus_les": "Leseprobe"
 },
 "en": {
 "n_heute": "Today",
@@ -2050,7 +2052,9 @@
 "ue_pr1": "up to 150 pages",
 "ue_pr2": "up to 400 pages",
 "ue_pr_n": "Professional translation into the standard languages. Longer books and other languages on request.",
-"ue_foto": "Included: colourisation of up to 20 black-and-white photos from your book."
+"ue_foto": "Included: colourisation of up to 20 black-and-white photos from your book.",
+"w_aus": "Also in",
+"w_aus_les": "Sample"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3078,7 +3082,9 @@
 "ue_pr1": "fino a 150 pagine",
 "ue_pr2": "fino a 400 pagine",
 "ue_pr_n": "Traduzione professionale nelle lingue standard. Libri più lunghi e altre lingue su richiesta.",
-"ue_foto": "Incluso: colorazione di fino a 20 foto in bianco e nero del tuo libro."
+"ue_foto": "Incluso: colorazione di fino a 20 foto in bianco e nero del tuo libro.",
+"w_aus": "Anche in",
+"w_aus_les": "Estratto"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4106,7 +4112,9 @@
 "ue_pr1": "jusqu’à 150 pages",
 "ue_pr2": "jusqu’à 400 pages",
 "ue_pr_n": "Traduction professionnelle dans les langues standard. Livres plus longs et autres langues sur demande.",
-"ue_foto": "Inclus : mise en couleur de jusqu’à 20 photos en noir et blanc de votre livre."
+"ue_foto": "Inclus : mise en couleur de jusqu’à 20 photos en noir et blanc de votre livre.",
+"w_aus": "Aussi en",
+"w_aus_les": "Extrait"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5134,7 +5142,9 @@
 "ue_pr1": "hasta 150 páginas",
 "ue_pr2": "hasta 400 páginas",
 "ue_pr_n": "Traducción profesional a los idiomas estándar. Libros más largos y otros idiomas, bajo consulta.",
-"ue_foto": "Incluido: coloreado de hasta 20 fotos en blanco y negro de tu libro."
+"ue_foto": "Incluido: coloreado de hasta 20 fotos en blanco y negro de tu libro.",
+"w_aus": "También en",
+"w_aus_les": "Fragmento"
 },
 "da": {
 "n_heute": "I dag",
@@ -6162,7 +6172,9 @@
 "ue_pr1": "op til 150 sider",
 "ue_pr2": "op til 400 sider",
 "ue_pr_n": "Professionel oversættelse til standardsprogene. Længere bøger og andre sprog efter aftale.",
-"ue_foto": "Inklusive: farvelægning af op til 20 sort-hvide fotos fra din bog."
+"ue_foto": "Inklusive: farvelægning af op til 20 sort-hvide fotos fra din bog.",
+"w_aus": "Også på",
+"w_aus_les": "Læseprøve"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7190,7 +7202,9 @@
 "ue_pr1": "upp till 150 sidor",
 "ue_pr2": "upp till 400 sidor",
 "ue_pr_n": "Professionell översättning till standardspråken. Längre böcker och andra språk på förfrågan.",
-"ue_foto": "Ingår: färgläggning av upp till 20 svartvita foton i din bok."
+"ue_foto": "Ingår: färgläggning av upp till 20 svartvita foton i din bok.",
+"w_aus": "Även på",
+"w_aus_les": "Läsprov"
 },
 "no": {
 "n_heute": "I dag",
@@ -8218,6 +8232,8 @@
 "ue_pr1": "opptil 150 sider",
 "ue_pr2": "opptil 400 sider",
 "ue_pr_n": "Profesjonell oversettelse til standardspråkene. Lengre bøker og andre språk etter avtale.",
-"ue_foto": "Inkludert: fargelegging av opptil 20 svart-hvitt-bilder fra boken din."
+"ue_foto": "Inkludert: fargelegging av opptil 20 svart-hvitt-bilder fra boken din.",
+"w_aus": "Også på",
+"w_aus_les": "Leseprøve"
 }
 }
