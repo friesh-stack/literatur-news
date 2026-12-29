@@ -47,7 +47,13 @@
       "monate": 3,
       "url": "",
       "tb": "19,99 €"
-     }
+     },
+     "bilder": [
+      {
+       "bild": "https://eu-b2r.com/bilder/strand-lesen.jpg",
+       "text": "Der Strand von Thiessow – Schauplatz des ersten Kapitels"
+      }
+     ]
     },
     {
      "titel": "Inselgeschichten am Kamin",

@@ -99,6 +99,7 @@ function bereinigen(x, slug, basis) {
       seiten: S(w.seiten, 10), verlag: S(w.verlag, 120), isbn: S(w.isbn, 20), cover: bild(w.cover), text: S(w.text, 900),
       beschreibung: S(w.beschreibung, 4000), satz: S(w.satz, 300), leseprobe: S(w.leseprobe, 12000),
       shops: (Array.isArray(w.shops) ? w.shops : []).slice(0, 6).map(s => ({ name: S(s.name, 60), url: U(s.url) })).filter(s => s.url),
+      bilder: (Array.isArray(w.bilder) ? w.bilder : []).slice(0, 8).map(g => ({ bild: bild(g && g.bild), text: S(g && g.text, 240) })).filter(g => g.bild),
       ebook: { preis: S(w.ebook && w.ebook.preis, 20), url: U(w.ebook && w.ebook.url), formate: S(w.ebook && w.ebook.formate, 40) },
       webbuch: w.webbuch && typeof w.webbuch === "object" ? { preis: S(w.webbuch.preis, 20), monate: Math.max(1, Math.min(24, parseInt(w.webbuch.monate, 10) || 3)), url: U(w.webbuch.url), tb: S(w.webbuch.tb, 20) } : null,
     })).filter(w => w.titel),

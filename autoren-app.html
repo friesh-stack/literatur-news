@@ -223,6 +223,14 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
     <div class="acts"><img id="wCovPrev" alt="" hidden style="width:72px;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 20px -10px #0008"><label class="btn"><input type="file" accept="image/*" data-up="cover" hidden>📷 <span data-i18n="aa_up_cover">Upload cover</span></label></div>
     <p class="msg" data-upmsg="cover" role="status"></p>
     <div class="manu" style="margin:14px 0;padding:12px 14px;border:1px dashed var(--line,#cfc8b8);border-radius:12px">
+      <b>📸 <span data-i18n="aa_bb_h">Photos of the book</span></b>
+      <p class="small muted" style="margin:4px 0 8px"><span data-i18n="aa_bb_p">Upload photos of the book – front and back cover, open pages, illustrations or places from the story – and write a short text for each. They appear on this book’s page. Up to 8 photos.</span></p>
+      <input type="hidden" data-w="bilder">
+      <div class="acts"><label class="btn"><input type="file" accept="image/*" multiple id="bbUp" hidden>📷 <span data-i18n="aa_gal_btn">Upload photos</span></label></div>
+      <p class="msg" id="bbMsg" role="status"></p>
+      <div id="bbList" class="gall"></div>
+    </div>
+    <div class="manu" style="margin:14px 0;padding:12px 14px;border:1px dashed var(--line,#cfc8b8);border-radius:12px">
       <b>📄 <span data-i18n="aa_mn_h">Manuscript for web book and e-book</span></b>
       <p class="small muted" style="margin:4px 0 8px"><span data-i18n="aa_mn_hint">PDF, Word, EPUB, ODT, RTF or TXT, up to 20 MB. For the editors only – not public. We turn it into your web book or e-book.</span></p>
       <input type="hidden" data-w="manu">
@@ -446,7 +454,7 @@ function renderWerke(){
   $("#wDl").innerHTML=D.werke.map(w=>`<option value="${esc(w.titel)}">`).join("");
 }
 function editWerk(i){wIdx=i;const w=i>=0?D.werke[i]:{};$("#wEdit").hidden=false;$("#wEditH").textContent=i>=0?(w.titel||""):t("aa_w_new");
-  $$("[data-w]").forEach(el=>{if(el.type==="checkbox")el.checked=!!w[el.dataset.w];else el.value=w[el.dataset.w]||""});covPrev();manuRender();$("#wManuMsg").textContent="";$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+  $$("[data-w]").forEach(el=>{if(el.type==="checkbox")el.checked=!!w[el.dataset.w];else el.value=w[el.dataset.w]||""});covPrev();bbRender();$("#bbMsg").textContent="";manuRender();$("#wManuMsg").textContent="";$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
 $("#wList").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(b)editWerk(+b.dataset.wi)});
 $("#wNew").addEventListener("click",()=>editWerk(-1));
 $("#wCancel").addEventListener("click",()=>{$("#wEdit").hidden=true});
@@ -505,7 +513,18 @@ $("#galList").addEventListener("click",async e=>{const l=galGet(),mv=e.target.cl
   if(mv){const i=+mv.dataset.galmv,j=i+(+mv.dataset.d);if(j<0||j>=l.length)return;[l[i],l[j]]=[l[j],l[i]];save(true);galRender()}
   if(dl){if(dl.dataset.c!=="1"){dl.dataset.c="1";dl.textContent=t("aa_del_sure");setTimeout(()=>{if(dl.isConnected){dl.dataset.c="";dl.textContent=t("aa_del")}},4000);return}
     const g=l.splice(+dl.dataset.galdel,1)[0];if(g&&/^lokal:/.test(g.bild)&&D.offen)delete D.offen[g.bild.slice(6)];save(true);galRender()}});
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:/^lokal:/.test(p.foto||"")?"":(p.foto||""),galerie:galGet().filter(g=>g.bild&&!/^lokal:/.test(g.bild)).map(g=>({bild:g.bild,text:g.text||""})),ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:/^lokal:/.test(w.cover||"")?"":w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""},webbuch:w.wbAn?{preis:w.wbPreis||wbVorschlag(w.tbPreis),monate:+(w.wbMonate||3),url:w.wbUrl||"",tb:w.tbPreis||""}:null}))}}
+/* Fotos zum Buch: Liste je Werk im versteckten Feld data-w="bilder" (JSON) */
+const bbGet=()=>{try{const l=JSON.parse($("[data-w=bilder]").value||"[]");return Array.isArray(l)?l:[]}catch(e){return[]}};
+const bbSet=l=>{$("[data-w=bilder]").value=JSON.stringify(l);if(wIdx>=0){D.werke[wIdx].bilder=$("[data-w=bilder]").value;save(true)}bbRender()};
+function bbRender(){const l=bbGet();$("#bbList").innerHTML=l.map((g,i)=>`<div class="galit"><img src="${esc(galSrc(g.bild))}" alt=""><div class="galtx"><textarea data-bbtx="${i}" maxlength="240" rows="2" placeholder="${esc(t("aa_gal_text"))}">${esc(g.text||"")}</textarea><div class="galbt"><button type="button" class="btn ghost" data-bbmv="${i}" data-d="-1"${i?"":" disabled"} aria-label="hoch">↑</button><button type="button" class="btn ghost" data-bbmv="${i}" data-d="1"${i<l.length-1?"":" disabled"} aria-label="runter">↓</button><button type="button" class="btn ghost" data-bbdel="${i}">${esc(t("aa_del"))}</button></div></div></div>`).join("")}
+$("#bbUp").addEventListener("change",async e=>{const fs=[...e.target.files].filter(f=>f.type.startsWith("image/"));e.target.value="";const m=$("#bbMsg");
+  for(const f of fs){const l=bbGet();if(l.length>=8){m.textContent=t("aa_bb_max");break}m.textContent=t("aa_up_busy");
+    try{const bild=D.konto?await upload(f,1400):await lokalMerken(f,1200);l.push({bild,text:""});bbSet(l);m.textContent=D.konto?t("aa_gal_ok"):(storeOk?t("aa_up_lokal"):t("aa_up_voll"))}catch(err){m.textContent=err.code==="konto"?t("aa_ms_needacc"):t("aa_err")+" ("+err.message+")"}}});
+$("#bbList").addEventListener("input",e=>{const x=e.target.closest("[data-bbtx]");if(!x)return;const l=bbGet();l[+x.dataset.bbtx].text=x.value;$("[data-w=bilder]").value=JSON.stringify(l);if(wIdx>=0){D.werke[wIdx].bilder=$("[data-w=bilder]").value;save()}});
+$("#bbList").addEventListener("click",e=>{const l=bbGet(),mv=e.target.closest("[data-bbmv]"),dl=e.target.closest("[data-bbdel]");
+  if(mv){const i=+mv.dataset.bbmv,j=i+(+mv.dataset.d);if(j<0||j>=l.length)return;[l[i],l[j]]=[l[j],l[i]];bbSet(l)}
+  if(dl){if(dl.dataset.c!=="1"){dl.dataset.c="1";dl.textContent=t("aa_del_sure");setTimeout(()=>{if(dl.isConnected){dl.dataset.c="";dl.textContent=t("aa_del")}},4000);return}l.splice(+dl.dataset.bbdel,1);bbSet(l)}});
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:/^lokal:/.test(p.foto||"")?"":(p.foto||""),galerie:galGet().filter(g=>g.bild&&!/^lokal:/.test(g.bild)).map(g=>({bild:g.bild,text:g.text||""})),ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:/^lokal:/.test(w.cover||"")?"":w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""},bilder:(()=>{try{return JSON.parse(w.bilder||"[]").filter(g=>g.bild&&!/^lokal:/.test(g.bild)).slice(0,8).map(g=>({bild:g.bild,text:g.text||""}))}catch(e){return[]}})(),webbuch:w.wbAn?{preis:w.wbPreis||wbVorschlag(w.tbPreis),monate:+(w.wbMonate||3),url:w.wbUrl||"",tb:w.tbPreis||""}:null}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
@@ -665,7 +684,7 @@ $("#wManuList").addEventListener("click",async e=>{const b=e.target.closest("[da
 async function lokalMerken(f,maxW){const b=await shrink(f,maxW,.82),d="data:image/jpeg;base64,"+await blobB64(b),id="o"+Date.now().toString(36);D.offen=D.offen||{};D.offen[id]=d;return"lokal:"+id}
 async function offenHochladen(){if(!D.konto||!D.offen)return;const ids=Object.keys(D.offen);if(!ids.length)return;
   for(const id of ids){try{const blob=await (await fetch(D.offen[id])).blob(),url=await upload(blob,1200),ref="lokal:"+id;
-    D.werke.forEach(w=>{if(w.cover===ref)w.cover=url});galGet().forEach(g=>{if(g.bild===ref)g.bild=url});if(D.p.foto===ref){D.p.foto=url;const fk=$("[data-k=foto]");if(fk)fk.value=url}
+    D.werke.forEach(w=>{if(w.cover===ref)w.cover=url;if(w.bilder&&w.bilder.includes(ref))w.bilder=w.bilder.split(ref).join(url)});{const bf=$("[data-w=bilder]");if(bf&&bf.value.includes(ref))bf.value=bf.value.split(ref).join(url)}galGet().forEach(g=>{if(g.bild===ref)g.bild=url});if(D.p.foto===ref){D.p.foto=url;const fk=$("[data-k=foto]");if(fk)fk.value=url}
     if($("[data-w=cover]").value===ref)$("[data-w=cover]").value=url;delete D.offen[id];save(true)}catch(e){}}}
 $$("[data-up]").forEach(inp=>inp.addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const k=inp.dataset.up,m=$(`[data-upmsg="${k}"]`);m.textContent=t("aa_up_busy");
   if(!D.konto){try{const ref=await lokalMerken(f,k==="cover"?900:800);if(k==="foto"){D.p.foto=ref;$("[data-k=foto]").value=ref}else{$("[data-w=cover]").value=ref;covPrev()}save(true);m.textContent=storeOk?t("aa_up_lokal"):t("aa_up_voll")}catch(err){m.textContent=t("aa_err")}e.target.value="";return}

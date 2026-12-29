@@ -996,7 +996,15 @@
 "aa_gal_text": "Text zum Foto, z. B. „Lesung in der Stadtbücherei, März 2026“",
 "aa_gal_max": "Es passen höchstens 12 Fotos in die Galerie.",
 "aa_gal_ok": "Gespeichert – veröffentlichen Sie Ihre Seite, damit die Fotos erscheinen.",
-"ap_gal_h": "Fotos"
+"ap_gal_h": "Fotos",
+"aa_bb_h": "Fotos zum Buch",
+"aa_bb_p": "Laden Sie Fotos zum Buch hoch – Vorder- und Rückseite, aufgeschlagene Seiten, Illustrationen oder Orte aus der Handlung – und schreiben Sie zu jedem einen kurzen Text. Sie erscheinen auf der Seite dieses Buches. Bis zu 8 Fotos.",
+"aa_bb_max": "Es passen höchstens 8 Fotos zu einem Buch.",
+"ap_bb_h": "Bilder zum Buch",
+"ap_wb_k": "Web-Buch",
+"ap_wb_go": "Jetzt kaufen und lesen →",
+"ap_wb_bald": "Kauf über die Seite folgt in Kürze – so sieht ein Web-Buch aus →",
+"ap_amz": "Bei Amazon ansehen"
 },
 "en": {
 "n_heute": "Today",
@@ -1998,7 +2006,15 @@
 "aa_gal_text": "Caption, e.g. “Reading at the city library, March 2026”",
 "aa_gal_max": "The gallery holds at most 12 photos.",
 "aa_gal_ok": "Saved – publish your page so the photos appear.",
-"ap_gal_h": "Photos"
+"ap_gal_h": "Photos",
+"aa_bb_h": "Photos of the book",
+"aa_bb_p": "Upload photos of the book – front and back cover, open pages, illustrations or places from the story – and write a short text for each. They appear on this book’s page. Up to 8 photos.",
+"aa_bb_max": "A book can have at most 8 photos.",
+"ap_bb_h": "Pictures of the book",
+"ap_wb_k": "Web book",
+"ap_wb_go": "Buy and read now →",
+"ap_wb_bald": "Purchase on the page coming soon – see what a web book looks like →",
+"ap_amz": "View on Amazon"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3000,7 +3016,15 @@
 "aa_gal_text": "Didascalia, es. «Lettura in biblioteca, marzo 2026»",
 "aa_gal_max": "La galleria contiene al massimo 12 foto.",
 "aa_gal_ok": "Salvato – pubblica la pagina perché le foto compaiano.",
-"ap_gal_h": "Foto"
+"ap_gal_h": "Foto",
+"aa_bb_h": "Foto del libro",
+"aa_bb_p": "Carica foto del libro – fronte e retro, pagine aperte, illustrazioni o luoghi della storia – con un breve testo per ciascuna. Appaiono sulla pagina di questo libro. Fino a 8 foto.",
+"aa_bb_max": "Un libro può avere al massimo 8 foto.",
+"ap_bb_h": "Immagini del libro",
+"ap_wb_k": "Web-book",
+"ap_wb_go": "Acquista e leggi ora →",
+"ap_wb_bald": "Acquisto sul sito in arrivo – ecco com’è un web-book →",
+"ap_amz": "Vedi su Amazon"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4002,7 +4026,15 @@
 "aa_gal_text": "Légende, p. ex. « Lecture à la médiathèque, mars 2026 »",
 "aa_gal_max": "La galerie contient au maximum 12 photos.",
 "aa_gal_ok": "Enregistré – publiez votre page pour que les photos apparaissent.",
-"ap_gal_h": "Photos"
+"ap_gal_h": "Photos",
+"aa_bb_h": "Photos du livre",
+"aa_bb_p": "Téléversez des photos du livre – recto et verso, pages ouvertes, illustrations ou lieux de l’histoire – avec un court texte pour chacune. Elles apparaissent sur la page de ce livre. Jusqu’à 8 photos.",
+"aa_bb_max": "Un livre peut avoir au maximum 8 photos.",
+"ap_bb_h": "Images du livre",
+"ap_wb_k": "Livre web",
+"ap_wb_go": "Acheter et lire →",
+"ap_wb_bald": "Achat sur la page bientôt – voir un livre web →",
+"ap_amz": "Voir sur Amazon"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5004,7 +5036,15 @@
 "aa_gal_text": "Pie de foto, p. ej. «Lectura en la biblioteca, marzo de 2026»",
 "aa_gal_max": "La galería admite como máximo 12 fotos.",
 "aa_gal_ok": "Guardado: publica tu página para que aparezcan las fotos.",
-"ap_gal_h": "Fotos"
+"ap_gal_h": "Fotos",
+"aa_bb_h": "Fotos del libro",
+"aa_bb_p": "Sube fotos del libro –portada y contraportada, páginas abiertas, ilustraciones o lugares de la historia– con un texto breve para cada una. Aparecen en la página de este libro. Hasta 8 fotos.",
+"aa_bb_max": "Un libro puede tener como máximo 8 fotos.",
+"ap_bb_h": "Imágenes del libro",
+"ap_wb_k": "Libro web",
+"ap_wb_go": "Comprar y leer ahora →",
+"ap_wb_bald": "Compra en la página próximamente: así es un libro web →",
+"ap_amz": "Ver en Amazon"
 },
 "da": {
 "n_heute": "I dag",
@@ -6006,7 +6046,15 @@
 "aa_gal_text": "Billedtekst, f.eks. »Oplæsning på biblioteket, marts 2026«",
 "aa_gal_max": "Galleriet kan højst have 12 fotos.",
 "aa_gal_ok": "Gemt – udgiv din side, så fotoene vises.",
-"ap_gal_h": "Fotos"
+"ap_gal_h": "Fotos",
+"aa_bb_h": "Fotos af bogen",
+"aa_bb_p": "Upload fotos af bogen – for- og bagside, opslåede sider, illustrationer eller steder fra handlingen – med en kort tekst til hvert. De vises på bogens side. Op til 8 fotos.",
+"aa_bb_max": "En bog kan højst have 8 fotos.",
+"ap_bb_h": "Billeder fra bogen",
+"ap_wb_k": "Webbog",
+"ap_wb_go": "Køb og læs nu →",
+"ap_wb_bald": "Køb på siden kommer snart – sådan ser en webbog ud →",
+"ap_amz": "Se på Amazon"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7008,7 +7056,15 @@
 "aa_gal_text": "Bildtext, t.ex. ”Uppläsning på biblioteket, mars 2026”",
 "aa_gal_max": "Galleriet rymmer högst 12 foton.",
 "aa_gal_ok": "Sparat – publicera din sida så att fotona visas.",
-"ap_gal_h": "Foton"
+"ap_gal_h": "Foton",
+"aa_bb_h": "Foton av boken",
+"aa_bb_p": "Ladda upp foton av boken – fram- och baksida, uppslagna sidor, illustrationer eller platser i handlingen – med en kort text till varje. De visas på bokens sida. Upp till 8 foton.",
+"aa_bb_max": "En bok kan ha högst 8 foton.",
+"ap_bb_h": "Bilder från boken",
+"ap_wb_k": "Webbbok",
+"ap_wb_go": "Köp och läs nu →",
+"ap_wb_bald": "Köp på sidan kommer snart – så ser en webbbok ut →",
+"ap_amz": "Se på Amazon"
 },
 "no": {
 "n_heute": "I dag",
@@ -8010,6 +8066,14 @@
 "aa_gal_text": "Bildetekst, f.eks. «Opplesning på biblioteket, mars 2026»",
 "aa_gal_max": "Galleriet har plass til høyst 12 bilder.",
 "aa_gal_ok": "Lagret – publiser siden din så bildene vises.",
-"ap_gal_h": "Bilder"
+"ap_gal_h": "Bilder",
+"aa_bb_h": "Bilder av boken",
+"aa_bb_p": "Last opp bilder av boken – for- og bakside, oppslåtte sider, illustrasjoner eller steder fra handlingen – med en kort tekst til hvert. De vises på bokens side. Opptil 8 bilder.",
+"aa_bb_max": "En bok kan ha høyst 8 bilder.",
+"ap_bb_h": "Bilder fra boken",
+"ap_wb_k": "Nettbok",
+"ap_wb_go": "Kjøp og les nå →",
+"ap_wb_bald": "Kjøp på siden kommer snart – slik ser en nettbok ut →",
+"ap_amz": "Se på Amazon"
 }
 }
