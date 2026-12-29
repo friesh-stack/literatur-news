@@ -219,7 +219,11 @@ dialog.bd::backdrop{background:#0b2420b3}
 .banner{margin:0 0 24px;border-radius:14px;overflow:hidden;position:relative;background:var(--brand)}
 .banner img{display:block;width:100%;height:clamp(220px,38vw,440px);object-fit:cover}
 .banner svg.strand{display:block;width:100%}
-@media (prefers-reduced-motion:reduce){.strand .wasser{filter:none}}
+/* Zoom abwechselnd auf beide Frauen – als CSS-Transform, läuft auch auf Android flüssig */
+.banner svg.strand{transform-origin:0 0;will-change:transform;animation:strandzoom 18s ease-in-out infinite}
+@keyframes strandzoom{0%,50%,100%{transform:none}25%{transform:translate(-5.6%,-8.4%) scale(1.2)}75%{transform:translate(-15.2%,-8.4%) scale(1.2)}}
+@media (max-width:700px){@keyframes strandzoom{0%,50%,100%{transform:none}25%{transform:translate(-7%,-10.5%) scale(1.25)}75%{transform:translate(-19%,-10.5%) scale(1.25)}}}
+@media (prefers-reduced-motion:reduce){.strand .wasser{filter:none}.banner svg.strand{animation:none}}
 .banner figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 16px;background:linear-gradient(transparent,#000000a6);color:#fff;font:600 clamp(18px,2.4vw,26px)/1.2 "Playfair Display",serif}
 .banner figcaption small{display:block;font:400 13px Inter,sans-serif;opacity:.85;margin-top:4px}
 .regionGrid .card{border-left:6px solid var(--accent)}
@@ -233,7 +237,7 @@ dialog.bd::backdrop{background:#0b2420b3}
         <filter id="weich"><feGaussianBlur stdDeviation="7"/></filter>
         <mask id="meer"><g fill="#fff" filter="url(#weich)"><polygon points="0,416 288,416 288,521 0,516"/><polygon points="505,416 622,416 622,537 505,533"/><polygon points="672,416 960,416 960,533 672,544"/><polygon points="960,416 1093,416 1093,508 960,519"/><polygon points="1372,416 1600,416 1600,597 1372,580"/></g></mask>
       </defs>
-      <g class="kb"><animateTransform attributeName="transform" type="translate" values="0 0;-80 -106;0 0;-218 -106;0 0" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" calcMode="spline" keyTimes="0;.25;.5;.75;1" dur="18s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="scale" additive="sum" values="1;1.18;1;1.18;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" calcMode="spline" keyTimes="0;.25;.5;.75;1" dur="18s" repeatCount="indefinite"/><image href="bilder/strand-lesen.jpg" width="1600" height="1200"/>
+      <g class="kb"><image href="bilder/strand-lesen.jpg" width="1600" height="1200"/>
         <g mask="url(#meer)"><image class="wasser" href="bilder/strand-lesen.jpg" width="1600" height="1200" filter="url(#welle)"/></g></g>
     </svg><figcaption><span data-i18n="reg_cap">Reading where others go on holiday</span><small><span data-i18n="reg_small">Readings and literature from your region</span></small></figcaption></figure>
     <div class="tabs scroll" id="regionTabs" role="tablist"></div>
@@ -919,6 +923,8 @@ function renderAll(){siteBrand();renderOnline();if(typeof renderTermine==="funct
   else if(!saved&&store.get("land",null)==null&&LAND_OF[LANG])land=LAND_OF[LANG];
   siteBrand();
   $("#langSel").value=LANG;applyLang();renderBest();if(nach)try{renderAll()}catch(e){}
+  // Termine, Cafés und Veranstaltungen können schon vor den Übersetzungen gezeichnet worden sein: jetzt neu zeichnen
+  try{renderTermine()}catch(e){}try{if(CAFE.orte&&CAFE.orte.length)renderCafes()}catch(e){}try{renderErleben();renderOnline()}catch(e){}try{mgZeigen()}catch(e){}
   NEWS=await loadJson("news.json",FALLBACK);if(!Array.isArray(NEWS.meldungen))NEWS.meldungen=[];
   if(land!=="alle"&&!LANDS[land])land="alle";if(!REGIONS[region])region="ruegen";
   NEWS.meldungen.sort((a,b)=>new Date(b.datum)-new Date(a.datum));

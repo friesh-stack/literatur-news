@@ -93,6 +93,7 @@ function bereinigen(x, slug, basis) {
     id: slug,
     name: S(x.name, 120), ort: S(x.ort, 120), sprache: S(x.sprache, 5), kurz: S(x.kurz, 300), bio: S(x.bio, 2500),
     web: U(x.web), foto: bild(x.foto),
+    galerie: (Array.isArray(x.galerie) ? x.galerie : []).slice(0, 12).map(g => ({ bild: bild(g && g.bild), text: S(g && g.text, 240) })).filter(g => g.bild),
     werke: (Array.isArray(x.werke) ? x.werke : []).slice(0, 30).map(w => ({
       titel: S(w.titel, 200), untertitel: S(w.untertitel, 200), status: S(w.status, 60), art: S(w.art, 60), jahr: S(w.jahr, 10),
       seiten: S(w.seiten, 10), verlag: S(w.verlag, 120), isbn: S(w.isbn, 20), cover: bild(w.cover), text: S(w.text, 900),

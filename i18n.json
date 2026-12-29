@@ -989,7 +989,14 @@
 "ap_wb_statt": "statt {p} für das Taschenbuch",
 "ap_wb_buy": "Web-Buch kaufen",
 "ap_wb_demo": "So sieht ein Web-Buch aus",
-"wb_aktion": "Aktion Web-Buch: Ihr Buch 3 Monate online lesbar – zum halben Taschenbuchpreis, z. B. 9,99 €, wenn das Taschenbuch 19,99 € kostet."
+"wb_aktion": "Aktion Web-Buch: Ihr Buch 3 Monate online lesbar – zum halben Taschenbuchpreis, z. B. 9,99 €, wenn das Taschenbuch 19,99 € kostet.",
+"aa_gal_h": "Fotos für Ihre Autorenseite",
+"aa_gal_p": "Wie bei Amazon: Laden Sie Fotos hoch – von Lesungen, Ihrem Schreibplatz, der Buchmesse oder Orten aus Ihrem Buch – und schreiben Sie zu jedem einen kurzen Text. Sie erscheinen auf Ihrer Seite als Bildergalerie. Bis zu 12 Fotos; mit ↑ ↓ legen Sie die Reihenfolge fest.",
+"aa_gal_btn": "Fotos hochladen",
+"aa_gal_text": "Text zum Foto, z. B. „Lesung in der Stadtbücherei, März 2026“",
+"aa_gal_max": "Es passen höchstens 12 Fotos in die Galerie.",
+"aa_gal_ok": "Gespeichert – veröffentlichen Sie Ihre Seite, damit die Fotos erscheinen.",
+"ap_gal_h": "Fotos"
 },
 "en": {
 "n_heute": "Today",
@@ -1984,7 +1991,14 @@
 "ap_wb_statt": "instead of {p} for the paperback",
 "ap_wb_buy": "Buy web book",
 "ap_wb_demo": "See what a web book looks like",
-"wb_aktion": "Web book offer: your book readable online for 3 months – at half the paperback price, e.g. €9.99 if the paperback costs €19.99."
+"wb_aktion": "Web book offer: your book readable online for 3 months – at half the paperback price, e.g. €9.99 if the paperback costs €19.99.",
+"aa_gal_h": "Photos for your author page",
+"aa_gal_p": "Just like on Amazon: upload photos – from readings, your writing desk, the book fair or places in your book – and write a short text for each. They appear on your page as a photo gallery. Up to 12 photos; use ↑ ↓ to set the order.",
+"aa_gal_btn": "Upload photos",
+"aa_gal_text": "Caption, e.g. “Reading at the city library, March 2026”",
+"aa_gal_max": "The gallery holds at most 12 photos.",
+"aa_gal_ok": "Saved – publish your page so the photos appear.",
+"ap_gal_h": "Photos"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2979,7 +2993,14 @@
 "ap_wb_statt": "invece di {p} per il tascabile",
 "ap_wb_buy": "Acquista web-book",
 "ap_wb_demo": "Ecco com’è un web-book",
-"wb_aktion": "Offerta web-book: il tuo libro leggibile online per 3 mesi – a metà del prezzo del tascabile, es. 9,99 € se il tascabile costa 19,99 €."
+"wb_aktion": "Offerta web-book: il tuo libro leggibile online per 3 mesi – a metà del prezzo del tascabile, es. 9,99 € se il tascabile costa 19,99 €.",
+"aa_gal_h": "Foto per la tua pagina d’autore",
+"aa_gal_p": "Come su Amazon: carica foto – di letture, del tuo scrittoio, della fiera del libro o dei luoghi del tuo libro – e scrivi un breve testo per ciascuna. Appaiono sulla tua pagina come galleria. Fino a 12 foto; con ↑ ↓ decidi l’ordine.",
+"aa_gal_btn": "Carica foto",
+"aa_gal_text": "Didascalia, es. «Lettura in biblioteca, marzo 2026»",
+"aa_gal_max": "La galleria contiene al massimo 12 foto.",
+"aa_gal_ok": "Salvato – pubblica la pagina perché le foto compaiano.",
+"ap_gal_h": "Foto"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3974,7 +3995,14 @@
 "ap_wb_statt": "au lieu de {p} pour le poche",
 "ap_wb_buy": "Acheter le livre web",
 "ap_wb_demo": "Voir à quoi ressemble un livre web",
-"wb_aktion": "Offre livre web : votre livre lisible en ligne pendant 3 mois – à moitié prix du poche, p. ex. 9,99 € si le poche coûte 19,99 €."
+"wb_aktion": "Offre livre web : votre livre lisible en ligne pendant 3 mois – à moitié prix du poche, p. ex. 9,99 € si le poche coûte 19,99 €.",
+"aa_gal_h": "Photos pour votre page d’auteur",
+"aa_gal_p": "Comme sur Amazon : téléversez des photos – de lectures, de votre bureau, du salon du livre ou des lieux de votre livre – et écrivez un court texte pour chacune. Elles apparaissent sur votre page en galerie. Jusqu’à 12 photos ; ↑ ↓ pour l’ordre.",
+"aa_gal_btn": "Téléverser des photos",
+"aa_gal_text": "Légende, p. ex. « Lecture à la médiathèque, mars 2026 »",
+"aa_gal_max": "La galerie contient au maximum 12 photos.",
+"aa_gal_ok": "Enregistré – publiez votre page pour que les photos apparaissent.",
+"ap_gal_h": "Photos"
 },
 "es": {
 "n_heute": "Hoy",
@@ -4969,7 +4997,14 @@
 "ap_wb_statt": "en vez de {p} del bolsillo",
 "ap_wb_buy": "Comprar libro web",
 "ap_wb_demo": "Así es un libro web",
-"wb_aktion": "Oferta libro web: tu libro legible en línea durante 3 meses, a mitad del precio del bolsillo, p. ej. 9,99 € si el bolsillo cuesta 19,99 €."
+"wb_aktion": "Oferta libro web: tu libro legible en línea durante 3 meses, a mitad del precio del bolsillo, p. ej. 9,99 € si el bolsillo cuesta 19,99 €.",
+"aa_gal_h": "Fotos para tu página de autor",
+"aa_gal_p": "Como en Amazon: sube fotos –de lecturas, de tu escritorio, de la feria del libro o de lugares de tu libro– y escribe un texto breve para cada una. Aparecen en tu página como galería. Hasta 12 fotos; con ↑ ↓ eliges el orden.",
+"aa_gal_btn": "Subir fotos",
+"aa_gal_text": "Pie de foto, p. ej. «Lectura en la biblioteca, marzo de 2026»",
+"aa_gal_max": "La galería admite como máximo 12 fotos.",
+"aa_gal_ok": "Guardado: publica tu página para que aparezcan las fotos.",
+"ap_gal_h": "Fotos"
 },
 "da": {
 "n_heute": "I dag",
@@ -5964,7 +5999,14 @@
 "ap_wb_statt": "i stedet for {p} for paperbacken",
 "ap_wb_buy": "Køb webbog",
 "ap_wb_demo": "Sådan ser en webbog ud",
-"wb_aktion": "Tilbud webbog: Din bog kan læses online i 3 måneder – til halv paperbackpris, f.eks. 9,99 €, hvis paperbacken koster 19,99 €."
+"wb_aktion": "Tilbud webbog: Din bog kan læses online i 3 måneder – til halv paperbackpris, f.eks. 9,99 €, hvis paperbacken koster 19,99 €.",
+"aa_gal_h": "Fotos til din forfatterside",
+"aa_gal_p": "Ligesom på Amazon: Upload fotos – fra oplæsninger, dit skrivebord, bogmessen eller steder fra din bog – og skriv en kort tekst til hvert. De vises på din side som galleri. Op til 12 fotos; med ↑ ↓ vælger du rækkefølgen.",
+"aa_gal_btn": "Upload fotos",
+"aa_gal_text": "Billedtekst, f.eks. »Oplæsning på biblioteket, marts 2026«",
+"aa_gal_max": "Galleriet kan højst have 12 fotos.",
+"aa_gal_ok": "Gemt – udgiv din side, så fotoene vises.",
+"ap_gal_h": "Fotos"
 },
 "sv": {
 "n_heute": "I dag",
@@ -6959,7 +7001,14 @@
 "ap_wb_statt": "i stället för {p} för pocketboken",
 "ap_wb_buy": "Köp webbbok",
 "ap_wb_demo": "Så ser en webbbok ut",
-"wb_aktion": "Erbjudande webbbok: din bok kan läsas online i 3 månader – till halva pocketpriset, t.ex. 9,99 € om pocketboken kostar 19,99 €."
+"wb_aktion": "Erbjudande webbbok: din bok kan läsas online i 3 månader – till halva pocketpriset, t.ex. 9,99 € om pocketboken kostar 19,99 €.",
+"aa_gal_h": "Foton till din författarsida",
+"aa_gal_p": "Precis som på Amazon: Ladda upp foton – från uppläsningar, din skrivplats, bokmässan eller platser i din bok – och skriv en kort text till varje. De visas på din sida som ett galleri. Upp till 12 foton; med ↑ ↓ väljer du ordningen.",
+"aa_gal_btn": "Ladda upp foton",
+"aa_gal_text": "Bildtext, t.ex. ”Uppläsning på biblioteket, mars 2026”",
+"aa_gal_max": "Galleriet rymmer högst 12 foton.",
+"aa_gal_ok": "Sparat – publicera din sida så att fotona visas.",
+"ap_gal_h": "Foton"
 },
 "no": {
 "n_heute": "I dag",
@@ -7954,6 +8003,13 @@
 "ap_wb_statt": "i stedet for {p} for pocketboken",
 "ap_wb_buy": "Kjøp nettbok",
 "ap_wb_demo": "Slik ser en nettbok ut",
-"wb_aktion": "Tilbud nettbok: Boken din kan leses på nett i 3 måneder – til halv pocketpris, f.eks. 9,99 € hvis pocketboken koster 19,99 €."
+"wb_aktion": "Tilbud nettbok: Boken din kan leses på nett i 3 måneder – til halv pocketpris, f.eks. 9,99 € hvis pocketboken koster 19,99 €.",
+"aa_gal_h": "Bilder til forfattersiden din",
+"aa_gal_p": "Akkurat som på Amazon: Last opp bilder – fra opplesninger, skrivepulten din, bokmessen eller steder i boken – og skriv en kort tekst til hvert. De vises på siden din som et galleri. Opptil 12 bilder; med ↑ ↓ velger du rekkefølgen.",
+"aa_gal_btn": "Last opp bilder",
+"aa_gal_text": "Bildetekst, f.eks. «Opplesning på biblioteket, mars 2026»",
+"aa_gal_max": "Galleriet har plass til høyst 12 bilder.",
+"aa_gal_ok": "Lagret – publiser siden din så bildene vises.",
+"ap_gal_h": "Bilder"
 }
 }

@@ -81,7 +81,17 @@
      }
     }
    ],
-   "ki": true
+   "ki": true,
+   "galerie": [
+    {
+     "bild": "https://eu-b2r.com/bilder/strand-lesen.jpg",
+     "text": "Lesen am Strand von Thiessow – hier entstand die Idee zum Roman"
+    },
+    {
+     "bild": "https://eu-b2r.com/bilder/bibliothek-1000.jpg",
+     "text": "Lesung in der Stadtbücherei"
+    }
+   ]
   }
  ]
 }

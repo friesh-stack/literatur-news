@@ -70,6 +70,8 @@ dialog{border:none;border-radius:14px;padding:22px;max-width:440px;background:va
 .beis{display:grid;gap:14px}.bei .btxt{margin:0 0 .8em;font:17px/1.7 Georgia,serif}.bimg{width:100%;max-height:520px;object-fit:contain;border-radius:10px;background:var(--paper);margin-bottom:10px}
 footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px}footer a{color:#f3f1ea}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.agrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:14px}.agrid figure{margin:0}.agbtn{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.agrid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;display:block}.agrid figcaption{font-size:14px;margin-top:6px;opacity:.85}
+.aglb{position:fixed;inset:0;z-index:99;background:#000d;display:grid;place-items:center;padding:16px;cursor:zoom-out}.aglb figure{margin:0;max-width:min(1100px,100%)}.aglb img{max-width:100%;max-height:82vh;border-radius:10px;display:block;margin:auto}.aglb figcaption{color:#fff;text-align:center;margin-top:10px}
 </style>
 <style>.flg{height:.85em;width:auto;vertical-align:-.08em;border-radius:2px;box-shadow:0 0 0 1px #0002}</style>
 <style>.st-acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.st-acts .btn{cursor:pointer}</style>
@@ -115,10 +117,14 @@ function list(){
   $("#out").innerHTML=(a.length?`<div class="grid">${a.map(x=>{const b=(x.werke||[])[0]||{titel:x.name};return `<a class="card" href="autor.html?id=${encodeURIComponent(x.id)}">${cover(b,x.name,true)}<div><span class="muted small">${esc(x.ort||"")}</span><h3>${esc(x.name)}</h3><span>${esc(x.kurz||"")}</span><div class="small muted" style="margin-top:6px">${esc(t("ap_works",{n:(x.werke||[]).length}))}</div></div></a>`}).join("")}</div>`:`<div class="empty">${esc(t("ap_none"))}</div>`)+cta();
 }
 function cta(){return `<div class="cta" style="margin-top:36px"><h2>${esc(t("ap_cta_h"))}</h2><p>${esc(t("ap_cta_p"))}</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn gold" href="autoren-app.html">${esc(t("of_a_go"))}</a><a class="btn ghost" href="./#angebot">${esc(t("ap_cta_go"))}</a></div></div>`}
+/* Fotogalerie der Autorin / des Autors mit Bildunterschriften; Tippen vergrößert */
+function galerie(x){const g=(x.galerie||[]).filter(i=>safeUrl(i.bild));if(!g.length)return "";
+  return `<section class="sec agal" style="margin-top:36px"><h2>${esc(t("ap_gal_h"))}</h2><div class="agrid">${g.map(i=>`<figure><button type="button" class="agbtn" data-gross="${esc(i.bild)}" data-cap="${esc(i.text||"")}"><img src="${esc(i.bild)}" alt="${esc(i.text||x.name)}" loading="lazy"></button>${i.text?`<figcaption>${esc(i.text)}</figcaption>`:""}</figure>`).join("")}</div></section>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-gross]");if(b){const o=document.createElement("div");o.className="aglb";o.innerHTML=`<figure><img src="${esc(b.dataset.gross)}" alt=""><figcaption>${esc(b.dataset.cap)}</figcaption></figure>`;o.addEventListener("click",()=>o.remove());document.body.append(o);return}});
 function one(x,wi){
   const ws=x.werke||[],b=ws[wi]||ws[0];
   $("#sample").hidden=!(x.beispiel||(DATA.beispiel&&!x.live));$("#sample").textContent=t("ap_sample");
-  if(!b){document.title=x.name+" – Literarisches Trio";$("#hName").textContent=x.name;$("#hText").textContent=x.kurz||"";$("#hMeta").textContent=x.ort||"";$("#out").innerHTML=`<section class="sec"><h2>${esc(t("ap_about"))}</h2>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p>${esc(x.bio||"")}</p></section>`+extras(x)+cta()+meldenLink(x);bindExtras(x);return}
+  if(!b){document.title=x.name+" – Literarisches Trio";$("#hName").textContent=x.name;$("#hText").textContent=x.kurz||"";$("#hMeta").textContent=x.ort||"";$("#out").innerHTML=`<section class="sec"><h2>${esc(t("ap_about"))}</h2>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p>${esc(x.bio||"")}</p></section>`+galerie(x)+extras(x)+cta()+meldenLink(x);bindExtras(x);return}
   document.title=b.titel+" – "+x.name+" – Literarisches Trio";
   let anyAff=false;
   const shops=(b.shops||[]).filter(s=>safeUrl(s.url)).map(s=>{const w=Partner.wrap(s.url);if(w.aff)anyAff=true;return `<a class="btn ghost" href="${esc(w.url)}" target="_blank" rel="${w.aff?"sponsored noopener":"noopener"}">${esc(s.name||"Shop")}${w.aff?" *":""}</a>`}).join("");
@@ -133,6 +139,7 @@ function one(x,wi){
   <aside class="aside">${facts.length?`<div class="box"><h3>${esc(t("ap_f_h"))}</h3><dl class="facts">${facts.map(f=>`<dt>${esc(f[0])}</dt><dd>${esc(f[1])}</dd>`).join("")}</dl></div>`:""}
   <div class="box" id="ueber"><h3>${esc(t("ap_about"))}</h3>${safeUrl(x.foto)?`<img class="afoto" src="${esc(x.foto)}" alt="${esc(x.name)}">`:""}<p style="margin:0 0 10px">${esc(x.bio||x.kurz||"")}</p>${safeUrl(x.web)?`<a href="${esc(x.web)}" target="_blank" rel="noopener">${esc(x.web.replace(/^https:\/\//,""))}</a>`:""}${x.ki?`<p class="ki">✨ ${esc(t("ap_ki"))}</p>`:""}</div></aside></div>
   ${others.length?`<section class="sec" style="margin-top:36px"><h2>${esc(t("ap_more"))}</h2><div class="more">${others.map(([w,i])=>`<a class="card" href="autor.html?id=${encodeURIComponent(x.id)}&w=${i}">${cover(w,x.name,true)}<div>${w.art?`<span class="tag">${esc(w.art)}</span>`:""}<h3>${esc(w.titel)}</h3><span class="small">${esc(w.status||w.jahr||"")}</span></div></a>`).join("")}</div></section>`:""}
+  ${galerie(x)}
   ${extras(x)}
   ${cta()}${meldenLink(x)}`;
   bindExtras(x);
