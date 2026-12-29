@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-29",
  "hinweis": "Lesungen und Literaturrunden in Cafés. typ: lesung = Autorenlesungen, runde = Lesekreis, Buchclub oder Lesetreff. termine = feste Daten; regel = wiederkehrend (n = n-ter Wochentag im Monat, wd = Wochentag 0 So … 6 Sa); rhythmus = Text, wenn kein Datum bekannt ist. lat/lon füllt scripts/cafes_geo.py aus 'geo'.",
  "orte": [
   {
@@ -35,7 +35,13 @@
     "de": "Lesereihe „Berliner Literatur im Romanischen Café“ mit Lesung und Gespräch am Ort des legendären Künstlercafés; Eintritt frei, Anmeldung über die Website.",
     "en": "Reading series “Berlin Literature at the Romanisches Café” with readings and talks where the legendary artists’ café stood; free entry, register online."
    },
-   "termine": [],
+   "termine": [
+    {
+     "datum": "2027-01-03",
+     "zeit": null,
+     "titel": "1927 – Das Jahr im Romanischen Café (Führung und Lesung)"
+    }
+   ],
    "link": "https://romanisches-cafe.berlin",
    "quelle": "berlin.de (Bezirksamt Charlottenburg-Wilmersdorf), visitberlin.de",
    "osm": "Die Stachelschweine, 9-12, Tauentzienstraße, City West, Charlottenburg, Charlottenburg-Wilmersdorf, Berlin, 10789, Deutschland"
@@ -73,7 +79,18 @@
     "de": "Das Café ist immer wieder Gastgeber von Lesungen; das Literaturhaus veranstaltet rund 150 Lesungen und Gespräche im Jahr.",
     "en": "The café regularly hosts readings; the Literaturhaus holds about 150 readings and talks a year."
    },
-   "termine": [],
+   "termine": [
+    {
+     "datum": "2027-01-20",
+     "zeit": "19:30",
+     "titel": "Lesung: Cécil Ludwig Röski & Simon Urban"
+    },
+    {
+     "datum": "2027-01-26",
+     "zeit": "19:30",
+     "titel": "Lesung: Ulrike Sterblich & Tomer Dotan-Dreyfus"
+    }
+   ],
    "link": "https://www.literaturhaus-hamburg.de",
    "quelle": "hamburg-tourism.de, literaturhaus-hamburg.de",
    "osm": "38, Schwanenwik, Uhlenhorst, Hamburg-Nord, Hamburg, 22087, Deutschland"
@@ -204,6 +221,24 @@
    "osm": "30, Tivoligasse, Obermeidling, Katastralgemeinde Meidling, Meidling, Wien, 1120, Österreich"
   },
   {
+   "id": "cafe-museum-wien",
+   "name": "Café Museum – „Literatur im Café Museum“",
+   "stadt": "Wien",
+   "land": "AT",
+   "adresse": "Operngasse 7, 1010 Wien",
+   "geo": "Café Museum, Operngasse 7, 1010 Wien",
+   "lat": null,
+   "lon": null,
+   "typ": "lesung",
+   "rhythmus": {
+    "de": "Traditionscafé an der Oper mit der Lesereihe „Literatur im Café Museum“: mehrmals im Jahr Autorinnen und Autoren, meist um 18 Uhr.",
+    "en": "Traditional café near the Opera with the reading series “Literature at Café Museum”: authors several times a year, usually at 6 pm."
+   },
+   "termine": [],
+   "link": "https://www.cafemuseum.at/en/events-readings/readings/lesungen-detail/138/manfred-baumann.html",
+   "quelle": "cafemuseum.at (Lesungen Juli–Oktober 2026)"
+  },
+  {
    "id": "le-murate-firenze",
    "name": "Caffè Letterario Le Murate",
    "stadt": "Firenze",
@@ -326,6 +361,11 @@
    "termine": [
     {
      "datum": "2027-01-17",
+     "zeit": "10:00",
+     "titel": "Silent Book Club"
+    },
+    {
+     "datum": "2027-02-14",
      "zeit": "10:00",
      "titel": "Silent Book Club"
     }

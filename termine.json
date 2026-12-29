@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-29",
  "hinweis": "Große Buchmessen, Literaturfestivals und Aktionstage. status: bestaetigt = offizielles Datum; voraussichtlich = Monat aus dem jährlichen Rhythmus, Termin noch nicht veröffentlicht.",
  "termine": [
   {
@@ -251,6 +251,34 @@
    "quelle": "parisjetaime.com"
   },
   {
+   "id": "quaisdupolar-2027",
+   "name": "Quais du Polar",
+   "land": "FR",
+   "stadt": "Lyon",
+   "lat": 45.764,
+   "lon": 4.8357,
+   "art": "festival",
+   "von": "2027-04-02",
+   "bis": "2027-04-04",
+   "status": "bestaetigt",
+   "link": "https://quaisdupolar.com",
+   "quelle": "quaisdupolar.com (23. Ausgabe)"
+  },
+  {
+   "id": "etonnants-voyageurs-2027",
+   "name": "Étonnants Voyageurs",
+   "land": "FR",
+   "stadt": "Saint-Malo",
+   "lat": 48.6525,
+   "lon": -2.0185,
+   "art": "festival",
+   "von": "2027-05-15",
+   "bis": "2027-05-17",
+   "status": "bestaetigt",
+   "link": "https://www.etonnants-voyageurs.com",
+   "quelle": "Livres Hebdo (Agenda 2027), jds.fr"
+  },
+  {
    "id": "flm-2027",
    "name": "Feria del Libro de Madrid",
    "land": "ES",
@@ -372,6 +400,20 @@
    "status": "bestaetigt",
    "link": "https://www.cheltenhamfestivals.org/literature",
    "quelle": "cheltenhamfestivals.org"
+  },
+  {
+   "id": "salondulivre-geneve-2027",
+   "name": "Salon du livre de Genève",
+   "land": "CH",
+   "stadt": "Genève",
+   "lat": 46.234,
+   "lon": 6.1188,
+   "art": "messe",
+   "von": "2027-02-24",
+   "bis": "2027-02-28",
+   "status": "bestaetigt",
+   "link": "https://www.salondulivre.ch",
+   "quelle": "palexpo.ch"
   },
   {
    "id": "solothurn-2027",
