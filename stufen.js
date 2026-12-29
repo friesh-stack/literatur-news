@@ -90,5 +90,5 @@
     };
     zeigen();
   }
-  window.Stufen = { render, woerter, schneiden };
+  window.Stufen = { render, woerter, schneiden, vorlesen };
 })();
