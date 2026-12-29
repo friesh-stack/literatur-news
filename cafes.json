@@ -227,8 +227,8 @@
    "land": "AT",
    "adresse": "Operngasse 7, 1010 Wien",
    "geo": "Café Museum, Operngasse 7, 1010 Wien",
-   "lat": null,
-   "lon": null,
+   "lat": 48.20141,
+   "lon": 16.36761,
    "typ": "lesung",
    "rhythmus": {
     "de": "Traditionscafé an der Oper mit der Lesereihe „Literatur im Café Museum“: mehrmals im Jahr Autorinnen und Autoren, meist um 18 Uhr.",
@@ -236,7 +236,8 @@
    },
    "termine": [],
    "link": "https://www.cafemuseum.at/en/events-readings/readings/lesungen-detail/138/manfred-baumann.html",
-   "quelle": "cafemuseum.at (Lesungen Juli–Oktober 2026)"
+   "quelle": "cafemuseum.at (Lesungen Juli–Oktober 2026)",
+   "osm": "Café Museum, 7, Operngasse, Katastralgemeinde Innere Stadt, Innere Stadt, Wien, 1010, Österreich"
   },
   {
    "id": "le-murate-firenze",
