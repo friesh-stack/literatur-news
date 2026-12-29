@@ -28,7 +28,7 @@ def main():
     top.sort(key=lambda b: (b.get("liste", ""), b.get("platz", 99)))
     besch = "".join(f"<p><b>{b['platz']}. {escape(b['titel'])}</b> – {escape(b['autor'])}<br>{escape((b.get('kurz') or {}).get('de', ''))}</p>" for b in top)
     montag = (jetzt - timedelta(days=jetzt.weekday())).replace(hour=6, minute=0, second=0, microsecond=0)
-    items.append(("Lesezeichen-Wochenbrief KW %d/%d" % (kw[1], kw[0]), SEITE + "wochenbrief.html", besch, montag, "wochenbrief-%d-%02d" % (kw[0], kw[1])))
+    items.append(("Trio-Wochenbrief KW %d/%d" % (kw[1], kw[0]), SEITE + "wochenbrief.html", besch, montag, "wochenbrief-%d-%02d" % (kw[0], kw[1])))
     grenze = jetzt - timedelta(days=7)
     for n in news:
         try:
@@ -40,8 +40,8 @@ def main():
         items.append((n["titel"], n["link"], escape(n.get("quelle", "")), d, n["link"]))
     items = items[:1] + sorted(items[1:], key=lambda x: x[3], reverse=True)[:40]
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0"><channel>',
-           "<title>Lesezeichen – Literatur-News</title>", f"<link>{SEITE}</link>",
-           "<description>Literatur-News aus Europa und der Wochenbrief von Lesezeichen</description>",
+           "<title>Literarisches Trio – Literatur-News</title>", f"<link>{SEITE}</link>",
+           "<description>Literatur-News aus Europa und der Wochenbrief vom Literarischen Trio</description>",
            "<language>de</language>", f"<lastBuildDate>{format_datetime(jetzt)}</lastBuildDate>"]
     for titel, link, besch, d, guid in items:
         xml.append(f"<item><title>{escape(titel)}</title><link>{escape(link)}</link>"

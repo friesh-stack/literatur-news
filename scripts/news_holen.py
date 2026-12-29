@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lesezeichen: sammelt taeglich Literatur-Meldungen aus RSS-Feeds und schreibt news.json.
+"""Literarisches Trio: sammelt taeglich Literatur-Meldungen aus RSS-Feeds und schreibt news.json.
 
 Gespeichert werden nur Ueberschrift, Quelle, Datum und Link (kein Artikeltext).
 Zusaetzlich: freigegebene GitHub-Eintraege (Label 'werk-freigegeben') -> werke.json.
@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-UA = {"User-Agent": "Lesezeichen-Literaturnews/1.0 (GitHub Pages)"}
+UA = {"User-Agent": "LiterarischesTrio-Literaturnews/1.0 (GitHub Pages)"}
 
 
 def feed_url(f):

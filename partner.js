@@ -1,4 +1,4 @@
-/* Lesezeichen – Partnerlinks und Wochenbrief-Anmeldung (gemeinsam für index, autor, wochenbrief) */
+/* Literarisches Trio – Partnerlinks und Wochenbrief-Anmeldung (gemeinsam für index, autor, wochenbrief) */
 window.Partner=(()=>{
   let P=null;
   const AMZ={de:"amazon.de",en:"amazon.co.uk",it:"amazon.it",fr:"amazon.fr",es:"amazon.es",da:"amazon.de",sv:"amazon.se",no:"amazon.de"};

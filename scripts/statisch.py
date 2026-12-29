@@ -14,19 +14,19 @@ LAND = {"de": {"DE": "Deutschland", "AT": "Österreich", "CH": "der Schweiz"}, "
         "it": {"IT": "Italia"}, "fr": {"FR": "France"}, "es": {"ES": "España"}, "no": {"NO": "Norge"}}
 # Länder ohne eigene Domain: Unterseiten von eu-b2r.com (nur die Startseite, eigene Sprache und Bestsellerliste)
 UNTER = {"it": ("it", "it-IT", "IT"), "fr": ("fr", "fr-FR", "FR"), "es": ("es", "es-ES", "ES"), "no": ("no", "nb-NO", "NO")}
-UNTER_TITEL = {"it": ("Notizie letterarie e bestseller in Italia | Lesezeichen", "Ogni giorno notizie letterarie dall’Italia, la classifica dei libri più venduti con brevi riassunti, fiere del libro, festival e caffè letterari sulla mappa."),
-               "fr": ("Actualité littéraire et meilleures ventes en France | Lesezeichen", "Chaque jour l’actualité du livre en France, les meilleures ventes avec de courts résumés, salons du livre, festivals et cafés littéraires sur la carte."),
-               "es": ("Noticias literarias y libros más vendidos en España | Lesezeichen", "Cada día noticias literarias de España, la lista de los libros más vendidos con breves resúmenes, ferias del libro, festivales y cafés literarios en el mapa."),
-               "no": ("Litteraturnyheter og bestselgere i Norge | Lesezeichen", "Daglige litteraturnyheter fra Norge, bestselgerlistene med korte sammendrag, bokmesser, litteraturfestivaler og litterære kafeer på kartet.")}
+UNTER_TITEL = {"it": ("Notizie letterarie e bestseller in Italia | Literarisches Trio", "Ogni giorno notizie letterarie dall’Italia, la classifica dei libri più venduti con brevi riassunti, fiere del libro, festival e caffè letterari sulla mappa."),
+               "fr": ("Actualité littéraire et meilleures ventes en France | Literarisches Trio", "Chaque jour l’actualité du livre en France, les meilleures ventes avec de courts résumés, salons du livre, festivals et cafés littéraires sur la carte."),
+               "es": ("Noticias literarias y libros más vendidos en España | Literarisches Trio", "Cada día noticias literarias de España, la lista de los libros más vendidos con breves resúmenes, ferias del libro, festivales y cafés literarios en el mapa."),
+               "no": ("Litteraturnyheter og bestselgere i Norge | Literarisches Trio", "Daglige litteraturnyheter fra Norge, bestselgerlistene med korte sammendrag, bokmesser, litteraturfestivaler og litterære kafeer på kartet.")}
 TITEL = {
-    "eu-b2r.com": ("Book news, bestsellers and book fairs in Europe | Lesezeichen", "Daily literary news from across Europe, bestseller lists by country with summaries, dates of book fairs and literature festivals, a map of bookshops and author pages."),
-    "db2r.de": ("Literatur-News, Bestseller und Buchmessen | Lesezeichen", "Täglich Literatur-Nachrichten aus Deutschland, die Top-20-Bestseller mit Inhaltsangabe, Termine von Buchmessen und Festivals, Karte der Buchhandlungen."),
-    "at-b2r.at": ("Literatur-News und Bestseller aus Österreich | Lesezeichen", "Täglich Literatur-Nachrichten aus Österreich, die österreichische Bestsellerliste mit Inhaltsangabe, Buchmessen, Festivals und Buchhandlungen auf der Karte."),
-    "ch-b2r.ch": ("Literatur-News und Bestseller aus der Schweiz | Lesezeichen", "Täglich Literatur-Nachrichten aus der Schweiz, die Schweizer Bestsellerliste mit Inhaltsangabe, Buchmessen, Festivals und Buchhandlungen auf der Karte."),
-    "dk-b2r.dk": ("Litteraturnyheder og bestsellere i Danmark | Lesezeichen", "Daglige litteraturnyheder fra Danmark, bestsellerlister med korte resuméer, datoer for bogmesser og litteraturfestivaler samt kort over boghandlere."),
-    "se-b2r.com": ("Litteraturnyheter och topplistor i Sverige | Lesezeichen", "Dagliga litteraturnyheter från Sverige, topplistor med korta sammanfattningar, datum för bokmässor och litteraturfestivaler samt karta över bokhandlar."),
-    "uk-b2r.com": ("UK book news, bestsellers and literary festivals | Lesezeichen", "Daily literary news from the UK, the current fiction and non-fiction bestsellers with summaries, book fair and festival dates and a map of bookshops."),
-    "us-b2r.com": ("US book news, bestsellers and book fairs | Lesezeichen", "Daily literary news from the US, the current fiction and nonfiction bestsellers with summaries, book fair and festival dates and a map of bookstores.")}
+    "eu-b2r.com": ("Book news, bestsellers and book fairs in Europe | Literarisches Trio", "Daily literary news from across Europe, bestseller lists by country with summaries, dates of book fairs and literature festivals, a map of bookshops and author pages."),
+    "db2r.de": ("Literatur-News, Bestseller und Buchmessen | Literarisches Trio", "Täglich Literatur-Nachrichten aus Deutschland, die Top-20-Bestseller mit Inhaltsangabe, Termine von Buchmessen und Festivals, Karte der Buchhandlungen."),
+    "at-b2r.at": ("Literatur-News und Bestseller aus Österreich | Literarisches Trio", "Täglich Literatur-Nachrichten aus Österreich, die österreichische Bestsellerliste mit Inhaltsangabe, Buchmessen, Festivals und Buchhandlungen auf der Karte."),
+    "ch-b2r.ch": ("Literatur-News und Bestseller aus der Schweiz | Literarisches Trio", "Täglich Literatur-Nachrichten aus der Schweiz, die Schweizer Bestsellerliste mit Inhaltsangabe, Buchmessen, Festivals und Buchhandlungen auf der Karte."),
+    "dk-b2r.dk": ("Litteraturnyheder og bestsellere i Danmark | Literarisches Trio", "Daglige litteraturnyheder fra Danmark, bestsellerlister med korte resuméer, datoer for bogmesser og litteraturfestivaler samt kort over boghandlere."),
+    "se-b2r.com": ("Litteraturnyheter och topplistor i Sverige | Literarisches Trio", "Dagliga litteraturnyheter från Sverige, topplistor med korta sammanfattningar, datum för bokmässor och litteraturfestivaler samt karta över bokhandlar."),
+    "uk-b2r.com": ("UK book news, bestsellers and literary festivals | Literarisches Trio", "Daily literary news from the UK, the current fiction and non-fiction bestsellers with summaries, book fair and festival dates and a map of bookshops."),
+    "us-b2r.com": ("US book news, bestsellers and book fairs | Literarisches Trio", "Daily literary news from the US, the current fiction and nonfiction bestsellers with summaries, book fair and festival dates and a map of bookstores.")}
 SEITEN = ["index.html", "wochenbrief.html", "autor.html", "plagiat.html", "rechte-check.html", "autoren-app.html", "rechtliches.html"]
 BUECHER = {"GB": "buecher_gb.json", "US": "buecher_us.json", "AT": "buecher_at.json", "DK": "buecher_dk.json", "SE": "buecher_se.json", "CH": "buecher_ch.json",
            "IT": "buecher_it.json", "FR": "buecher_fr.json", "ES": "buecher_es.json", "NO": "buecher_no.json"}
@@ -184,7 +184,7 @@ def daten(Q, L, land, url, ev=None):
              "location": [l for l in ({"@type": "VirtualLocation", "url": seite} if on else None, {"@type": "Place", "name": e.get("cafe") or e.get("ort") or "Café", "address": e.get("adresse") or e.get("ort") or ""} if vo else None) if l],
              "isAccessibleForFree": not (e.get("preis_online") or e.get("preis_vorort")),
              "offers": {"@type": "Offer", "price": ((e.get("preis_online") if on else e.get("preis_vorort")) or 0) / 100, "priceCurrency": "EUR", "availability": "https://schema.org/InStock" if ((not e.get("plaetze") or e.get("frei")) if on else e.get("frei_vorort")) else "https://schema.org/SoldOut", "url": seite},
-             "organizer": {"@type": "Organization", "name": e.get("cafe") or "Lesezeichen", "url": S}}
+             "organizer": {"@type": "Organization", "name": e.get("cafe") or "Literarisches Trio", "url": S}}
         if e.get("beschreibung"):
             x["description"] = e["beschreibung"]
         if e.get("sprache"):
@@ -225,7 +225,7 @@ def bauen(Q, dom, ev=None):
         unter = json.load(open(os.path.join(Q, "scripts", "titel.json"), encoding="utf-8"))
         for f, d in unter.items():
             titel[f] = tuple(d[L])
-        suche.ergaenzen(tmp, dom, "Lesezeichen", thema={"de": "Literatur", "en": "Literature", "da": "Litteratur", "sv": "Litteratur"}[L], bild="bilder/bibliothek-1000.jpg", titel=titel,
+        suche.ergaenzen(tmp, dom, "Literarisches Trio", thema={"de": "Literatur", "en": "Literature", "da": "Litteratur", "sv": "Litteratur"}[L], bild="bilder/bibliothek-1000.jpg", titel=titel,
                         geschwister={f: [(a, f"https://{b}/{f}") for a, b in G] for f in SEITEN[1:-1]})
         aus = {f: open(os.path.join(tmp, f), encoding="utf-8").read() for f in SEITEN}
         aus["index.html"] = daten_setzen(aus["index.html"], daten(Q, L, land, f"https://{dom}/", online_events() if ev is None else ev))
@@ -261,7 +261,7 @@ def unterseite(Q, code, ev=None):
 def llms(Q):
     """llms.txt: Kurzbeschreibung der Seite für KI-Suchen und Sprachmodelle (llmstxt.org)"""
     B = lambda f: len(lade(Q, f, {}).get("buecher", []))
-    z = ["# Lesezeichen · books to read", "",
+    z = ["# Literarisches Trio · books to read", "",
          "> Multilingual literature portal: daily book news from European countries and international, weekly bestseller lists per country "
          "(fiction and non-fiction, each with a short summary written by the editors), dates of book fairs and literature festivals, "
          "readings and book clubs in cafés, online readings and literary circles on Zoom, author pages and works by new writers with reader comments. "

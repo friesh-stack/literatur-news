@@ -1,4 +1,4 @@
-/* Lesezeichen – Preise der Autorenseite in Landeswährung.
+/* Literarisches Trio – Preise der Autorenseite in Landeswährung.
    Auf den Länderseiten werden alle Angaben „9,99 €“ / „€9.99“ (Monat) und „99 €“ / „€99“ (Jahr)
    automatisch durch den Preis des Landes ersetzt. Preise hier pflegen. */
 (function () {

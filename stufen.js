@@ -1,4 +1,4 @@
-/* Lesezeichen – Texte in Stufen anzeigen („Weiterlesen“) und vorlesen.
+/* Literarisches Trio – Texte in Stufen anzeigen („Weiterlesen“) und vorlesen.
    Stufen.render(el, text, {stufen:[60,350], rest:{art:"frei"|"bezahlt", preis, url}, t, lang})
    - zeigt die ersten stufen[0] Wörter, dann „Weiterlesen“ bis stufen[1], dann den Rest
    - ist der Rest kostenpflichtig, führt der letzte Knopf zum Link der Autorin / des Autors

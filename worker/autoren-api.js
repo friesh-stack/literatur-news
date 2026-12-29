@@ -1,5 +1,5 @@
 /**
- * Cloudflare Worker „autoren-api" – Autorenseiten für Lesezeichen (eu-b2r.com, db2r.de)
+ * Cloudflare Worker „autoren-api" – Autorenseiten für das Literarische Trio (eu-b2r.com, db2r.de)
  *
  * Was er macht:
  *  - Autorinnen und Autoren richten in der Autoren-App ihre Seite selbst ein (Registrierung → Zugangsschlüssel).
@@ -38,7 +38,7 @@
  *  - Optional: WERKE_URL (Standard https://eu-b2r.com/werke.json).
  *
  * Eingereichte Werke (Formular „Beitrag einreichen“): landen als Einreichung, werden in admin-autoren.html freigegeben
- *  und sind danach über GET /werke auf allen Lesezeichen-Seiten sichtbar.
+ *  und sind danach über GET /werke auf allen Seiten des Literarischen Trios sichtbar.
  */
 
 const TEST_TAGE_STD = 30;
@@ -154,14 +154,14 @@ async function mail(env, an, name, betreff, absaetze, knopf) {
   if (!env.BREVO_KEY || !env.MAIL_ABSENDER || !an) return false;
   const text = absaetze.join("\n\n") + (knopf ? "\n\n" + knopf.text + ": " + knopf.url : "");
   const html = '<div style="font-family:Arial,sans-serif;font-size:16px;line-height:1.55;color:#14201d;max-width:560px">'
-    + '<div style="background:#17423b;color:#fff;padding:14px 18px;border-radius:12px 12px 0 0;font:700 18px Georgia,serif">Lesezeichen</div>'
+    + '<div style="background:#17423b;color:#fff;padding:14px 18px;border-radius:12px 12px 0 0;font:700 18px Georgia,serif">Literarisches Trio</div>'
     + '<div style="border:1px solid #dfe5e1;border-top:0;border-radius:0 0 12px 12px;padding:18px">'
     + absaetze.map(a => '<p style="margin:0 0 14px">' + esc(a).replace(/\n/g, "<br>") + "</p>").join("")
     + (knopf ? '<p><a href="' + esc(knopf.url) + '" style="display:inline-block;background:#e9a42a;color:#14201d;font-weight:700;padding:10px 16px;border-radius:999px;text-decoration:none">' + esc(knopf.text) + "</a></p>" : "")
-    + '<p style="font-size:13px;color:#56645f;margin-top:22px">Lesezeichen · Hans Fries · Im Dünenwald 4a · 18586 Ostseebad Mönchgut</p></div></div>';
+    + '<p style="font-size:13px;color:#56645f;margin-top:22px">Literarisches Trio · Hans Fries · Im Dünenwald 4a · 18586 Ostseebad Mönchgut</p></div></div>';
   const r = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST", headers: { "api-key": env.BREVO_KEY, "Content-Type": "application/json", "Accept": "application/json" },
-    body: JSON.stringify({ sender: { name: "Lesezeichen", email: env.MAIL_ABSENDER }, to: [{ email: an, name: name || an }], subject: betreff, textContent: text, htmlContent: html }),
+    body: JSON.stringify({ sender: { name: "Literarisches Trio", email: env.MAIL_ABSENDER }, to: [{ email: an, name: name || an }], subject: betreff, textContent: text, htmlContent: html }),
   }).catch(() => null);
   return !!(r && r.ok);
 }
@@ -187,7 +187,7 @@ async function mailBezahlt(env, k) {
 }
 
 /* ---------- Stripe ---------- */
-/* ---------- Lesezeichen-Profil (Mitglieder): eine Dateneingabe für alle Dienste ---------- */
+/* ---------- Trio-Profil (Mitglieder): eine Dateneingabe für alle Dienste ---------- */
 const hexSha = async t => [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, "0")).join("");
 const zufallHex = n => [...crypto.getRandomValues(new Uint8Array(n))].map(x => x.toString(16).padStart(2, "0")).join("");
 async function mitglied(req, env) {
@@ -197,7 +197,10 @@ async function mitglied(req, env) {
   const g = id && await env.AUTOREN.get("mitgl:" + id, "json");
   return g ? { ...g, id } : null;
 }
-const mgOeffentlich = g => ({ name: g.name, email: g.email, ort: g.ort, seit: g.erstellt, bestaetigt: !!g.bestaetigt });
+const MG_DIENSTE = ["einreichen", "kommentare", "lesungen", "wochenbrief", "autorenseite", "whatsapp"];
+const mgDienste = d => Array.isArray(d) ? MG_DIENSTE.filter(x => d.includes(x)) : null;
+const mgTelefon = t => { const n = String(t || "").replace(/[^\d+]/g, ""); return /^\+?\d{7,16}$/.test(n) ? n : ""; };
+const mgOeffentlich = g => ({ name: g.name, email: g.email, ort: g.ort, seit: g.erstellt, bestaetigt: !!g.bestaetigt, dienste: g.dienste || MG_DIENSTE.slice(0, 5), telefon: g.telefon || "" });
 function mgHost(req) {
   const h = (req.headers.get("Origin") || "").replace(/^https?:\/\//, "").toLowerCase().replace(/^www\./, "");
   return /^([a-z0-9-]+\.)*([a-z-]*b2r\.[a-z]{2,3})$/.test(h) ? h : "eu-b2r.com";
@@ -206,8 +209,8 @@ async function mgLink(req, env, g, id, neu) {
   const tok = zufallHex(16);
   await env.AUTOREN.put("mtok:" + tok, id, { expirationTtl: 60 * 60 * 48 });
   const url = "https://" + mgHost(req) + "/?mitglied=" + tok + "#werke";
-  return mail(env, g.email, g.name, neu ? "Bitte bestätigen Sie Ihre Anmeldung bei Lesezeichen" : "Ihr Anmeldelink für Lesezeichen",
-    ["Hallo " + g.name + ",", neu ? "schön, dass Sie bei Lesezeichen mitmachen möchten. Bitte bestätigen Sie Ihre E-Mail-Adresse mit dem Knopf unten. Danach sind alle Dienste für Sie freigeschaltet: Beiträge einreichen, kommentieren, Lesungen buchen, Wochenbrief und eigene Autorenseite." : "mit dem Knopf unten melden Sie sich auf diesem Gerät bei Lesezeichen an.", "Der Link gilt 48 Stunden. Haben Sie das nicht angefordert, können Sie diese Mail einfach löschen."],
+  return mail(env, g.email, g.name, neu ? "Bitte bestätigen Sie Ihre Anmeldung beim Literarischen Trio" : "Ihr Anmeldelink für das Literarische Trio",
+    ["Hallo " + g.name + ",", neu ? "schön, dass Sie beim Literarischen Trio mitmachen möchten. Bitte bestätigen Sie Ihre E-Mail-Adresse mit dem Knopf unten. Danach sind alle Dienste für Sie freigeschaltet: Beiträge einreichen, kommentieren, Lesungen buchen, Wochenbrief und eigene Autorenseite." : "mit dem Knopf unten melden Sie sich auf diesem Gerät beim Literarischen Trio an.", "Der Link gilt 48 Stunden. Haben Sie das nicht angefordert, können Sie diese Mail einfach löschen."],
     { text: neu ? "E-Mail bestätigen" : "Jetzt anmelden", url });
 }
 async function mgSchluessel(env, g, id) {
@@ -531,13 +534,15 @@ export default {
         if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return fehler(req, 400, "email", "E-Mail ungültig.");
         if (!ort) return fehler(req, 400, "ort", "Bitte den Wohnort angeben.");
         if (!b.ok) return fehler(req, 400, "ok", "Bitte der Speicherung zustimmen.");
+        const dienste = mgDienste(b.dienste) || MG_DIENSTE.slice(0, 5), telefon = dienste.includes("whatsapp") ? mgTelefon(b.telefon) : "";
+        if (dienste.includes("whatsapp") && !telefon) return fehler(req, 400, "telefon", "Bitte für die WhatsApp-News eine Handynummer angeben.");
         const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "mrl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
         const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
         if (n >= 6) return fehler(req, 429, "zu_oft", "Zu viele Versuche heute.");
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
         const id = (await hexSha(email)).slice(0, 20), alt = await env.AUTOREN.get("mitgl:" + id, "json");
         // bestätigte Profile werden nicht überschrieben – dann nur ein Anmeldelink
-        const g = alt && alt.bestaetigt ? alt : { ...(alt || {}), name, email, ort, sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", erstellt: (alt && alt.erstellt) || tag(), bestaetigt: false };
+        const g = alt && alt.bestaetigt ? alt : { ...(alt || {}), name, email, ort, dienste, telefon, sprache: /^(de|en|it|fr|es|da|sv|no)$/.test(b.sprache || "") ? b.sprache : "de", erstellt: (alt && alt.erstellt) || tag(), bestaetigt: false };
         if (!alt || !alt.bestaetigt) await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
         if (await mgLink(req, env, g, id, !(alt && alt.bestaetigt))) return json(req, { ok: true, mail: true }, 201);
         // ohne Mail-Versand (Brevo nicht eingerichtet) sofort freischalten, damit die Seite nutzbar bleibt
@@ -577,6 +582,12 @@ export default {
           const name = S(b.name, 80), ort = S(b.ort, 80);
           if (name.length >= 3 && /\p{L}.*\s+.*\p{L}/u.test(name)) g.name = name;
           if (ort) g.ort = ort;
+          const d = mgDienste(b.dienste);
+          if (d) {
+            const tel = "telefon" in b ? mgTelefon(b.telefon) : (g.telefon || "");
+            if (d.includes("whatsapp") && !tel) return fehler(req, 400, "telefon", "Bitte für die WhatsApp-News eine Handynummer angeben.");
+            g.dienste = d; g.telefon = d.includes("whatsapp") ? tel : "";
+          }
           await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
           return json(req, { ok: true, mitglied: mgOeffentlich(g) });
         }
@@ -1036,7 +1047,7 @@ export default {
         if (req.method === "POST" && p === "/admin/testmail") {
           const b = await req.json().catch(() => ({}));
           if (!env.BREVO_KEY || !env.MAIL_ABSENDER) return json(req, { ok: false, grund: "BREVO_KEY oder MAIL_ABSENDER fehlt" });
-          const ok = await mail(env, S(b.an, 160), "Test", "Test von Lesezeichen", ["Wenn Sie diese E-Mail lesen, funktioniert der Versand."]);
+          const ok = await mail(env, S(b.an, 160), "Test", "Test vom Literarischen Trio", ["Wenn Sie diese E-Mail lesen, funktioniert der Versand."]);
           return json(req, { ok });
         }
         if (req.method === "POST" && p === "/admin/lauf") return json(req, { ok: true, bericht: await taeglich(env) });

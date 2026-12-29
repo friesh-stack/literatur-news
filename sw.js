@@ -1,4 +1,4 @@
-/* Lesezeichen – Service Worker für die installierbare Autoren-App.
+/* Literarisches Trio – Service Worker für die installierbare Autoren-App.
    Netz zuerst, Zwischenspeicher nur als Rückfall, damit Inhalte immer aktuell sind. */
 const CACHE = "lz-app-v1";
 const SHELL = ["autoren-app.html","autoren-app.en.webmanifest","autoren-app.de.webmanifest", "i18n.json", "dienste.json", "bilder/app-192.png"];

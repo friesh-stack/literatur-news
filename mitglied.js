@@ -1,10 +1,10 @@
-/* Lesezeichen-Profil: eine Dateneingabe (Name, E-Mail, Ort) für alle Dienste.
+/* Trio-Profil: eine Dateneingabe (Name, E-Mail, Ort) für alle Dienste.
    Der Zugangsschlüssel liegt nur im Browser (localStorage) und wird als Bearer mitgeschickt. */
 window.Mitglied = (() => {
   const K = "lz_mitglied";
   let API = null, warte = null;
   const lies = () => { try { return JSON.parse(localStorage.getItem(K) || "null"); } catch (e) { return null; } };
-  const schreib = m => { try { m ? localStorage.setItem(K, JSON.stringify(m)) : localStorage.removeItem(K); } catch (e) {} document.dispatchEvent(new CustomEvent("mitglied", { detail: m })); };
+  const schreib = (m, grund) => { try { m ? localStorage.setItem(K, JSON.stringify(m)) : localStorage.removeItem(K); } catch (e) {} document.dispatchEvent(new CustomEvent("mitglied", { detail: { m, grund } })); };
   async function api() {
     if (API) return API;
     try { const r = await fetch("dienste.json", { cache: "no-cache" }); const d = await r.json(); API = String(d.autoren_api || "").replace(/\/$/, ""); } catch (e) { API = ""; }
@@ -26,7 +26,14 @@ window.Mitglied = (() => {
     return j;
   }
   const anmelden = email => rufe("/mitglied/anmelden", { method: "POST", body: JSON.stringify({ email }) });
-  async function aendern(d) { const j = await rufe("/mitglied", { method: "PUT", body: JSON.stringify(d) }); schreib({ ...get(), ...j.mitglied }); return j; }
+  async function aendern(d, grund) { const j = await rufe("/mitglied", { method: "PUT", body: JSON.stringify(d) }); schreib({ ...get(), ...j.mitglied }, grund || "aendern"); return j; }
+  /* Dienste, die im Profil angehakt sind; ältere Profile ohne Auswahl haben alles außer WhatsApp */
+  const hat = d => { const m = get(); return !!m && (!Array.isArray(m.dienste) || m.dienste.includes(d)); };
+  document.addEventListener("click", async e => {
+    const b = e.target.closest("[data-mgadd]"); if (!b) return;
+    const m = get(); if (!m) return; b.disabled = true;
+    try { await aendern({ dienste: [...new Set([...(m.dienste || ["einreichen", "kommentare", "lesungen", "wochenbrief", "autorenseite"]), b.dataset.mgadd])] }, "freischalten"); } catch (err) { b.disabled = false; }
+  });
   async function loeschen() { try { await rufe("/mitglied", { method: "DELETE" }); } finally { schreib(null); } }
   const abmelden = () => schreib(null);
   /* Bestätigungs- oder Anmeldelink: ?mitglied=<token> */
@@ -45,9 +52,10 @@ window.Mitglied = (() => {
     return warte;
   }
   /* Hinweis an Stelle eines Formulars, wenn noch keine Daten eingetragen sind */
-  function sperre(t, esc) {
+  function sperre(t, esc, dienst) {
+    if (dienst && get() && !hat(dienst)) return `<div class="mgsperre" style="padding:14px 16px;border-radius:14px;border:1px dashed currentColor"><p style="margin:0 0 10px">🔒 ${esc(t("mg_nicht"))}</p><button class="btn gold" type="button" data-mgadd="${esc(dienst)}">${esc(t("mg_frei_btn"))}</button></div>`;
     const home = /\/(it|fr|es|no)\//.test(location.pathname) ? location.pathname.match(/^\/(it|fr|es|no)\//)[0] : "./";
     return `<div class="mgsperre" style="padding:14px 16px;border-radius:14px;border:1px dashed currentColor;opacity:.95"><p style="margin:0 0 10px">🔒 ${esc(t("mg_gate"))}</p><a class="btn gold" href="${home}#werke">${esc(t("mg_gate_btn"))}</a></div>`;
   }
-  return { get, kopf, api, anlegen, anmelden, aendern, loeschen, abmelden, start, sperre };
+  return { get, hat, kopf, api, anlegen, anmelden, aendern, loeschen, abmelden, start, sperre };
 })();

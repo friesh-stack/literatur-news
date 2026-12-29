@@ -6,7 +6,7 @@ from datetime import date
 
 BASIS = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATEI = os.path.join(BASIS, "buecher.json")
-UA = {"User-Agent": "Lesezeichen-Literaturnews/1.0"}
+UA = {"User-Agent": "LiterarischesTrio-Literaturnews/1.0"}
 
 
 def norm(s):

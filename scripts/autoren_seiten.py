@@ -70,7 +70,7 @@ def kopf(x, slug):
     if buecher:
         ld["mainEntity"]["workExample"] = buecher
     lj = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-    titel = f"{name} – Bücher, Leseproben, Lesungen | Lesezeichen"
+    titel = f"{name} – Bücher, Leseproben, Lesungen | Literarisches Trio"
     return titel, "\n".join([
         f'<base href="../../">',
         f'<script>window.AUTOR_ID={json.dumps(slug)}</script>',
