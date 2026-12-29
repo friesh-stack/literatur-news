@@ -491,7 +491,17 @@ textarea{resize:vertical;min-height:120px}
 .coach ul{margin:14px 0 22px;padding:0;list-style:none;display:grid;gap:10px}
 .coach li{padding-left:28px;position:relative}
 .coach li::before{content:"";position:absolute;left:0;top:5px;width:12px;height:18px;background:var(--accent);clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
-.coach svg{width:100%;height:auto;max-height:300px}
+.cobuch{margin:0;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -24px #0006;position:relative;background:#2b211b;aspect-ratio:9/7}
+.cobuch img{width:100%;height:100%;object-fit:cover;display:block}
+.cobuch figcaption{position:absolute;right:8px;bottom:6px;font-size:11px}.cobuch figcaption a{color:#fffc;text-decoration:none;text-shadow:0 1px 2px #000}
+.copaar{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:clamp(14px,3vw,28px);margin-top:28px;justify-content:start}
+.coc h3{font-size:19px;margin:10px 0 2px}.coc p{margin:0}
+.covid{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:linear-gradient(160deg,#17423b,#0d2622);display:grid;place-items:center;color:#f3f1ea}
+.covid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.covid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.coph{font-size:64px;opacity:.55}.coki{position:absolute;top:10px;left:10px;z-index:2;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:#000a;color:#fff}
+.coplay{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);z-index:2;border:0;border-radius:999px;padding:10px 16px;font:700 15px Inter,sans-serif;background:var(--gold,#e9a42a);color:#1b1b1b;cursor:pointer;white-space:nowrap}
+.cobald{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:13px;opacity:.85}
+.coyt{grid-column:1/-1;margin:0}
 </style>
 <section class="band ki" id="ki">
   <div class="wrap">
@@ -527,16 +537,15 @@ textarea{resize:vertical;min-height:120px}
       </ul>
       <a class="btn gold" href="#mitmachen" id="coachBtn"><span data-i18n="co_btn">Request coaching</span></a>
     </div>
-    <svg viewBox="0 0 320 240" aria-hidden="true">
-      <rect x="20" y="196" width="280" height="14" rx="4" fill="#17423b"/>
-      <path d="M60 196V70q50-16 100 6 50-22 100-6v126q-50-16-100 6-50-22-100-6z" fill="#e3ece6" stroke="#17423b" stroke-width="3"/>
-      <path d="M160 76v126" stroke="#17423b" stroke-width="3"/>
-      <path d="M78 98h64M78 116h56M78 134h64M78 152h40M178 98h64M178 116h50M178 134h64" stroke="#56645f" stroke-width="4" stroke-linecap="round"/>
-      <path d="M214 34l40 40-70 70-28 8 8-28z" fill="#e9a42a" stroke="#5a3d06" stroke-width="3"/>
-      <path d="M156 152l8-28 20 20z" fill="#f3f1ea"/>
-      <path d="M232 52l18-18 22 22-18 18z" fill="#b44a33"/>
-      <path d="M118 70v40l8-7 8 7V66" fill="#e9a42a"/>
-    </svg>
+    <figure class="cobuch"><img src="https://images.unsplash.com/photo-1741367637708-f448e4789e9c?auto=format&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="900" height="700">
+      <figcaption><a href="https://unsplash.com/photos/an-open-book-lies-on-a-dark-wooden-table-UZ6hfdbuEqs" target="_blank" rel="noopener"><span data-i18n="co_foto">Photo: Aaron Burden / Unsplash</span></a></figcaption></figure>
+  </div>
+  <div class="wrap copaar">
+    <article class="coc" data-coach="avatar"><div class="covid"><span class="coki" data-i18n="co_ki">AI-generated</span><div class="coph" aria-hidden="true">🤖</div><button class="coplay" type="button" hidden><span>▶</span> <span data-i18n="co_vid">Watch video</span></button><span class="cobald" data-i18n="co_bald">Video coming soon</span></div>
+      <h3><span data-i18n="co_av_h">AI avatar</span></h3><p class="small muted"><span data-i18n="co_av_p">Practises with you whenever you like – €19 per 30 minutes, 10 sessions.</span></p></article>
+    <article class="coc" data-coach="claudia"><div class="covid"><div class="coph" aria-hidden="true">👩</div><button class="coplay" type="button" hidden><span>▶</span> <span data-i18n="co_vid">Watch video</span></button><span class="cobald" data-i18n="co_bald">Video coming soon</span></div>
+      <h3><span data-i18n="co_cl_h">Claudia – your coach</span></h3><p class="small muted"><span data-i18n="co_cl_p">Personal coaching with a real person – €60 per 30 minutes, 10 sessions.</span></p></article>
+    <p class="small muted coyt"><span data-i18n="co_yt">Playing loads a video from YouTube; data is sent to Google.</span></p>
   </div>
 </section>
 
@@ -1086,6 +1095,12 @@ function mgZeigen(){const m=Mitglied.get();
     if(m){em.value=m.email;if(lab)lab.style.display="none";sp.innerHTML=`<p style="margin:0">✉️ ${esc(t("mg_nl",{email:m.email}))}</p>`}else sp.innerHTML=Mitglied.sperre(t,esc)});
   try{document.querySelectorAll(".kom").forEach(k=>k.dispatchEvent(new Event("mitglied")))}catch(e){}}
 document.addEventListener("mitglied",()=>{mgZeigen();if(window.Kom&&Kom.neu)Kom.neu()});
+/* Coaching: zwei 9:16-Rahmen (KI-Avatar, Claudia) mit Foto und YouTube-Video aus coaching.json */
+loadJson("coaching.json",{}).then(C=>{const yt=u=>{const m=String(u||"").match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return m&&m[1]};
+  document.querySelectorAll(".coc[data-coach]").forEach(el=>{const c=(C||{})[el.dataset.coach]||{},v=el.querySelector(".covid"),id=yt(c.youtube),b=el.querySelector(".coplay");
+    const bild=c.bild&&(/^https:\/\//.test(c.bild)||/^[\w.-]+\.(jpe?g|png|webp)$/i.test(c.bild))?c.bild:"";
+    if(bild){const i=document.createElement("img");i.src=bild;i.alt="";i.loading="lazy";v.prepend(i);v.querySelector(".coph").hidden=true}
+    if(id){b.hidden=false;el.querySelector(".cobald").hidden=true;b.addEventListener("click",()=>{v.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Video"></iframe>`})}})});
 $("#mgForm").addEventListener("submit",async e=>{e.preventDefault();const v=id=>$("#"+id).value.trim();
   if(!v("mgName")||!v("mgMail")||!v("mgOrt")||!$("#mgOk").checked){$("#mgMsg").textContent=t("mg_miss");return}
   const b=e.target.querySelector("button[type=submit]");b.disabled=true;$("#mgMsg").textContent="…";

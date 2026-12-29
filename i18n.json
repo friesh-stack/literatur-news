@@ -947,7 +947,16 @@
 "mg_als_ev": "Anmeldung für {name} ({email})",
 "mg_nl": "Der Wochenbrief geht an {email}.",
 "mg_reg": "Ihre Angaben aus dem Lesezeichen-Profil: {name} · {email}",
-"f_anzeige": "Name auf der Seite (gern auch ein Pseudonym)"
+"f_anzeige": "Name auf der Seite (gern auch ein Pseudonym)",
+"co_av_h": "KI-Avatar",
+"co_av_p": "Übt mit Ihnen, wann Sie möchten – 19 € je 30 Minuten, 10 Sitzungen.",
+"co_cl_h": "Claudia – Ihr Coach",
+"co_cl_p": "Persönliches Coaching mit einem Menschen – 60 € je 30 Minuten, 10 Sitzungen.",
+"co_vid": "Video ansehen",
+"co_bald": "Video folgt in Kürze",
+"co_ki": "KI-generiert",
+"co_yt": "Beim Abspielen wird ein Video von YouTube geladen; dabei gehen Daten an Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 },
 "en": {
 "n_heute": "Today",
@@ -1900,7 +1909,16 @@
 "mg_als_ev": "Registration for {name} ({email})",
 "mg_nl": "The weekly letter goes to {email}.",
 "mg_reg": "Your details from your Lesezeichen profile: {name} · {email}",
-"f_anzeige": "Name shown on the site (a pen name is fine)"
+"f_anzeige": "Name shown on the site (a pen name is fine)",
+"co_av_h": "AI avatar",
+"co_av_p": "Practises with you whenever you like – €19 per 30 minutes, 10 sessions.",
+"co_cl_h": "Claudia – your coach",
+"co_cl_p": "Personal coaching with a real person – €60 per 30 minutes, 10 sessions.",
+"co_vid": "Watch video",
+"co_bald": "Video coming soon",
+"co_ki": "AI-generated",
+"co_yt": "Playing loads a video from YouTube; data is sent to Google.",
+"co_foto": "Photo: Aaron Burden / Unsplash"
 },
 "it": {
 "n_heute": "Oggi",
@@ -2853,7 +2871,16 @@
 "mg_als_ev": "Iscrizione per {name} ({email})",
 "mg_nl": "La lettera settimanale va a {email}.",
 "mg_reg": "I tuoi dati dal profilo Lesezeichen: {name} · {email}",
-"f_anzeige": "Nome sul sito (va bene anche uno pseudonimo)"
+"f_anzeige": "Nome sul sito (va bene anche uno pseudonimo)",
+"co_av_h": "Avatar IA",
+"co_av_p": "Si esercita con te quando vuoi – 19 € ogni 30 minuti, 10 sessioni.",
+"co_cl_h": "Claudia – la tua coach",
+"co_cl_p": "Coaching personale con una persona – 60 € ogni 30 minuti, 10 sessioni.",
+"co_vid": "Guarda il video",
+"co_bald": "Video in arrivo",
+"co_ki": "Generato con IA",
+"co_yt": "Avviando il video viene caricato da YouTube; i dati vanno a Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -3806,7 +3833,16 @@
 "mg_als_ev": "Inscription pour {name} ({email})",
 "mg_nl": "La lettre hebdomadaire est envoyée à {email}.",
 "mg_reg": "Vos données du profil Lesezeichen : {name} · {email}",
-"f_anzeige": "Nom affiché (un pseudonyme convient)"
+"f_anzeige": "Nom affiché (un pseudonyme convient)",
+"co_av_h": "Avatar IA",
+"co_av_p": "S’entraîne avec vous quand vous voulez – 19 € les 30 minutes, 10 séances.",
+"co_cl_h": "Claudia – votre coach",
+"co_cl_p": "Coaching personnel avec une vraie personne – 60 € les 30 minutes, 10 séances.",
+"co_vid": "Voir la vidéo",
+"co_bald": "Vidéo bientôt disponible",
+"co_ki": "Généré par IA",
+"co_yt": "La lecture charge une vidéo depuis YouTube ; des données sont envoyées à Google.",
+"co_foto": "Photo : Aaron Burden / Unsplash"
 },
 "es": {
 "n_heute": "Hoy",
@@ -4759,7 +4795,16 @@
 "mg_als_ev": "Inscripción para {name} ({email})",
 "mg_nl": "La carta semanal se envía a {email}.",
 "mg_reg": "Tus datos del perfil de Lesezeichen: {name} · {email}",
-"f_anzeige": "Nombre en la web (vale un seudónimo)"
+"f_anzeige": "Nombre en la web (vale un seudónimo)",
+"co_av_h": "Avatar IA",
+"co_av_p": "Practica contigo cuando quieras: 19 € cada 30 minutos, 10 sesiones.",
+"co_cl_h": "Claudia, tu coach",
+"co_cl_p": "Coaching personal con una persona: 60 € cada 30 minutos, 10 sesiones.",
+"co_vid": "Ver vídeo",
+"co_bald": "Vídeo próximamente",
+"co_ki": "Generado con IA",
+"co_yt": "Al reproducir se carga un vídeo de YouTube; se envían datos a Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 },
 "da": {
 "n_heute": "I dag",
@@ -5712,7 +5757,16 @@
 "mg_als_ev": "Tilmelding for {name} ({email})",
 "mg_nl": "Ugebrevet sendes til {email}.",
 "mg_reg": "Dine oplysninger fra Lesezeichen-profilen: {name} · {email}",
-"f_anzeige": "Navn på siden (gerne et pseudonym)"
+"f_anzeige": "Navn på siden (gerne et pseudonym)",
+"co_av_h": "AI-avatar",
+"co_av_p": "Øver med dig, når du vil – 19 € pr. 30 minutter, 10 sessioner.",
+"co_cl_h": "Claudia – din coach",
+"co_cl_p": "Personlig coaching med et menneske – 60 € pr. 30 minutter, 10 sessioner.",
+"co_vid": "Se video",
+"co_bald": "Video kommer snart",
+"co_ki": "AI-genereret",
+"co_yt": "Ved afspilning hentes en video fra YouTube; data sendes til Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 },
 "sv": {
 "n_heute": "I dag",
@@ -6665,7 +6719,16 @@
 "mg_als_ev": "Anmälan för {name} ({email})",
 "mg_nl": "Veckobrevet skickas till {email}.",
 "mg_reg": "Dina uppgifter från Lesezeichen-profilen: {name} · {email}",
-"f_anzeige": "Namn på sidan (gärna en pseudonym)"
+"f_anzeige": "Namn på sidan (gärna en pseudonym)",
+"co_av_h": "AI-avatar",
+"co_av_p": "Övar med dig när du vill – 19 € per 30 minuter, 10 sessioner.",
+"co_cl_h": "Claudia – din coach",
+"co_cl_p": "Personlig coachning med en människa – 60 € per 30 minuter, 10 sessioner.",
+"co_vid": "Se video",
+"co_bald": "Video kommer snart",
+"co_ki": "AI-genererad",
+"co_yt": "Vid uppspelning hämtas en video från YouTube; data skickas till Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 },
 "no": {
 "n_heute": "I dag",
@@ -7618,6 +7681,15 @@
 "mg_als_ev": "Påmelding for {name} ({email})",
 "mg_nl": "Ukebrevet sendes til {email}.",
 "mg_reg": "Opplysningene dine fra Lesezeichen-profilen: {name} · {email}",
-"f_anzeige": "Navn på siden (gjerne et pseudonym)"
+"f_anzeige": "Navn på siden (gjerne et pseudonym)",
+"co_av_h": "KI-avatar",
+"co_av_p": "Øver med deg når du vil – 19 € per 30 minutter, 10 økter.",
+"co_cl_h": "Claudia – din coach",
+"co_cl_p": "Personlig coaching med et menneske – 60 € per 30 minutter, 10 økter.",
+"co_vid": "Se video",
+"co_bald": "Video kommer snart",
+"co_ki": "KI-generert",
+"co_yt": "Ved avspilling lastes en video fra YouTube; data sendes til Google.",
+"co_foto": "Foto: Aaron Burden / Unsplash"
 }
 }
