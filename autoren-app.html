@@ -247,6 +247,15 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);border-r
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s2n" placeholder="Thalia, Hugendubel, genialokal …"></label><label class="f">Link <input data-w="s2u" type="url" placeholder="https://"></label>
       <label class="f"><span data-i18n="aa_w_shop">Shop</span> <input data-w="s3n" placeholder="Tolino, Kobo, Apple Books …"></label><label class="f">Link <input data-w="s3u" type="url" placeholder="https://"></label>
     </div>
+    <h3 style="margin-top:16px">📖 <span data-i18n="aa_wb_h">Web book offer</span></h3>
+    <p class="muted small"><span data-i18n="aa_wb_p">Offer your book as a web book too: readers buy it to read online for 3 months – at half the paperback price, e.g. €9.99 instead of €19.99.</span> <a href="webbuch.html" target="_blank" rel="noopener"><span data-i18n="ap_wb_demo">See what a web book looks like</span></a></p>
+    <label class="f" style="grid-template-columns:22px 1fr;align-items:center;display:grid;gap:8px"><input type="checkbox" data-w="wbAn" value="1" style="width:20px;height:20px"> <span data-i18n="aa_wb_an">Offer a web book</span></label>
+    <div class="two">
+      <label class="f"><span data-i18n="aa_wb_tb">Paperback price</span> <input data-w="tbPreis" placeholder="19,99 €" id="wTb"></label>
+      <label class="f"><span data-i18n="aa_wb_preis">Web book price (suggestion: half the paperback price)</span> <input data-w="wbPreis" placeholder="9,99 €" id="wWb"></label>
+      <label class="f"><span data-i18n="aa_wb_dauer">Reading period</span> <select data-w="wbMonate"><option value="">3</option><option value="6">6</option><option value="12">12</option></select></label>
+      <label class="f"><span data-i18n="aa_wb_url">Payment link for the web book (optional, e.g. Payhip, Gumroad, PayPal)</span> <input data-w="wbUrl" type="url" placeholder="https://"></label>
+    </div>
     <h3 style="margin-top:16px"><span data-i18n="aa_w_ebook">Sell the e-book directly</span></h3>
     <p class="muted small"><span data-i18n="aa_w_ebook_p">Literarisches Trio does not handle payments. Enter the link to your payment or download shop, e.g. your own shop, Payhip, Gumroad or your distributor.</span></p>
     <div class="two">
@@ -431,11 +440,11 @@ function renderWerke(){
   $("#wDl").innerHTML=D.werke.map(w=>`<option value="${esc(w.titel)}">`).join("");
 }
 function editWerk(i){wIdx=i;const w=i>=0?D.werke[i]:{};$("#wEdit").hidden=false;$("#wEditH").textContent=i>=0?(w.titel||""):t("aa_w_new");
-  $$("[data-w]").forEach(el=>el.value=w[el.dataset.w]||"");covPrev();manuRender();$("#wManuMsg").textContent="";$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
+  $$("[data-w]").forEach(el=>{if(el.type==="checkbox")el.checked=!!w[el.dataset.w];else el.value=w[el.dataset.w]||""});covPrev();manuRender();$("#wManuMsg").textContent="";$("#wDel").hidden=i<0;$("#wEdit").scrollIntoView({behavior:"smooth",block:"start"})}
 $("#wList").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(b)editWerk(+b.dataset.wi)});
 $("#wNew").addEventListener("click",()=>editWerk(-1));
 $("#wCancel").addEventListener("click",()=>{$("#wEdit").hidden=true});
-$("#wSave").addEventListener("click",()=>{const w={};$$("[data-w]").forEach(el=>w[el.dataset.w]=el.value.trim());if(!w.titel){$("[data-w=titel]").focus();return}if(wIdx>=0)D.werke[wIdx]=w;else D.werke.push(w);save();$("#wEdit").hidden=true;renderWerke()});
+$("#wSave").addEventListener("click",()=>{const w={};$$("[data-w]").forEach(el=>w[el.dataset.w]=el.type==="checkbox"?(el.checked?"1":""):el.value.trim());if(!w.titel){$("[data-w=titel]").focus();return}if(wIdx>=0)D.werke[wIdx]=w;else D.werke.push(w);save();$("#wEdit").hidden=true;renderWerke()});
 $("#wDel").addEventListener("click",()=>{if(wIdx<0)return;const b=$("#wDel");if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=t("aa_del_sure");setTimeout(()=>{b.dataset.c="";b.innerHTML=`<span>${esc(t("aa_del"))}</span>`},4000);return}D.werke.splice(wIdx,1);save();$("#wEdit").hidden=true;renderWerke()});
 
 /* Einnahmen */
@@ -475,7 +484,10 @@ $("#sWipe").addEventListener("click",()=>{const b=$("#sWipe");if(b.dataset.c!=="
 function probeStufen(w){const s1=+w.st1||50,s2=w.st2==="0"?0:(+w.st2||300),st=[s1,s2].filter(n=>n>0).sort((a,b)=>a-b),bez=w.restArt==="bezahlt"&&/^https:\/\//i.test(w.restUrl||"");
   let probe=w.leseprobe||"",gek=false;if(bez&&window.Stufen){const g=st[st.length-1],c=Stufen.schneiden(probe,g);if(c.gekuerzt){probe=c.abs.join("\n\n").replace(/ …$/,"");gek=true}}
   return{leseprobe:probe,stufen:st,rest:{art:bez?"bezahlt":"frei",preis:bez?(w.restPreis||""):"",url:bez?w.restUrl:""},gekuerzt:gek,video:/^https:\/\/(www\.)?(youtube\.com|youtu\.be|vimeo\.com)\//i.test(w.video||"")?w.video:""}}
-function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:/^lokal:/.test(p.foto||"")?"":(p.foto||""),ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:/^lokal:/.test(w.cover||"")?"":w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""}}))}}
+/* Vorschlag Web-Buch: halber Taschenbuchpreis, auf ,99 gerundet (19,99 € → 9,99 €) */
+function wbVorschlag(tb){const n=parseFloat(String(tb||"").replace(/[^\d,.]/g,"").replace(",","."));if(!n)return "";const v=Math.max(0.99,Math.floor(n/2)+0.99);return v.toFixed(2).replace(".",",")+" €"}
+document.addEventListener("input",e=>{if(e.target.id==="wTb"){const w=$("#wWb");if(w&&(!w.value||w.dataset.auto)){w.value=wbVorschlag(e.target.value);w.dataset.auto="1";w.dispatchEvent(new Event("input",{bubbles:true}))}}if(e.target.id==="wWb"&&e.isTrusted)delete e.target.dataset.auto});
+function pub(){const p=D.p;return{name:p.name||"",ort:p.ort||"",sprache:LANG,kurz:p.kurz||"",bio:p.bio||"",web:p.web||"",foto:/^lokal:/.test(p.foto||"")?"":(p.foto||""),ki:true,beitraege:D.beitraege.map(b=>({id:b.id,datum:b.datum,titel:b.titel,text:b.text,bild:b.bild||""})),lesungen:D.lesungen.map(l=>({datum:l.datum,ort:l.ort,titel:l.titel,link:l.link||""})),werke:D.werke.map(w=>({titel:w.titel,untertitel:w.untertitel,status:w.status,art:w.art,jahr:w.jahr,seiten:w.seiten,isbn:w.isbn,cover:/^lokal:/.test(w.cover||"")?"":w.cover,text:w.text,beschreibung:w.beschreibung,satz:w.satz,...probeStufen(w),shops:[[w.s1n,w.s1u],[w.s2n,w.s2u],[w.s3n,w.s3u]].filter(([n,u])=>u).map(([n,u])=>({name:n||"Shop",url:u})),ebook:{preis:w.ebPreis||"",url:w.ebUrl||"",formate:w.ebFormate||""},webbuch:w.wbAn?{preis:w.wbPreis||wbVorschlag(w.tbPreis),monate:+(w.wbMonate||3),url:w.wbUrl||"",tb:w.tbPreis||""}:null}))}}
 function pubText(){return `${t("aa_v_intro")}\n\n\`\`\`json\n${JSON.stringify(pub(),null,1)}\n\`\`\`\n`}
 function renderPub(){const txt=pubText();$("#vPre").textContent=txt;const title="[Autorenseite] "+(D.p.name||"");
   let gh=`https://github.com/${REPO}/issues/new?labels=autor-eingereicht&title=${encodeURIComponent(title)}&body=${encodeURIComponent(txt)}`;
