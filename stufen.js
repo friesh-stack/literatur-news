@@ -21,21 +21,45 @@
   }
   const woerter = text => String(text || "").split(/\s+/).filter(Boolean).length;
 
-  let aktiv = null;
+  let aktiv = null, lauf = 0;
+  /* Vorlesen: Text in kurze Stücke teilen (Android bricht lange Texte sonst ab), nach dem Abbrechen kurz warten
+     (sonst startet Chrome auf Android nicht), und Chrome regelmäßig „anstupsen“, damit es nicht hängen bleibt */
+  function stuecke(text) {
+    const saetze = String(text).replace(/\s+/g, " ").match(/[^.!?…]+[.!?…]+["“”»«']?\s*|[^.!?…]+$/g) || [];
+    const out = []; let cur = "";
+    for (const s of saetze) { if ((cur + s).length > 220 && cur) { out.push(cur.trim()); cur = ""; } cur += s; }
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+  }
   function vorlesen(btn, text, lang, t) {
     const ss = window.speechSynthesis;
     if (!ss) return;
-    if (aktiv === btn) { ss.cancel(); return; }
-    ss.cancel();
-    const u = new SpeechSynthesisUtterance(String(text).replace(/\s+/g, " "));
-    u.lang = ({ de: "de-DE", en: "en-GB", it: "it-IT", fr: "fr-FR", es: "es-ES", da: "da-DK", sv: "sv-SE", no: "nb-NO" })[lang] || lang || "de-DE";
-    u.rate = 0.97;
-    const v = ss.getVoices().find(v => v.lang && v.lang.toLowerCase().startsWith(u.lang.slice(0, 2).toLowerCase()));
-    if (v) u.voice = v;
-    const alt = btn.innerHTML;
-    u.onend = u.onerror = () => { if (aktiv === btn) { aktiv = null; btn.innerHTML = alt; } };
+    const alt = btn.dataset.alt || (btn.dataset.alt = btn.innerHTML);
+    const ende = () => { if (aktiv === btn) aktiv = null; btn.innerHTML = alt; clearInterval(btn._stups); };
+    if (aktiv === btn) { lauf++; ss.cancel(); ende(); return; }
+    lauf++; const meiner = lauf; ss.cancel();
+    if (aktiv && aktiv !== btn) { aktiv.innerHTML = aktiv.dataset.alt || aktiv.innerHTML; clearInterval(aktiv._stups); }
     aktiv = btn; btn.innerHTML = "⏹ " + esc(t("st_stop"));
-    ss.speak(u);
+    const code = ({ de: "de-DE", en: "en-GB", it: "it-IT", fr: "fr-FR", es: "es-ES", da: "da-DK", sv: "sv-SE", no: "nb-NO" })[lang] || lang || "de-DE";
+    const teile = stuecke(text);
+    let i = 0;
+    const naechstes = () => {
+      if (meiner !== lauf || aktiv !== btn) return;
+      if (i >= teile.length) { ende(); return; }
+      const u = new SpeechSynthesisUtterance(teile[i++]);
+      u.lang = code; u.rate = 0.97;
+      const v = ss.getVoices().find(v => v.lang && v.lang.toLowerCase().replace("_", "-").startsWith(code.slice(0, 2).toLowerCase()));
+      if (v) u.voice = v;
+      u.onend = naechstes;
+      u.onerror = e => { if (e && e.error === "interrupted" || e && e.error === "canceled") return; naechstes(); };
+      ss.speak(u);
+      if (ss.paused) ss.resume();
+    };
+    clearInterval(btn._stups);
+    btn._stups = setInterval(() => { if (aktiv !== btn) { clearInterval(btn._stups); return; } if (ss.paused) ss.resume(); }, 4000);
+    // Stimmen laden manchmal erst nach dem ersten Aufruf
+    if (!ss.getVoices().length && "onvoiceschanged" in ss) { let los = false; const go = () => { if (!los) { los = true; naechstes(); } }; ss.addEventListener("voiceschanged", go, { once: true }); setTimeout(go, 700); }
+    else setTimeout(naechstes, 250);
   }
 
   function render(el, text, o) {
