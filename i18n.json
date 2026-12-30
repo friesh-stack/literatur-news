@@ -1068,7 +1068,7 @@
 "fo_d_p": "Zum Anfassen und Verschenken. Sie drucken Ihr Buch selbst aus oder geben die PDF-Datei an eine Druckerei Ihrer Wahl.",
 "fo_p_h": "PDF-Datei",
 "fo_p_p": "Direkt aus der Werkstatt speichern: zum Lesen, Verschicken und Ausdrucken, auf jedem Gerät.",
-"bw_kost": "Während der Einführung kostenlos zum Ausprobieren. Die Buch-Werkstatt wird später kostenpflichtig, die Preise folgen.",
+"bw_kost": "Fünf KI-Schritte sind kostenlos zum Ausprobieren. Danach kostet ein Buch einmalig 19 € in einfacher, 29 € in mittlerer und 49 € in Hochsprache, ein Kinderbuch oder Tagebuch 9,90 €. Kein Abo.",
 "kb_n": "Kinderbuch",
 "tb_n": "Tagebuch",
 "fo_w_4": "Mit einem Knopf online stellen und jederzeit weiter bearbeiten",
@@ -1077,7 +1077,8 @@
 "lk_p": "Für Leser und Hobbyautoren: eine geschlossene Gruppe mit bis zu 20 Personen. Treffen planen, Bücher besprechen, eigene Texte vorstellen und sich mit der WhatsApp-Gruppe verbinden.",
 "lk_btn": "Kreis gründen oder finden",
 "n_kreis": "Literaturkreise",
-"lk_frei": "Kostenlos, und das bleibt so"
+"lk_frei": "Kostenlos, und das bleibt so",
+"bw_frei": "Bis zum Verkaufsstart ist alles noch kostenlos."
 },
 "en": {
 "n_heute": "Today",
@@ -2151,7 +2152,7 @@
 "fo_d_p": "To hold and to give away. Print your book yourself or hand the PDF file to a printer of your choice.",
 "fo_p_h": "PDF file",
 "fo_p_p": "Save it straight from the workshop: to read, send and print, on any device.",
-"bw_kost": "Free to try during the introduction. The Book Workshop will later be a paid service; prices to follow.",
+"bw_kost": "Five AI steps are free to try. After that, a book costs a one-off €19 in simple, €29 in intermediate and €49 in literary language; a children’s book or diary €9.90. No subscription.",
 "kb_n": "Children’s book",
 "tb_n": "Diary",
 "fo_w_4": "Put it online with one button and keep editing at any time",
@@ -2160,7 +2161,8 @@
 "lk_p": "For readers and hobby authors: a closed group of up to 20 people. Plan meetings, discuss books, present your own texts and link your WhatsApp group.",
 "lk_btn": "Start or find a circle",
 "n_kreis": "Literary circles",
-"lk_frei": "Free of charge, and it stays that way"
+"lk_frei": "Free of charge, and it stays that way",
+"bw_frei": "Until sales start, everything is still free."
 },
 "it": {
 "n_heute": "Oggi",
@@ -3234,7 +3236,7 @@
 "fo_d_p": "Da toccare e regalare. Stampa il libro da te o affida il PDF a una tipografia di tua scelta.",
 "fo_p_h": "File PDF",
 "fo_p_p": "Salvalo direttamente dal laboratorio: da leggere, inviare e stampare, su ogni dispositivo.",
-"bw_kost": "Gratis in prova durante il lancio. In seguito il laboratorio sarà a pagamento; i prezzi seguiranno.",
+"bw_kost": "Cinque passaggi con l’IA sono gratuiti. Poi un libro costa una tantum 19 € in linguaggio semplice, 29 € in linguaggio medio e 49 € in linguaggio letterario; un libro per bambini o un diario 9,90 €. Nessun abbonamento.",
 "kb_n": "Libro per bambini",
 "tb_n": "Diario",
 "fo_w_4": "Mettilo online con un pulsante e modificalo quando vuoi",
@@ -3243,7 +3245,8 @@
 "lk_p": "Per lettori e autori per passione: un gruppo chiuso fino a 20 persone. Organizzate incontri, parlate di libri, presentate i vostri testi e collegate il gruppo WhatsApp.",
 "lk_btn": "Crea o trova un circolo",
 "n_kreis": "Circoli letterari",
-"lk_frei": "Gratuito, e resterà così"
+"lk_frei": "Gratuito, e resterà così",
+"bw_frei": "Fino all’inizio delle vendite è tutto ancora gratuito."
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4317,7 +4320,7 @@
 "fo_d_p": "À toucher et à offrir. Imprimez votre livre vous-même ou confiez le PDF à l’imprimeur de votre choix.",
 "fo_p_h": "Fichier PDF",
 "fo_p_p": "Enregistrez-le directement depuis l’atelier : à lire, envoyer et imprimer, sur tout appareil.",
-"bw_kost": "Essai gratuit pendant le lancement. L’atelier deviendra ensuite payant ; les prix suivront.",
+"bw_kost": "Cinq étapes avec l’IA sont gratuites. Ensuite, un livre coûte une seule fois 19 € en langage simple, 29 € en langage courant et 49 € en langue littéraire ; un livre pour enfants ou un journal 9,90 €. Sans abonnement.",
 "kb_n": "Livre pour enfants",
 "tb_n": "Journal",
 "fo_w_4": "Mettez-le en ligne d’un clic et modifiez-le à tout moment",
@@ -4326,7 +4329,8 @@
 "lk_p": "Pour lecteurs et auteurs amateurs : un groupe fermé de 20 personnes maximum. Planifiez des rencontres, parlez de livres, présentez vos textes et reliez votre groupe WhatsApp.",
 "lk_btn": "Créer ou trouver un cercle",
 "n_kreis": "Cercles littéraires",
-"lk_frei": "Gratuit, et cela le restera"
+"lk_frei": "Gratuit, et cela le restera",
+"bw_frei": "Jusqu’au début de la vente, tout reste gratuit."
 },
 "es": {
 "n_heute": "Hoy",
@@ -5400,7 +5404,7 @@
 "fo_d_p": "Para tocar y regalar. Imprime tu libro tú mismo o lleva el PDF a la imprenta que elijas.",
 "fo_p_h": "Archivo PDF",
 "fo_p_p": "Guárdalo directamente desde el taller: para leer, enviar e imprimir, en cualquier dispositivo.",
-"bw_kost": "Gratis para probar durante el lanzamiento. Más adelante el taller será de pago; los precios se anunciarán.",
+"bw_kost": "Cinco pasos con IA son gratis. Después, un libro cuesta un pago único de 19 € en lenguaje sencillo, 29 € en lenguaje intermedio y 49 € en lenguaje literario; un libro infantil o un diario, 9,90 €. Sin suscripción.",
 "kb_n": "Libro infantil",
 "tb_n": "Diario",
 "fo_w_4": "Publícalo con un botón y sigue editándolo cuando quieras",
@@ -5409,7 +5413,8 @@
 "lk_p": "Para lectores y autores aficionados: un grupo cerrado de hasta 20 personas. Organizad encuentros, comentad libros, presentad vuestros textos y enlazad el grupo de WhatsApp.",
 "lk_btn": "Crear o encontrar un círculo",
 "n_kreis": "Círculos literarios",
-"lk_frei": "Gratis, y seguirá siéndolo"
+"lk_frei": "Gratis, y seguirá siéndolo",
+"bw_frei": "Hasta el inicio de la venta, todo sigue siendo gratis."
 },
 "da": {
 "n_heute": "I dag",
@@ -6483,7 +6488,7 @@
 "fo_d_p": "Til at holde i hånden og give væk. Udskriv selv din bog, eller giv PDF-filen til et trykkeri efter eget valg.",
 "fo_p_h": "PDF-fil",
 "fo_p_p": "Gem den direkte fra værkstedet: til at læse, sende og udskrive på alle enheder.",
-"bw_kost": "Gratis at prøve i introduktionen. Bogværkstedet bliver senere en betalt tjeneste; priserne følger.",
+"bw_kost": "Fem AI-trin er gratis at prøve. Derefter koster en bog en engangspris på 19 € i enkelt sprog, 29 € i mellemsprog og 49 € i litterært sprog; en børnebog eller dagbog 9,90 €. Intet abonnement.",
 "kb_n": "Børnebog",
 "tb_n": "Dagbog",
 "fo_w_4": "Læg den online med én knap, og rediger når som helst",
@@ -6492,7 +6497,8 @@
 "lk_p": "For læsere og hobbyforfattere: en lukket gruppe med op til 20 personer. Planlæg møder, tal om bøger, vis egne tekster og forbind jeres WhatsApp-gruppe.",
 "lk_btn": "Start eller find en kreds",
 "n_kreis": "Litteraturkredse",
-"lk_frei": "Gratis, og det bliver det ved med at være"
+"lk_frei": "Gratis, og det bliver det ved med at være",
+"bw_frei": "Indtil salget starter, er alt stadig gratis."
 },
 "sv": {
 "n_heute": "I dag",
@@ -7566,7 +7572,7 @@
 "fo_d_p": "Att hålla i och ge bort. Skriv ut boken själv eller lämna PDF-filen till valfritt tryckeri.",
 "fo_p_h": "PDF-fil",
 "fo_p_p": "Spara direkt från verkstaden: för att läsa, skicka och skriva ut på alla enheter.",
-"bw_kost": "Gratis att prova under introduktionen. Bokverkstaden blir senare en betaltjänst; priser kommer.",
+"bw_kost": "Fem AI-steg är gratis att prova. Därefter kostar en bok en engångssumma på 19 € på enkelt språk, 29 € på mellannivå och 49 € på litterärt språk; en barnbok eller dagbok 9,90 €. Ingen prenumeration.",
 "kb_n": "Barnbok",
 "tb_n": "Dagbok",
 "fo_w_4": "Lägg ut den med en knapp och fortsätt redigera när du vill",
@@ -7575,7 +7581,8 @@
 "lk_p": "För läsare och hobbyförfattare: en sluten grupp med upp till 20 personer. Planera träffar, prata om böcker, visa egna texter och länka er WhatsApp-grupp.",
 "lk_btn": "Starta eller hitta en cirkel",
 "n_kreis": "Litteraturcirklar",
-"lk_frei": "Gratis, och det förblir så"
+"lk_frei": "Gratis, och det förblir så",
+"bw_frei": "Tills försäljningen startar är allt fortfarande gratis."
 },
 "no": {
 "n_heute": "I dag",
@@ -8649,7 +8656,7 @@
 "fo_d_p": "Til å holde i og gi bort. Skriv ut boken selv eller gi PDF-filen til et trykkeri du velger.",
 "fo_p_h": "PDF-fil",
 "fo_p_p": "Lagre rett fra verkstedet: for å lese, sende og skrive ut på alle enheter.",
-"bw_kost": "Gratis å prøve i introduksjonen. Bokverkstedet blir senere en betalt tjeneste; prisene kommer.",
+"bw_kost": "Fem KI-steg er gratis å prøve. Deretter koster en bok én gang 19 € i enkelt språk, 29 € i middels språk og 49 € i litterært språk; en barnebok eller dagbok 9,90 €. Ikke noe abonnement.",
 "kb_n": "Barnebok",
 "tb_n": "Dagbok",
 "fo_w_4": "Legg den ut med én knapp og rediger når du vil",
@@ -8658,6 +8665,7 @@
 "lk_p": "For lesere og hobbyforfattere: en lukket gruppe med opptil 20 personer. Planlegg treff, snakk om bøker, vis egne tekster og koble til WhatsApp-gruppen.",
 "lk_btn": "Start eller finn en krets",
 "n_kreis": "Litteraturkretser",
-"lk_frei": "Gratis, og slik forblir det"
+"lk_frei": "Gratis, og slik forblir det",
+"bw_frei": "Fram til salget starter er alt fortsatt gratis."
 }
 }

@@ -62,7 +62,12 @@
 <p class="hinweis">Die Texte entwirft eine KI nach Ihren Bildern und Angaben. Bitte lesen Sie sie mit Kinderaugen und ändern Sie sie nach Belieben. Der Comic-Look entsteht auf Ihrem Gerät durch Bildbearbeitung; Ihre Zeichnung bleibt Ihre Zeichnung.</p>
 </div></section>
 
-<section class="band alt"><div class="wrap">
+<section class="band alt" id="fertig"><div class="wrap">
+<h2>📘 Kinderbuch fertigstellen</h2>
+<div id="fertigBox"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
 <h2>4 · Videobuch</h2>
 <p class="muted" style="margin:0">Ihr Buch als Film: Titel, jede Seite mit Bewegung, Sprechblase und Text, am Ende „Ende“. Gut zum Verschicken per WhatsApp oder für Reels.</p>
 <div class="filmbox" style="margin-top:12px">
@@ -78,12 +83,13 @@
 <p class="small muted">Beim Speichern läuft der Film einmal in Echtzeit durch – bitte den Bildschirm so lange anlassen. Je nach Gerät entsteht eine MP4- oder WebM-Datei.</p>
 </div></div>
 </div></section>
-<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Zeichnungen und Texte liegen nur in Ihrem Browser.</div></footer>
+<footer><div class="wrap">Literarisches Trio · <a href="/widerruf.html">Vertrag widerrufen</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Zeichnungen und Texte liegen nur in Ihrem Browser.</div></footer>
 
 <script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
 <script src="/mitglied.js?v=74d3b3ac"></script>
 <script src="/werkstatt.js?v=b0fcedfc"></script>
 <script src="/buchform.js?v=4cf9103c"></script>
+<script src="/buchkauf.js"></script>
 <script>
 const {$,$$,esc}=WK;
 const db=WK.idb("lz_kinderbuch","seiten");
@@ -222,6 +228,9 @@ $("#video").addEventListener("click",async()=>{if(!SEITEN.length){$("#filmMsg").
   const iv=setInterval(()=>$("#filmMsg").textContent=`${TR("Video wird aufgenommen … {1} %",[$("#filmMsg").dataset.t||0])}`,500);rec.start(500);const ok=await abspielen();rec.stop();await new Promise(r=>rec.onstop=r);clearInterval(iv);b.disabled=false;
   if(!ok){$("#filmMsg").textContent=TR("Aufnahme abgebrochen.");return}const mime=(typ||"video/webm").split(";")[0];WK.laden("kinderbuch-film."+(mime.includes("mp4")?"mp4":"webm"),new Blob(teile,{type:mime}));$("#filmMsg").textContent=TR("Video gespeichert.")});
 
+Kauf.init({art:"kinderbuch",name:TR("Kinderbuch"),knopf:TR("Kinderbuch fertigstellen"),titel:()=>$("#titel").value.trim(),stufe:()=>"klein",pruefe:()=>SEITEN.length?"":TR("Bitte zuerst Zeichnungen hochladen."),
+ umfang:()=>{const o=SEITEN.filter(s=>!String(s.text||"").trim()).length;return{schritte:SEITEN.length?Math.ceil(o/8):1,worte:o*(+$("#woerter").value||35)}},
+ schritte:()=>{const o=SEITEN.filter(s=>!String(s.text||"").trim()).map(s=>s.id),r=[];for(let a=0;a<o.length;a+=8){const t=o.slice(a,a+8),n=t.map(id=>SEITEN.findIndex(s=>s.id===id)+1);r.push({name:TR("Seiten schreiben: {1}",[n.join(", ")]),tun:async()=>{await schreiben(SEITEN.filter(s=>t.includes(s.id)));if(SEITEN.some(s=>t.includes(s.id)&&!s.text))throw new Error($("#kiMsg").textContent)}})}return r}});
 BF.online({buch:async()=>{const t=[];for(const s of SEITEN)t.push({titel:"",text:s.text||"",bilder:[{src:await bildUrl(s),unter:"",ganz:true,blase:$("#blasen").checked?s.blase||"":"",pos:s.pos||"or"}]});return{titel:$("#titel").value||TR("Mein Kinderbuch"),autor:$("#autor").value,teile:t}}});
 WK.start("#kiSperre","#schreib",()=>{filmGroesse();zeigen();document.fonts&&document.fonts.ready.then(titelBild)});
 </script>

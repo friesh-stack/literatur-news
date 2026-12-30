@@ -30,6 +30,7 @@
 <label class="f">Kapitel bilden nach<select id="modus"><option value="tag">Tagen</option><option value="ort">Orten / Stationen</option></select></label>
 <label class="f">Wörter pro Kapitel<input type="number" id="woerter" min="50" max="1500" value="300"></label>
 <label class="f">Erzählform<select id="form"><option value="ich">Ich-Form</option><option value="wir">Wir-Form</option><option value="er">Erzählend (sie/er)</option></select></label>
+<label class="f">Sprache<select id="niveau"><option value="einfach">Einfache Sprache</option><option value="mittel" selected>Mittlere Sprache</option><option value="hoch">Hochsprache</option></select></label>
 <label class="f">Ton<select id="ton"><option>lebendig und persönlich</option><option>heiter und humorvoll</option><option>ruhig und genau beobachtend</option><option>informativ wie ein Reiseführer</option><option>literarisch</option></select></label>
 </div>
 <details class="mehr"><summary>✍️ Ihre Handschrift (freiwillig)</summary><label class="f" style="margin-top:8px">Schreibprobe – ein Text von Ihnen mit 200 bis 300 Wörtern. Die KI übernimmt Satzbau, Wortwahl und Ton.<textarea id="probe" style="min-height:120px"></textarea><small id="probeN">0 Wörter</small></label></details>
@@ -59,21 +60,27 @@
 <div class="zwei"><label class="f">Einleitung<textarea id="einl" class="fertig"></textarea></label><label class="f">Fazit<textarea id="fazit" class="fertig"></textarea></label></div></div>
 <p class="hinweis">Die KI ergänzt Ihre Texte, erfindet aber keine Erlebnisse, Personen oder Namen. Bitte lesen Sie die fertigen Kapitel und ändern Sie sie nach Belieben – direkt im rechten Feld.</p>
 </div></section>
+<section class="band alt" id="fertig"><div class="wrap">
+<h2>📘 Buch fertigstellen</h2>
+<div id="fertigBox"></div>
+</div></section>
+
 <section class="band" id="video"><div class="wrap">
 <h2>5 · Videobuch</h2>
 <div id="videobuch"></div>
 </div></section>
-<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser.</div></footer>
+<footer><div class="wrap">Literarisches Trio · <a href="/widerruf.html">Vertrag widerrufen</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser.</div></footer>
 
 <script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
 <script src="/mitglied.js?v=74d3b3ac"></script>
 <script src="/werkstatt.js?v=b0fcedfc"></script>
 <script src="/buchform.js?v=4cf9103c"></script>
+<script src="/buchkauf.js"></script>
 <script>
 const {$,$$,esc}=WK;
 const db=WK.idb("lz_reise","fotos");
 const [S,save]=WK.lager("lz_reise",{kap:{},wissen:true});
-WK.binde(S,save,["titel","wer","modus","woerter","form","ton","probe","anw","wissen","erkennung","orteOk","tipps","einl","fazit"],k=>{if(k==="modus"||k==="anw")zeigen();if(k==="probe")probeN()});
+WK.binde(S,save,["titel","wer","modus","woerter","form","niveau","ton","probe","anw","wissen","erkennung","orteOk","tipps","einl","fazit"],k=>{if(k==="modus"||k==="anw")zeigen();if(k==="probe")probeN()});
 const probeN=()=>{const n=WK.woerter($("#probe").value);$("#probeN").textContent=`${TR("{1} Wörter",[n])}${n&&n<200?(" "+TR("– noch etwas mehr wäre gut")):""}`};probeN();
 $("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const el=$("#anw");el.value=b.textContent===TR(TR("Original"))?TR("Original"):[el.value,b.textContent].filter(Boolean).join(", ");S.anw=el.value;save();zeigen()});
 
@@ -110,20 +117,22 @@ $("#orteGo").addEventListener("click",async()=>{if(!$("#orteOk").checked){$("#ki
 
 /* ---------- KI ---------- */
 const FORM={ich:"in der Ich-Form",wir:"in der Wir-Form",er:"erzählend in der dritten Person"};
-function stil(){const p=$("#probe").value.trim();return p&&WK.woerter(p)>=80?`\nSchreibe in der Handschrift des Autors – übernimm Satzlänge, Wortwahl, Rhythmus und Ton dieser Schreibprobe, aber nicht ihren Inhalt:\n«${p.slice(0,2600)}»`:""}
+function stil(){return({einfach:"\nSprache: einfach, kurze Sätze, bekannte Wörter.",hoch:"\nSprache: literarische Hochsprache mit reichem, genauem Wortschatz und kunstvoll gebauten Sätzen."}[RS()]||"")+probe()}
+function probe(){const p=$("#probe").value.trim();return p&&WK.woerter(p)>=80?`\nSchreibe in der Handschrift des Autors – übernimm Satzlänge, Wortwahl, Rhythmus und Ton dieser Schreibprobe, aber nicht ihren Inhalt:\n«${p.slice(0,2600)}»`:""}
 async function vervollstaendigen(c){const w=Math.max(50,Math.min(1500,+$("#woerter").value||300));$("#kiMsg").textContent=`${TR("Die KI schreibt Kapitel {1} …",[c.nr])}`;
   const info=c.fotos.map((f,j)=>`${TR("Foto {1}: {2}, {3} Uhr",[j+1,WK.tagName(f.tag),f.datum.slice(11,16)])}${f.ort?", "+f.ort:f.lat!=null?`${TR(", Koordinaten {1}, {2}",[f.lat,f.lon])}`:""}${f.notiz?(TR(", Notiz:")+" ")+f.notiz:""}`).join("\n");
   const vor=K.filter(x=>x.nr<c.nr&&x.d.text).slice(-1).map(x=>x.d.text.slice(-500)).join("");
   const inhalt=[{type:"text",text:`${TR("Du vervollständigst als einfühlsame Lektorin einen Reisebericht auf Deutsch.\nReise: {1}; Reisende: {2}.\nKapitel {3} von {4}: {5}\nOrte: {6}\nFotos:\n{7}\nText des Autors (Stichpunkte oder Entwurf):\n«{8}»\n{9}\nAufgabe: Schreibe daraus ein fertiges Kapitel mit etwa {10} Wörtern, {11}, Ton: {12}.\nRegeln: Übernimm alle Erlebnisse, Fakten, Namen und die Reihenfolge aus dem Text des Autors; seine treffenden Formulierungen dürfen wörtlich bleiben. Ergänze Übergänge, Sinneseindrücke und was auf den Fotos zu sehen ist. Erfinde keine Erlebnisse, Personen, Namen, Gespräche oder Gefühle, die nicht angelegt sind.\n{13}{14}\nNur der Kapiteltext in Absätzen, ohne Überschrift.",[$("#titel").value||TR("(ohne Titel)"),$("#wer").value||TR("(keine Angabe)"),c.nr,K.length,c.d.titel||c.titelStd,c.orte.join(", ")||"(unbekannt)",info,c.d.entwurf.trim()||TR("(kein eigener Text – schreibe nur aus Fotos, Orten und Notizen)"),vor?`${TR("Ende des vorigen Kapitels (für einen guten Anschluss): «…{1}»",[vor])}\n`:"",w,FORM[$("#form").value],$("#ton").value,$("#wissen").checked?TR("Du darfst kurz gesichertes Allgemeinwissen über die Orte ergänzen (Geschichte, Landschaft, Besonderheiten) – keine Preise, Öffnungszeiten, Telefonnummern, Bewertungen oder Zahlen, bei denen du nicht sicher bist."):TR("Ergänze kein Hintergrundwissen über die Orte."),stil()])}`}];
   if($("#erkennung").checked)for(const f of c.fotos.slice(0,4)){const k=WK.kiBild(await WK.jpeg(f,720));if(k)inhalt.unshift(k)}
-  try{const t=await WK.ki({max_tokens:Math.round(w*3.6)+400,messages:[{role:"user",content:inhalt}]});c.d.text=t.trim();save();await zeigen();$("#kiMsg").textContent=`${TR("Kapitel {1} ist fertig – bitte lesen und nach Wunsch ändern.",[c.nr])}`;return true}
+  try{const t=await WK.ki({stufe:RS(),max_tokens:Math.round(w*3.6)+400,messages:[{role:"user",content:inhalt}]});c.d.text=t.trim();save();await zeigen();$("#kiMsg").textContent=`${TR("Kapitel {1} ist fertig – bitte lesen und nach Wunsch ändern.",[c.nr])}`;return true}
   catch(e){$("#kiMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message;return false}}
 $("#alle").addEventListener("click",async()=>{if(!K.length){$("#kiMsg").textContent=TR("Bitte zuerst Fotos hochladen.");return}const b=$("#alle");b.disabled=true;
   for(const c of K){if(c.d.text.trim())continue;if(!await vervollstaendigen(c))break}b.disabled=false;if(K.every(c=>c.d.text.trim()))$("#kiMsg").textContent=TR("Alle Kapitel sind fertig – jetzt noch Einleitung und Fazit?")});
-$("#rahmen").addEventListener("click",async()=>{if(!K.some(c=>c.d.text||c.d.entwurf)){$("#kiMsg").textContent=TR("Bitte zuerst Kapitel schreiben oder vervollständigen.");return}const b=$("#rahmen");b.disabled=true;$("#kiMsg").textContent=TR("Die KI schreibt Einleitung und Fazit …");
+async function rahmen(){if(!K.some(c=>c.d.text||c.d.entwurf)){$("#kiMsg").textContent=TR("Bitte zuerst Kapitel schreiben oder vervollständigen.");return}const b=$("#rahmen");b.disabled=true;$("#kiMsg").textContent=TR("Die KI schreibt Einleitung und Fazit …");
   const w=Math.max(60,Math.round((+$("#woerter").value||300)*.7)),uebers=K.map(c=>`${TR("Kapitel {1} – {2}: {3}",[c.nr,c.d.titel||c.titelStd,(c.d.text||c.d.entwurf).slice(0,700)])}`).join("\n\n");
-  try{const j=WK.json(await WK.ki({max_tokens:w*8+400,messages:[{role:"user",content:`Reisebericht „${$("#titel").value||"Unsere Reise"}“, ${zeitraum()}, Reisende: ${$("#wer").value||"(keine Angabe)"}.\nKapitel:\n${uebers.slice(0,9000)}\n${$("#tipps").value?"Tipps des Autors: "+$("#tipps").value+"\n":""}\nSchreibe ${FORM[$("#form").value]}, Ton: ${$("#ton").value}, eine Einleitung (etwa ${w} Wörter: Anlass, Vorfreude, was die Leser erwartet) und ein Fazit (etwa ${w} Wörter: was bleibt). Erfinde nichts, was nicht in den Kapiteln steht.${stil()}\nAntworte nur mit JSON: {"einleitung":"…","fazit":"…"}`}]}));
-    S.einl=$("#einl").value=String(j.einleitung||"").trim();S.fazit=$("#fazit").value=String(j.fazit||"").trim();save();$("#kiMsg").textContent=TR("Einleitung und Fazit sind fertig.")}catch(e){$("#kiMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.disabled=false});
+  try{const j=WK.json(await WK.ki({stufe:RS(),max_tokens:w*8+400,messages:[{role:"user",content:`Reisebericht „${$("#titel").value||"Unsere Reise"}“, ${zeitraum()}, Reisende: ${$("#wer").value||"(keine Angabe)"}.\nKapitel:\n${uebers.slice(0,9000)}\n${$("#tipps").value?"Tipps des Autors: "+$("#tipps").value+"\n":""}\nSchreibe ${FORM[$("#form").value]}, Ton: ${$("#ton").value}, eine Einleitung (etwa ${w} Wörter: Anlass, Vorfreude, was die Leser erwartet) und ein Fazit (etwa ${w} Wörter: was bleibt). Erfinde nichts, was nicht in den Kapiteln steht.${stil()}\nAntworte nur mit JSON: {"einleitung":"…","fazit":"…"}`}]}));
+    S.einl=$("#einl").value=String(j.einleitung||"").trim();S.fazit=$("#fazit").value=String(j.fazit||"").trim();save();$("#kiMsg").textContent=TR("Einleitung und Fazit sind fertig.")}catch(e){$("#kiMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.disabled=false}
+$("#rahmen").addEventListener("click",rahmen);
 
 /* ---------- Export ---------- */
 const P=t=>WK.absaetze(t).map(p=>`<p>${esc(p)}</p>`).join("");
@@ -135,6 +144,11 @@ async function htmlReise(){const fl=WK.filterAus($("#anw").value),titel=$("#tite
 $("#exWeb").addEventListener("click",async()=>{if(FOTOS.length)WK.laden("reisebericht.html",BF.web(await htmlReise()))});
 $("#exPrint").addEventListener("click",()=>{if(FOTOS.length)WK.drucken(htmlReise)});
 $("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich alle Fotos und Texte löschen?");return}await db.leer();localStorage.removeItem("lz_reise");location.reload()});
+/* Sprachstufe des Reiseberichts */
+const RS=()=>$("#niveau").value;
+Kauf.init({art:"reise",titel:()=>$("#titel").value.trim(),stufe:RS,pruefe:()=>FOTOS.length?"":TR("Bitte zuerst Fotos hochladen."),
+ umfang:()=>{const o=K.filter(c=>!c.d.text.trim()).length,r=$("#einl").value.trim()&&$("#fazit").value.trim()?0:1,w=+$("#woerter").value||300;return{schritte:FOTOS.length?o+r:1,worte:o*w+r*w*1.4}},
+ schritte:()=>[...K.filter(c=>!c.d.text.trim()).map(c=>({name:TR("Kapitel {1} schreiben: {2}",[c.nr,c.d.titel||c.titelStd]),tun:async()=>{if(!await vervollstaendigen(K.find(x=>x.key===c.key)))throw new Error($("#kiMsg").textContent)}})),...($("#einl").value.trim()&&$("#fazit").value.trim()?[]:[{name:TR("Einleitung und Fazit"),tun:async()=>{await rahmen();if(!$("#einl").value.trim())throw new Error($("#kiMsg").textContent)}}])]});
 const BF_OPT={ziel:"#videobuch",name:"reise-video",bilder:TR("Ihre Fotos mit Kamerafahrt, die Routenskizze"),buch:async leicht=>{const fl=WK.filterAus($("#anw").value),r=routeSvg(),t=[];if($("#einl").value||r)t.push({titel:TR("Die Reise"),text:$("#einl").value,bilder:r?[{src:BF.svgUrl(r),unter:"",ganz:true}]:[]});
   for(const c of K){const b=[];for(const f of c.fotos)b.push({src:leicht?"":await WK.jpeg(f,1200,{filter:fl.css,quadrat:fl.q}),unter:f.notiz||""});t.push({titel:c.d.titel||c.titelStd,text:c.d.text||c.d.entwurf,bilder:b})}if($("#fazit").value)t.push({titel:TR("Fazit"),text:$("#fazit").value,bilder:[]});if($("#tipps").value)t.push({nurWeb:true,titel:TR("Praktische Tipps"),text:$("#tipps").value,bilder:[]});return{titel:$("#titel").value||TR("Unsere Reise"),autor:"",teile:t}}};
 BF.video(BF_OPT);BF.online(BF_OPT);

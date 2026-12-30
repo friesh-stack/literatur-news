@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Vertrag widerrufen | Literarisches Trio</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css"></head><body>
+<div class="top"><a href="/">Literarisches Trio · books to read</a></div>
+<section class="hero"><div class="wrap"><p class="kick">Widerruf</p><h1>Vertrag widerrufen</h1><p>Hier können Sie einen Vertrag, den Sie online mit uns geschlossen haben, innerhalb der Widerrufsfrist von 14 Tagen widerrufen. Eine Begründung ist nicht nötig.</p></div></section>
+<section class="band"><div class="wrap" style="max-width:640px"><form id="f">
+<label class="f">Ihr Name<input name="name" required maxlength="120" autocomplete="name"></label>
+<label class="f" style="margin-top:12px">E-Mail-Adresse für die Bestätigung<input name="email" type="email" required maxlength="160" autocomplete="email"></label>
+<label class="f" style="margin-top:12px">Welchen Vertrag möchten Sie widerrufen?<input name="vertrag" id="v" required maxlength="300" placeholder="Bestellnummer oder Bezeichnung, z. B. Buch-Werkstatt vom 5. Januar"></label>
+<div id="meine"></div>
+<label class="f" style="margin-top:12px">Mitteilung (freiwillig)<textarea name="text" rows="3" maxlength="1000"></textarea></label>
+<div class="acts"><button class="btn gold">Widerruf bestätigen</button></div></form><p class="msg" id="m" role="status"></p><div id="ok"></div></div></section>
+<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#buchkauf">Widerrufsbelehrung</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></div></footer>
+<script src="/ws-sprache.js"></script><script>WSL.statisch()</script>
+<script src="/mitglied.js"></script><script src="/buchform.js"></script>
+<script>
+const $=s=>document.querySelector(s),esc=v=>String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),F=$("#f");
+(async()=>{const m=Mitglied.get();if(!m)return;F.elements.name.value=m.name||"";F.elements.email.value=m.email||"";try{const k=(await BF.sende("/buchkauf")).kaeufe.filter(x=>x.status==="bezahlt"&&!x.geschenk);if(k.length){$("#meine").innerHTML=`<p class="small muted" style="margin:8px 0 0">${TR("Ihre Bestellungen, zum Übernehmen antippen:")}</p><div class="chips">${k.map(x=>`<button type="button" data-v="${esc(x.id)}">${esc(x.id)} · ${esc(x.titel||TR("Buch-Werkstatt"))} · ${new Date(x.datum).toLocaleDateString(WSL.loc)}</button>`).join("")}</div>`}}catch(e){}})();
+$("#meine").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(b)$("#v").value=b.dataset.v});
+F.addEventListener("submit",async e=>{e.preventDefault();const b=F.querySelector("button.gold");b.disabled=true;$("#m").textContent=TR("Wird gesendet …");try{const d=Object.fromEntries(new FormData(F)),j=await BF.sende("/widerruf","POST",d);F.hidden=true;$("#m").textContent="";$("#ok").innerHTML=`<div class="card"><h2>${TR("Ihr Widerruf ist eingegangen")}</h2><p>${TR("Vorgang: {1}",[esc(j.nr)])}<br>${TR("Eingang: {1}",[esc(new Date(j.zeit).toLocaleString(WSL.loc))])}<br>${TR("Vertrag: {1}",[esc(d.vertrag)])}<br>${TR("Name: {1}",[esc(d.name)])}</p><p>${j.mail?TR("Eine Bestätigung haben wir Ihnen per E-Mail geschickt."):TR("Bitte speichern oder drucken Sie diese Bestätigung.")}</p><div class="acts"><button class="btn" type="button" onclick="print()">🖨 ${TR("Drucken / PDF")}</button></div></div>`}catch(x){$("#m").textContent=x.message;b.disabled=false}});
+</script></body></html>

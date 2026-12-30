@@ -3,12 +3,12 @@ Aufruf: ws_texte.py            → übersetzt und schreibt texte/ws-<sprache>.js
         ws_texte.py --liste    → schreibt nur texte/ws-de.json (alle Schlüssel)"""
 import re,json,sys,os,hashlib,urllib.request,concurrent.futures as cf
 from html.parser import HTMLParser
-SEITEN=["buch-werkstatt.html","tagebuch.html","kinderbuch.html","reisebericht.html","wissenschaft.html","webbuch-editor.html","buch.html"]
+SEITEN=["buch-werkstatt.html","tagebuch.html","kinderbuch.html","reisebericht.html","wissenschaft.html","webbuch-editor.html","buch.html","widerruf.html"]
 SPR={"en":"Englisch (britisch)","it":"Italienisch","fr":"Französisch","es":"Spanisch","da":"Dänisch","sv":"Schwedisch","no":"Norwegisch (Bokmål)"}
 URL="https://blue-lagune-proxy.friesh.workers.dev"
 NICHT=re.compile(r"^(\.bfv|Abb$|et al\.|<small|Schreibe |Du darfst|Du vervoll|Ergänze kein|WERK:|BISHERIGE|Schon an anderer|Inhalt: ?$|So lauten|Ende des vorigen|, Notiz|– Notiz|, Koordinaten|Foto \{1\}:|Kapitel \{1\}[:: –].*\{3\}$|Seite \{1\}: \{2\}|Kapitel „|Schluss:|\(kein eigener|APA|Harvard|Literarisches Trio|URL$|Deutsch$)")
 # Meldungen des Servers
-EXTRA=["Bitte tragen Sie zuerst Ihre Daten ein.","Tageslimit erreicht – morgen geht es weiter.","Die KI macht gerade eine Pause. Ihre Eingaben sind gespeichert – bitte versuchen Sie es später noch einmal.","Die KI ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.","Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.","Dieses Web-Buch ist nicht (mehr) online.","Web-Buch nicht gefunden.","Sie haben schon 12 Web-Bücher. Bitte löschen Sie zuerst eines.","Der Text ist zu lang.","Das Buch wurde inzwischen auf einem anderen Gerät geändert.","Bitte JPG, PNG oder WebP.","Das Bild ist zu groß (höchstens 2 MB).","Höchstens 80 Bilder je Web-Buch.","Bitte bestätigen Sie, dass Sie die Rechte an Text und Bildern haben.","Das Buch ist noch leer.","Der Text wurde zu lang und brach ab. Bitte weniger Wörter wählen.","Verbindung nicht möglich.","Anfrage zu groß.","dunkler"]
+EXTRA=["Bitte tragen Sie zuerst Ihre Daten ein.","Tageslimit erreicht – morgen geht es weiter.","Die KI macht gerade eine Pause. Ihre Eingaben sind gespeichert – bitte versuchen Sie es später noch einmal.","Die KI ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.","Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.","Dieses Web-Buch ist nicht (mehr) online.","Web-Buch nicht gefunden.","Sie haben schon 12 Web-Bücher. Bitte löschen Sie zuerst eines.","Der Text ist zu lang.","Das Buch wurde inzwischen auf einem anderen Gerät geändert.","Bitte JPG, PNG oder WebP.","Das Bild ist zu groß (höchstens 2 MB).","Höchstens 80 Bilder je Web-Buch.","Bitte bestätigen Sie, dass Sie die Rechte an Text und Bildern haben.","Das Buch ist noch leer.","Der Text wurde zu lang und brach ab. Bitte weniger Wörter wählen.","Verbindung nicht möglich.","Anfrage zu groß.","dunkler","Der gekaufte Umfang ist aufgebraucht oder abgelaufen. Für ein weiteres Werk ist eine neue Bestellung nötig.","Ihre 5 kostenlosen KI-Schritte sind aufgebraucht. Mit „Buch fertigstellen“ geht es weiter.","Ihr Kauf gilt für eine einfachere Sprachstufe. Bitte wählen Sie diese aus.","Der Verkauf hat noch nicht begonnen.","Die Bezahlseite ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.","Bitte Name, E-Mail und Vertrag angeben.","Bitte versuchen Sie es später noch einmal.","Unbekanntes Angebot."]
 # feste Kürzel für Literaturangaben
 FEST={"S.":["p.","p.","p.","p.","s.","s.","s."],"o. J.":["n.d.","s.d.","s. d.","s. f.","u.å.","u.å.","u.å."],"o. A.":["Anon.","Anon.","Anon.","Anón.","Anon.","Anon.","Anon."],"und":["and","e","et","y","og","och","og"],"von":["from","da","sur","de","fra","från","fra"],
 "[Beleg fehlt:{1}]":["[Source needed:{1}]","[Fonte mancante:{1}]","[Source manquante :{1}]","[Falta fuente:{1}]","[Kilde mangler:{1}]","[Källa saknas:{1}]","[Kilde mangler:{1}]"],"[Beleg fehlt …]":["[Source needed …]","[Fonte mancante …]","[Source manquante …]","[Falta fuente …]","[Kilde mangler …]","[Källa saknas …]","[Kilde mangler …]"]}
@@ -30,7 +30,7 @@ class P(HTMLParser):
         if not s.aus: s.x+=d
 def schluessel():
     K=[]
-    for f in SEITEN+["werkstatt.js","buchform.js","ws-sprache.js"]:
+    for f in SEITEN+["werkstatt.js","buchform.js","buchkauf.js","ws-sprache.js"]:
         t=open(f,encoding="utf-8").read()
         if f.endswith(".html"):
             p=P();p.feed(t);K+=[k.split(" | ")[0] for k in p.t]

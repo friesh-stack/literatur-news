@@ -71,6 +71,11 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 <div id="kaps"></div>
 </div></section>
 
+<section class="band alt" id="fertig"><div class="wrap">
+<h2>📘 Buch fertigstellen</h2>
+<div id="fertigBox"></div>
+</div></section>
+
 <section class="band" id="export"><div class="wrap">
 <h2>5 · Fertig</h2><p class="muted">Ihr Entwurf wird automatisch auf diesem Gerät gespeichert. Hier laden Sie ihn herunter.</p>
 <div class="acts"><button class="btn dark" id="exWeb" type="button">📖 Als Web-Buch (HTML)</button><button class="btn" id="exTxt" type="button">📄 Als Text</button><button class="btn" id="exPrint" type="button">🖨 Drucken / PDF</button><a class="btn" href="/autoren-app.html">✍️ Zur Autorenseite</a><button class="btn" id="neu" type="button">Neu beginnen</button></div>
@@ -80,11 +85,12 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 <h2>6 · Videobuch</h2>
 <div id="videobuch"></div>
 </div></section>
-<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Für die KI-Funktionen werden Ihre Angaben an unseren KI-Dienst übermittelt und nicht gespeichert.</div></footer>
+<footer><div class="wrap">Literarisches Trio · <a href="/widerruf.html">Vertrag widerrufen</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Für die KI-Funktionen werden Ihre Angaben an unseren KI-Dienst übermittelt und nicht gespeichert.</div></footer>
 
 <script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
 <script src="/mitglied.js?v=74d3b3ac"></script>
 <script src="/buchform.js?v=4cf9103c"></script>
+<script src="/buchkauf.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -136,18 +142,19 @@ function basis(){const a=A.find(x=>x.id===S.aufbau)||A[0];return `Buch: „${$("
 function bereit(){if(!Mitglied.get()){$("#glMsg").textContent=TR("Bitte tragen Sie zuerst Ihre Daten ein (Trio-Profil).");return false}
   if(S.sprache==="hand"&&wz($("#probe").value)<200){$("#glMsg").textContent=TR("Für Ihre Handschrift braucht die KI mindestens 200 Wörter Schreibprobe.");location.hash="sprache";return false}
   if(wz($("#idee").value)<5){$("#glMsg").textContent=TR("Bitte beschreiben Sie kurz, worum es in Ihrem Buch geht.");location.hash="buch";return false}return true}
-$("#glGo").addEventListener("click",async()=>{if(!bereit())return;const b=$("#glGo");b.disabled=true;$("#glMsg").textContent=TR("Die KI entwirft Ihre Gliederung …");
+async function gliedern(){if(!bereit())return;const b=$("#glGo");b.disabled=true;$("#glMsg").textContent=TR("Die KI entwirft Ihre Gliederung …");
   try{const n=Math.max(3,Math.min(40,+$("#kapN").value||12));
-    const x=await Mitglied.ki({max_tokens:5000,messages:[{role:"user",content:`${basis()}\nErstelle eine Gliederung mit genau ${n} Kapiteln, die dem Aufbau folgt; ordne jedes Kapitel einer Station zu. Antworte nur mit JSON: {"kapitel":[{"titel":"…","station":"…","inhalt":"2–3 Sätze, was im Kapitel passiert"}]}. Schreibe auf Deutsch.`}]});
+    const x=await Mitglied.ki({plan:true,max_tokens:5000,messages:[{role:"user",content:`${basis()}\nErstelle eine Gliederung mit genau ${n} Kapiteln, die dem Aufbau folgt; ordne jedes Kapitel einer Station zu. Antworte nur mit JSON: {"kapitel":[{"titel":"…","station":"…","inhalt":"2–3 Sätze, was im Kapitel passiert"}]}. Schreibe auf Deutsch.`}]});
     const a=x.indexOf("{"),z=x.lastIndexOf("}"),j=JSON.parse(x.slice(a,z+1));
     if(S.kap.some(k=>k.text)&&!confirm(TR("Vorhandene Kapitel ersetzen?")))throw new Error("abgebrochen");
     S.kap=(j.kapitel||[]).map(k=>({titel:String(k.titel||""),station:String(k.station||""),inhalt:String(k.inhalt||""),text:""}));save();zeigeKapitel();$("#glMsg").textContent=TR("Fertig – jetzt können Sie die Kapitel schreiben lassen.")}
-  catch(e){$("#glMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.disabled=false});
+  catch(e){$("#glMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.disabled=false}
+$("#glGo").addEventListener("click",gliedern);
 async function schreibe(i){const k=S.kap[i],m=$(`[data-m="${i}"]`);if(!bereit()){m.textContent=$("#glMsg").textContent;return}
   m.textContent=(TR("Die KI schreibt Kapitel")+" ")+(i+1)+" …";const w=+$("#woerter").value||1500;
   try{const davor=S.kap.slice(Math.max(0,i-2),i).map((x,j)=>`${TR("Kapitel {1}: {2} – {3}",[i-1+j,x.titel,x.inhalt])}${x.text?("\n"+TR("Schluss:")+" ")+x.text.slice(-500):""}`).join("\n");
-    const txt=await Mitglied.ki({stufe:{einfach:"einfach",hoch:"hoch",wiss:"hoch",hand:"hoch"}[S.sprache]||"mittel",max_tokens:Math.round(w*3.6)+400,messages:[{role:"user",content:`${basis()}\n${stilAnweisung()}\n\nGesamte Gliederung:\n${S.kap.map((x,j)=>`${j+1}. ${x.titel} (${x.station||""}): ${x.inhalt}`).join("\n")}\n\n${davor?"Vorherige Kapitel:\n"+davor+"\n\n":""}Schreibe jetzt Kapitel ${i+1} „${k.titel}“: ${k.inhalt}\nLänge: etwa ${w} Wörter. Nur der Kapiteltext, ohne Überschrift, ohne Kommentar. Auf Deutsch.`}]});
-    k.text=txt.trim();save();zeigeKapitel();$(`[data-m="${i}"]`).textContent=TR("✓ Geschrieben – bitte lesen und überarbeiten.")}
+    const txt=await Mitglied.ki({stufe:{einfach:"einfach",hoch:"hoch",wiss:"hoch",hand:"hand"}[S.sprache]||"mittel",max_tokens:Math.round(w*3.6)+400,messages:[{role:"user",content:`${basis()}\n${stilAnweisung()}\n\nGesamte Gliederung:\n${S.kap.map((x,j)=>`${j+1}. ${x.titel} (${x.station||""}): ${x.inhalt}`).join("\n")}\n\n${davor?"Vorherige Kapitel:\n"+davor+"\n\n":""}Schreibe jetzt Kapitel ${i+1} „${k.titel}“: ${k.inhalt}\nLänge: etwa ${w} Wörter. Nur der Kapiteltext, ohne Überschrift, ohne Kommentar. Auf Deutsch.`}]});
+    k.text=txt.trim();k.ki=true;k.lekt=false;save();zeigeKapitel();$(`[data-m="${i}"]`).textContent=TR("✓ Geschrieben – bitte lesen und überarbeiten.")}
   catch(e){m.textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}}
 $("#alleGo").addEventListener("click",async()=>{const b=$("#alleGo");b.disabled=true;for(let i=0;i<S.kap.length;i++){if(!S.kap[i].text)await schreibe(i)}b.disabled=false});
 /* ---------- Export ---------- */
@@ -158,6 +165,23 @@ $("#exWeb").addEventListener("click",()=>{const p=s=>esc(s).split(/\n\s*\n/).map
   datei(slug()+".html",BF.web(`<!DOCTYPE html><html lang="${WSL.l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel())}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:19px/1.75 Georgia,serif}main{max-width:680px;margin:0 auto;padding:6vh 20px}h1{font-size:42px;line-height:1.1}h2{margin-top:2.4em}nav a{display:block;color:#17423b}@media(prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}nav a{color:#e9a42a}}</style></head><body><main><h1>${esc(titel())}</h1><nav>${S.kap.map((k,i)=>`<a href="#k${i+1}">${i+1}. ${esc(k.titel)}</a>`).join("")}</nav>${S.kap.map((k,i)=>`<h2 id="k${i+1}">${i+1}. ${esc(k.titel)}</h2>${p(k.text||k.inhalt)}`).join("")}<p data-nv style="margin-top:4em;font-size:14px;opacity:.7">${TR("Erstellt in der Buch-Werkstatt des Literarischen Trios.")}</p></main></body></html>`),"text/html;charset=utf-8")});
 $("#exPrint").addEventListener("click",()=>{const w=window.open("","_blank");if(!w)return;w.document.write(`<!DOCTYPE html><html lang="${WSL.l}"><head><meta charset="utf-8"><title>${esc(titel())}</title><style>body{font:12pt/1.6 Georgia,serif;max-width:16cm;margin:2cm auto}h2{page-break-before:always}</style></head><body><h1>${esc(titel())}</h1>${S.kap.map((k,i)=>`<h2>${i+1}. ${esc(k.titel)}</h2>${esc(k.text||k.inhalt).split(/\n\s*\n/).map(x=>`<p>${x}</p>`).join("")}`).join("")}</body></html>`);w.document.close();w.focus();setTimeout(()=>w.print(),400)});
 $("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich alles löschen?");return}S={aufbau:"drei",sprache:"mittel",kap:[]};save();location.reload()});
+/* ---------- Buch fertigstellen ---------- */
+const EBENE=()=>({einfach:"einfach",hoch:"hoch",wiss:"hoch",hand:"hand"}[S.sprache]||"mittel");
+/* Lektorat nur für Kapitel, die die KI geschrieben hat; von Hand Geschriebenes bleibt unangetastet */
+async function lektorat(i){const k=S.kap[i],alt=k.text,w=wz(alt);
+  const t=(await Mitglied.ki({stufe:EBENE(),max_tokens:Math.round(w*3.8)+500,messages:[{role:"user",content:`${basis()}\n${stilAnweisung()}\n\nDu bist die Lektorin dieses Buches. Überarbeite Kapitel ${i+1} „${k.titel}“ auf Deutsch: Korrigiere Rechtschreibung, Grammatik und Zeichensetzung, streiche Wiederholungen und Floskeln, glätte Übergänge, halte Zeitform, Perspektive, Namen und Fakten einheitlich. Handlung, Länge und Stil bleiben erhalten.\n${i?`Ende des vorigen Kapitels: «…${(S.kap[i-1].text||"").slice(-700)}»\n`:""}\nKapitel:\n${alt}\n\nAntworte nur mit dem überarbeiteten Kapiteltext.`}]})).trim();
+  if(wz(t)<w*.6)throw new Error(TR("Das Lektorat kam unvollständig zurück."));if(k.text!==alt)throw new Error(TR("Der Text wurde inzwischen geändert – bitte noch einmal versuchen."));k.text=t;k.lekt=true;save();zeigeKapitel()}
+async function pruefen(){const t=S.kap.map((k,i)=>`Kapitel ${i+1} „${k.titel}“ – geplant: ${k.inhalt}\nAnfang: ${k.text.slice(0,500)}\nEnde: ${k.text.slice(-500)}`).join("\n\n").slice(0,60000);
+  S.hinweise=(await Mitglied.ki({plan:true,max_tokens:2500,messages:[{role:"user",content:`${basis()}\n\n${t}\n\nPrüfe das Buch auf Widersprüche und offene Fäden: Namen, Zeiten, Orte, Anschlüsse zwischen den Kapiteln. Du siehst nur Anfang und Ende jedes Kapitels, behaupte also nichts über Fehlendes. Nenne auf Deutsch höchstens 8 kurze, konkrete Hinweise für die Autorin oder den Autor, je Zeile einen, mit Kapitelnummer. Wenn nichts auffällt, schreibe das in einem Satz.`}]})).trim();S.geprueft=stand();save()}
+const stand=()=>S.kap.map(k=>k.titel+wz(k.text)).join("|");
+Kauf.init({art:"roman",titel:()=>$("#titel").value.trim(),stufe:()=>({einfach:"einfach",hoch:"hoch",wiss:"hoch",hand:(Kauf.kauf()||{}).stufe||"mittel"}[S.sprache]||"mittel"),
+ pruefe:()=>bereit()?"":$("#glMsg").textContent,
+ umfang(){const w=+$("#woerter").value||1500,n=S.kap.length||+$("#kapN").value||12,o=S.kap.length?S.kap.filter(k=>!k.text).length:n,l=S.kap.length?S.kap.filter(k=>!k.text||k.ki&&!k.lekt).length:n,p=o||l||S.geprueft!==stand()?1:0;return{schritte:(S.kap.length?0:1)+o+l+p,worte:(o+l)*w}},
+ schritte(){if(!S.kap.length)return[{name:TR("Gliederung"),mehr:true,tun:async()=>{await gliedern();if(!S.kap.length)throw new Error($("#glMsg").textContent)}}];const r=[];
+  S.kap.forEach((k,i)=>{if(!k.text)r.push({name:TR("Kapitel {1} schreiben: {2}",[i+1,k.titel]),tun:async()=>{await schreibe(i);if(!S.kap[i].text)throw new Error($(`[data-m="${i}"]`).textContent)}})});
+  S.kap.forEach((k,i)=>{if(!k.text||k.ki&&!k.lekt)r.push({name:TR("Lektorat Kapitel {1}",[i+1]),tun:()=>lektorat(i)})});
+  if(r.length||S.geprueft!==stand())r.push({name:TR("Prüfung auf Widersprüche"),tun:pruefen});return r},
+ bericht:()=>S.hinweise?`<div class="hinweis"><b>${TR("Hinweise aus der Prüfung")}</b><br>${esc(S.hinweise).replace(/\n+/g,"<br>")}</div>`:""});
 /* ---------- Videobuch ---------- */
 const BF_OPT={ziel:"#videobuch",name:"videobuch",hochladen:true,bilder:TR("auf Wunsch eigene Bilder mit Kamerafahrt"),leer:TR("Bitte zuerst Kapitel schreiben."),buch:async()=>({titel:titel(),autor:"",teile:S.kap.map((k,i)=>({titel:k.titel||(TR("Kapitel")+" ")+(i+1),text:k.text||"",bilder:[]}))})};
 BF.video(BF_OPT);BF.online(BF_OPT);

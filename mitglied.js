@@ -58,6 +58,6 @@ window.Mitglied = (() => {
     return `<div class="mgsperre" style="padding:14px 16px;border-radius:14px;border:1px dashed currentColor;opacity:.95"><p style="margin:0 0 10px">🔒 ${esc(t("mg_gate"))}</p><a class="btn gold" href="${home}#werke">${esc(t("mg_gate_btn"))}</a></div>`;
   }
   /* KI für Buch-Werkstatt und Tagebuch (nur mit Trio-Profil) – gibt den Antworttext zurück */
-  async function ki(d) { if (window.WSL) d = WSL.ki(d); const j = await rufe("/mitglied/ki", { method: "POST", body: JSON.stringify(d) }); if (j.error) throw new Error(j.error.message || j.error); if (j.stop_reason === "max_tokens") throw new Error((window.TR || String)("Der Text wurde zu lang und brach ab. Bitte weniger Wörter wählen.")); return (j.content || []).map(c => c.text || "").join(""); }
+  async function ki(d) { if (window.WSL) d = WSL.ki(d); if (window.Kauf) d = { ...d, ...Kauf.zusatz() }; const j = await rufe("/mitglied/ki", { method: "POST", body: JSON.stringify(d) }); if (j.error) throw new Error(j.error.message || j.error); if (j.stop_reason === "max_tokens") throw new Error((window.TR || String)("Der Text wurde zu lang und brach ab. Bitte weniger Wörter wählen.")); return (j.content || []).map(c => c.text || "").join(""); }
   return { ki, get, hat, kopf, api, anlegen, anmelden, aendern, loeschen, abmelden, start, sperre };
 })();

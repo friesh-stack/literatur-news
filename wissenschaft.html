@@ -65,16 +65,22 @@
 <div class="card pruef" id="pruef"></div>
 <p class="hinweis">Die KI formuliert nur, was in Ihren Quellennotizen, Daten und Befunden steht, und markiert Lücken mit <span class="flag">[Beleg fehlt …]</span>. Prüfen Sie jede Aussage gegen die Originalquelle – die Verantwortung für den Inhalt bleibt bei Ihnen.</p>
 </div></section>
+<section class="band" id="fertig"><div class="wrap">
+<h2>📘 Buch fertigstellen</h2>
+<div id="fertigBox"></div>
+</div></section>
+
 <section class="band alt" id="video"><div class="wrap">
 <h2>6 · Videobuch</h2>
 <div id="videobuch"></div>
 </div></section>
-<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Quellen, Daten und Texte liegen nur in Ihrem Browser.</div></footer>
+<footer><div class="wrap">Literarisches Trio · <a href="/widerruf.html">Vertrag widerrufen</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Quellen, Daten und Texte liegen nur in Ihrem Browser.</div></footer>
 
 <script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
 <script src="/mitglied.js?v=74d3b3ac"></script>
 <script src="/werkstatt.js?v=b0fcedfc"></script>
 <script src="/buchform.js?v=4cf9103c"></script>
+<script src="/buchkauf.js"></script>
 <script>
 const {$,$$,esc}=WK;
 const [S,save]=WK.lager("lz_wissen",{quellen:[],daten:[],kap:[]});
@@ -211,7 +217,7 @@ async function schreiben(i){const k=S.kap[i];if(!k)return false;const w=Math.max
   const gl=S.kap.map((x,j)=>`${j+1}. ${x.titel}${x.ziel?" – "+x.ziel:""}${j===i?"   ← DIESES KAPITEL":""}`).join("\n"),vor=S.kap.slice(0,i).filter(x=>x.text).map((x,j)=>`${TR("Kapitel „{1}“ (Anfang): {2}",[x.titel,x.text.slice(0,500)])}`).join("\n").slice(-2500);
   const benutzt=S.kap.filter((x,j)=>j!==i).map(x=>x.text).join(" ").match(/\[(Abb|Tab) D\d+\]/g)||[];
   const u=`${TR("WERK: {1} – {2}\nFRAGESTELLUNG/THESE: {3}\n{4}SPRACHE: {5}\n\nGLIEDERUNG:\n{6}\n\n{7}\n\n{8}{9}AUFGABE: Schreibe Kapitel {10} „{11}“ mit etwa {12} Wörtern auf Deutsch.",[$("#titel").value||TR("(ohne Titel)"),$("#art").value,$("#frage").value||TR("(keine Angabe)"),$("#vorgaben").value?"VORGABEN DES AUTORS: "+$("#vorgaben").value+"\n":"",WK.SPRACHE[$("#niveau").value],gl,material(),vor?(TR("BISHERIGE KAPITEL (nur zur Orientierung, nichts wiederholen):")+"\n")+vor+"\n\n":"",benutzt.length?(TR("Schon an anderer Stelle verwendet (nicht noch einmal setzen):")+" ")+[...new Set(benutzt)].join(", ")+"\n\n":"",i+1,k.titel,w])}${k.ziel?(" "+TR("Inhalt:")+" ")+k.ziel+".":""}`;
-  try{const t=await WK.ki({system:SYS,stufe:$("#niveau").value==="wiss"?"hoch":"mittel",max_tokens:Math.round(w*3.6)+600,messages:[{role:"user",content:u}]});k.text=t.trim();save();texte();$("#kiMsg").textContent=`${TR("Kapitel {1} ist fertig – bitte gegen die Quellen prüfen.",[i+1])}`;return true}
+  try{const t=await WK.ki({system:SYS,stufe:$("#niveau").value==="wiss"?"hoch":$("#niveau").value,max_tokens:Math.round(w*3.6)+600,messages:[{role:"user",content:u}]});k.text=t.trim();save();texte();$("#kiMsg").textContent=`${TR("Kapitel {1} ist fertig – bitte gegen die Quellen prüfen.",[i+1])}`;return true}
   catch(e){$("#kiMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message;return false}}
 $("#alle").addEventListener("click",async()=>{if(!S.kap.length){$("#kiMsg").textContent=TR("Bitte zuerst eine Gliederung anlegen.");return}if(!S.quellen.some(q=>q.notiz.trim())&&!S.daten.length&&!$("#befunde").value.trim()){$("#kiMsg").textContent=TR("Bitte zuerst Quellen mit Notizen, Daten oder eigene Befunde eintragen – daraus entsteht der Text.");return}
   const b=$("#alle");b.disabled=true;for(let i=0;i<S.kap.length;i++){if(S.kap[i].text.trim())continue;if(!await schreiben(i))break}b.disabled=false});
@@ -227,6 +233,11 @@ $("#exWeb").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.htm
 $("#exPrint").addEventListener("click",()=>{if(S.kap.length)WK.drucken(async()=>htmlWerk())});
 $("#exMd").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.md",markdown(),"text/markdown;charset=utf-8")});
 $("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich alles löschen?");return}localStorage.removeItem("lz_wissen");location.reload()});
+Kauf.init({art:"sachbuch",titel:()=>$("#titel").value.trim(),stufe:()=>({einfach:"einfach",wiss:"hoch"}[$("#niveau").value]||"mittel"),
+ pruefe:()=>!S.kap.length?TR("Bitte zuerst eine Gliederung anlegen."):!S.quellen.some(q=>q.notiz.trim())&&!S.daten.length&&!$("#befunde").value.trim()?TR("Bitte zuerst Quellen mit Notizen, Daten oder eigene Befunde eintragen – daraus entsteht der Text."):"",
+ umfang:()=>{const o=S.kap.filter(k=>!k.text.trim()).length;return{schritte:S.kap.length?o:1,worte:o*(+$("#woerter").value||600)}},
+ schritte:()=>[...S.kap.map((k,i)=>[k,i]).filter(([k])=>!k.text.trim()).map(([k,i])=>({name:TR("Kapitel {1} schreiben: {2}",[i+1,k.titel]),tun:async()=>{if(!await schreiben(i))throw new Error($("#kiMsg").textContent)}})),{name:TR("Belege und Verweise prüfen"),tun:async()=>texte()}],
+ ende:TR("🎉 Alle Kapitel sind fertig. Bitte sehen Sie sich den Prüfbericht an und gleichen Sie die Aussagen mit Ihren Quellen ab.")});
 const BF_OPT={ziel:"#videobuch",name:"sachbuch-video",hochladen:true,bilder:TR("Ihre Diagramme und auf Wunsch eigene Bilder"),leer:TR("Bitte zuerst Kapitel schreiben."),buch:async()=>({titel:$("#titel").value||TR("Ohne Titel"),autor:$("#autor").value,teile:[...alles().ks.map(({k,html,st})=>{const d=document.createElement("div");d.innerHTML=html;d.querySelectorAll("figure").forEach(f=>f.remove());
   return{titel:k.titel,web:[...d.children].map(e=>(e.tagName==="H4"?"### ":"")+e.textContent.trim()).join("\n\n"),text:[...d.children].map(e=>e.textContent.trim()).map(s=>/[.!?…:]$/.test(s)?s:s+".").join(" "),bilder:[...new Set(st.abb.filter(a=>a.startsWith("Abb")))].map(a=>S.daten[+a.slice(3)]).map(z=>({src:BF.svgUrl(diagramm(parse(z),z)),unter:z.name||"",ganz:true}))}}),...(S.quellen.length?[{nurWeb:true,titel:TR("Literaturverzeichnis"),text:(()=>{const d=document.createElement("div");d.innerHTML=bib(alles().benutzt);return[...d.querySelectorAll("p")].map(p=>p.textContent).join("\n\n")})()}]:[])]})};
 BF.video(BF_OPT);BF.online(BF_OPT);

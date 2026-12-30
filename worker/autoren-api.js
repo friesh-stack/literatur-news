@@ -17,6 +17,7 @@
  *  Optional: TEST_TAGE (Standard 30), ZAHLUNG_SECRET (für spätere automatische Zahlungsmeldungen).
  *
  * Automatische Zahlung (Stripe):
+ *  - Buch-Werkstatt verkaufen: Secret STRIPE_SECRET_KEY (eingeschränkter Schlüssel mit Schreibrecht für Checkout Sessions) und Variable BUCH_VERKAUF = an
  *  - Secret STRIPE_WEBHOOK_SECRET (beginnt mit whsec_…), Webhook-Ziel https://autoren-api.friesh.workers.dev/stripe
  *    mit den Ereignissen checkout.session.completed und invoice.paid.
  *  - Optional Variable JAHR_AB_CENT (Standard 5000): Einmalzahlungen ab diesem Betrag zählen als 1 Jahr, sonst 1 Monat.
@@ -257,6 +258,48 @@ async function krAlleRaus(env, mid) {
   for (const k of await wbAlleKeys(env, "kro:" + mid + ":")) { const g = await env.AUTOREN.get("kr:" + k.name.split(":")[2], "json"); if (g) await krRaus(env, g, mid, true); else await env.AUTOREN.delete(k.name); }
   for (const k of await wbAlleKeys(env, "kra:" + mid + ":")) { const g = await env.AUTOREN.get("kr:" + k.name.split(":")[2], "json"); if (g) { g.anfragen = (g.anfragen || []).filter(x => x.id !== mid); await krSetze(env, g); } await env.AUTOREN.delete(k.name); }
 }
+/* ---------- Buch-Werkstatt: Kauf je Buch. kauf:<mitglied>:<id>; Probe mkp:<mitglied>. Verkauf läuft erst mit Secret STRIPE_SECRET_KEY UND Variable BUCH_VERKAUF = an ---------- */
+const BK_PREIS = { buch: { einfach: 1900, mittel: 2900, hoch: 4900 }, klein: { klein: 990 } };
+const BK_ART = { roman: "buch", sachbuch: "buch", reise: "buch", kinderbuch: "klein", tagebuch: "klein" };
+const BK_NAME = { roman: "Buch", sachbuch: "Sachbuch", reise: "Reisebericht", kinderbuch: "Kinderbuch", tagebuch: "Tagebuch" };
+const BK_STUFE = { einfach: "einfache Sprache", mittel: "mittlere Sprache", hoch: "Hochsprache", klein: "" };
+const BK_WORTE = { buch: 50000, klein: 10000 }, BK_KI = { buch: 150000, klein: 30000 }, BK_PROBE = 5, BK_RANG = { einfach: 1, mittel: 2, hoch: 3 };
+const bkAn = env => !!env.STRIPE_SECRET_KEY && String(env.BUCH_VERKAUF || "").toLowerCase() === "an";
+const bkEnde = k => plusTage(String(k.bezahlt || k.erstellt).slice(0, 10), 365);
+const bkGilt = k => !!(k && k.status === "bezahlt" && !k.widerruf && bkEnde(k) >= tag() && (k.worte || 0) < BK_KI[k.klasse]);
+const bkSicht = k => ({ id: k.id, art: k.art, klasse: k.klasse, stufe: k.stufe, titel: k.titel, preis: k.preis, status: k.widerruf ? "widerrufen" : k.status, gilt: bkGilt(k), datum: k.bezahlt || k.erstellt, bis: bkEnde(k), worte: k.worte || 0, max: BK_KI[k.klasse], geschenk: !!k.geschenk });
+const bkSetze = (env, mid, k) => env.AUTOREN.put("kauf:" + mid + ":" + k.id, JSON.stringify(k));
+async function stripeApi(env, pfad, felder) {
+  const r = await fetch("https://api.stripe.com/v1/" + pfad, { method: felder ? "POST" : "GET", headers: { Authorization: "Bearer " + env.STRIPE_SECRET_KEY, ...(felder ? { "Content-Type": "application/x-www-form-urlencoded" } : {}) }, body: felder ? new URLSearchParams(felder).toString() : undefined });
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error("stripe " + r.status);
+  return j;
+}
+/* Zahlung gilt nur, wenn Sitzung, Betrag und Währung zur Bestellung passen */
+async function bkBezahlt(env, mid, k, s) {
+  if (!k || k.status === "bezahlt") return k;
+  if (s.id !== k.sitzung || s.payment_status !== "paid" || s.currency !== "eur" || s.amount_total !== k.preis || s.client_reference_id !== "b_" + mid + "_" + k.id) return k;
+  k.status = "bezahlt"; k.bezahlt = new Date().toISOString(); k.zahlung = S(s.payment_intent, 80);
+  await bkSetze(env, mid, k);
+  const g = await env.AUTOREN.get("mitgl:" + mid, "json");
+  if (g) await mail(env, g.email, g.name, "Ihre Bestellung in der Buch-Werkstatt", ["vielen Dank für Ihre Bestellung. Damit ist Ihr Vertrag bestätigt.", "Bestellnummer: " + k.id + "\n" + BK_NAME[k.art] + (BK_STUFE[k.stufe] ? ", " + BK_STUFE[k.stufe] : "") + (k.titel ? "\nTitel: " + k.titel : "") + "\nPreis: " + (k.preis / 100).toFixed(2).replace(".", ",") + " €\nBezahlt am: " + k.bezahlt.slice(0, 10), "Enthalten: ein Werk mit bis zu " + BK_WORTE[k.klasse].toLocaleString("de-DE") + " Wörtern einschließlich Überarbeitungen (insgesamt " + BK_KI[k.klasse].toLocaleString("de-DE") + " von der KI geschriebene Wörter), nutzbar bis " + bkEnde(k) + ".", "Sie haben zugestimmt, dass wir vor Ablauf der Widerrufsfrist beginnen. Bedingungen und Widerrufsbelehrung: https://eu-b2r.com/rechtliches.html#buchkauf\nVertrag widerrufen: https://eu-b2r.com/widerruf.html", "Anbieter: Hans Fries, Im Dünenwald 4a, 18586 Ostseebad Mönchgut"]).catch(() => {});
+  return k;
+}
+async function bkListe(env, mid) {
+  const out = [];
+  for (const x of await wbAlleKeys(env, "kauf:" + mid + ":")) {
+    let k = await env.AUTOREN.get(x.name, "json"); if (!k) continue;
+    if (k.status === "offen") {
+      const alter = Date.now() - Date.parse(k.erstellt);
+      if (k.sitzung && env.STRIPE_SECRET_KEY && alter < 3 * 864e5) { try { k = await bkBezahlt(env, mid, k, await stripeApi(env, "checkout/sessions/" + encodeURIComponent(k.sitzung))); } catch (e) {} }
+      else if (alter > 7 * 864e5) { await env.AUTOREN.delete(x.name); continue; }
+    }
+    out.push(k);
+  }
+  return out.sort((a, b) => String(b.erstellt).localeCompare(String(a.erstellt)));
+}
+const bkProbe = async (env, mid) => Math.max(0, BK_PROBE - parseInt(await env.AUTOREN.get("mkp:" + mid) || "0", 10));
+
 const MG_DIENSTE = ["einreichen", "kommentare", "lesungen", "wochenbrief", "autorenseite", "whatsapp"];
 const mgDienste = d => Array.isArray(d) ? MG_DIENSTE.filter(x => d.includes(x)) : null;
 const mgTelefon = t => { const n = String(t || "").replace(/[^\d+]/g, ""); return /^\+?\d{7,16}$/.test(n) ? n : ""; };
@@ -299,6 +342,8 @@ async function stripePruefen(env, kopf, roh) {
 const tagAus = sek => new Date(sek * 1000).toISOString().slice(0, 10);
 async function stripeEreignis(env, ev) {
   const o = (ev.data && ev.data.object) || {};
+  const bm = String(o.client_reference_id || "").match(/^b_([a-f0-9]{20})_([a-f0-9]{12})$/);
+  if (bm && /^checkout\.session\.(completed|async_payment_succeeded)$/.test(ev.type)) { const k = await bkBezahlt(env, bm[1], await env.AUTOREN.get("kauf:" + bm[1] + ":" + bm[2], "json"), o); return k && k.status === "bezahlt" ? "buch_bezahlt" : "buch_offen"; }
   if (ev.type === "checkout.session.completed" && /^t_/.test(String(o.client_reference_id || ""))) return (await evTicketBezahlt(env, o.client_reference_id, o)) || "ticket_unbekannt";
   if (ev.type === "checkout.session.completed") {
     const slug = S(o.client_reference_id, 40).toLowerCase();
@@ -651,7 +696,7 @@ export default {
           await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
           return json(req, { ok: true, mitglied: mgOeffentlich(g) });
         }
-        await wbAlleWeg(env, id); await krAlleRaus(env, id);
+        await wbAlleWeg(env, id); await krAlleRaus(env, id); for (const kk of await wbAlleKeys(env, "kauf:" + id + ":")) await env.AUTOREN.delete(kk.name);
         for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
         await env.AUTOREN.delete("mitgl:" + id);
         return json(req, { ok: true });
@@ -842,20 +887,71 @@ export default {
         return fehler(req, 404, "route", "Unbekannt.");
       }
 
+      /* Buch-Werkstatt: Preise, Bestellung, Widerruf */
+      if (req.method === "GET" && p === "/buchpreise") return json(req, { aktiv: bkAn(env), test: /^(sk|rk)_test_/.test(env.STRIPE_SECRET_KEY || ""), preise: BK_PREIS, worte: BK_WORTE, ki: BK_KI, probe: BK_PROBE });
+      if (req.method === "POST" && p === "/widerruf") {
+        const b = await req.json().catch(() => ({})), name = S(b.name, 120), em = S(b.email, 160).toLowerCase(), vertrag = S(b.vertrag, 300), text = S(b.text, 1000);
+        if (!name || !vertrag || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) return fehler(req, 400, "daten", "Bitte Name, E-Mail und Vertrag angeben.");
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "wdr:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag(), n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= 10) return fehler(req, 429, "zu_oft", "Bitte versuchen Sie es später noch einmal.");
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        const zeit = new Date().toISOString(), nr = "W-" + zufallHex(4).toUpperCase();
+        /* gehört die Bestellnummer zum angemeldeten Profil, wird der Kauf sofort gestoppt */
+        const selbst = await mitglied(req, env), oid = (vertrag.match(/\b[a-f0-9]{12}\b/) || [])[0]; let mid = selbst ? selbst.id : (await hexSha(em)).slice(0, 20), k = oid && await env.AUTOREN.get("kauf:" + mid + ":" + oid, "json");
+        if (k && selbst && !k.widerruf) { k.widerruf = zeit; await bkSetze(env, mid, k); }
+        await env.AUTOREN.put("widerruf:" + zeit + ":" + nr, JSON.stringify({ nr, zeit, name, email: em, vertrag, text, kauf: k ? { id: k.id, preis: k.preis, zahlung: k.zahlung || "", worte: k.worte || 0 } : null }));
+        const zeilen = ["Eingang: " + zeit.slice(0, 16).replace("T", " ") + " Uhr (UTC)\nVorgang: " + nr + "\nName: " + name + "\nVertrag: " + vertrag + (text ? "\nMitteilung: " + text : "")];
+        const post = await mail(env, em, name, "Eingangsbestätigung Ihres Widerrufs", ["Ihr Widerruf ist bei uns eingegangen.", ...zeilen, "Wir melden uns zur Rückzahlung."]).catch(() => false);
+        if (env.ADMIN_MAIL) await mail(env, env.ADMIN_MAIL, "Hans", "Neuer Widerruf " + nr, zeilen).catch(() => {});
+        return json(req, { nr, zeit, mail: !!post });
+      }
+      if (p === "/buchkauf") {
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        if (req.method === "GET") return json(req, { aktiv: bkAn(env), probe: await bkProbe(env, mg.id), kaeufe: (await bkListe(env, mg.id)).map(bkSicht) });
+        if (req.method === "POST") {
+          if (!bkAn(env)) return fehler(req, 503, "aus", "Der Verkauf hat noch nicht begonnen.");
+          const b = await req.json().catch(() => ({})), art = Object.hasOwn(BK_ART, b.art) ? b.art : "", klasse = BK_ART[art], stufe = klasse === "klein" ? "klein" : S(b.stufe, 10), preis = klasse && Object.hasOwn(BK_PREIS[klasse], stufe) ? BK_PREIS[klasse][stufe] : 0;
+          if (!preis) return fehler(req, 400, "daten", "Unbekanntes Angebot.");
+          if (b.beginn !== true || b.agb !== true) return fehler(req, 400, "zustimmung", "Bitte bestätigen Sie die beiden Punkte über dem Bestellknopf.");
+          const rl = "bkn:" + mg.id + ":" + tag(), n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+          if (n >= 15) return fehler(req, 429, "zu_oft", "Bitte versuchen Sie es später noch einmal.");
+          await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+          const o = req.headers.get("Origin") || "", basis = ERLAUBT.test(o) ? o : "https://eu-b2r.com", seite = /^[a-z-]{3,30}\.html$/.test(b.seite || "") ? b.seite : "buch-werkstatt.html", id = zufallHex(6), titel = S(b.titel, 100);
+          const k = { id, art, klasse, stufe, titel, preis, status: "offen", erstellt: new Date().toISOString(), beginn: true };
+          const sp = { no: "nb" }[b.sprache] || (["de", "en", "it", "fr", "es", "da", "sv"].includes(b.sprache) ? b.sprache : "auto");
+          let s; try {
+            s = await stripeApi(env, "checkout/sessions", { mode: "payment", "line_items[0][quantity]": "1", "line_items[0][price_data][currency]": "eur", "line_items[0][price_data][unit_amount]": String(preis), "line_items[0][price_data][product_data][name]": "Buch-Werkstatt: " + BK_NAME[art] + (BK_STUFE[stufe] ? ", " + BK_STUFE[stufe] : ""), ...(titel ? { "line_items[0][price_data][product_data][description]": titel } : {}),
+              client_reference_id: "b_" + mg.id + "_" + id, customer_email: mg.email, locale: sp, "metadata[bestellung]": id, success_url: basis + "/" + seite + "?kauf=" + id + "#fertig", cancel_url: basis + "/" + seite + "?kauf=abbruch#fertig" });
+          } catch (e) { return fehler(req, 502, "zahlung", "Die Bezahlseite ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal."); }
+          k.sitzung = s.id; await bkSetze(env, mg.id, k);
+          return json(req, { id, url: s.url }, 201);
+        }
+      }
+
       /* KI für Menschen mit Trio-Profil: Buch-Werkstatt und Tagebuch */
       if (req.method === "POST" && p === "/mitglied/ki") {
         const mg = await mitglied(req, env);
         if (!mg) return mgFehlt(req);
         const lk = "mki:" + mg.id + ":" + tag(), nk = parseInt(await env.AUTOREN.get(lk) || "0", 10);
-        if (nk >= parseInt(env.MKI_LIMIT || "50", 10)) return fehler(req, 429, "ki_limit", "Tageslimit erreicht – morgen geht es weiter.");
+        const verkauf = bkAn(env);
+        if (nk >= (verkauf ? 250 : parseInt(env.MKI_LIMIT || "50", 10))) return fehler(req, 429, "ki_limit", "Tageslimit erreicht – morgen geht es weiter.");
         const roh = await req.text();
         if (roh.length > 5 * 1024 * 1024) return fehler(req, 413, "gross", "Anfrage zu groß.");
         let x; try { x = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
         if (!Array.isArray(x.messages) || !x.messages.length) return fehler(req, 400, "daten", "Keine Nachricht.");
         /* Sprachstufe → Modell. Deutsch braucht rund 3 Tokens je Wort; Haiku denkt vorab mit, daher Reserve. */
-        const stufe = Object.hasOwn(KI_STUFEN, x.stufe) ? x.stufe : "mittel", hk = "mkh:" + mg.id + ":" + tag();
+        /* Gekauftes Werk oder kostenlose Probe */
+        let kauf = null, probe = -1;
+        const kid = /^[a-f0-9]{12}$/.test(x.kauf || "") ? x.kauf : "";
+        if (kid) { const kk = await env.AUTOREN.get("kauf:" + mg.id + ":" + kid, "json"); if (bkGilt(kk) && (x.art === "webbuch" || BK_ART[x.art] === kk.klasse)) kauf = kk; else if (verkauf && kk && kk.status === "bezahlt") return fehler(req, 402, "kauf_ende", "Der gekaufte Umfang ist aufgebraucht oder abgelaufen. Für ein weiteres Werk ist eine neue Bestellung nötig."); }
+        if (verkauf && !kauf) { probe = await bkProbe(env, mg.id); if (!probe) return fehler(req, 402, "kauf", "Ihre 5 kostenlosen KI-Schritte sind aufgebraucht. Mit „Buch fertigstellen“ geht es weiter."); }
+        const kmax = kauf ? (kauf.klasse === "klein" ? "mittel" : kauf.stufe) : "hoch";
+        let ebene = x.stufe === "hand" ? (kauf ? kmax : verkauf ? "mittel" : "hoch") : Object.hasOwn(KI_STUFEN, x.stufe) ? x.stufe : kauf && !x.plan && BK_RANG[kmax] < 2 ? kmax : "mittel";
+        if (kauf && Object.hasOwn(KI_STUFEN, x.stufe) && BK_RANG[ebene] > BK_RANG[kmax]) return fehler(req, 402, "stufe", "Ihr Kauf gilt für eine einfachere Sprachstufe. Bitte wählen Sie diese aus.");
+        const stufe = ebene === "einfach" && x.art === "sachbuch" ? "mittel" : ebene, hk = "mkh:" + mg.id + ":" + tag();
         const nh = stufe === "hoch" ? parseInt(await env.AUTOREN.get(hk) || "0", 10) : 0;
-        if (stufe === "hoch" && nh >= parseInt(env.MKI_HOCH_LIMIT || "20", 10)) return fehler(req, 429, "ki_limit", "Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.");
+        if (!kauf && stufe === "hoch" && nh >= parseInt(env.MKI_HOCH_LIMIT || "20", 10)) return fehler(req, 429, "ki_limit", "Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.");
         const an = { model: KI_STUFEN[stufe], max_tokens: Math.min(12000, (parseInt(x.max_tokens, 10) || 1500) + (stufe === "einfach" ? 3000 : 1000)), messages: x.messages.slice(0, 4) };
         if (typeof x.system === "string") an.system = x.system.slice(0, 4000);
         await env.AUTOREN.put(lk, String(nk + 1), { expirationTtl: 60 * 60 * 26 });
@@ -867,6 +963,10 @@ export default {
           if (stufe === "hoch") await env.AUTOREN.put(hk, String(nh), { expirationTtl: 60 * 60 * 26 });
           return fehler(req, 503, "ki_pause", /usage limit|credit balance|rate_limit|overloaded/i.test(antw) ? "Die KI macht gerade eine Pause. Ihre Eingaben sind gespeichert – bitte versuchen Sie es später noch einmal." : "Die KI ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.");
         }
+        if (kauf) {
+          let w = 0; try { w = ((JSON.parse(antw).content || []).map(c => c.text || "").join(" ").match(/\S+/g) || []).length; } catch (e) {}
+          const fr = await env.AUTOREN.get("kauf:" + mg.id + ":" + kauf.id, "json"); if (fr) { fr.worte = (fr.worte || 0) + w; await bkSetze(env, mg.id, fr); }
+        } else if (verkauf) await env.AUTOREN.put("mkp:" + mg.id, String(BK_PROBE - probe + 1));
         return new Response(antw, { status: r.status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(req) } });
       }
 
@@ -1170,12 +1270,24 @@ export default {
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/mitglied\/([a-f0-9]{20})$/))) {
           const g = await env.AUTOREN.get("mitgl:" + m[1], "json");
           if (g) for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
-          await wbAlleWeg(env, m[1]); await krAlleRaus(env, m[1]);
+          await wbAlleWeg(env, m[1]); await krAlleRaus(env, m[1]); for (const kk of await wbAlleKeys(env, "kauf:" + m[1] + ":")) await env.AUTOREN.delete(kk.name);
           await env.AUTOREN.delete("mitgl:" + m[1]);
           return json(req, { ok: true });
         }
         if (req.method === "GET" && p === "/admin/kreise") return json(req, { kreise: (await wbAlleKeys(env, "kr:")).map(k => ({ ...krOeffentlich(k.name.slice(3), k.metadata || {}), offen: !!(k.metadata && k.metadata.offen) })) });
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/kreis\/([a-f0-9]{16})$/))) { const g = await env.AUTOREN.get("kr:" + m[1], "json"); if (g) await krLoesche(env, g); return json(req, { ok: true }); }
+        if (req.method === "GET" && p === "/admin/buchkauf") {
+          const ks = []; for (const x of await wbAlleKeys(env, "kauf:")) { const k = await env.AUTOREN.get(x.name, "json"), mid = x.name.split(":")[1], g = k && await env.AUTOREN.get("mitgl:" + mid, "json"); if (k && k.status !== "offen") ks.push({ ...bkSicht(k), mid, name: g ? g.name : "", zahlung: k.zahlung || "" }); }
+          const ws = []; for (const x of await wbAlleKeys(env, "widerruf:")) { const w = await env.AUTOREN.get(x.name, "json"); if (w) ws.push({ ...w, key: x.name }); }
+          return json(req, { aktiv: bkAn(env), fehlt: [!env.STRIPE_SECRET_KEY && "Secret STRIPE_SECRET_KEY", !bkAn(env) && "Variable BUCH_VERKAUF = an", !(env.BREVO_KEY && env.MAIL_ABSENDER) && "E-Mail-Versand (BREVO_KEY, MAIL_ABSENDER)"].filter(Boolean), test: /^(sk|rk)_test_/.test(env.STRIPE_SECRET_KEY || ""), kaeufe: ks.sort((x, y) => String(y.datum).localeCompare(String(x.datum))), widerrufe: ws.reverse() });
+        }
+        if (req.method === "POST" && p === "/admin/buchkauf") { /* Werk verschenken */
+          const b = await req.json().catch(() => ({})), mid = S(b.mid, 20), klasse = b.klasse === "klein" ? "klein" : "buch";
+          if (!/^[a-f0-9]{20}$/.test(mid) || !(await env.AUTOREN.get("mitgl:" + mid))) return fehler(req, 404, "fehlt", "Profil nicht gefunden.");
+          const jetzt = new Date().toISOString(), k = { id: zufallHex(6), art: klasse === "klein" ? "kinderbuch" : "roman", klasse, stufe: klasse === "klein" ? "klein" : "hoch", titel: "", preis: 0, status: "bezahlt", erstellt: jetzt, bezahlt: jetzt, geschenk: true };
+          await bkSetze(env, mid, k); return json(req, { kauf: bkSicht(k) });
+        }
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/buchkauf\/([a-f0-9]{20})\/([a-f0-9]{12})$/))) { await env.AUTOREN.delete("kauf:" + m[1] + ":" + m[2]); return json(req, { ok: true }); }
         if (req.method === "GET" && p === "/admin/webbuecher") return json(req, { buecher: (await wbAlleKeys(env, "wbl:")).map(k => ({ id: k.name.slice(4), ...(k.metadata || {}) })).sort((x, y) => String(y.online).localeCompare(String(x.online))) });
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/webbuch\/([a-f0-9]{16})$/))) { /* nur offline nehmen, Entwurf bleibt beim Autor */
           const { metadata } = await env.AUTOREN.getWithMetadata("wbl:" + m[1], "text"); await env.AUTOREN.delete("wbl:" + m[1]);
