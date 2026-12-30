@@ -626,7 +626,7 @@ export default {
         const mg = await mitglied(req, env);
         if (!mg) return mgFehlt(req);
         const lk = "mki:" + mg.id + ":" + tag(), nk = parseInt(await env.AUTOREN.get(lk) || "0", 10);
-        if (nk >= parseInt(env.MKI_LIMIT || "60", 10)) return fehler(req, 429, "ki_limit", "Tageslimit erreicht – morgen geht es weiter.");
+        if (nk >= parseInt(env.MKI_LIMIT || "50", 10)) return fehler(req, 429, "ki_limit", "Tageslimit erreicht – morgen geht es weiter.");
         const roh = await req.text();
         if (roh.length > 5 * 1024 * 1024) return fehler(req, 413, "gross", "Anfrage zu groß.");
         let x; try { x = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
