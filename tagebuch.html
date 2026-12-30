@@ -62,9 +62,14 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 <div id="tage"><p class="muted">Noch keine Fotos – laden Sie oben welche hoch.</p></div>
 <p class="hinweis">Die Texte entwirft eine KI auf Grundlage Ihrer Fotos, Daten und Notizen. Bitte lesen und ändern Sie sie – Sie können direkt in die Textfelder schreiben.</p>
 </div></section>
+<section class="band alt" id="video"><div class="wrap">
+<h2>4 · Videobuch</h2>
+<div id="videobuch"></div>
+</div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser. An die KI gehen nur Datum, Ort, Ihre Notizen und – nur mit Häkchen – verkleinerte Fotos.</div></footer>
 
 <script src="/mitglied.js"></script>
+<script src="/buchform.js"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -142,10 +147,12 @@ async function htmlTagebuch(){const tage=[...new Set(FOTOS.map(f=>f.tag))];let h
     for(const f of fs){const d=await bearbeitet(f,1400);h+=`<figure><img src="${d}" alt="">${f.notiz?`<figcaption>${esc(f.notiz)}</figcaption>`:""}</figure>`}
     h+=`</div>${(S.texte[tg]||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join("")}</section>`}
   $("#kiMsg").textContent="";const titel=($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80);
-  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.7 Georgia,serif}main{max-width:760px;margin:0 auto;padding:5vh 18px}h1{font-size:40px;line-height:1.1}h2{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1>${h}<p style="margin-top:4em;font-size:13px;color:#888">Erstellt mit dem Tagebuch des Literarischen Trios.</p></main></body></html>`}
-$("#exWeb").addEventListener("click",async()=>{if(!FOTOS.length)return;const h=await htmlTagebuch(),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([h],{type:"text/html;charset=utf-8"}));a.download="tagebuch.html";document.body.append(a);a.click();a.remove()});
+  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.7 Georgia,serif}main{max-width:760px;margin:0 auto;padding:5vh 18px}h1{font-size:40px;line-height:1.1}h2{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1>${h}<p data-nv style="margin-top:4em;font-size:13px;color:#888">Erstellt mit dem Tagebuch des Literarischen Trios.</p></main></body></html>`}
+$("#exWeb").addEventListener("click",async()=>{if(!FOTOS.length)return;const h=BF.web(await htmlTagebuch()),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([h],{type:"text/html;charset=utf-8"}));a.download="tagebuch.html";document.body.append(a);a.click();a.remove()});
 $("#exPrint").addEventListener("click",async()=>{if(!FOTOS.length)return;const w=window.open("","_blank");if(!w)return;w.document.write("<p style='font:16px sans-serif;padding:20px'>Wird vorbereitet …</p>");const h=await htmlTagebuch();w.document.open();w.document.write(h);w.document.close();setTimeout(()=>w.print(),700)});
 $("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await leer();S={texte:{}};save();location.reload()});
+/* ---------- Videobuch ---------- */
+const VB=BF.video({ziel:"#videobuch",name:"tagebuch-video",bilder:"Ihre Fotos mit Kamerafahrt",buch:async leicht=>{const t=[];for(const tg of [...new Set(FOTOS.map(f=>f.tag))]){const b=[];for(const f of FOTOS.filter(f=>f.tag===tg))b.push({src:leicht?"":await bearbeitet(f,1200),unter:f.notiz||""});t.push({titel:tagName(tg),text:S.texte[tg]||"",bilder:b})}return{titel:($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80),autor:"",teile:t}}});
 /* ---------- Start ---------- */
 (async()=>{try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
   const gate=()=>{const m=Mitglied.get();$("#kiSperre").innerHTML=m?"":Mitglied.sperre(t,s=>esc(s));$("#schreib").disabled=!m};gate();document.addEventListener("mitglied",gate);Mitglied.start();zeigen()})();

@@ -65,10 +65,15 @@
 <div class="card pruef" id="pruef"></div>
 <p class="hinweis">Die KI formuliert nur, was in Ihren Quellennotizen, Daten und Befunden steht, und markiert Lücken mit <span class="flag">[Beleg fehlt: …]</span>. Prüfen Sie jede Aussage gegen die Originalquelle – die Verantwortung für den Inhalt bleibt bei Ihnen.</p>
 </div></section>
+<section class="band alt" id="video"><div class="wrap">
+<h2>6 · Videobuch</h2>
+<div id="videobuch"></div>
+</div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Quellen, Daten und Texte liegen nur in Ihrem Browser.</div></footer>
 
 <script src="/mitglied.js"></script>
 <script src="/werkstatt.js"></script>
+<script src="/buchform.js"></script>
 <script>
 const {$,$$,esc}=WK;
 const [S,save]=WK.lager("lz_wissen",{quellen:[],daten:[],kap:[]});
@@ -212,15 +217,17 @@ $("#alle").addEventListener("click",async()=>{if(!S.kap.length){$("#kiMsg").text
 
 /* ---------- Export ---------- */
 function htmlWerk(){const {ks,benutzt}=alles(),titel=$("#titel").value||"Ohne Titel";const toc=S.kap.map((k,i)=>`<li><a href="#k${i+1}">${esc(k.titel)}</a></li>`).join("");
-  return`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 20px}h1{font-size:42px;line-height:1.12;margin:10vh 0 .3em}.sub{color:#666}h2{margin-top:2.4em;line-height:1.2}h4{font:700 18px sans-serif;margin:1.4em 0 .2em}figure{margin:1.4em 0}figure svg{width:100%;height:auto;background:#f3f1ea;border-radius:10px}figcaption{font-size:14px;color:#555;margin:.4em 0}table{width:100%;border-collapse:collapse;font:14px sans-serif}th,td{border-bottom:1px solid #ddd;padding:5px;text-align:right}th:first-child,td:first-child{text-align:left}.flag{background:#ffe3dc}.bib p{padding-left:2em;text-indent:-2em;margin:.3em 0;font-size:16px}nav ol{padding-left:1.2em}@media print{h2{page-break-before:always}a{color:inherit;text-decoration:none}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc($("#autor").value)}${$("#autor").value?" · ":""}${esc($("#art").value)}</p>${$("#frage").value?`<p><i>${esc($("#frage").value)}</i></p>`:""}<nav><h2 style="font-size:22px">Inhalt</h2><ol>${toc}<li><a href="#lit">Literaturverzeichnis</a></li></ol></nav>${ks.map(({k,html},i)=>`<section id="k${i+1}"><h2>${i+1} ${esc(k.titel)}</h2>${html}</section>`).join("")}<section id="lit"><h2>Literaturverzeichnis</h2>${bib(benutzt)}</section><p style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Werkstatt Sachbuch & Wissenschaft des Literarischen Trios.</p></main></body></html>`}
+  return`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 20px}h1{font-size:42px;line-height:1.12;margin:10vh 0 .3em}.sub{color:#666}h2{margin-top:2.4em;line-height:1.2}h4{font:700 18px sans-serif;margin:1.4em 0 .2em}figure{margin:1.4em 0}figure svg{width:100%;height:auto;background:#f3f1ea;border-radius:10px}figcaption{font-size:14px;color:#555;margin:.4em 0}table{width:100%;border-collapse:collapse;font:14px sans-serif}th,td{border-bottom:1px solid #ddd;padding:5px;text-align:right}th:first-child,td:first-child{text-align:left}.flag{background:#ffe3dc}.bib p{padding-left:2em;text-indent:-2em;margin:.3em 0;font-size:16px}nav ol{padding-left:1.2em}@media print{h2{page-break-before:always}a{color:inherit;text-decoration:none}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc($("#autor").value)}${$("#autor").value?" · ":""}${esc($("#art").value)}</p>${$("#frage").value?`<p><i>${esc($("#frage").value)}</i></p>`:""}<nav><h2 style="font-size:22px">Inhalt</h2><ol>${toc}<li><a href="#lit">Literaturverzeichnis</a></li></ol></nav>${ks.map(({k,html},i)=>`<section id="k${i+1}"><h2>${i+1} ${esc(k.titel)}</h2>${html}</section>`).join("")}<section id="lit"><h2>Literaturverzeichnis</h2>${bib(benutzt)}</section><p data-nv style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Werkstatt Sachbuch & Wissenschaft des Literarischen Trios.</p></main></body></html>`}
 function markdown(){const {benutzt}=alles(),z=ziel();let md=`# ${$("#titel").value||"Ohne Titel"}\n\n${$("#autor").value?"*"+$("#autor").value+"*\n\n":""}`;
   S.kap.forEach((k,i)=>{const d=document.createElement("div");d.innerHTML=umsetzen(k.text,z).html;d.querySelectorAll("svg").forEach(s=>s.remove());d.querySelectorAll("table").forEach(t=>{const r=[...t.rows].map(r=>"| "+[...r.cells].map(c=>c.textContent).join(" | ")+" |");r.splice(1,0,"|"+" --- |".repeat(t.rows[0].cells.length));t.replaceWith(r.join("\n"))});
     md+=`## ${i+1} ${k.titel}\n\n${[...d.children].map(c=>c.tagName==="H4"?"### "+c.textContent:c.tagName==="FIGURE"?"*"+c.querySelector("figcaption").textContent+"*"+(c.textContent.includes("|")?"\n\n"+c.lastChild.textContent:""):c.textContent).join("\n\n")}\n\n`});
   const b=document.createElement("div");b.innerHTML=bib(benutzt);return md+"## Literaturverzeichnis\n\n"+[...b.querySelectorAll("p")].map(p=>p.innerHTML.replace(/<\/?i>/g,"*").replace(/<[^>]+>/g,"").replace(/&amp;/g,"&")).join("\n\n")+"\n"}
-$("#exWeb").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.html",htmlWerk())});
+$("#exWeb").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.html",BF.web(htmlWerk()))});
 $("#exPrint").addEventListener("click",()=>{if(S.kap.length)WK.drucken(async()=>htmlWerk())});
 $("#exMd").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.md",markdown(),"text/markdown;charset=utf-8")});
 $("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alles löschen?";return}localStorage.removeItem("lz_wissen");location.reload()});
+BF.video({ziel:"#videobuch",name:"sachbuch-video",hochladen:true,bilder:"Ihre Diagramme und auf Wunsch eigene Bilder",leer:"Bitte zuerst Kapitel schreiben.",buch:async()=>({titel:$("#titel").value||"Ohne Titel",autor:$("#autor").value,teile:alles().ks.map(({k,html,st})=>{const d=document.createElement("div");d.innerHTML=html;d.querySelectorAll("figure").forEach(f=>f.remove());
+  return{titel:k.titel,text:[...d.children].map(e=>e.textContent.trim()).map(s=>/[.!?…:]$/.test(s)?s:s+".").join(" "),bilder:[...new Set(st.abb.filter(a=>a.startsWith("Abb")))].map(a=>S.daten[+a.slice(3)]).map(z=>({src:BF.svgUrl(diagramm(parse(z),z)),unter:z.name||"",ganz:true}))}})})});
 WK.start("#kiSperre","#alle",()=>{quellen();daten();glied();texte()});
 </script>
 </body></html>

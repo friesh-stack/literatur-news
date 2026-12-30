@@ -59,10 +59,15 @@
 <div class="zwei"><label class="f">Einleitung<textarea id="einl" class="fertig"></textarea></label><label class="f">Fazit<textarea id="fazit" class="fertig"></textarea></label></div></div>
 <p class="hinweis">Die KI ergänzt Ihre Texte, erfindet aber keine Erlebnisse, Personen oder Namen. Bitte lesen Sie die fertigen Kapitel und ändern Sie sie nach Belieben – direkt im rechten Feld.</p>
 </div></section>
+<section class="band" id="video"><div class="wrap">
+<h2>5 · Videobuch</h2>
+<div id="videobuch"></div>
+</div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser.</div></footer>
 
 <script src="/mitglied.js"></script>
 <script src="/werkstatt.js"></script>
+<script src="/buchform.js"></script>
 <script>
 const {$,$$,esc}=WK;
 const db=WK.idb("lz_reise","fotos");
@@ -137,10 +142,12 @@ async function htmlReise(){const fl=WK.filterAus($("#anw").value),titel=$("#tite
   for(const c of K){h+=`<section><h2><span>${c.nr}</span> ${esc(c.d.titel||c.titelStd)}</h2>${c.orte.length?`<p class="o">📍 ${esc(c.orte.join(", "))}</p>`:""}<div class="g">`;
     for(const f of c.fotos){h+=`<figure><img src="${await WK.jpeg(f,1400,{filter:fl.css,quadrat:fl.q})}" alt="">${f.notiz?`<figcaption>${esc(f.notiz)}</figcaption>`:""}</figure>`}h+=`</div>${P(c.d.text||c.d.entwurf)}</section>`}
   $("#kiMsg").textContent="";const r=routeSvg();
-  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 18px}h1{font-size:44px;line-height:1.1;margin:8vh 0 .2em}.sub{color:#666}h2{margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em;line-height:1.2}h2 span{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#e9a42a;font-size:.7em;vertical-align:middle}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666;line-height:1.4;margin-top:4px}svg{width:100%;height:auto;background:#f3f1ea;border-radius:12px;color:#14201d}.tipps{background:#f3f1ea;border-radius:12px;padding:4px 18px}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc(zeitraum())}${$("#wer").value?" · "+esc($("#wer").value):""}</p>${r}${P($("#einl").value)}${h}${$("#fazit").value?`<section><h2>Fazit</h2>${P($("#fazit").value)}</section>`:""}${$("#tipps").value?`<section><h2>Praktische Tipps</h2><div class="tipps">${P($("#tipps").value)}</div></section>`:""}<p style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Reisebericht-Werkstatt des Literarischen Trios.</p></main></body></html>`}
-$("#exWeb").addEventListener("click",async()=>{if(FOTOS.length)WK.laden("reisebericht.html",await htmlReise())});
+  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 18px}h1{font-size:44px;line-height:1.1;margin:8vh 0 .2em}.sub{color:#666}h2{margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em;line-height:1.2}h2 span{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#e9a42a;font-size:.7em;vertical-align:middle}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666;line-height:1.4;margin-top:4px}svg{width:100%;height:auto;background:#f3f1ea;border-radius:12px;color:#14201d}.tipps{background:#f3f1ea;border-radius:12px;padding:4px 18px}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc(zeitraum())}${$("#wer").value?" · "+esc($("#wer").value):""}</p>${r}${P($("#einl").value)}${h}${$("#fazit").value?`<section><h2>Fazit</h2>${P($("#fazit").value)}</section>`:""}${$("#tipps").value?`<section><h2>Praktische Tipps</h2><div class="tipps">${P($("#tipps").value)}</div></section>`:""}<p data-nv style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Reisebericht-Werkstatt des Literarischen Trios.</p></main></body></html>`}
+$("#exWeb").addEventListener("click",async()=>{if(FOTOS.length)WK.laden("reisebericht.html",BF.web(await htmlReise()))});
 $("#exPrint").addEventListener("click",()=>{if(FOTOS.length)WK.drucken(htmlReise)});
 $("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await db.leer();localStorage.removeItem("lz_reise");location.reload()});
+BF.video({ziel:"#videobuch",name:"reise-video",bilder:"Ihre Fotos mit Kamerafahrt, die Routenskizze",buch:async leicht=>{const fl=WK.filterAus($("#anw").value),r=routeSvg(),t=[];if($("#einl").value||r)t.push({titel:"Die Reise",text:$("#einl").value,bilder:r?[{src:BF.svgUrl(r),unter:"",ganz:true}]:[]});
+  for(const c of K){const b=[];for(const f of c.fotos)b.push({src:leicht?"":await WK.jpeg(f,1200,{filter:fl.css,quadrat:fl.q}),unter:f.notiz||""});t.push({titel:c.d.titel||c.titelStd,text:c.d.text||c.d.entwurf,bilder:b})}if($("#fazit").value)t.push({titel:"Fazit",text:$("#fazit").value,bilder:[]});return{titel:$("#titel").value||"Unsere Reise",autor:"",teile:t}}});
 WK.start("#kiSperre","#alle,#rahmen,[data-voll]",zeigen);
 </script>
 </body></html>

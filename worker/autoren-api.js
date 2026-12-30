@@ -60,7 +60,7 @@ function gleich(a, b) { if (!a || !b || a.length !== b.length) return false; let
 function cors(req) {
   const o = req.headers.get("Origin") || "";
   return {
-    "Access-Control-Allow-Origin": ERLAUBT.test(o) ? o : "https://eu-b2r.com",
+    "Access-Control-Allow-Origin": ERLAUBT.test(o) ? o : (new URL(req.url).pathname === "/erklaeren" ? "*" : "https://eu-b2r.com"), /* /erklaeren: auch heruntergeladene Web-Bücher (Origin null); Limit je IP */
     "Access-Control-Allow-Methods": "GET, POST, PUT, DELETE, OPTIONS",
     "Access-Control-Allow-Headers": "Content-Type, Authorization, X-Admin-Key, X-Dateiname, X-Werk, X-Token",
     "Access-Control-Expose-Headers": "Content-Disposition",
