@@ -44,7 +44,7 @@ function json(t){const a=t.indexOf("{"),b=t.lastIndexOf("}");if(a<0||b<a)throw n
 const absaetze=t=>String(t||"").split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean);
 const woerter=t=>(String(t||"").match(/[\p{L}\p{N}’'-]+/gu)||[]).length;
 const SPRACHE={einfach:"Einfache Sprache: kurze Sätze, bekannte Wörter, Fachbegriffe sofort erklären.",mittel:"Mittleres Niveau: gut lesbar wie ein Sachbuch für interessierte Laien, Fachbegriffe kurz erklärt.",wiss:"Hochwissenschaftlich: präzise Fachsprache, sachlich-distanziert, differenziert argumentiert, wie in einer Fachpublikation."};
-const NAV=[["buch-werkstatt.html","✍️ Buch"],["kinderbuch.html","🖍 Kinderbuch"],["reisebericht.html","🧭 Reisebericht"],["wissenschaft.html","🔬 Sachbuch & Wissenschaft"],["tagebuch.html","📔 Tagebuch"]];
+const NAV=[["buch-werkstatt.html","📖 Roman"],["kinderbuch.html","🖍 Kinderbuch"],["reisebericht.html","🧭 Reisebericht"],["wissenschaft.html","🔬 Sachbuch & Wissenschaft"],["tagebuch.html","📔 Tagebuch"]];
 function nav(){const el=$("#wkNav");if(!el)return;const hier=location.pathname.split("/").pop();el.innerHTML=NAV.map(([h,n])=>`<a href="/${h}"${h===hier?' class="on" aria-current="page"':""}>${n}</a>`).join("")}
 let I18N={};const t=(k,v={})=>{let x=(I18N.de&&I18N.de[k])||k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 async function start(sperreSel,knoepfe,weiter){nav();try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
