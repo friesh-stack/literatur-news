@@ -1076,7 +1076,8 @@
 "lk_h": "Eigener Literaturkreis",
 "lk_p": "Für Leser und Hobbyautoren: eine geschlossene Gruppe mit bis zu 20 Personen. Treffen planen, Bücher besprechen, eigene Texte vorstellen und sich mit der WhatsApp-Gruppe verbinden.",
 "lk_btn": "Kreis gründen oder finden",
-"n_kreis": "Literaturkreise"
+"n_kreis": "Literaturkreise",
+"lk_frei": "Kostenlos, und das bleibt so"
 },
 "en": {
 "n_heute": "Today",
@@ -2158,7 +2159,8 @@
 "lk_h": "Your own literary circle",
 "lk_p": "For readers and hobby authors: a closed group of up to 20 people. Plan meetings, discuss books, present your own texts and link your WhatsApp group.",
 "lk_btn": "Start or find a circle",
-"n_kreis": "Literary circles"
+"n_kreis": "Literary circles",
+"lk_frei": "Free of charge, and it stays that way"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3240,7 +3242,8 @@
 "lk_h": "Il tuo circolo letterario",
 "lk_p": "Per lettori e autori per passione: un gruppo chiuso fino a 20 persone. Organizzate incontri, parlate di libri, presentate i vostri testi e collegate il gruppo WhatsApp.",
 "lk_btn": "Crea o trova un circolo",
-"n_kreis": "Circoli letterari"
+"n_kreis": "Circoli letterari",
+"lk_frei": "Gratuito, e resterà così"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4322,7 +4325,8 @@
 "lk_h": "Votre cercle littéraire",
 "lk_p": "Pour lecteurs et auteurs amateurs : un groupe fermé de 20 personnes maximum. Planifiez des rencontres, parlez de livres, présentez vos textes et reliez votre groupe WhatsApp.",
 "lk_btn": "Créer ou trouver un cercle",
-"n_kreis": "Cercles littéraires"
+"n_kreis": "Cercles littéraires",
+"lk_frei": "Gratuit, et cela le restera"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5404,7 +5408,8 @@
 "lk_h": "Tu propio círculo literario",
 "lk_p": "Para lectores y autores aficionados: un grupo cerrado de hasta 20 personas. Organizad encuentros, comentad libros, presentad vuestros textos y enlazad el grupo de WhatsApp.",
 "lk_btn": "Crear o encontrar un círculo",
-"n_kreis": "Círculos literarios"
+"n_kreis": "Círculos literarios",
+"lk_frei": "Gratis, y seguirá siéndolo"
 },
 "da": {
 "n_heute": "I dag",
@@ -6486,7 +6491,8 @@
 "lk_h": "Din egen litteraturkreds",
 "lk_p": "For læsere og hobbyforfattere: en lukket gruppe med op til 20 personer. Planlæg møder, tal om bøger, vis egne tekster og forbind jeres WhatsApp-gruppe.",
 "lk_btn": "Start eller find en kreds",
-"n_kreis": "Litteraturkredse"
+"n_kreis": "Litteraturkredse",
+"lk_frei": "Gratis, og det bliver det ved med at være"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7568,7 +7574,8 @@
 "lk_h": "Din egen litteraturcirkel",
 "lk_p": "För läsare och hobbyförfattare: en sluten grupp med upp till 20 personer. Planera träffar, prata om böcker, visa egna texter och länka er WhatsApp-grupp.",
 "lk_btn": "Starta eller hitta en cirkel",
-"n_kreis": "Litteraturcirklar"
+"n_kreis": "Litteraturcirklar",
+"lk_frei": "Gratis, och det förblir så"
 },
 "no": {
 "n_heute": "I dag",
@@ -8650,6 +8657,7 @@
 "lk_h": "Din egen litteraturkrets",
 "lk_p": "For lesere og hobbyforfattere: en lukket gruppe med opptil 20 personer. Planlegg treff, snakk om bøker, vis egne tekster og koble til WhatsApp-gruppen.",
 "lk_btn": "Start eller finn en krets",
-"n_kreis": "Litteraturkretser"
+"n_kreis": "Litteraturkretser",
+"lk_frei": "Gratis, og slik forblir det"
 }
 }
