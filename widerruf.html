@@ -11,8 +11,8 @@
 <label class="f" style="margin-top:12px">Mitteilung (freiwillig)<textarea name="text" rows="3" maxlength="1000"></textarea></label>
 <div class="acts"><button class="btn gold">Widerruf bestätigen</button></div></form><p class="msg" id="m" role="status"></p><div id="ok"></div></div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#buchkauf">Widerrufsbelehrung</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></div></footer>
-<script src="/ws-sprache.js?v=eecc6042"></script><script>WSL.statisch()</script>
-<script src="/mitglied.js?v=2a1e1247"></script><script src="/buchform.js?v=4cf9103c"></script>
+<script src="/ws-sprache.js?v=5b5964a8"></script><script>WSL.statisch()</script>
+<script src="/mitglied.js?v=2a1e1247"></script><script src="/buchform.js?v=1f997910"></script>
 <script>
 const $=s=>document.querySelector(s),esc=v=>String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),F=$("#f");
 (async()=>{const m=Mitglied.get();if(!m)return;F.elements.name.value=m.name||"";F.elements.email.value=m.email||"";try{const k=(await BF.sende("/buchkauf")).kaeufe.filter(x=>x.status==="bezahlt"&&!x.geschenk);if(k.length){$("#meine").innerHTML=`<p class="small muted" style="margin:8px 0 0">${TR("Ihre Bestellungen, zum Übernehmen antippen:")}</p><div class="chips">${k.map(x=>`<button type="button" data-v="${esc(x.id)}">${esc(x.id)} · ${esc(x.titel||TR("Buch-Werkstatt"))} · ${new Date(x.datum).toLocaleDateString(WSL.loc)}</button>`).join("")}</div>`}}catch(e){}})();

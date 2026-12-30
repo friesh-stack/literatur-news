@@ -1,6 +1,6 @@
 /* Sprache der Buch-Werkstätten: Wörterbuch texte/ws-<sprache>.js (Schlüssel = deutscher Text), erzeugt von scripts/ws_texte.py */
 window.WSL=(()=>{
-const V="26ea94dc",ALLE={de:"Deutsch",en:"English",it:"Italiano",fr:"Français",es:"Español",da:"Dansk",sv:"Svenska",no:"Norsk"},LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"},NAME={en:"Englisch",it:"Italienisch",fr:"Französisch",es:"Spanisch",da:"Dänisch",sv:"Schwedisch",no:"Norwegisch (Bokmål)"};
+const V="f5c68c20",ALLE={de:"Deutsch",en:"English",it:"Italiano",fr:"Français",es:"Español",da:"Dansk",sv:"Svenska",no:"Norsk"},LOC={de:"de-DE",en:"en-GB",it:"it-IT",fr:"fr-FR",es:"es-ES",da:"da-DK",sv:"sv-SE",no:"nb-NO"},NAME={en:"Englisch",it:"Italienisch",fr:"Französisch",es:"Spanisch",da:"Dänisch",sv:"Schwedisch",no:"Norwegisch (Bokmål)"};
 const h=location.hostname.toLowerCase().replace(/^www\./,""),n=(navigator.language||"").slice(0,2),CH=/(^|\.)ch-b2r\.ch$/.test(h);
 const seite=()=>{const u=document.referrer.startsWith(location.origin)&&new URL(document.referrer).pathname.match(/^\/(it|fr|es|no)\//);if(u){try{localStorage.getItem("lz_sprache")||localStorage.setItem("lz_sprache",JSON.stringify(u[1]))}catch(e){}return u[1]}
   const m=h.match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/);return m&&({"se-":"sv","dk-":"da","at-":"de"}[m[1]]||{de:"de",at:"de",ch:["fr","it"].includes(n)?n:"de"}[m[2]])||"en"};
