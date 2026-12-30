@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reisebericht aus Fotos und eigenen Texten | Literarisches Trio</title>
+<meta name="description" content="Ihr Reisebericht: Fotos nach Datum und Ort geordnet, Ihre Notizen und Entwürfe von der KI zu fertigen Kapiteln vervollständigt, mit Routenskizze.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css">
+<style>
+.kap{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}.kap .kt{font:700 22px "Playfair Display",Georgia,serif;border:0;border-bottom:1px dashed var(--line);border-radius:0;padding:4px 0;background:none}
+.kap .meta2{font-size:14px;color:var(--muted);margin:4px 0 0}
+.zwei{display:grid;gap:12px;margin-top:12px}@media(min-width:860px){.zwei{grid-template-columns:1fr 1fr}}
+.zwei textarea{min-height:170px}.zwei .fertig{font:17px/1.7 Georgia,serif}
+#route svg{width:100%;height:auto;background:var(--paper);border-radius:14px;display:block}
+</style></head><body>
+<div class="top"><a href="/">Literarisches Trio · books to read</a><span>🧭 Reisebericht-Werkstatt</span></div>
+<nav class="wknav" id="wkNav" aria-label="Werkstätten"></nav>
+<section class="hero"><div class="wrap"><p class="kick">Reisebericht</p><h1>Ihre Reise als Buch</h1>
+<p>Sie geben Ihre Fotos und Ihre eigenen Texte hinein, gern auch nur Stichpunkte. Die Fotos werden nach Datum und Ort zu Kapiteln geordnet. Die KI vervollständigt Ihre Texte: Ihre Sätze und Erlebnisse bleiben erhalten, dazu kommen Übergänge, Beschreibungen und auf Wunsch Wissenswertes zu den Orten. Mit Routenskizze, Einleitung und Fazit.</p></div></section>
+
+<section class="band"><div class="wrap">
+<h2>1 · Fotos</h2>
+<div class="drop" id="drop"><p style="margin:0 0 10px">Fotos hierher ziehen oder</p><label class="btn gold"><input type="file" id="up" accept="image/*" multiple hidden>📷 Fotos auswählen</label>
+<p class="small muted" style="margin:10px 0 0">Datum und Ort werden aus den Bilddaten gelesen (EXIF). Die Fotos werden nur in Ihrem Browser gespeichert.</p></div>
+<p class="msg" id="upMsg" role="status"></p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>2 · Ihre Reise</h2>
+<div class="grid3">
+<label class="f">Titel<input id="titel" placeholder="z. B. Mit dem Rad rund um Rügen"></label>
+<label class="f">Wer reist?<input id="wer" placeholder="z. B. meine Frau und ich, mit Hund Bruno"></label>
+<label class="f">Kapitel bilden nach<select id="modus"><option value="tag">Tagen</option><option value="ort">Orten / Stationen</option></select></label>
+<label class="f">Wörter pro Kapitel<input type="number" id="woerter" min="50" max="1500" value="300"></label>
+<label class="f">Erzählform<select id="form"><option value="ich">Ich-Form</option><option value="wir">Wir-Form</option><option value="er">Erzählend (sie/er)</option></select></label>
+<label class="f">Ton<select id="ton"><option>lebendig und persönlich</option><option>heiter und humorvoll</option><option>ruhig und genau beobachtend</option><option>informativ wie ein Reiseführer</option><option>literarisch</option></select></label>
+</div>
+<details class="mehr"><summary>✍️ Ihre Handschrift (freiwillig)</summary><label class="f" style="margin-top:8px">Schreibprobe – ein Text von Ihnen mit 200 bis 300 Wörtern. Die KI übernimmt Satzbau, Wortwahl und Ton.<textarea id="probe" style="min-height:120px"></textarea><small id="probeN">0 Wörter</small></label></details>
+<label class="f" style="margin-top:14px">Wie sollen die Fotos bearbeitet werden?<input id="anw" placeholder="z. B. etwas wärmer, mehr Kontrast"></label>
+<div class="chips" id="chips"><button type="button">heller</button><button type="button">wärmer</button><button type="button">kühler</button><button type="button">mehr Kontrast</button><button type="button">kräftigere Farben</button><button type="button">schwarz-weiß</button><button type="button">sepia</button><button type="button">quadratisch</button><button type="button">Original</button></div>
+<div style="display:grid;gap:8px;margin-top:14px">
+<label class="ck"><input type="checkbox" id="wissen" checked><span><b>Wissenswertes zu den Orten ergänzen</b> – nur gesichertes Allgemeinwissen wie Geschichte und Landschaft, keine Preise, Öffnungszeiten oder Bewertungen.</span></label>
+<label class="ck"><input type="checkbox" id="erkennung"><span><b>Bilderkennung nutzen</b> – die KI darf bis zu vier Fotos je Kapitel verkleinert ansehen. Ohne Häkchen verlassen die Fotos Ihr Gerät nicht.</span></label>
+<label class="ck"><input type="checkbox" id="orteOk"><span><b>Ortsnamen aus den Koordinaten ermitteln</b> – dafür werden nur die Koordinaten an OpenStreetMap gesendet.</span></label>
+</div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>3 · Route</h2>
+<div id="route"><p class="muted">Sobald Fotos mit Ortsdaten da sind, erscheint hier die Routenskizze.</p></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>4 · Kapitel</h2>
+<div id="kiSperre"></div>
+<div class="acts"><button class="btn gold" id="alle" type="button">✨ Alle Kapitel vervollständigen</button><button class="btn" id="orteGo" type="button">📍 Orte ermitteln</button><button class="btn dark" id="exWeb" type="button">🧭 Als Web-Buch (HTML)</button><button class="btn" id="exPrint" type="button">🖨 Drucken / PDF</button><button class="btn" id="neu" type="button">Alles löschen</button></div>
+<p class="msg" id="kiMsg" role="status"></p>
+<div id="kapitel"><p class="muted">Noch keine Fotos – laden Sie oben welche hoch.</p></div>
+<div class="kap"><h3>Einleitung, Fazit und Tipps</h3>
+<label class="f" style="margin-top:10px">Ihre praktischen Tipps <small>Anreise, Unterkunft, Lieblingsorte – kommen so ins Buch, wie Sie sie schreiben.</small><textarea id="tipps" style="min-height:90px"></textarea></label>
+<div class="acts"><button class="btn gold" id="rahmen" type="button">✨ Einleitung und Fazit schreiben</button></div>
+<div class="zwei"><label class="f">Einleitung<textarea id="einl" class="fertig"></textarea></label><label class="f">Fazit<textarea id="fazit" class="fertig"></textarea></label></div></div>
+<p class="hinweis">Die KI ergänzt Ihre Texte, erfindet aber keine Erlebnisse, Personen oder Namen. Bitte lesen Sie die fertigen Kapitel und ändern Sie sie nach Belieben – direkt im rechten Feld.</p>
+</div></section>
+<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser.</div></footer>
+
+<script src="/mitglied.js"></script>
+<script src="/werkstatt.js"></script>
+<script>
+const {$,$$,esc}=WK;
+const db=WK.idb("lz_reise","fotos");
+const [S,save]=WK.lager("lz_reise",{kap:{},wissen:true});
+WK.binde(S,save,["titel","wer","modus","woerter","form","ton","probe","anw","wissen","erkennung","orteOk","tipps","einl","fazit"],k=>{if(k==="modus"||k==="anw")zeigen();if(k==="probe")probeN()});
+const probeN=()=>{const n=WK.woerter($("#probe").value);$("#probeN").textContent=`${n} Wörter${n&&n<200?" – noch etwas mehr wäre gut":""}`};probeN();
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const el=$("#anw");el.value=b.textContent==="Original"?"Original":[el.value,b.textContent].filter(Boolean).join(", ");S.anw=el.value;save();zeigen()});
+
+let FOTOS=[],K=[];
+const km=(a,b)=>{const r=Math.PI/180,d=Math.sin((b.lat-a.lat)*r/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin((b.lon-a.lon)*r/2)**2;return 12742*Math.asin(Math.sqrt(d))};
+function bilden(){const m=$("#modus").value,L=[];let c=null;
+  for(const f of FOTOS){if(m==="tag"){if(!c||c.tag!==f.tag){c={key:"t:"+f.tag,tag:f.tag,fotos:[]};L.push(c)}}
+    else{const neuOrt=c&&f.ort&&c.ort&&f.ort!==c.ort,weit=c&&f.lat!=null&&c.lat!=null&&km(f,c)>15;if(!c||neuOrt||weit){c={key:"o:"+f.id,tag:f.tag,ort:f.ort,lat:f.lat,lon:f.lon,fotos:[]};L.push(c)}else{if(!c.ort&&f.ort)c.ort=f.ort;if(c.lat==null&&f.lat!=null){c.lat=f.lat;c.lon=f.lon}}}
+    c.fotos.push(f)}
+  L.forEach((c,i)=>{c.nr=i+1;c.orte=[...new Set(c.fotos.map(f=>f.ort).filter(Boolean))];c.tage=[...new Set(c.fotos.map(f=>f.tag))];if(c.lat==null){const g=c.fotos.find(f=>f.lat!=null);if(g){c.lat=g.lat;c.lon=g.lon}}
+    const d=S.kap[c.key]||(S.kap[c.key]={titel:"",entwurf:"",text:""});c.d=d;c.titelStd=m==="tag"?`Tag ${i+1} · ${WK.tagName(c.tag)}${c.orte.length?" · "+c.orte.join(", "):""}`:(c.orte[0]||`Station ${i+1}`)});return L}
+function zeitraum(){if(!FOTOS.length)return"";const a=FOTOS[0].tag,b=FOTOS.at(-1).tag,f=d=>new Date(d+"T12:00").toLocaleDateString("de-DE",{day:"numeric",month:"long",year:"numeric"});return a===b?f(a):`${f(a)} bis ${f(b)}`}
+function routeSvg(w=640,h=380){const P=FOTOS.filter(f=>f.lat!=null);if(!P.length)return"";const la=P.reduce((s,f)=>s+f.lat,0)/P.length,cx=Math.cos(la*Math.PI/180),X=f=>f.lon*cx,Y=f=>-f.lat;
+  const x0=Math.min(...P.map(X)),x1=Math.max(...P.map(X)),y0=Math.min(...P.map(Y)),y1=Math.max(...P.map(Y)),sp=Math.max(x1-x0,y1-y0,.02),sc=Math.min((w-80)/Math.max(x1-x0,sp*.2),(h-80)/Math.max(y1-y0,sp*.2));
+  const px=f=>(40+(X(f)-x0)*sc+((w-80)-(x1-x0)*sc)/2).toFixed(1),py=f=>(40+(Y(f)-y0)*sc+((h-80)-(y1-y0)*sc)/2).toFixed(1);let dist=0;for(let i=1;i<P.length;i++)dist+=km(P[i-1],P[i]);
+  const st=K.filter(c=>c.lat!=null).map(c=>{const f={lat:c.lat,lon:c.lon};return`<circle cx="${px(f)}" cy="${py(f)}" r="13" fill="#e9a42a" stroke="#17423b" stroke-width="2"/><text x="${px(f)}" y="${py(f)}" text-anchor="middle" dominant-baseline="central" font-family="Inter,sans-serif" font-weight="700" font-size="12" fill="#17423b">${c.nr}</text>${c.orte[0]?`<text x="${+px(f)+17}" y="${+py(f)-12}" font-family="Inter,sans-serif" font-size="13" fill="currentColor">${esc(c.orte[0])}</text>`:""}`}).join("");
+  return `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Routenskizze"><polyline points="${P.map(f=>px(f)+","+py(f)).join(" ")}" fill="none" stroke="#17423b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="1 7"/>${st}<text x="${w-12}" y="${h-12}" text-anchor="end" font-family="Inter,sans-serif" font-size="12" fill="#7b8984">ca. ${Math.round(dist)} km Luftlinie zwischen den Fotos · Skizze, nicht maßstabsgetreu</text></svg>`}
+async function zeigen(){FOTOS=(await db.alle()).sort((a,b)=>a.datum.localeCompare(b.datum));K=bilden();save();const fl=WK.filterAus($("#anw").value);
+  $("#route").innerHTML=routeSvg()||`<p class="muted">${FOTOS.length?"Die Fotos haben keine Ortsdaten – die Skizze entfällt.":"Sobald Fotos mit Ortsdaten da sind, erscheint hier die Routenskizze."}</p>`;
+  if(!FOTOS.length){$("#kapitel").innerHTML=`<p class="muted">Noch keine Fotos – laden Sie oben welche hoch.</p>`;return}
+  $("#kapitel").innerHTML=K.map(c=>`<div class="kap" data-k="${esc(c.key)}"><label class="small muted">Kapitel ${c.nr}</label><input class="kt" data-f="titel" value="${esc(c.d.titel||c.titelStd)}">
+    <p class="meta2">${c.tage.map(WK.tagName).join(" – ")} · ${c.fotos.length} Foto${c.fotos.length>1?"s":""}${c.orte.length?" · 📍 "+esc(c.orte.join(", ")):""}</p>
+    <div class="fotos">${c.fotos.map(f=>`<div class="foto${fl.q?" q":""}" data-id="${f.id}"><img src="${WK.url(f)}" alt="" style="filter:${fl.css||"none"}" loading="lazy"><div class="in"><span class="meta">${esc(f.datum.slice(11,16))} Uhr${f.ort?" · "+esc(f.ort):f.lat!=null?" · 📍 "+f.lat+", "+f.lon:""}</span><input data-notiz placeholder="Bildunterschrift / Notiz" value="${esc(f.notiz)}"><button type="button" data-weg>Entfernen</button></div></div>`).join("")}</div>
+    <div class="zwei"><label class="f">Ihr Text <small>Stichpunkte oder Entwurf – was Sie erlebt haben</small><textarea data-f="entwurf" placeholder="z. B. Früh los, Nebel über dem Bodden. Fischbrötchen in Thiessow. Bruno im Wasser.">${esc(c.d.entwurf)}</textarea></label>
+    <label class="f">Fertiges Kapitel <small>${c.d.text?WK.woerter(c.d.text)+" Wörter":"noch leer"}</small><textarea class="fertig" data-f="text">${esc(c.d.text)}</textarea></label></div>
+    <div class="acts"><button class="btn gold" type="button" data-voll>✨ Vervollständigen</button></div></div>`).join("")}
+$("#kapitel").addEventListener("input",async e=>{const k=e.target.closest(".kap");if(!k)return;const f=e.target.dataset.f;if(f){S.kap[k.dataset.k][f]=e.target.value;save();return}
+  if(e.target.matches("[data-notiz]")){const ft=FOTOS.find(x=>x.id===e.target.closest(".foto").dataset.id);ft.notiz=e.target.value;await db.put(ft)}});
+$("#kapitel").addEventListener("click",async e=>{const w=e.target.closest("[data-weg]");if(w){if(w.dataset.c!=="1"){w.dataset.c="1";w.textContent="Wirklich entfernen?";return}await db.del(w.closest(".foto").dataset.id);zeigen();return}
+  const v=e.target.closest("[data-voll]");if(v){const c=K.find(x=>x.key===v.closest(".kap").dataset.k);v.disabled=true;await vervollstaendigen(c);v.disabled=false}});
+const neu=async files=>{await WK.aufnehmen(files,db,null,$("#upMsg"));zeigen()};
+$("#up").addEventListener("change",e=>{neu(e.target.files);e.target.value=""});WK.ablage($("#drop"),neu);
+$("#orteGo").addEventListener("click",async()=>{if(!$("#orteOk").checked){$("#kiMsg").textContent="Bitte zuerst oben „Ortsnamen ermitteln“ anhaken.";return}await WK.orte(FOTOS,db,$("#kiMsg"));zeigen()});
+
+/* ---------- KI ---------- */
+const FORM={ich:"in der Ich-Form",wir:"in der Wir-Form",er:"erzählend in der dritten Person"};
+function stil(){const p=$("#probe").value.trim();return p&&WK.woerter(p)>=80?`\nSchreibe in der Handschrift des Autors – übernimm Satzlänge, Wortwahl, Rhythmus und Ton dieser Schreibprobe, aber nicht ihren Inhalt:\n«${p.slice(0,2600)}»`:""}
+async function vervollstaendigen(c){const w=Math.max(50,Math.min(1500,+$("#woerter").value||300));$("#kiMsg").textContent=`Die KI schreibt Kapitel ${c.nr} …`;
+  const info=c.fotos.map((f,j)=>`Foto ${j+1}: ${WK.tagName(f.tag)}, ${f.datum.slice(11,16)} Uhr${f.ort?", "+f.ort:f.lat!=null?`, Koordinaten ${f.lat}, ${f.lon}`:""}${f.notiz?", Notiz: "+f.notiz:""}`).join("\n");
+  const vor=K.filter(x=>x.nr<c.nr&&x.d.text).slice(-1).map(x=>x.d.text.slice(-500)).join("");
+  const inhalt=[{type:"text",text:`Du vervollständigst als einfühlsame Lektorin einen Reisebericht auf Deutsch.
+Reise: ${$("#titel").value||"(ohne Titel)"}; Reisende: ${$("#wer").value||"(keine Angabe)"}.
+Kapitel ${c.nr} von ${K.length}: ${c.d.titel||c.titelStd}
+Orte: ${c.orte.join(", ")||"(unbekannt)"}
+Fotos:
+${info}
+Text des Autors (Stichpunkte oder Entwurf):
+«${c.d.entwurf.trim()||"(kein eigener Text – schreibe nur aus Fotos, Orten und Notizen)"}»
+${vor?`Ende des vorigen Kapitels (für einen guten Anschluss): «…${vor}»\n`:""}
+Aufgabe: Schreibe daraus ein fertiges Kapitel mit etwa ${w} Wörtern, ${FORM[$("#form").value]}, Ton: ${$("#ton").value}.
+Regeln: Übernimm alle Erlebnisse, Fakten, Namen und die Reihenfolge aus dem Text des Autors; seine treffenden Formulierungen dürfen wörtlich bleiben. Ergänze Übergänge, Sinneseindrücke und was auf den Fotos zu sehen ist. Erfinde keine Erlebnisse, Personen, Namen, Gespräche oder Gefühle, die nicht angelegt sind.
+${$("#wissen").checked?"Du darfst kurz gesichertes Allgemeinwissen über die Orte ergänzen (Geschichte, Landschaft, Besonderheiten) – keine Preise, Öffnungszeiten, Telefonnummern, Bewertungen oder Zahlen, bei denen du nicht sicher bist.":"Ergänze kein Hintergrundwissen über die Orte."}${stil()}
+Nur der Kapiteltext in Absätzen, ohne Überschrift.`}];
+  if($("#erkennung").checked)for(const f of c.fotos.slice(0,4)){const k=WK.kiBild(await WK.jpeg(f,720));if(k)inhalt.unshift(k)}
+  try{const t=await WK.ki({max_tokens:Math.min(4000,Math.round(w*2.3)+200),messages:[{role:"user",content:inhalt}]});c.d.text=t.trim();save();await zeigen();$("#kiMsg").textContent=`Kapitel ${c.nr} ist fertig – bitte lesen und nach Wunsch ändern.`;return true}
+  catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message;return false}}
+$("#alle").addEventListener("click",async()=>{if(!K.length){$("#kiMsg").textContent="Bitte zuerst Fotos hochladen.";return}const b=$("#alle");b.disabled=true;
+  for(const c of K){if(c.d.text.trim())continue;if(!await vervollstaendigen(c))break}b.disabled=false;if(K.every(c=>c.d.text.trim()))$("#kiMsg").textContent="Alle Kapitel sind fertig – jetzt noch Einleitung und Fazit?"});
+$("#rahmen").addEventListener("click",async()=>{if(!K.some(c=>c.d.text||c.d.entwurf)){$("#kiMsg").textContent="Bitte zuerst Kapitel schreiben oder vervollständigen.";return}const b=$("#rahmen");b.disabled=true;$("#kiMsg").textContent="Die KI schreibt Einleitung und Fazit …";
+  const w=Math.max(60,Math.round((+$("#woerter").value||300)*.7)),uebers=K.map(c=>`Kapitel ${c.nr} – ${c.d.titel||c.titelStd}: ${(c.d.text||c.d.entwurf).slice(0,700)}`).join("\n\n");
+  try{const j=WK.json(await WK.ki({max_tokens:Math.min(3000,w*5+200),messages:[{role:"user",content:`Reisebericht „${$("#titel").value||"Unsere Reise"}“, ${zeitraum()}, Reisende: ${$("#wer").value||"(keine Angabe)"}.\nKapitel:\n${uebers.slice(0,9000)}\n${$("#tipps").value?"Tipps des Autors: "+$("#tipps").value+"\n":""}\nSchreibe ${FORM[$("#form").value]}, Ton: ${$("#ton").value}, eine Einleitung (etwa ${w} Wörter: Anlass, Vorfreude, was die Leser erwartet) und ein Fazit (etwa ${w} Wörter: was bleibt). Erfinde nichts, was nicht in den Kapiteln steht.${stil()}\nAntworte nur mit JSON: {"einleitung":"…","fazit":"…"}`}]}));
+    S.einl=$("#einl").value=String(j.einleitung||"").trim();S.fazit=$("#fazit").value=String(j.fazit||"").trim();save();$("#kiMsg").textContent="Einleitung und Fazit sind fertig."}catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message}b.disabled=false});
+
+/* ---------- Export ---------- */
+const P=t=>WK.absaetze(t).map(p=>`<p>${esc(p)}</p>`).join("");
+async function htmlReise(){const fl=WK.filterAus($("#anw").value),titel=$("#titel").value||"Unsere Reise";let h="";$("#kiMsg").textContent="Reisebericht wird zusammengestellt …";
+  for(const c of K){h+=`<section><h2><span>${c.nr}</span> ${esc(c.d.titel||c.titelStd)}</h2>${c.orte.length?`<p class="o">📍 ${esc(c.orte.join(", "))}</p>`:""}<div class="g">`;
+    for(const f of c.fotos){h+=`<figure><img src="${await WK.jpeg(f,1400,{filter:fl.css,quadrat:fl.q})}" alt="">${f.notiz?`<figcaption>${esc(f.notiz)}</figcaption>`:""}</figure>`}h+=`</div>${P(c.d.text||c.d.entwurf)}</section>`}
+  $("#kiMsg").textContent="";const r=routeSvg();
+  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 18px}h1{font-size:44px;line-height:1.1;margin:8vh 0 .2em}.sub{color:#666}h2{margin-top:2.2em;border-top:1px solid #ddd;padding-top:1em;line-height:1.2}h2 span{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#e9a42a;font-size:.7em;vertical-align:middle}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666;line-height:1.4;margin-top:4px}svg{width:100%;height:auto;background:#f3f1ea;border-radius:12px;color:#14201d}.tipps{background:#f3f1ea;border-radius:12px;padding:4px 18px}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc(zeitraum())}${$("#wer").value?" · "+esc($("#wer").value):""}</p>${r}${P($("#einl").value)}${h}${$("#fazit").value?`<section><h2>Fazit</h2>${P($("#fazit").value)}</section>`:""}${$("#tipps").value?`<section><h2>Praktische Tipps</h2><div class="tipps">${P($("#tipps").value)}</div></section>`:""}<p style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Reisebericht-Werkstatt des Literarischen Trios.</p></main></body></html>`}
+$("#exWeb").addEventListener("click",async()=>{if(FOTOS.length)WK.laden("reisebericht.html",await htmlReise())});
+$("#exPrint").addEventListener("click",()=>{if(FOTOS.length)WK.drucken(htmlReise)});
+$("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await db.leer();localStorage.removeItem("lz_reise");location.reload()});
+WK.start("#kiSperre","#alle,#rahmen,[data-voll]",zeigen);
+</script>
+</body></html>

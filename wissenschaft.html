@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sachbuch & Wissenschaft – Buch aus Ihren Quellen und Daten | Literarisches Trio</title>
+<meta name="description" content="Wissenschaftliche Bücher und Sachbücher: Sie geben Quellen und eigene Daten ein, die KI stellt den Text nach Ihren Vorgaben zusammen – mit Belegen, Abbildungen und Literaturverzeichnis.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css">
+<style>
+.liste{display:grid;gap:12px;margin-top:12px}
+.q{border:1px solid var(--line);border-radius:14px;background:var(--bg);padding:12px;display:grid;gap:8px}
+.q .kopf{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.q .nr{font:700 14px Inter;background:var(--accent);color:#1d1503;border-radius:999px;padding:2px 10px}
+.q .g2{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr))}
+.q textarea{min-height:80px}.q .zit{font-size:14px;color:var(--muted)}
+.stat{width:100%;border-collapse:collapse;font-size:14px;margin-top:6px}.stat th,.stat td{border-bottom:1px solid var(--line);padding:5px 6px;text-align:right}.stat th:first-child,.stat td:first-child{text-align:left}
+.tabw{overflow-x:auto}.diag svg{width:100%;height:auto;display:block;background:var(--paper);border-radius:12px}
+.vorschau{font:17px/1.7 Georgia,serif;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:6px 16px;margin-top:10px}.vorschau figure{margin:14px 0}.vorschau figcaption{font-size:14px}.vorschau h4{font:700 18px Inter;margin:1em 0 .2em}
+.pruef{margin-top:14px}.pruef li{margin:3px 0}
+.kapE{margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.kapE textarea{min-height:200px;font:15px/1.6 ui-monospace,Consolas,monospace}
+</style></head><body>
+<div class="top"><a href="/">Literarisches Trio · books to read</a><span>🔬 Sachbuch & Wissenschaft</span></div>
+<nav class="wknav" id="wkNav" aria-label="Werkstätten"></nav>
+<section class="hero"><div class="wrap"><p class="kick">Sachbuch & Wissenschaft</p><h1>Ihr Buch aus Ihren Quellen und Daten</h1>
+<p>Sie geben die Quellen an, aus denen Ihre Erkenntnisse stammen, und tragen Ihre eigenen Daten ein. Die KI stellt daraus den Text nach Ihren Vorgaben zusammen. Jede Aussage aus der Literatur wird belegt, Zahlen kommen nur aus Ihren Daten, und wo ein Beleg fehlt, wird es markiert. Kennwerte, Diagramme und das Literaturverzeichnis berechnet die Seite selbst.</p></div></section>
+
+<section class="band"><div class="wrap">
+<h2>1 · Ihr Werk</h2>
+<div class="grid3">
+<label class="f">Titel<input id="titel" placeholder="z. B. Salzwiesen der Ostsee im Klimawandel"></label>
+<label class="f">Autor/in<input id="autor"></label>
+<label class="f">Art<select id="art"><option>Sachbuch</option><option>Fachbuch</option><option>Wissenschaftlicher Aufsatz / Studie</option><option>Abschlussarbeit</option><option>Ratgeber mit Belegen</option></select></label>
+<label class="f">Sprache<select id="niveau"><option value="einfach">Einfach</option><option value="mittel">Mittel – für interessierte Laien</option><option value="wiss" selected>Hochwissenschaftlich</option></select></label>
+<label class="f">Zitierweise<select id="stil"><option value="apa">APA (Autor, Jahr)</option><option value="harvard">Harvard (Autor Jahr)</option><option value="nummer">Nummern [1]</option></select></label>
+<label class="f">Wörter pro Kapitel<input type="number" id="woerter" min="100" max="2500" value="600"></label>
+</div>
+<label class="f" style="margin-top:14px">Fragestellung oder These<textarea id="frage" style="min-height:70px" placeholder="z. B. Wie verändert der steigende Meeresspiegel die Vegetation der Salzwiesen auf Mönchgut?"></textarea></label>
+<label class="f" style="margin-top:10px">Zielgruppe und Vorgaben <small>freiwillig – z. B. Umfang, was betont oder vermieden werden soll</small><input id="vorgaben" placeholder="z. B. für Studierende im Grundstudium, Fachbegriffe im Glossarstil erklären"></label>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>2 · Quellen</h2>
+<p class="muted" style="margin:0">Tragen Sie zu jeder Quelle ein, was Sie daraus entnehmen: Kernaussagen, Ergebnisse, kurze Zitate mit Seitenzahl. Nur das verwendet die KI. Mit einer DOI werden die Angaben automatisch ergänzt.</p>
+<div class="liste" id="quellen"></div>
+<div class="acts"><button class="btn gold" id="qNeu" type="button">＋ Quelle</button></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>3 · Eigene Daten</h2>
+<p class="muted" style="margin:0">Messwerte, Umfragen, Zählungen als Tabelle (CSV aus Excel: Datei → Speichern unter → CSV, oder einfach hineinkopieren). Die Seite berechnet Mittelwert, Median, Streuung und zeichnet ein Diagramm. An die KI gehen nur die berechneten Werte und ein Auszug der Tabelle.</p>
+<div class="liste" id="daten"></div>
+<div class="acts"><button class="btn gold" id="dNeu" type="button">＋ Datensatz</button></div>
+<label class="f" style="margin-top:16px">Eigene Befunde und Beobachtungen <small>Interviews, Feldnotizen, Erfahrungen – was nur von Ihnen stammt</small><textarea id="befunde" style="min-height:100px"></textarea></label>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>4 · Gliederung</h2>
+<div class="chips" id="vorlagen"><button type="button" data-v="imrad">Studie (Einleitung, Methode, Ergebnisse, Diskussion)</button><button type="button" data-v="sach">Sachbuch</button><button type="button" data-v="arg">Argumentation (These, Belege, Einwände)</button><button type="button" data-v="rat">Ratgeber</button></div>
+<div class="liste" id="glied"></div>
+<div class="acts"><button class="btn" id="kNeu" type="button">＋ Kapitel</button></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>5 · Text</h2>
+<div id="kiSperre"></div>
+<div class="acts"><button class="btn gold" id="alle" type="button">✨ Alle leeren Kapitel schreiben</button><button class="btn dark" id="exWeb" type="button">📘 Als Web-Buch (HTML)</button><button class="btn" id="exPrint" type="button">🖨 Drucken / PDF</button><button class="btn" id="exMd" type="button">⬇ Text (Markdown)</button><button class="btn" id="neu" type="button">Alles löschen</button></div>
+<p class="msg" id="kiMsg" role="status"></p>
+<div id="texte"></div>
+<div class="card pruef" id="pruef"></div>
+<p class="hinweis">Die KI formuliert nur, was in Ihren Quellennotizen, Daten und Befunden steht, und markiert Lücken mit <span class="flag">[Beleg fehlt: …]</span>. Prüfen Sie jede Aussage gegen die Originalquelle – die Verantwortung für den Inhalt bleibt bei Ihnen.</p>
+</div></section>
+<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Quellen, Daten und Texte liegen nur in Ihrem Browser.</div></footer>
+
+<script src="/mitglied.js"></script>
+<script src="/werkstatt.js"></script>
+<script>
+const {$,$$,esc}=WK;
+const [S,save]=WK.lager("lz_wissen",{quellen:[],daten:[],kap:[]});
+WK.binde(S,save,["titel","autor","art","niveau","stil","woerter","frage","vorgaben","befunde"],k=>{if(k==="stil")texte()});
+
+/* ---------- Quellen ---------- */
+const TYP={buch:"Buch",artikel:"Zeitschriftenartikel",kapitel:"Kapitel in Sammelband",web:"Webseite",daten:"Datensatz / Bericht"};
+const leerQ=()=>({id:WK.id(),typ:"buch",autoren:"",jahr:"",titel:"",in:"",verlag:"",ort:"",band:"",heft:"",seiten:"",doi:"",url:"",abruf:"",notiz:""});
+function quellen(){$("#quellen").innerHTML=S.quellen.length?S.quellen.map((q,i)=>`<div class="q" data-i="${i}"><div class="kopf"><span class="nr">Q${i+1}</span><select data-q="typ" style="width:auto">${Object.entries(TYP).map(([k,n])=>`<option value="${k}"${q.typ===k?" selected":""}>${n}</option>`).join("")}</select><span style="flex:1"></span><button class="mini warn" data-qweg>Entfernen</button></div>
+  <div class="row"><input data-q="doi" placeholder="DOI, z. B. 10.1038/s41586-020-2649-2" value="${esc(q.doi)}" style="flex:1 1 220px"><button class="mini" data-doi type="button">Daten holen</button></div>
+  <div class="g2"><input data-q="autoren" placeholder="Autor/en: Nachname, Vorname; Nachname, Vorname" value="${esc(q.autoren)}"><input data-q="jahr" placeholder="Jahr" value="${esc(q.jahr)}" inputmode="numeric"><input data-q="titel" placeholder="Titel" value="${esc(q.titel)}">
+  ${q.typ==="artikel"||q.typ==="kapitel"?`<input data-q="in" placeholder="${q.typ==="artikel"?"Zeitschrift":"Sammelband (Hrsg., Titel)"}" value="${esc(q.in)}"><input data-q="band" placeholder="Band" value="${esc(q.band)}"><input data-q="heft" placeholder="Heft" value="${esc(q.heft)}"><input data-q="seiten" placeholder="Seiten, z. B. 12–34" value="${esc(q.seiten)}">`:""}
+  ${q.typ==="buch"||q.typ==="kapitel"||q.typ==="daten"?`<input data-q="verlag" placeholder="Verlag / Herausgeber" value="${esc(q.verlag)}"><input data-q="ort" placeholder="Ort" value="${esc(q.ort)}">`:""}
+  ${q.typ==="web"||q.typ==="daten"?`<input data-q="url" placeholder="URL" value="${esc(q.url)}"><input data-q="abruf" type="date" value="${esc(q.abruf)}" title="Abgerufen am">`:""}</div>
+  <textarea data-q="notiz" placeholder="Was entnehmen Sie dieser Quelle? Kernaussagen, Ergebnisse, Zitate mit Seitenzahl (S. 45: „…“)">${esc(q.notiz)}</textarea>
+  <div class="zit">Im Text: ${esc(imText([{q,s:""}]))} · ${n(q)}</div></div>`).join(""):`<p class="muted">Noch keine Quellen.</p>`}
+const n=q=>{const w=WK.woerter(q.notiz);return w?w+" Wörter Notizen":"⚠️ noch keine Notizen – die KI kann diese Quelle dann nicht nutzen"};
+$("#qNeu").addEventListener("click",()=>{S.quellen.push(leerQ());save();quellen();$$(".q").at(-1).querySelector("[data-q=doi]").focus()});
+$("#quellen").addEventListener("input",e=>{const k=e.target.dataset.q,el=e.target.closest(".q");if(!k||!el)return;const q=S.quellen[+el.dataset.i];q[k]=e.target.value;save();if(k==="typ")quellen();else el.querySelector(".zit").textContent=`Im Text: ${imText([{q,s:""}])} · ${n(q)}`});
+$("#quellen").addEventListener("click",async e=>{const el=e.target.closest(".q");if(!el)return;const i=+el.dataset.i,q=S.quellen[i];
+  const w=e.target.closest("[data-qweg]");if(w){if(w.dataset.c!=="1"){w.dataset.c="1";w.textContent="Wirklich?";return}S.quellen.splice(i,1);save();quellen();texte();return}
+  if(e.target.closest("[data-doi]")){const d=q.doi.trim().replace(/^https?:\/\/(dx\.)?doi\.org\//i,"").replace(/^doi:\s*/i,"");if(!/^10\.\d{4,}\//.test(d)){$("#kiMsg").textContent="Bitte eine gültige DOI eintragen (beginnt mit 10.).";return}
+    e.target.textContent="…";try{const r=await fetch("https://api.crossref.org/works/"+encodeURIComponent(d));if(!r.ok)throw 0;const m=(await r.json()).message,dt=(m.issued||m["published-print"]||m["published-online"]||{})["date-parts"];
+      Object.assign(q,{doi:d,typ:/journal-article|proceedings-article/.test(m.type)?"artikel":/chapter/.test(m.type)?"kapitel":/book|monograph/.test(m.type)?"buch":q.typ,autoren:(m.author||[]).map(a=>[a.family||a.name,a.given].filter(Boolean).join(", ")).join("; ")||q.autoren,jahr:String(dt&&dt[0]&&dt[0][0]||q.jahr),titel:(m.title||[])[0]||q.titel,in:(m["container-title"]||[])[0]||q.in,band:m.volume||q.band,heft:m.issue||q.heft,seiten:(m.page||q.seiten).replace("-","–"),verlag:m.publisher||q.verlag});save();quellen()}
+    catch(x){e.target.textContent="Daten holen";$("#kiMsg").textContent="Zu dieser DOI wurde nichts gefunden – bitte die Angaben von Hand eintragen."}}});
+
+/* ---------- Zitieren ---------- */
+const namen=q=>String(q.autoren||"").split(";").map(a=>a.trim()).filter(Boolean);
+const nach=a=>a.split(",")[0].trim();
+const ini=a=>{const v=a.split(",")[1];return v?v.trim().split(/[\s-]+/).filter(Boolean).map(x=>x[0].toUpperCase()+".").join(" "):""};
+function kurz(q){const ns=namen(q).map(nach),st=$("#stil").value,und=st==="apa"?" & ":" und ";return(ns.length===0?(q.titel||"o. A.").split(/\s+/).slice(0,3).join(" "):ns.length===1?ns[0]:ns.length===2?ns[0]+und+ns[1]:ns[0]+" et al.")}
+function imText(teile){const st=$("#stil").value;return st==="nummer"?"["+teile.map(({q,s})=>(S.quellen.indexOf(q)+1)+(s?", S. "+s:"")).join("; ")+"]":"("+teile.map(({q,s})=>kurz(q)+(st==="apa"?", ":" ")+(q.jahr||"o. J.")+(s?", S. "+s:"")).join("; ")+")"}
+function eintrag(q){const st=$("#stil").value,ns=namen(q),j=q.jahr||"o. J.",ort=[q.ort,q.verlag].filter(Boolean).join(": "),doi=q.doi?` https://doi.org/${q.doi}`:q.url?` ${q.url}`:"",ab=q.abruf?new Date(q.abruf).toLocaleDateString("de-DE"):"";
+  const ein=x=>`<i>${esc(x)}</i>`;
+  const pk=x=>x?x+".":"",vo=[q.ort,q.verlag].filter(Boolean).join(" : ");
+  if(st==="apa"){const v=ns.map(x=>[nach(x),ini(x)].filter(Boolean).join(", ")),a=v.length<2?v.join(""):v.slice(0,-1).join(", ")+", & "+v.at(-1);const kopf=`${esc(a||q.titel)} (${esc(j)}). `;
+    if(q.typ==="artikel")return kopf+`${esc(q.titel)}. ${ein(q.in)}${q.band?", "+ein(q.band):""}${q.heft?"("+esc(q.heft)+")":""}${q.seiten?", "+esc(q.seiten):""}.${esc(doi)}`;
+    if(q.typ==="kapitel")return kopf+`${esc(q.titel)}. In ${esc(q.in)}${q.seiten?" (S. "+esc(q.seiten)+")":""}.${q.verlag?" "+esc(q.verlag)+".":""}${esc(doi)}`;
+    if(q.typ==="web")return kopf+`${ein(q.titel)}.${ab?" Abgerufen am "+ab+","+esc(doi.replace(/^ /," von ")):esc(doi)}`;return kopf+`${ein(q.titel)}.${q.verlag?" "+esc(q.verlag)+".":""}${esc(doi)}`}
+  if(st==="harvard"){const a=ns.map(x=>[nach(x),ini(x)].filter(Boolean).join(", ")).join(" und ");const kopf=`${esc(a||q.titel)} (${esc(j)}) `;
+    if(q.typ==="artikel")return kopf+`„${esc(q.titel)}“, ${ein(q.in)}${q.band?", "+esc(q.band):""}${q.heft?"("+esc(q.heft)+")":""}${q.seiten?", S. "+esc(q.seiten):""}.${esc(doi)}`;
+    if(q.typ==="kapitel")return kopf+`„${esc(q.titel)}“, in: ${esc(q.in)}. ${esc(ort)}${q.seiten?", S. "+esc(q.seiten):""}.${esc(doi)}`;
+    if(q.typ==="web")return kopf+`${ein(q.titel)}. Online:${esc(doi)}${ab?" (Zugriff: "+ab+")":""}.`;return kopf+`${ein(q.titel)}.${ort?" "+esc(ort)+".":""}${esc(doi)}`}
+  const a=ns.join("; ");const k=`[${S.quellen.indexOf(q)+1}] ${esc(a?a+": ":"")}`;
+  if(q.typ==="artikel")return k+`${esc(q.titel)}. In: ${ein(q.in)} ${esc(q.band)} (${esc(j)})${q.heft?", Nr. "+esc(q.heft):""}${q.seiten?", S. "+esc(q.seiten):""}.${esc(doi)}`;
+  if(q.typ==="kapitel")return k+`${esc(q.titel)}. In: ${esc(q.in)}. ${esc(ort)}, ${esc(j)}${q.seiten?", S. "+esc(q.seiten):""}.${esc(doi)}`;
+  if(q.typ==="web")return k+`${esc(q.titel)}. URL:${esc(doi)}${ab?" – Abgerufen am "+ab:""}.`;return k+`${ein(q.titel)}. ${vo?esc(vo)+", ":""}${esc(j)}.${esc(doi)}`}
+
+/* ---------- Eigene Daten ---------- */
+function csv(txt){const zs=String(txt||"").split(/\r?\n/).filter(z=>z.trim());if(zs.length<2)return null;const kopf=zs[0],dl=[";","\t",","].map(d=>[d,kopf.split(d).length]).sort((a,b)=>b[1]-a[1])[0][0];
+  const teil=z=>{const r=[];let c="",q=false;for(let i=0;i<z.length;i++){const ch=z[i];if(ch==='"'){if(q&&z[i+1]==='"'){c+='"';i++}else q=!q}else if(ch===dl&&!q){r.push(c.trim());c=""}else c+=ch}r.push(c.trim());return r};
+  const rows=zs.map(teil),h=rows.shift().map((x,i)=>x||"Spalte "+(i+1));
+  const zahl=v=>{v=String(v||"").replace(/\s|%/g,"");if(!v)return null;if(dl!==","&&/^-?[\d.]*,\d+$/.test(v))v=v.replace(/\./g,"").replace(",",".");const x=Number(v);return isFinite(x)?x:null};
+  const sp=h.map((name,i)=>{const roh=rows.map(r=>r[i]),z=roh.map(zahl),voll=roh.filter(v=>v!=null&&v!=="").length,nz=z.filter(v=>v!=null);return{name,roh,z,num:voll>0&&nz.length>=voll*.8,werte:nz}});
+  sp.forEach(s=>{if(!s.num)return;const v=[...s.werte].sort((a,b)=>a-b),N=v.length,m=v.reduce((a,b)=>a+b,0)/N,sd=N>1?Math.sqrt(v.reduce((a,b)=>a+(b-m)**2,0)/(N-1)):0;s.st={n:N,mw:m,md:N%2?v[(N-1)/2]:(v[N/2-1]+v[N/2])/2,sd,min:v[0],max:v[N-1]}});
+  const nums=sp.filter(s=>s.num);let r=null;if(nums.length>=2){const [a,b]=nums,P=rows.map((_,i)=>[a.z[i],b.z[i]]).filter(p=>p[0]!=null&&p[1]!=null);if(P.length>2){const ma=P.reduce((s,p)=>s+p[0],0)/P.length,mb=P.reduce((s,p)=>s+p[1],0)/P.length;let sab=0,saa=0,sbb=0;P.forEach(([x,y])=>{sab+=(x-ma)*(y-mb);saa+=(x-ma)**2;sbb+=(y-mb)**2});r={a:a.name,b:b.name,r:sab/Math.sqrt(saa*sbb),n:P.length}}}
+  return{h,rows,sp,r}}
+const f2=x=>x==null||!isFinite(x)?"–":x>=1000&&x<=2200?x.toLocaleString("de-DE",{useGrouping:false,maximumFractionDigits:2}):Math.abs(x)>=1000?x.toLocaleString("de-DE",{maximumFractionDigits:0}):x.toLocaleString("de-DE",{maximumFractionDigits:Math.abs(x)<1?3:2});
+function nice(max){if(max<=0)return 1;const p=Math.pow(10,Math.floor(Math.log10(max/5))),s=max/5/p;return(s<1.5?1:s<3.5?2:s<7.5?5:10)*p}
+const ySp=(D,dz)=>D.sp.find(s=>s.name===dz.spalte&&s.num)||D.sp.find(s=>s.num&&s!==D.sp[0])||D.sp.find(s=>s.num);
+function diagramm(D,dz){if(!D)return"";const y=ySp(D,dz);if(!y)return"";const x=D.sp[0]!==y?D.sp[0]:null,W=560,H=340,l=62,r=16,t=20,b=x&&!x.num?86:46;
+  const pts=D.rows.map((_,i)=>({lab:x?String(x.roh[i]||""):String(i+1),xv:x&&x.num?x.z[i]:i,v:y.z[i]})).filter(p=>p.v!=null).slice(0,x&&!x.num?40:500);if(!pts.length)return"";
+  const vmin=Math.min(0,...pts.map(p=>p.v)),vmax=Math.max(...pts.map(p=>p.v)),st=nice(vmax-vmin),y0=Math.floor(vmin/st)*st,y1=Math.ceil(vmax/st)*st||st,Y=v=>t+(H-t-b)*(1-(v-y0)/(y1-y0||1));
+  let g="";for(let v=y0;v<=y1+st/2;v+=st)g+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="#8884" stroke-width="1"/><text x="${l-8}" y="${Y(v)}" text-anchor="end" dominant-baseline="middle" font-size="15" fill="currentColor">${f2(v)}</text>`;
+  let m="";if(x&&!x.num){const bw=(W-l-r)/pts.length;pts.forEach((p,i)=>{const cx=l+bw*i+bw/2;m+=`<rect x="${(cx-bw*.36).toFixed(1)}" y="${Y(Math.max(0,p.v)).toFixed(1)}" width="${(bw*.72).toFixed(1)}" height="${Math.abs(Y(p.v)-Y(0)).toFixed(1)}" rx="3" fill="#17423b"><title>${esc(p.lab)}: ${f2(p.v)}</title></rect><text transform="translate(${cx.toFixed(1)},${H-b+14}) rotate(${pts.length>8?-40:0})" text-anchor="${pts.length>8?"end":"middle"}" font-size="15" fill="currentColor">${esc(p.lab.slice(0,16))}</text>`})}
+  else{const xs=pts.map(p=>p.xv),a=Math.min(...xs),z=Math.max(...xs),X=v=>l+(W-l-r)*((v-a)/((z-a)||1));m=`<polyline points="${pts.map(p=>X(p.xv).toFixed(1)+","+Y(p.v).toFixed(1)).join(" ")}" fill="none" stroke="#17423b" stroke-width="2.5" stroke-linejoin="round"/>`+(pts.length<=60?pts.map(p=>`<circle cx="${X(p.xv).toFixed(1)}" cy="${Y(p.v).toFixed(1)}" r="3.5" fill="#e9a42a"><title>${esc(p.lab)}: ${f2(p.v)}</title></circle>`).join(""):"");
+    const sx=xs.every(Number.isInteger)?Math.max(1,Math.round(nice(z-a))):nice(z-a);for(let v=Math.ceil(a/sx)*sx;v<=z;v+=sx)m+=`<text x="${X(v)}" y="${H-b+18}" text-anchor="middle" font-size="15" fill="currentColor">${f2(v)}</text>`}
+  return`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(y.name)}" font-family="Inter,sans-serif" style="color:#2a3834">${g}${m}<text x="${l}" y="15" font-size="15" font-weight="700" fill="currentColor">${esc(y.name)}</text>${x?`<text x="${W-r}" y="${H-4}" text-anchor="end" font-size="15" fill="currentColor">${esc(x.name)}</text>`:""}</svg>`}
+function statTab(D){const ns=D.sp.filter(s=>s.num);return`<div class="tabw"><table class="stat"><thead><tr><th>Größe</th><th>n</th><th>Mittelwert</th><th>Median</th><th>Std.-Abw.</th><th>Min</th><th>Max</th></tr></thead><tbody>${ns.map(s=>`<tr><td>${esc(s.name)}</td><td>${s.st.n}</td><td>${f2(s.st.mw)}</td><td>${f2(s.st.md)}</td><td>${f2(s.st.sd)}</td><td>${f2(s.st.min)}</td><td>${f2(s.st.max)}</td></tr>`).join("")}</tbody></table></div>`}
+const PARSE=new Map();const parse=dz=>{if(!PARSE.has(dz.csv))PARSE.set(dz.csv,csv(dz.csv));return PARSE.get(dz.csv)};
+function daten(){$("#daten").innerHTML=S.daten.length?S.daten.map((dz,i)=>{const D=parse(dz),ns=D?D.sp.filter(s=>s.num):[];return`<div class="q" data-d="${i}"><div class="kopf"><span class="nr">D${i+1}</span><input data-dz="name" placeholder="Name, z. B. Pflanzenzählung 2025" value="${esc(dz.name)}" style="flex:1 1 200px"><button class="mini warn" data-dweg>Entfernen</button></div>
+  <input data-dz="besch" placeholder="Wie wurden die Daten erhoben? (Ort, Zeitraum, Methode)" value="${esc(dz.besch)}">
+  <textarea data-dz="csv" placeholder="Tabelle einfügen – erste Zeile Überschriften, z. B.&#10;Jahr;Arten;Deckung %&#10;2021;14;62&#10;2022;12;58">${esc(dz.csv)}</textarea>
+  <div class="row"><label class="mini" style="display:inline-flex;align-items:center"><input type="file" accept=".csv,.txt,text/csv" data-datei hidden>📄 CSV-Datei laden</label>${ns.length?`<label class="small">Diagramm: <select data-dz="spalte" style="width:auto;padding:6px 8px">${ns.map(s=>`<option${ySp(D,dz)===s?" selected":""}>${esc(s.name)}</option>`).join("")}</select></label>`:""}</div>
+  ${D?`<p class="small muted" style="margin:0">${D.rows.length} Zeilen, ${D.h.length} Spalten${D.r?` · Korrelation ${esc(D.r.a)} / ${esc(D.r.b)}: r = ${f2(D.r.r)} (n = ${D.r.n})`:""}</p>${ns.length?statTab(D)+`<div class="diag">${diagramm(D,dz)}</div>`:`<p class="small">Keine Zahlenspalten erkannt.</p>`}`:dz.csv?`<p class="small">Mindestens eine Überschriftenzeile und eine Datenzeile nötig.</p>`:""}</div>`}).join(""):`<p class="muted">Noch keine Daten – freiwillig.</p>`}
+$("#dNeu").addEventListener("click",()=>{S.daten.push({id:WK.id(),name:"",besch:"",csv:"",spalte:""});save();daten()});
+let dT;$("#daten").addEventListener("input",e=>{const k=e.target.dataset.dz,el=e.target.closest(".q");if(!k||!el)return;S.daten[+el.dataset.d][k]=e.target.value;save();if(k==="csv"||k==="spalte"){clearTimeout(dT);dT=setTimeout(()=>{const p=document.activeElement===e.target;daten();if(p){const t=$(`.q[data-d="${el.dataset.d}"] [data-dz=${k}]`);t&&t.focus()}},k==="csv"?700:0)}});
+$("#daten").addEventListener("change",async e=>{if(!e.target.matches("[data-datei]"))return;const f=e.target.files[0];if(!f)return;if(f.size>400000){$("#kiMsg").textContent="Die Datei ist größer als 400 KB – bitte nur die benötigten Spalten und Zeilen verwenden.";return}
+  const i=+e.target.closest(".q").dataset.d,b=new Uint8Array(await f.arrayBuffer());let txt=new TextDecoder("utf-8").decode(b);if(txt.includes("\ufffd"))txt=new TextDecoder("windows-1252").decode(b);S.daten[i].csv=txt;if(!S.daten[i].name)S.daten[i].name=f.name.replace(/\.\w+$/,"");save();daten()});
+$("#daten").addEventListener("click",e=>{const w=e.target.closest("[data-dweg]");if(!w)return;if(w.dataset.c!=="1"){w.dataset.c="1";w.textContent="Wirklich?";return}S.daten.splice(+w.closest(".q").dataset.d,1);save();daten();texte()});
+function datenInfo(){return S.daten.map((dz,i)=>{const D=parse(dz);if(!D)return"";const ns=D.sp.filter(s=>s.num);const aus=[D.h.join(" | "),...D.rows.slice(0,25).map(r=>r.join(" | "))].join("\n");
+  return`D${i+1} „${dz.name||"Datensatz "+(i+1)}“ – ${dz.besch||"(keine Beschreibung)"}; ${D.rows.length} Zeilen. Abbildung [Abb D${i+1}] zeigt „${(ySp(D,dz)||{}).name||"–"}“, Tabelle [Tab D${i+1}] die Kennwerte.\nKennwerte: ${ns.map(s=>`${s.name}: n=${s.st.n}, Mittelwert=${f2(s.st.mw)}, Median=${f2(s.st.md)}, Std.-Abw.=${f2(s.st.sd)}, Min=${f2(s.st.min)}, Max=${f2(s.st.max)}`).join("; ")}${D.r?`; Korrelation ${D.r.a}/${D.r.b}: r=${f2(D.r.r)} (n=${D.r.n})`:""}\nAuszug:\n${aus.slice(0,1800)}`}).filter(Boolean).join("\n\n")}
+
+/* ---------- Gliederung ---------- */
+const VORL={imrad:[["Einleitung","Hintergrund, Forschungsstand, Fragestellung"],["Methode","Wie die eigenen Daten erhoben und ausgewertet wurden"],["Ergebnisse","Die eigenen Daten – sachlich, mit Abbildungen und Tabellen"],["Diskussion","Ergebnisse im Licht der Literatur, Grenzen der Untersuchung"],["Fazit","Antwort auf die Fragestellung, Ausblick"]],
+  sach:[["Worum es geht","Warum das Thema wichtig ist, ein anschaulicher Einstieg"],["Die Grundlagen","Begriffe und Zusammenhänge erklärt"],["Was die Forschung weiß","Stand des Wissens aus den Quellen"],["Eigene Beobachtungen","Eigene Daten und Befunde"],["Was daraus folgt","Bedeutung, offene Fragen, was jeder tun kann"]],
+  arg:[["These","Die zentrale Behauptung und warum sie zählt"],["Belege","Was die Quellen und Daten stützen"],["Einwände","Gegenargumente fair dargestellt"],["Abwägung","Einwände prüfen, Grenzen benennen"],["Schluss","Was sich halten lässt"]],
+  rat:[["Das Problem","Wer betroffen ist und woran man es merkt"],["Hintergrund","Was gesichert bekannt ist"],["Was hilft","Maßnahmen mit Belegen"],["Schritt für Schritt","Konkrete Anleitung"],["Häufige Fragen","Kurze, belegte Antworten"]]};
+function glied(){$("#glied").innerHTML=S.kap.length?S.kap.map((k,i)=>`<div class="q" data-k="${i}"><div class="kopf"><span class="nr">${i+1}</span><input data-kp="titel" value="${esc(k.titel)}" placeholder="Kapiteltitel" style="flex:1 1 200px"><button class="mini" data-kh aria-label="nach oben">↑</button><button class="mini" data-kr aria-label="nach unten">↓</button><button class="mini warn" data-kweg>✕</button></div><input data-kp="ziel" value="${esc(k.ziel)}" placeholder="Was soll in dieses Kapitel?"></div>`).join(""):`<p class="muted">Wählen Sie oben eine Vorlage oder legen Sie Kapitel an.</p>`}
+$("#vorlagen").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;if(S.kap.some(k=>k.text)&&b.dataset.c!=="1"){b.dataset.c="1";$("#kiMsg").textContent="Es gibt schon Kapiteltexte – zum Ersetzen die Vorlage noch einmal antippen.";return}S.kap=VORL[b.dataset.v].map(([titel,ziel])=>({id:WK.id(),titel,ziel,text:""}));save();glied();texte()});
+$("#kNeu").addEventListener("click",()=>{S.kap.push({id:WK.id(),titel:"",ziel:"",text:""});save();glied();texte()});
+$("#glied").addEventListener("input",e=>{const p=e.target.dataset.kp,el=e.target.closest(".q");if(!p)return;S.kap[+el.dataset.k][p]=e.target.value;save();const h=$(`.kapE[data-k="${el.dataset.k}"] h3`);if(h&&p==="titel")h.textContent=`${+el.dataset.k+1} · ${e.target.value}`});
+$("#glied").addEventListener("click",e=>{const el=e.target.closest(".q");if(!el)return;const i=+el.dataset.k;const sw=j=>{if(j<0||j>=S.kap.length)return;[S.kap[i],S.kap[j]]=[S.kap[j],S.kap[i]];save();glied();texte()};
+  if(e.target.closest("[data-kh]"))sw(i-1);if(e.target.closest("[data-kr]"))sw(i+1);const w=e.target.closest("[data-kweg]");if(w){if(w.dataset.c!=="1"){w.dataset.c="1";w.textContent="Wirklich?";return}S.kap.splice(i,1);save();glied();texte()}});
+
+/* ---------- Text: Verweise umsetzen ---------- */
+const RX=/\[((?:Q\d+(?:\s*,\s*S\.\s*[^\];]+)?\s*;?\s*)+)\]/g;
+function umsetzen(roh,ziel){const st={benutzt:new Set(),fehlt:[],unbekannt:[],abb:[]};let html="";
+  for(const p of WK.absaetze(roh)){const fig=[];let s=esc(p);
+    s=s.replace(RX,(all,inn)=>{const teile=inn.split(";").map(x=>x.trim()).filter(Boolean).map(x=>{const m=x.match(/^Q(\d+)(?:\s*,\s*S\.\s*(.+))?$/);return m&&{q:S.quellen[+m[1]-1],nr:m[1],s:(m[2]||"").trim()}}).filter(Boolean);
+      const bad=teile.filter(x=>!x.q);bad.forEach(x=>st.unbekannt.push("Q"+x.nr));const ok=teile.filter(x=>x.q);ok.forEach(x=>st.benutzt.add(x.q.id));return(ok.length?esc(imText(ok)):"")+(bad.length?`<span class="flag">[${bad.map(x=>"Q"+x.nr).join("; ")}?]</span>`:"")});
+    s=s.replace(/\[Beleg fehlt:([^\]]*)\]/g,(a,b)=>{st.fehlt.push(b.trim());return`<span class="flag">[Beleg fehlt:${b}]</span>`});
+    s=s.replace(/\[(Abb|Tab) D(\d+)\]/g,(a,typ,nr)=>{const i=+nr-1,dz=S.daten[i];if(!dz||!parse(dz)){st.unbekannt.push(typ+" D"+nr);return`<span class="flag">[${typ} D${nr}?]</span>`}const key=typ+i;if(!ziel.fig.has(key)){ziel.fig.set(key,ziel.fig.size+1);fig.push([typ,i,ziel.fig.get(key)])}st.abb.push(key);return`(${typ==="Abb"?"Abb.":"Tab."} ${typ==="Abb"?ziel.fnr(i):ziel.tnr(i)})`});
+    html+=/^###\s/.test(p)?`<h4>${s.replace(/^###\s*/,"")}</h4>`:`<p>${s}</p>`;
+    for(const [typ,i] of fig){const dz=S.daten[i],D=parse(dz);html+=typ==="Abb"?`<figure class="abb">${diagramm(D,dz)}<figcaption><b>Abb. ${ziel.fnr(i)}:</b> ${esc(dz.name||"Datensatz "+(i+1))}${dz.besch?" – "+esc(dz.besch):""}. Eigene Daten.</figcaption></figure>`:`<figure class="abb"><figcaption><b>Tab. ${ziel.tnr(i)}:</b> Kennwerte – ${esc(dz.name||"Datensatz "+(i+1))}. Eigene Berechnung.</figcaption>${statTab(D)}</figure>`}}
+  return{html,st}}
+function ziel(){const fz=new Map(),tz=new Map();return{fig:new Map(),fnr:i=>{if(!fz.has(i))fz.set(i,fz.size+1);return fz.get(i)},tnr:i=>{if(!tz.has(i))tz.set(i,tz.size+1);return tz.get(i)}}}
+function alles(){const z=ziel(),ks=S.kap.map(k=>({k,...umsetzen(k.text,z)}));const benutzt=new Set(ks.flatMap(x=>[...x.st.benutzt]));return{ks,benutzt}}
+function texte(){const {ks,benutzt}=alles();
+  $("#texte").innerHTML=S.kap.length?ks.map(({k,html},i)=>`<div class="kapE" data-k="${i}"><h3>${i+1} · ${esc(k.titel||"Kapitel "+(i+1))}</h3>${k.ziel?`<p class="small muted" style="margin:2px 0 0">${esc(k.ziel)}</p>`:""}
+    <div class="acts"><button class="btn gold" type="button" data-kschreib>✨ ${k.text?"Neu schreiben":"Schreiben"}</button><span class="small muted">${k.text?WK.woerter(k.text)+" Wörter":""}</span></div>
+    ${k.text?`<div class="vorschau">${html}</div>`:""}<details class="mehr"${k.text?"":" open"}><summary>Text bearbeiten</summary><textarea data-ktext placeholder="Hier entsteht der Text. Verweise: [Q1] oder [Q2, S. 45], Abbildungen [Abb D1], Tabellen [Tab D1], Lücken [Beleg fehlt: …]">${esc(k.text)}</textarea></details></div>`).join(""):`<p class="muted">Legen Sie zuerst unter 4 eine Gliederung an.</p>`;
+  const fehlt=ks.flatMap(x=>x.st.fehlt.map(f=>[x.k.titel,f])),unb=ks.flatMap(x=>x.st.unbekannt),ohne=S.quellen.filter(q=>!benutzt.has(q.id)),leer=S.quellen.filter(q=>!q.notiz.trim()),dOhne=S.daten.filter((d,i)=>!ks.some(x=>x.st.abb.includes("Abb"+i)));
+  const li=[];if(fehlt.length)li.push(`<li>⚠️ <b>${fehlt.length} fehlende Belege:</b> ${fehlt.slice(0,8).map(([t,f])=>esc(f)+" <small class='muted'>("+esc(t)+")</small>").join("; ")}</li>`);
+  if(unb.length)li.push(`<li>⚠️ <b>Unbekannte Verweise:</b> ${esc([...new Set(unb)].join(", "))}</li>`);if(ohne.length&&S.kap.some(k=>k.text))li.push(`<li>Noch nicht zitiert: ${ohne.map(q=>"Q"+(S.quellen.indexOf(q)+1)+" "+esc(kurz(q))).join(", ")}</li>`);
+  if(leer.length)li.push(`<li>Quellen ohne Notizen: ${leer.map(q=>"Q"+(S.quellen.indexOf(q)+1)).join(", ")} – die KI kann sie nicht verwenden.</li>`);if(dOhne.length&&S.kap.some(k=>k.text))li.push(`<li>Datensätze ohne Abbildung im Text: ${dOhne.map(d=>esc(d.name||"D"+(S.daten.indexOf(d)+1))).join(", ")}</li>`);
+  $("#pruef").innerHTML=`<h3 style="font-size:19px">Prüfbericht</h3>${li.length?`<ul style="margin:8px 0 0;padding-left:20px">${li.join("")}</ul>`:`<p class="small muted" style="margin:6px 0 0">${S.kap.some(k=>k.text)?"✓ Alle Verweise gehören zu Ihren Quellen und Daten, keine Lücken markiert.":"Erscheint, sobald Text da ist."}</p>`}
+  <h3 style="font-size:19px;margin-top:14px">Literaturverzeichnis</h3>${bib(benutzt)||`<p class="small muted">Noch keine Quellen.</p>`}`}
+function bib(benutzt){let qs=S.quellen.filter(q=>benutzt.has(q.id));if(!qs.length)qs=S.quellen.slice();if(!qs.length)return"";if($("#stil").value!=="nummer")qs.sort((a,b)=>kurz(a).localeCompare(kurz(b),"de")||String(a.jahr).localeCompare(String(b.jahr)));return`<div class="bib">${qs.map(q=>`<p style="padding-left:2em;text-indent:-2em;margin:.3em 0">${eintrag(q)}</p>`).join("")}</div>`}
+let tT;$("#texte").addEventListener("input",e=>{if(!e.target.matches("[data-ktext]"))return;S.kap[+e.target.closest(".kapE").dataset.k].text=e.target.value;save();clearTimeout(tT);tT=setTimeout(()=>{const i=e.target.closest(".kapE").dataset.k,pos=e.target.selectionStart;texte();const t=$(`.kapE[data-k="${i}"] [data-ktext]`);if(t){t.closest("details").open=true;t.focus();t.selectionStart=t.selectionEnd=pos}},1200)});
+$("#texte").addEventListener("click",async e=>{const b=e.target.closest("[data-kschreib]");if(!b)return;b.disabled=true;await schreiben(+b.closest(".kapE").dataset.k);b.disabled=false});
+
+/* ---------- KI ---------- */
+const SYS=`Du bist wissenschaftliche Lektorin und Ko-Autorin. Du formulierst Texte ausschließlich aus dem Material des Autors. Strikte Regeln:
+1. Jede Aussage, die aus der Literatur stammt, belegst du mit dem Kürzel der Quelle in eckigen Klammern: [Q3] – nennt die Notiz eine Seite, dann [Q3, S. 45]; mehrere: [Q1; Q4]. Nutze nur die nummerierten Quellen und nur das, was in ihren Notizen steht.
+2. Erfinde niemals Quellen, Autoren, Jahreszahlen, Seitenzahlen, Zitate, Studien oder Zahlen. Kein Allgemeinwissen als Beleg ausgeben.
+3. Zahlen aus den eigenen Daten nur aus den angegebenen Kennwerten oder dem Auszug. Setze den Verweis [Abb D1] oder [Tab D1] als eigenen kurzen Hinweis dorthin, wo die Abbildung oder Tabelle hingehört – jede höchstens einmal im ganzen Werk.
+4. Wo eine Aussage für den Gedankengang nötig wäre, aber kein Beleg im Material ist: schreibe [Beleg fehlt: kurze Beschreibung]. Lieber eine Lücke markieren als etwas erfinden.
+5. Wörtliche Zitate nur, wenn sie in den Notizen wörtlich stehen, in Anführungszeichen und mit Seitenangabe.
+6. Eigene Befunde und Daten des Autors als solche kennzeichnen (z. B. „In der eigenen Erhebung …“).
+7. Ausgabe: nur Fließtext in Absätzen, Zwischenüberschriften höchstens mit "### ". Keine Kapitelüberschrift, kein Literaturverzeichnis.`;
+function material(){return`QUELLEN:\n${S.quellen.map((q,i)=>`[Q${i+1}] ${namen(q).join("; ")||"o. A."} (${q.jahr||"o. J."}): ${q.titel||"ohne Titel"}${q.in?". In: "+q.in:""}.\nNotizen des Autors: ${q.notiz.trim()||"(keine – nicht verwenden)"}`).join("\n\n")||"(keine)"}\n\nEIGENE DATEN:\n${datenInfo()||"(keine)"}\n\nEIGENE BEFUNDE DES AUTORS:\n${$("#befunde").value.trim()||"(keine)"}`}
+async function schreiben(i){const k=S.kap[i];if(!k)return false;const w=Math.max(100,Math.min(2500,+$("#woerter").value||600));$("#kiMsg").textContent=`Die KI schreibt Kapitel ${i+1} …`;
+  const gl=S.kap.map((x,j)=>`${j+1}. ${x.titel}${x.ziel?" – "+x.ziel:""}${j===i?"   ← DIESES KAPITEL":""}`).join("\n"),vor=S.kap.slice(0,i).filter(x=>x.text).map((x,j)=>`Kapitel „${x.titel}“ (Anfang): ${x.text.slice(0,500)}`).join("\n").slice(-2500);
+  const benutzt=S.kap.filter((x,j)=>j!==i).map(x=>x.text).join(" ").match(/\[(Abb|Tab) D\d+\]/g)||[];
+  const u=`WERK: ${$("#titel").value||"(ohne Titel)"} – ${$("#art").value}\nFRAGESTELLUNG/THESE: ${$("#frage").value||"(keine Angabe)"}\n${$("#vorgaben").value?"VORGABEN DES AUTORS: "+$("#vorgaben").value+"\n":""}SPRACHE: ${WK.SPRACHE[$("#niveau").value]}\n\nGLIEDERUNG:\n${gl}\n\n${material()}\n\n${vor?"BISHERIGE KAPITEL (nur zur Orientierung, nichts wiederholen):\n"+vor+"\n\n":""}${benutzt.length?"Schon an anderer Stelle verwendet (nicht noch einmal setzen): "+[...new Set(benutzt)].join(", ")+"\n\n":""}AUFGABE: Schreibe Kapitel ${i+1} „${k.titel}“ mit etwa ${w} Wörtern auf Deutsch.${k.ziel?" Inhalt: "+k.ziel+".":""}`;
+  try{const t=await WK.ki({system:SYS,max_tokens:Math.min(4000,Math.round(w*2.4)+300),messages:[{role:"user",content:u}]});k.text=t.trim();save();texte();$("#kiMsg").textContent=`Kapitel ${i+1} ist fertig – bitte gegen die Quellen prüfen.`;return true}
+  catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message;return false}}
+$("#alle").addEventListener("click",async()=>{if(!S.kap.length){$("#kiMsg").textContent="Bitte zuerst eine Gliederung anlegen.";return}if(!S.quellen.some(q=>q.notiz.trim())&&!S.daten.length&&!$("#befunde").value.trim()){$("#kiMsg").textContent="Bitte zuerst Quellen mit Notizen, Daten oder eigene Befunde eintragen – daraus entsteht der Text.";return}
+  const b=$("#alle");b.disabled=true;for(let i=0;i<S.kap.length;i++){if(S.kap[i].text.trim())continue;if(!await schreiben(i))break}b.disabled=false});
+
+/* ---------- Export ---------- */
+function htmlWerk(){const {ks,benutzt}=alles(),titel=$("#titel").value||"Ohne Titel";const toc=S.kap.map((k,i)=>`<li><a href="#k${i+1}">${esc(k.titel)}</a></li>`).join("");
+  return`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.75 Georgia,serif}main{max-width:780px;margin:0 auto;padding:5vh 20px}h1{font-size:42px;line-height:1.12;margin:10vh 0 .3em}.sub{color:#666}h2{margin-top:2.4em;line-height:1.2}h4{font:700 18px sans-serif;margin:1.4em 0 .2em}figure{margin:1.4em 0}figure svg{width:100%;height:auto;background:#f3f1ea;border-radius:10px}figcaption{font-size:14px;color:#555;margin:.4em 0}table{width:100%;border-collapse:collapse;font:14px sans-serif}th,td{border-bottom:1px solid #ddd;padding:5px;text-align:right}th:first-child,td:first-child{text-align:left}.flag{background:#ffe3dc}.bib p{padding-left:2em;text-indent:-2em;margin:.3em 0;font-size:16px}nav ol{padding-left:1.2em}@media print{h2{page-break-before:always}a{color:inherit;text-decoration:none}}</style></head><body><main><h1>${esc(titel)}</h1><p class="sub">${esc($("#autor").value)}${$("#autor").value?" · ":""}${esc($("#art").value)}</p>${$("#frage").value?`<p><i>${esc($("#frage").value)}</i></p>`:""}<nav><h2 style="font-size:22px">Inhalt</h2><ol>${toc}<li><a href="#lit">Literaturverzeichnis</a></li></ol></nav>${ks.map(({k,html},i)=>`<section id="k${i+1}"><h2>${i+1} ${esc(k.titel)}</h2>${html}</section>`).join("")}<section id="lit"><h2>Literaturverzeichnis</h2>${bib(benutzt)}</section><p style="margin-top:4em;font-size:13px;color:#888">Erstellt mit der Werkstatt Sachbuch & Wissenschaft des Literarischen Trios.</p></main></body></html>`}
+function markdown(){const {benutzt}=alles(),z=ziel();let md=`# ${$("#titel").value||"Ohne Titel"}\n\n${$("#autor").value?"*"+$("#autor").value+"*\n\n":""}`;
+  S.kap.forEach((k,i)=>{const d=document.createElement("div");d.innerHTML=umsetzen(k.text,z).html;d.querySelectorAll("svg").forEach(s=>s.remove());d.querySelectorAll("table").forEach(t=>{const r=[...t.rows].map(r=>"| "+[...r.cells].map(c=>c.textContent).join(" | ")+" |");r.splice(1,0,"|"+" --- |".repeat(t.rows[0].cells.length));t.replaceWith(r.join("\n"))});
+    md+=`## ${i+1} ${k.titel}\n\n${[...d.children].map(c=>c.tagName==="H4"?"### "+c.textContent:c.tagName==="FIGURE"?"*"+c.querySelector("figcaption").textContent+"*"+(c.textContent.includes("|")?"\n\n"+c.lastChild.textContent:""):c.textContent).join("\n\n")}\n\n`});
+  const b=document.createElement("div");b.innerHTML=bib(benutzt);return md+"## Literaturverzeichnis\n\n"+[...b.querySelectorAll("p")].map(p=>p.innerHTML.replace(/<\/?i>/g,"*").replace(/<[^>]+>/g,"").replace(/&amp;/g,"&")).join("\n\n")+"\n"}
+$("#exWeb").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.html",htmlWerk())});
+$("#exPrint").addEventListener("click",()=>{if(S.kap.length)WK.drucken(async()=>htmlWerk())});
+$("#exMd").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.md",markdown(),"text/markdown;charset=utf-8")});
+$("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alles löschen?";return}localStorage.removeItem("lz_wissen");location.reload()});
+WK.start("#kiSperre","#alle",()=>{quellen();daten();glied();texte()});
+</script>
+</body></html>

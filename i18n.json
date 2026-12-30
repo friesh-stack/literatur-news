@@ -1032,7 +1032,16 @@
 "ws_btn": "Eigenes Buch schreiben",
 "tb_h": "Ihr Tagebuch aus Fotos",
 "tb_p": "Fotos hochladen – sie werden nach Datum und Ort sortiert, nach Ihren Wünschen bearbeitet, und die KI schreibt zu jedem Tag einen Text in der Länge, die Sie vorgeben. Die Fotos bleiben auf Ihrem Gerät.",
-"tb_btn": "Tagebuch erstellen"
+"tb_btn": "Tagebuch erstellen",
+"kb_h": "Kinderbuch aus Zeichnungen",
+"kb_p": "Zeichnungen hochladen: Sie bekommen einen Comic-Look mit Sprechblasen, die KI schreibt eine kindgerechte Geschichte, und daraus entsteht eine kurze Animation als Video.",
+"kb_btn": "Kinderbuch gestalten",
+"rb_h": "Reisebericht",
+"rb_p": "Ihre Fotos und eigenen Texte, gern als Stichpunkte: nach Tagen oder Orten geordnet, von der KI zu fertigen Kapiteln vervollständigt, mit Routenskizze, Einleitung und Fazit.",
+"rb_btn": "Reisebericht schreiben",
+"wi_h": "Sachbuch & Wissenschaft",
+"wi_p": "Sie geben Quellen und eigene Daten ein, die KI stellt den Text nach Ihren Vorgaben zusammen. Jede Aussage ist belegt, fehlende Belege werden markiert. Kennwerte, Diagramme und das Literaturverzeichnis entstehen automatisch.",
+"wi_btn": "Sachbuch erstellen"
 },
 "en": {
 "n_heute": "Today",
@@ -2070,7 +2079,16 @@
 "ws_btn": "Write my own book",
 "tb_h": "Your diary from photos",
 "tb_p": "Upload photos – they are sorted by date and place, edited to your wishes, and the AI writes a text for each day in the length you choose. The photos stay on your device.",
-"tb_btn": "Create a diary"
+"tb_btn": "Create a diary",
+"kb_h": "Children’s book from drawings",
+"kb_p": "Upload drawings: they get a comic look with speech bubbles, the AI writes a child-friendly story, and a short animated video is made from it.",
+"kb_btn": "Create a children’s book",
+"rb_h": "Travel book",
+"rb_p": "Your photos and your own notes: arranged by day or place, completed by AI into finished chapters, with a route sketch, introduction and conclusion.",
+"rb_btn": "Write a travel book",
+"wi_h": "Non-fiction & science",
+"wi_p": "You enter sources and your own data; the AI composes the text to your specifications – every statement referenced, gaps marked, with statistics, charts and bibliography created automatically.",
+"wi_btn": "Create a non-fiction book"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3108,7 +3126,16 @@
 "ws_btn": "Scrivi il tuo libro",
 "tb_h": "Il tuo diario dalle foto",
 "tb_p": "Carica le foto: vengono ordinate per data e luogo, ritoccate come desideri, e l’IA scrive per ogni giorno un testo della lunghezza scelta. Le foto restano sul tuo dispositivo.",
-"tb_btn": "Crea il diario"
+"tb_btn": "Crea il diario",
+"kb_h": "Libro per bambini dai disegni",
+"kb_p": "Carica i disegni: ottengono un look da fumetto con nuvolette, l’IA scrive una storia per bambini e ne nasce una breve animazione video.",
+"kb_btn": "Crea un libro per bambini",
+"rb_h": "Diario di viaggio",
+"rb_p": "Le tue foto e i tuoi appunti: ordinati per giorni o luoghi, completati dall’IA in capitoli, con schizzo del percorso, introduzione e conclusione.",
+"rb_btn": "Scrivi il diario di viaggio",
+"wi_h": "Saggistica e scienza",
+"wi_p": "Inserisci fonti e dati propri; l’IA compone il testo secondo le tue indicazioni – ogni affermazione citata, lacune segnalate, con statistiche, grafici e bibliografia automatici.",
+"wi_btn": "Crea un saggio"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4146,7 +4173,16 @@
 "ws_btn": "Écrire mon livre",
 "tb_h": "Votre journal à partir de photos",
 "tb_p": "Téléversez vos photos : elles sont triées par date et lieu, retouchées selon vos souhaits, et l’IA écrit pour chaque jour un texte de la longueur choisie. Les photos restent sur votre appareil.",
-"tb_btn": "Créer un journal"
+"tb_btn": "Créer un journal",
+"kb_h": "Livre pour enfants à partir de dessins",
+"kb_p": "Téléversez des dessins : ils prennent un style BD avec bulles, l’IA écrit une histoire adaptée aux enfants, et une courte animation vidéo en est tirée.",
+"kb_btn": "Créer un livre pour enfants",
+"rb_h": "Récit de voyage",
+"rb_p": "Vos photos et vos propres notes : classées par jour ou par lieu, complétées par l’IA en chapitres, avec croquis d’itinéraire, introduction et conclusion.",
+"rb_btn": "Écrire un récit de voyage",
+"wi_h": "Essai & science",
+"wi_p": "Vous saisissez sources et données ; l’IA compose le texte selon vos consignes – chaque affirmation référencée, lacunes signalées, avec statistiques, graphiques et bibliographie automatiques.",
+"wi_btn": "Créer un essai"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5184,7 +5220,16 @@
 "ws_btn": "Escribir mi libro",
 "tb_h": "Tu diario a partir de fotos",
 "tb_p": "Sube fotos: se ordenan por fecha y lugar, se editan como quieras y la IA escribe para cada día un texto de la extensión que elijas. Las fotos se quedan en tu dispositivo.",
-"tb_btn": "Crear diario"
+"tb_btn": "Crear diario",
+"kb_h": "Libro infantil a partir de dibujos",
+"kb_p": "Sube dibujos: reciben un estilo cómic con bocadillos, la IA escribe una historia para niños y se crea una breve animación en vídeo.",
+"kb_btn": "Crear libro infantil",
+"rb_h": "Libro de viaje",
+"rb_p": "Tus fotos y tus propias notas: ordenadas por días o lugares, completadas por la IA en capítulos, con croquis de la ruta, introducción y conclusión.",
+"rb_btn": "Escribir un libro de viaje",
+"wi_h": "Divulgación y ciencia",
+"wi_p": "Introduces fuentes y datos propios; la IA compone el texto según tus indicaciones: cada afirmación citada, lagunas marcadas, con estadísticas, gráficos y bibliografía automáticos.",
+"wi_btn": "Crear un libro de divulgación"
 },
 "da": {
 "n_heute": "I dag",
@@ -6222,7 +6267,16 @@
 "ws_btn": "Skriv min egen bog",
 "tb_h": "Din dagbog af fotos",
 "tb_p": "Upload fotos – de sorteres efter dato og sted, redigeres efter dine ønsker, og AI skriver en tekst til hver dag i den længde, du vælger. Fotoene bliver på din enhed.",
-"tb_btn": "Lav dagbog"
+"tb_btn": "Lav dagbog",
+"kb_h": "Børnebog af tegninger",
+"kb_p": "Upload tegninger: de får tegneserie-look med taleboble, AI skriver en børnevenlig historie, og der laves en kort animation som video.",
+"kb_btn": "Lav en børnebog",
+"rb_h": "Rejsebog",
+"rb_p": "Dine fotos og egne noter: ordnet efter dage eller steder, gjort færdige til kapitler af AI, med ruteskitse, indledning og afslutning.",
+"rb_btn": "Skriv en rejsebog",
+"wi_h": "Faglitteratur & videnskab",
+"wi_p": "Du angiver kilder og egne data; AI sammensætter teksten efter dine retningslinjer – hver påstand belagt, huller markeret, med nøgletal, diagrammer og litteraturliste.",
+"wi_btn": "Lav en fagbog"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7260,7 +7314,16 @@
 "ws_btn": "Skriv min egen bok",
 "tb_h": "Din dagbok av foton",
 "tb_p": "Ladda upp foton – de sorteras efter datum och plats, redigeras som du vill och AI skriver en text för varje dag i den längd du väljer. Fotona stannar på din enhet.",
-"tb_btn": "Skapa dagbok"
+"tb_btn": "Skapa dagbok",
+"kb_h": "Barnbok av teckningar",
+"kb_p": "Ladda upp teckningar: de får serie-look med pratbubblor, AI skriver en barnvänlig berättelse och en kort animerad video skapas.",
+"kb_btn": "Skapa en barnbok",
+"rb_h": "Reseskildring",
+"rb_p": "Dina foton och egna anteckningar: ordnade efter dagar eller platser, färdigskrivna till kapitel av AI, med ruttskiss, inledning och avslutning.",
+"rb_btn": "Skriv en reseskildring",
+"wi_h": "Facklitteratur & vetenskap",
+"wi_p": "Du anger källor och egna data; AI sammanställer texten enligt dina anvisningar – varje påstående belagt, luckor markerade, med nyckeltal, diagram och litteraturlista.",
+"wi_btn": "Skapa en fackbok"
 },
 "no": {
 "n_heute": "I dag",
@@ -8298,6 +8361,15 @@
 "ws_btn": "Skriv min egen bok",
 "tb_h": "Din dagbok av bilder",
 "tb_p": "Last opp bilder – de sorteres etter dato og sted, redigeres slik du vil, og KI skriver en tekst for hver dag i lengden du velger. Bildene blir på enheten din.",
-"tb_btn": "Lag dagbok"
+"tb_btn": "Lag dagbok",
+"kb_h": "Barnebok av tegninger",
+"kb_p": "Last opp tegninger: de får tegneserie-preg med snakkebobler, KI skriver en barnevennlig historie, og det blir en kort animasjon som video.",
+"kb_btn": "Lag en barnebok",
+"rb_h": "Reisebok",
+"rb_p": "Bildene og notatene dine: ordnet etter dager eller steder, fullført til kapitler av KI, med ruteskisse, innledning og avslutning.",
+"rb_btn": "Skriv en reisebok",
+"wi_h": "Sakprosa & vitenskap",
+"wi_p": "Du legger inn kilder og egne data; KI setter sammen teksten etter dine føringer – hver påstand belagt, hull markert, med nøkkeltall, diagrammer og litteraturliste.",
+"wi_btn": "Lag en fagbok"
 }
 }
