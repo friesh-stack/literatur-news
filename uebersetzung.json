@@ -72,15 +72,15 @@
 "sv": "Hanois förbund för litteratur- och konstföreningar, mandatperiod 2026–2031:",
 "no": "Hanois forbund av litteratur- og kunstforeninger, funksjonsperiode 2026–2031:"
 },
-"Vorschau: DAS! Rote Sofa • Gast DAS! Rote Sofa: Hera Lind, Schriftstellerin": {
-"de": "Vorschau: DAS! Rote Sofa • Gast DAS! Rote Sofa: Hera Lind, Schriftstellerin",
-"en": "Preview: DAS! Rote Sofa • Guest on DAS! Rote Sofa: Hera Lind, author",
-"it": "Anteprima: DAS! Rote Sofa • Ospite di DAS! Rote Sofa: Hera Lind, scrittrice",
-"fr": "Aperçu : DAS! Rote Sofa • Invitée de DAS! Rote Sofa : Hera Lind, écrivaine",
-"es": "Avance: DAS! Rote Sofa • Invitada de DAS! Rote Sofa: Hera Lind, escritora",
-"da": "Forsmag: DAS! Rote Sofa • Gæst hos DAS! Rote Sofa: Hera Lind, forfatter",
-"sv": "Förhandsvisning: DAS! Rote Sofa • Gäst hos DAS! Rote Sofa: Hera Lind, författare",
-"no": "Forsmak: DAS! Rote Sofa • Gjest hos DAS! Rote Sofa: Hera Lind, forfatter"
+"La nonna scrittrice": {
+"de": "Die schreibende Großmutter",
+"en": "The Writer Grandmother",
+"it": "La nonna scrittrice",
+"fr": "La grand-mère écrivaine",
+"es": "La abuela escritora",
+"da": "Den skrivende bedstemor",
+"sv": "Den skrivande mormodern",
+"no": "Den skrivende bestemoren"
 },
 "Teatri di Bari, presentata l’Agenda 2027 tra spettacoli e letteratura": {
 "de": "Teatri di Bari: Die Agenda 2027 mit Theateraufführungen und Literatur wurde vorgestellt",
@@ -132,15 +132,15 @@
 "sv": "Varför skulle en vacker kvinna gå i säng med honom? Seth Rogens mamma svarar hårt på en författares uttalande",
 "no": "Hvorfor skulle en vakker kvinne gå til sengs med ham? Seth Rogens mor svarer hardt tilbake til en forfatter"
 },
-"Torna il Premio Arpalice Cuman Pertile per la letteratura dell'infanzia": {
-"de": "Der Premio Arpalice Cuman Pertile für Kinderliteratur kehrt zurück",
-"en": "The Arpalice Cuman Pertile Prize for children's literature returns",
-"it": "Torna il Premio Arpalice Cuman Pertile per la letteratura dell'infanzia",
-"fr": "Le Prix Arpalice Cuman Pertile de littérature jeunesse est de retour",
-"es": "Vuelve el Premio Arpalice Cuman Pertile de literatura infantil",
-"da": "Arpalice Cuman Pertile-prisen for børnelitteratur vender tilbage",
-"sv": "Arpalice Cuman Pertile-priset för barnlitteratur är tillbaka",
-"no": "Arpalice Cuman Pertile-prisen for barnelitteratur er tilbake"
+"Littérature | «John, fils de John»: tant de mensonges et de désirs": {
+"de": "Literatur | „John of John“: So viele Lügen und so viel Begehren",
+"en": "Literature | “John of John”: So Many Lies and Desires",
+"it": "Letteratura | «John of John»: tante bugie e tanti desideri",
+"fr": "Littérature | «John, fils de John»: tant de mensonges et de désirs",
+"es": "Literatura | «John of John»: tantas mentiras y deseos",
+"da": "Litteratur | «John of John»: så mange løgne og så meget begær",
+"sv": "Litteratur | ”John of John”: så många lögner och så mycket begär",
+"no": "Litteratur | «John of John»: så mange løgner og så mye begjær"
 },
 "« Récit de la forêt bavaroise » d’Adalbert Stifter, ou l’écrivain face à sa finitude": {
 "de": "Adalbert Stifters „Aus dem bayrischen Walde“ oder der Schriftsteller angesichts seiner Endlichkeit",
@@ -182,6 +182,16 @@
 "sv": "Det nationella litteraturprovet 2026 för särskilt begåvade elever inbjuder till eftertanke om livsstil och medkänsla.",
 "no": "Den nasjonale litteratureksamenen 2026 for topp-elever inviterer til ettertanke om livsstil og medfølelse."
 },
+"Robert Mitchum ne revient pas de Jean Hatzfeld": {
+"de": "„Robert Mitchum ne revient pas“ von Jean Hatzfeld",
+"en": "“Robert Mitchum ne revient pas” by Jean Hatzfeld",
+"it": "«Robert Mitchum ne revient pas» di Jean Hatzfeld",
+"fr": "Robert Mitchum ne revient pas de Jean Hatzfeld",
+"es": "«Robert Mitchum ne revient pas», de Jean Hatzfeld",
+"da": "«Robert Mitchum ne revient pas» af Jean Hatzfeld",
+"sv": "”Robert Mitchum ne revient pas” av Jean Hatzfeld",
+"no": "«Robert Mitchum ne revient pas» av Jean Hatzfeld"
+},
 "L’examen national de sélection des élèves d’excellence en littérature de 2026 aborde le pouvoir de la littérature.": {
 "de": "Die nationale Auswahlprüfung 2026 für hervorragende Literaturschüler behandelt die Kraft der Literatur.",
 "en": "The 2026 national selection exam for outstanding literature students addresses the power of literature.",
@@ -201,6 +211,16 @@
 "da": "Grange à Mercure i Xaintray: prisbelønnede forfattere",
 "sv": "Grange à Mercure i Xaintray: prisbelönta författare",
 "no": "Grange à Mercure i Xaintray: prisbelønte forfattere"
+},
+"Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"": {
+"de": "Francesc Miralles, Schriftsteller: „Hab den Mut, dein Leben zu leben; das bedeutet, authentisch zu sein. Überlege dir, wie dein ideales Leben aussähe und was du ändern würdest, wenn du die Drehbuchautorin deines eigenen Romans wärst.“",
+"en": "Francesc Miralles, writer: \"Have the courage to live your life; that is what it means to be authentic. Think about what your ideal life would look like and what you would change if you were the screenwriter of your own novel.\"",
+"it": "Francesc Miralles, scrittore: \"Abbi il coraggio di vivere la tua vita; questo significa essere autentica. Pensa a come sarebbe la tua vita ideale e a cosa cambieresti se fossi la sceneggiatrice del tuo stesso romanzo\"",
+"fr": "Francesc Miralles, écrivain : « Aie le courage de vivre ta vie ; c'est cela, être authentique. Imagine ce que serait ta vie idéale et ce que tu changerais si tu étais la scénariste de ton propre roman. »",
+"es": "Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"",
+"da": "Francesc Miralles, forfatter: \"Hav modet til at leve dit liv; det er det, der er ægthed. Tænk over, hvordan dit ideelle liv ville se ud, og hvilke ting du ville ændre, hvis du var manuskriptforfatter til din egen roman.\"",
+"sv": "Francesc Miralles, författare: \"Ha modet att leva ditt liv; det är vad det innebär att vara autentisk. Fundera på hur ditt ideala liv skulle se ut och vad du skulle ändra om du var manusförfattare till din egen roman.\"",
+"no": "Francesc Miralles, forfatter: \"Ha mot til å leve livet ditt; det er det å være ekte betyr. Tenk over hvordan det ideelle livet ditt ville sett ut, og hva du ville endret hvis du var manusforfatter i din egen roman.\""
 },
 "Carmen Posadas, escritora: \"Estamos viendo algunas rimas inquietantes con respecto a aquel tiempo\"": {
 "de": "Die Schriftstellerin Carmen Posadas: „Wir sehen einige beunruhigende Parallelen zu jener Zeit“",
@@ -352,6 +372,16 @@
 "sv": "Dags att söka Residens Sara Lidman 2027",
 "no": "Nå kan du søke på Residens Sara Lidman 2027"
 },
+"Prisad författare anklagas för att ha AI-genererat sina texter": {
+"de": "Preisgekrönter Autor beschuldigt, seine Texte mit KI generiert zu haben",
+"en": "Acclaimed Author Accused of Using AI to Generate Their Texts",
+"it": "Autore pluripremiato accusato di aver generato i suoi testi con l'IA",
+"fr": "Un auteur primé accusé d'avoir généré ses textes avec l'IA",
+"es": "Un autor galardonado, acusado de haber generado sus textos con IA",
+"da": "Prisbelønnet forfatter anklages for at have AI-genereret sine tekster",
+"sv": "Prisad författare anklagas för att ha AI-genererat sina texter",
+"no": "Prisbelønnet forfatter anklages for å ha AI-generert tekstene sine"
+},
 "Bao Ngoc Aerobic: Med 1,7 miljoner följare, varför har hon plötsligt blivit föremål för onlineuppmärksamhet?": {
 "de": "Bao Ngoc Aerobic: Mit 1,7 Millionen Followern – warum steht sie plötzlich im Mittelpunkt der Aufmerksamkeit im Netz?",
 "en": "Bao Ngoc Aerobic: With 1.7 million followers, why has she suddenly become the focus of online attention?",
@@ -392,15 +422,15 @@
 "sv": "2026 i backspegeln – här är årets favoriter",
 "no": "2026 i bakspeilet – her er årets favoritter"
 },
-"Vänskapsutbyte mellan gränskommuner och städer i Vietnam och Kina år 2026": {
-"de": "Freundschaftsaustausch zwischen Grenzgemeinden und -städten in Vietnam und China im Jahr 2026",
-"en": "Friendship exchange between border communes and cities in Vietnam and China in 2026",
-"it": "Scambio di amicizia tra comuni e città di confine in Vietnam e Cina nel 2026",
-"fr": "Échange d'amitié entre communes et villes frontalières du Vietnam et de la Chine en 2026",
-"es": "Intercambio de amistad entre municipios y ciudades fronterizas de Vietnam y China en 2026",
-"da": "Venskabsudveksling mellem grænsekommuner og byer i Vietnam og Kina i 2026",
-"sv": "Vänskapsutbyte mellan gränskommuner och städer i Vietnam och Kina år 2026",
-"no": "Vennskapsutveksling mellom grensekommuner og byer i Vietnam og Kina i 2026"
+"Joyce Carol Oates’ Seth Rogen Rant Has Summoned His Mother": {
+"de": "Joyce Carol Oates' Wutrede über Seth Rogen hat dessen Mutter auf den Plan gerufen",
+"en": "Joyce Carol Oates’ Seth Rogen Rant Has Summoned His Mother",
+"it": "La invettiva di Joyce Carol Oates contro Seth Rogen ha chiamato in causa sua madre",
+"fr": "La diatribe de Joyce Carol Oates contre Seth Rogen a fait réagir sa mère",
+"es": "La diatriba de Joyce Carol Oates contra Seth Rogen ha hecho intervenir a su madre",
+"da": "Joyce Carol Oates' hudflettelse af Seth Rogen har fået hans mor på banen",
+"sv": "Joyce Carol Oates utfall mot Seth Rogen har fått hans mamma att kliva fram",
+"no": "Joyce Carol Oates' utfall mot Seth Rogen har fått moren hans på banen"
 },
 "Horror novelist accused of inspiring woman's murder denounces his arrest: \"A writer in handcuffs over a book\"": {
 "de": "Horrorautor, dem vorgeworfen wird, den Mord an einer Frau inspiriert zu haben, prangert seine Festnahme an: „Ein Schriftsteller in Handschellen wegen eines Buches\"",
@@ -542,6 +572,16 @@
 "sv": "Recension av Birth of a Culture av Grandmaster Flash och Scoop Jackson – hiphopens ursprungshistoria",
 "no": "Anmeldelse av Birth of a Culture av Grandmaster Flash og Scoop Jackson – hiphopens opprinnelseshistorie"
 },
+"Great New Historical Fiction": {
+"de": "Großartige neue historische Romane",
+"en": "Great New Historical Fiction",
+"it": "Nuovi grandi romanzi storici",
+"fr": "De superbes nouveaux romans historiques",
+"es": "Nuevas y excelentes novelas históricas",
+"da": "Fremragende nye historiske romaner",
+"sv": "Fantastiska nya historiska romaner",
+"no": "Fremragende nye historiske romaner"
+},
 "New Thrillers Taut With Treachery and Suspense": {
 "de": "Neue Thriller voller Verrat und Spannung",
 "en": "New Thrillers Taut With Treachery and Suspense",
@@ -671,6 +711,16 @@
 "da": "‘The Survivor in a Tuxedo’ undersøger Elie Wiesels valg og eftermæle",
 "sv": "”The Survivor in a Tuxedo” granskar Elie Wiesels val och arv",
 "no": "«The Survivor in a Tuxedo» undersøker Elie Wiesels valg og arv"
+},
+"SBA opens submissions for three children’s book awards": {
+"de": "SBA öffnet die Einreichungen für drei Kinderbuchpreise",
+"en": "SBA opens submissions for three children’s book awards",
+"it": "La SBA apre le candidature per tre premi di letteratura per l'infanzia",
+"fr": "La SBA ouvre les candidatures pour trois prix du livre jeunesse",
+"es": "La SBA abre la recepción de candidaturas para tres premios de libros infantiles",
+"da": "SBA åbner for indsendelser til tre børnebogspriser",
+"sv": "SBA öppnar för bidrag till tre barnbokspriser",
+"no": "SBA åpner for innsendelser til tre barnebokpriser"
 },
 "SBA opens entries for three children’s, young adult literature awards": {
 "de": "SBA öffnet Einreichungen für drei Preise für Kinder- und Jugendliteratur",
@@ -2892,95 +2942,45 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"La nonna scrittrice": {
-"de": "Die schreibende Großmutter",
-"en": "The Writer Grandmother",
-"it": "La nonna scrittrice",
-"fr": "La grand-mère écrivaine",
-"es": "La abuela escritora",
-"da": "Den skrivende bedstemor",
-"sv": "Den skrivande mormodern",
-"no": "Den skrivende bestemoren"
+"Die nationale Literaturprüfung für herausragende Schüler im Jahr 2026 regt zur Reflexion über Lebensweise und Mitgefühl an.": {
+"de": "Die nationale Literaturprüfung für herausragende Schüler im Jahr 2026 regt zur Reflexion über Lebensweise und Mitgefühl an.",
+"en": "The 2026 national literature exam for outstanding students invites reflection on how we live and on compassion.",
+"it": "L'esame nazionale di letteratura per studenti eccellenti del 2026 invita a riflettere sul modo di vivere e sulla compassione.",
+"fr": "L'épreuve nationale de littérature de 2026 pour les élèves d'excellence invite à réfléchir à la manière de vivre et à la compassion.",
+"es": "El examen nacional de literatura para estudiantes sobresalientes de 2026 invita a reflexionar sobre la forma de vivir y la compasión.",
+"da": "Den nationale litteratureksamen for fremragende elever i 2026 inviterer til eftertanke om livsførelse og medfølelse.",
+"sv": "Det nationella litteraturprovet för särskilt framstående elever 2026 inbjuder till eftertanke om livssätt och medkänsla.",
+"no": "Den nasjonale litteraturprøven for fremragende elever i 2026 inviterer til ettertanke om levesett og medfølelse."
 },
-"Littérature | «John, fils de John»: tant de mensonges et de désirs": {
-"de": "Literatur | „John of John“: So viele Lügen und so viel Begehren",
-"en": "Literature | “John of John”: So Many Lies and Desires",
-"it": "Letteratura | «John of John»: tante bugie e tanti desideri",
-"fr": "Littérature | «John, fils de John»: tant de mensonges et de désirs",
-"es": "Literatura | «John of John»: tantas mentiras y deseos",
-"da": "Litteratur | «John of John»: så mange løgne og så meget begær",
-"sv": "Litteratur | ”John of John”: så många lögner och så mycket begär",
-"no": "Litteratur | «John of John»: så mange løgner og så mye begjær"
+"L'esame nazionale di letteratura per studenti eccellenti del 2026 invita a riflettere sul modo di vivere e sulla compassione.": {
+"de": "Die nationale Literaturprüfung für exzellente Schüler im Jahr 2026 regt dazu an, über die Lebensweise und das Mitgefühl nachzudenken.",
+"en": "The 2026 national literature exam for outstanding students invites reflection on how we live and on compassion.",
+"it": "L'esame nazionale di letteratura per studenti eccellenti del 2026 invita a riflettere sul modo di vivere e sulla compassione.",
+"fr": "L'examen national de littérature 2026 pour les élèves d'excellence invite à réfléchir à la manière de vivre et à la compassion.",
+"es": "El examen nacional de literatura para estudiantes sobresalientes de 2026 invita a reflexionar sobre la forma de vivir y la compasión.",
+"da": "Den nationale litteratureksamen for fremragende elever i 2026 inviterer til eftertanke om livsførelse og medfølelse.",
+"sv": "Det nationella litteraturprovet för särskilt framstående elever 2026 inbjuder till eftertanke om livssätt och medkänsla.",
+"no": "Den nasjonale litteraturprøven for fremragende elever i 2026 inviterer til ettertanke om levesett og medfølelse."
 },
-"Robert Mitchum ne revient pas de Jean Hatzfeld": {
-"de": "„Robert Mitchum ne revient pas“ von Jean Hatzfeld",
-"en": "“Robert Mitchum ne revient pas” by Jean Hatzfeld",
-"it": "«Robert Mitchum ne revient pas» di Jean Hatzfeld",
-"fr": "Robert Mitchum ne revient pas de Jean Hatzfeld",
-"es": "«Robert Mitchum ne revient pas», de Jean Hatzfeld",
-"da": "«Robert Mitchum ne revient pas» af Jean Hatzfeld",
-"sv": "”Robert Mitchum ne revient pas” av Jean Hatzfeld",
-"no": "«Robert Mitchum ne revient pas» av Jean Hatzfeld"
+"África vuelve a situarse en el centro de la historia en ‘El río de la ceguera’": {
+"de": "Afrika rückt in „Der Fluss der Blindheit“ erneut ins Zentrum der Geschichte",
+"en": "Africa is once again at the center of history in 'The River of Blindness'",
+"it": "L'Africa torna a essere al centro della storia ne «Il fiume della cecità»",
+"fr": "L'Afrique revient au cœur de l'histoire dans « Le fleuve de la cécité »",
+"es": "África vuelve a situarse en el centro de la historia en ‘El río de la ceguera’",
+"da": "Afrika er igen i centrum af historien i 'Blindhedens flod'",
+"sv": "Afrika står återigen i historiens centrum i ’Blindhetens flod’",
+"no": "Afrika står igjen i sentrum av historien i «Blindhetens elv»"
 },
-"Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"": {
-"de": "Francesc Miralles, Schriftsteller: „Hab den Mut, dein Leben zu leben; das bedeutet, authentisch zu sein. Überlege dir, wie dein ideales Leben aussähe und was du ändern würdest, wenn du die Drehbuchautorin deines eigenen Romans wärst.“",
-"en": "Francesc Miralles, writer: \"Have the courage to live your life; that is what it means to be authentic. Think about what your ideal life would look like and what you would change if you were the screenwriter of your own novel.\"",
-"it": "Francesc Miralles, scrittore: \"Abbi il coraggio di vivere la tua vita; questo significa essere autentica. Pensa a come sarebbe la tua vita ideale e a cosa cambieresti se fossi la sceneggiatrice del tuo stesso romanzo\"",
-"fr": "Francesc Miralles, écrivain : « Aie le courage de vivre ta vie ; c'est cela, être authentique. Imagine ce que serait ta vie idéale et ce que tu changerais si tu étais la scénariste de ton propre roman. »",
-"es": "Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"",
-"da": "Francesc Miralles, forfatter: \"Hav modet til at leve dit liv; det er det, der er ægthed. Tænk over, hvordan dit ideelle liv ville se ud, og hvilke ting du ville ændre, hvis du var manuskriptforfatter til din egen roman.\"",
-"sv": "Francesc Miralles, författare: \"Ha modet att leva ditt liv; det är vad det innebär att vara autentisk. Fundera på hur ditt ideala liv skulle se ut och vad du skulle ändra om du var manusförfattare till din egen roman.\"",
-"no": "Francesc Miralles, forfatter: \"Ha mot til å leve livet ditt; det er det å være ekte betyr. Tenk over hvordan det ideelle livet ditt ville sett ut, og hva du ville endret hvis du var manusforfatter i din egen roman.\""
-},
-"Muere Olga Connor, cronista de la vida cultural del exilio cubano en Miami": {
-"de": "Olga Connor, Chronistin des kulturellen Lebens des kubanischen Exils in Miami, ist gestorben",
-"en": "Olga Connor, Chronicler of Cuban Exile Cultural Life in Miami, Dies",
-"it": "Muore Olga Connor, cronista della vita culturale dell'esilio cubano a Miami",
-"fr": "Décès d'Olga Connor, chroniqueuse de la vie culturelle de l'exil cubain à Miami",
-"es": "Muere Olga Connor, cronista de la vida cultural del exilio cubano en Miami",
-"da": "Olga Connor, kroniker af det cubanske eksilmiljøs kulturliv i Miami, er død",
-"sv": "Olga Connor, krönikör över det kubanska exilens kulturliv i Miami, har dött",
-"no": "Olga Connor, kroniker av det cubanske eksilmiljøets kulturliv i Miami, er død"
-},
-"Prisad författare anklagas för att ha AI-genererat sina texter": {
-"de": "Preisgekrönter Autor beschuldigt, seine Texte mit KI generiert zu haben",
-"en": "Acclaimed Author Accused of Using AI to Generate Their Texts",
-"it": "Autore pluripremiato accusato di aver generato i suoi testi con l'IA",
-"fr": "Un auteur primé accusé d'avoir généré ses textes avec l'IA",
-"es": "Un autor galardonado, acusado de haber generado sus textos con IA",
-"da": "Prisbelønnet forfatter anklages for at have AI-genereret sine tekster",
-"sv": "Prisad författare anklagas för att ha AI-genererat sina texter",
-"no": "Prisbelønnet forfatter anklages for å ha AI-generert tekstene sine"
-},
-"Joyce Carol Oates’ Seth Rogen Rant Has Summoned His Mother": {
-"de": "Joyce Carol Oates' Wutrede über Seth Rogen hat dessen Mutter auf den Plan gerufen",
-"en": "Joyce Carol Oates’ Seth Rogen Rant Has Summoned His Mother",
-"it": "La invettiva di Joyce Carol Oates contro Seth Rogen ha chiamato in causa sua madre",
-"fr": "La diatribe de Joyce Carol Oates contre Seth Rogen a fait réagir sa mère",
-"es": "La diatriba de Joyce Carol Oates contra Seth Rogen ha hecho intervenir a su madre",
-"da": "Joyce Carol Oates' hudflettelse af Seth Rogen har fået hans mor på banen",
-"sv": "Joyce Carol Oates utfall mot Seth Rogen har fått hans mamma att kliva fram",
-"no": "Joyce Carol Oates' utfall mot Seth Rogen har fått moren hans på banen"
-},
-"Great New Historical Fiction": {
-"de": "Großartige neue historische Romane",
-"en": "Great New Historical Fiction",
-"it": "Nuovi grandi romanzi storici",
-"fr": "De superbes nouveaux romans historiques",
-"es": "Nuevas y excelentes novelas históricas",
-"da": "Fremragende nye historiske romaner",
-"sv": "Fantastiska nya historiska romaner",
-"no": "Fremragende nye historiske romaner"
-},
-"SBA opens submissions for three children’s book awards": {
-"de": "SBA öffnet die Einreichungen für drei Kinderbuchpreise",
-"en": "SBA opens submissions for three children’s book awards",
-"it": "La SBA apre le candidature per tre premi di letteratura per l'infanzia",
-"fr": "La SBA ouvre les candidatures pour trois prix du livre jeunesse",
-"es": "La SBA abre la recepción de candidaturas para tres premios de libros infantiles",
-"da": "SBA åbner for indsendelser til tre børnebogspriser",
-"sv": "SBA öppnar för bidrag till tre barnbokspriser",
-"no": "SBA åpner for innsendelser til tre barnebokpriser"
+"Dak Lak-provinsen har 200 kandidater som deltar i det nationella urvalsprovet för utmärkta gymnasieelever för läsåret 2026-2027.": {
+"de": "In der Provinz Dak Lak nehmen 200 Kandidaten an der nationalen Auswahlprüfung für herausragende Gymnasiasten im Schuljahr 2026–2027 teil.",
+"en": "Dak Lak Province has 200 candidates taking part in the national selection exam for outstanding high school students for the 2026–2027 school year.",
+"it": "Nella provincia di Dak Lak 200 candidati partecipano all'esame nazionale di selezione per studenti eccellenti delle scuole superiori per l'anno scolastico 2026-2027.",
+"fr": "La province de Dak Lak compte 200 candidats participant à l'examen national de sélection des lycéens d'excellence pour l'année scolaire 2026-2027.",
+"es": "La provincia de Dak Lak cuenta con 200 candidatos que participan en el examen nacional de selección para estudiantes de bachillerato sobresalientes del curso 2026-2027.",
+"da": "Provinsen Dak Lak har 200 kandidater, der deltager i den nationale udvælgelsesprøve for fremragende gymnasieelever i skoleåret 2026-2027.",
+"sv": "Dak Lak-provinsen har 200 kandidater som deltar i det nationella urvalsprovet för utmärkta gymnasieelever för läsåret 2026-2027.",
+"no": "Provinsen Dak Lak har 200 kandidater som deltar i den nasjonale utvelgelsesprøven for fremragende videregåendeelever for skoleåret 2026–2027."
 }
 }
 }

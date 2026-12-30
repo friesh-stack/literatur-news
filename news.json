@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T15:07:22.247236+00:00",
+ "aktualisiert": "2026-12-30T15:19:46.385340+00:00",
  "beispiel": false,
  "meldungen": [
   {
@@ -25,6 +25,15 @@
    "quelle": "SZ.de",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQS0I3UkRRV0JuUFIyWms1aUFFSk04TVlYazJkcE9BOUppazMzbVdFRXF5eVBxMUVQc3NRQmVZQjZSRGJjOVF6RHlxSkVpTnJSeDl2bmdwZElnQUowMEtOTFVicXBacWhlc0ozaWlqcVNDR1dkQ19EM18zOUFWS3dFOVpGS3JYWEtaZWgwU0J4eUxObks5cWFQZ1dGaDJyczJ1T2c?oc=5",
    "datum": "2026-12-30T13:21:43+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Die nationale Literaturprüfung für herausragende Schüler im Jahr 2026 regt zur Reflexion über Lebensweise und Mitgefühl an.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2VZWl9TSVJfRC1wS0dsWVE2Nmwwbms0Vnh2MlltMWE5RmVPN0hMVWs3bl8tYTZuVUtLWEs1dXFobTNCOEdLZmlJS0dYVkRsU0plYXkxa0pnVVRzaUx6UEt2MUhfaVRGcHhJOW9sMXBJa3huX0ZCOHdhOFhoakhaMXVlcDc4c2w4SEpfZ1pGd2dVdWUwYS1vYUY5bUpENXlfalMzMA?oc=5",
+   "datum": "2026-12-30T13:20:54+00:00",
    "land": "DE",
    "region": null,
    "international": false
@@ -66,15 +75,6 @@
    "international": false
   },
   {
-   "titel": "Vorschau: DAS! Rote Sofa • Gast DAS! Rote Sofa: Hera Lind, Schriftstellerin",
-   "quelle": "ARD Mediathek",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wN2ZuVUNaTno4eHNXZzNjeVk5d08tRVpPYTQzcHZuNWl2UGE2eXdXb0w2UzFGaEFIdnNtYW9jcU9Qbm1WVXYwQ25IVHhGRTUzRy1lRXVBc1F4b3dHWlVvV0tqSE5XdVV5ZGp4ak5MRVptUQ?oc=5",
-   "datum": "2026-12-30T11:05:02+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "La nonna scrittrice",
    "quelle": "Tv2000",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcHptRjlIU3d3bElKOTkweFp4VkxhRlJ1UGZGWjNoRVFXcmxxXzNpYmljajhjVUZPSVFRd3VqMGRzRUpFNXJuQXUyNURiUzVTN3U4OUVwcWxvNGdvc0JNOUJmcUhfMkwzZm9NbA?oc=5",
@@ -97,6 +97,15 @@
    "quelle": "PalermoToday",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanJYZzk2TFBPLWRJRGRUYTdMY2VCbVJEQm1ING5VR3RXSVpIeHZNYWRCaWZYSEU3ODJiaUs4bUtoV0N5UGE0d3lLT0I2SXg2ejJkYXFwZ3BZRjVVN3NnYjRfYmJqNGhKNUI2eWJ6ZDNfbWtuOUVYQ2hBUUk3aVpyMGQwbzZFNHd2YzdFdDJmaw?oc=5",
    "datum": "2026-12-30T13:43:17+00:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "L'esame nazionale di letteratura per studenti eccellenti del 2026 invita a riflettere sul modo di vivere e sulla compassione.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVUpXeDd3YUpFX3AtbE15b1ViMVZSR1Jobl9DVW1TM251Y1h3czRsYVFxOGVhemRDTFVPMU5LR3p6elpDR2VObW5vQWs1c2JSaDNGRjYzdnVzLVh3VFktXzNXNW1kSmpIcVg0TGxGcjRFbndlUDNHeFhUOTBrR3JfRFBZWHYyWmhHZUdnSDJCZlg5UWt6Z0U2WDBhTHpnQWZXWWotbQ?oc=5",
+   "datum": "2026-12-30T13:27:00+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -129,19 +138,10 @@
    "international": false
   },
   {
-   "titel": "Torna il Premio Arpalice Cuman Pertile per la letteratura dell'infanzia",
-   "quelle": "Bassanonet.it",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOXNzMmdrYzVyWlFDOU1pcjBQOG1FczUwejZmSFA1SEljdnRKSXQ4ejhwQTNTTTNqdVo4dnktMFdOYl80enhBeTNaa2YxZWxxMko4a0NCVFNwSGs4TzQteUpyVTdIOWVZbEZxYlI3M1V0akUwUlh5Y3lRX0hfSXpIdlJpejZKemw2Z1dVdEhueENfQ2U1U2UyMlcyU1R3d0VDa1lYMnpWTlpzY2QzeTJJUWJFOXBOazg?oc=5",
-   "datum": "2026-12-30T11:24:13+00:00",
-   "land": "IT",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Littérature | «John, fils de John»: tant de mensonges et de désirs",
    "quelle": "L'Echo",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlhwaUVheUE1N2lTZTRfVzQ0Z3RDcmFwbWVWNlp1amJtQ3JuSUk3ZTM2YnY5Z01qZHpVcjZaUlkyYUIwc3VDNGl1dTh0LVBScEsxVndnVHZ6bTEwYjlrVkFSbURuRHhWTDl4RDdCZHk3Yjd2WmJLWHpOa1liV1paeDZiZDlTX0t6dFN4LTZqblFCalJWYWs3cnRjbFBNVG5xNWFLZXlJSjlJRHN0MnZDanZHSzBYUQ?oc=5",
-   "datum": "2026-12-30T14:52:32+00:00",
+   "datum": "2026-12-30T14:53:39+00:00",
    "land": "FR",
    "region": null,
    "international": false
@@ -210,6 +210,15 @@
    "international": false
   },
   {
+   "titel": "África vuelve a situarse en el centro de la historia en ‘El río de la ceguera’",
+   "quelle": "El Generacional",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSm1TWkctWGJEZmRTYTBwdU5aUkp0emhQeUVZYkRYQk5jNHNUOHVEbjEtUk9DMVMzMW9neVhUYUpsY2xIb2FidDBiQ1VUN3pmQW1iN0h5R1BvckdMcVdXV3JuX0IwMWM5MnFQbFZvYmtSajFtMkdpWEJnUWwxSmxETlVuSFdvR3BqeklKdzJ0QTFEdVN6SERqRl94VHNSX1dFWUNtNG95VDhzd3p0ZWtDd01uVG9fX2F6OF9OM1gtWm83dThvUF9VN2o2dVc5WjV5V3RqMG16OVRtZEliYzduS293?oc=5",
+   "datum": "2026-12-30T15:00:24+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"",
    "quelle": "Revista CLARA",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmFSQWJsenhNUHBMaV9wLXI1bWlKcnVXVnoyZnM5NkkyMVVtY2R2MmpSMjlMVlJSRmpwek5jUDBUd3AwREVJdFduZHBxVmNGZjV0YldWYkd0UG5zdUhPNFVscmR5aU5YcnpPZ1NwQ21sU3ktYTd6eUlZSTlfLVVlXzZHd1RfT1BaNTBIckc5VG5FOFlwdDAzeDRRT2pyejdybWd4cnZzNE5CbnNVdnc?oc=5",
@@ -268,15 +277,6 @@
    "quelle": "ZA3.0",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQN0RCd29oSF9JMV9fTWJqQU9ESVlOS1FRTVRtTXFDeGhlVzBHOS1EaFJ2NHVJb0J4UzhYOXBMbC0xenpRYXd1RnFZU09uWUJYd0kweHp5cmcyd0tqSUswTDZYMUY1NEZEZU5HNVU0RHYtNkg3MGhrNTlRcmFjd0VPMGEtZ2ZGWXVjZ0llRHBYcDQtb2lHV1ZfZVhSNXg4VV9aV2JVNkRzZ3JPM0VnWkVlYTQxN1ZyV1J5SU96UkxLLWsyWVgxVGxrRDBFMXdoZEtmV1pOMkFjRHc3Mjg?oc=5",
    "datum": "2026-12-30T12:24:28+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Muere Olga Connor, cronista de la vida cultural del exilio cubano en Miami",
-   "quelle": "14yMedio",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjhpalhrWlRvZE9yeVlZNnRlbkhKLXltbDFBNkxfMkc5bEJNWXpTbGtHQnFoVk5KNzlTTm1XRlRjaWo1Qm4tdldUaENoVUFxZFVMYUpIZVdlVFlsN0hyVEN1UFR3NXhjUHdYbDFlWW4yYTdhT3RXUmdwaUZWU09BNWEzRFN2WHFSTjRlOTZaVjdBRDF1S3FfcDY1VFhsNnNKbW5FdlYxRE1hX2M1X29rOU9MOEgyZDJsSDRj?oc=5",
-   "datum": "2026-12-30T11:50:46+00:00",
    "land": "ES",
    "region": null,
    "international": false
@@ -354,6 +354,15 @@
    "international": false
   },
   {
+   "titel": "Dak Lak-provinsen har 200 kandidater som deltar i det nationella urvalsprovet för utmärkta gymnasieelever för läsåret 2026-2027.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU01rMTN2Q3VfaWdIcDVqYjF5eHJJOUJJMjFxakI4dlc5R1R1cUZXQ1BZRGgzMmZiLWhROGtGR08wMVUyLUJrTnB1bzdOOTlNeEE0T0JyRkU0WkdsdEQteFdBanlQZU5GUnFzMlRKRVBfNWQ2d1psTnZoUHliQ3NWZlhucHhaaVpSWmhvS3RDR0ZlNmladHNUbmc5dlVlRlNrN0QtMHk5U3JDNFdmQVY1SmdBc3c4QQ?oc=5",
+   "datum": "2026-12-30T15:11:34+00:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Dags att söka Residens Sara Lidman 2027",
    "quelle": "Via TT",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2ZDamlDRGNETTBDZl9sVzc4UVJ4Y2FMVW9uT0d5bjM5T2Z3dng0eUlWMUZTMl9faFdrMjM2eWdNeHUxVF9Eb1JjTzZsNGRPLXZXMi1POVVPQWt4dWx5WDRUZ3NkVWZjYjcyUmFYTDlRam5Rb1FKUlgzNmk1X1U1MXpveG14cmM4OFAta3lMejhQZ3NFWFVKZ2ltOWRYQ0dqb1VmaE5tazlPYkVtTlE?oc=5",
@@ -403,15 +412,6 @@
    "quelle": "UNT",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVU5zUy1EY21Cdm96Z2lEVnpTNjJGLUJ5Wk9mVTAyS2t3d1U0bnpRdi10OEI3dDJLbnNfalZhQ21qbEJaQk9iRUNJS2lwX0tUdTMtMi1TRU5ZTExjczNJaGVtXzZLekJiTWNYNy1XRE5IWlZrZ3VGWDJ4Y0xCZ0RWWHlxaUItNjFyZ2g3bA?oc=5",
    "datum": "2026-12-30T14:00:00+00:00",
-   "land": "SE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Vänskapsutbyte mellan gränskommuner och städer i Vietnam och Kina år 2026",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZHoycXcxNGw0SU40OC1PdjZjSHJNZDcwZjVtZmNBSy1pYW1lUllhRThHMmVfSnBPSnY5WDJReHFuYW1KQ3NVcVVCeUQxMnZ0bmNmUU5hVFhBWVZSbWF5ckxPYklsN0hWNFh5cmVRQW5ZZXFNSDNIRzBTUGdUUTNYTThKcVRmV01TUmZBOUdSUXZCTUZfbmZWdHZyNA?oc=5",
-   "datum": "2026-12-30T13:14:35+00:00",
    "land": "SE",
    "region": null,
    "international": false
