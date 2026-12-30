@@ -1,12 +1,30 @@
 {
- "aktualisiert": "2026-12-30T06:03:25.888160+00:00",
+ "aktualisiert": "2026-12-30T06:28:09.407056+00:00",
  "beispiel": false,
  "meldungen": [
+  {
+   "titel": "Persönliche Wurzeln werden zu literarischen Geschichten",
+   "quelle": "Siebenbuerger.de",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkV4LXJSOXhJNEhSVUNUQUVoZUZHTTJDcnNNZlMwMTRnWnFnU011LXRjS1RseGk0V1Q1bVlPYVhYV2JJVGlodGlRRXhDbHdTXzhwOU14cE9lallCZUZSSW5PWWRDRkdkbUp5eFhVZ1ZMMHpfR2xXOHpBRXNTa05fcDIyUF9md1pkaVVaZW9QOU9nc05KVDlzZA?oc=5",
+   "datum": "2026-12-30T06:02:36+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
   {
    "titel": "Lesung „Lies uns!“ in Wunstorfs Corvinuskirche: Autorengruppe präsentiert Werke",
    "quelle": "HAZ",
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbFpOYjc1bXBMWEZHeXVtN25oM2lvTVdNS0g1LWJsb1dFc243V3NWek1LMzJXNzBvelJmMTg1WDl3VG94Vzd2WGt1ZGtQRTFIMTZzUF9NcnZ0V3lXcUMwSmJBaUhkb1NGVW9ZQ1VLR0lvSE5wQzRUbEhiTlVMV21TUlFUS1h3QzJNZ254MjFHVmpmN0pLYTZHVUQ1cEJrLUU3MjFpZXFWN2YwTjZtQlhwOS1pek9kM0t1NEhVMWRlQjJXSF9JN1VxVFdZWXJ3N3BvM2t1VWJzSENFaF9TYUs3bTVsLUxGUdIBggJBVV95cUxNaDNrV1hQQXNfSjFWQ2hOVGRRYzdaS1JxZnNINHI4dHVWVDdoQVl1dHFyWi0taTloUnF3ZGF5YldrVzR1SGdYcjdPVW1xQm9kYUVob2djSENJTmI2bk5MR2xPdENWZnZnQjdsb1JuUUJIS2ppY25nZ2tJNGV1eUxGcGRsR29rZ1U5cGtsVmsyQkIwQkNlNWJKdnMxWHBhNFlLY2V6VkFMNWRwZ0RtLVE4QzlqMUc2ZGRiTDZFTDJQU1ktSU9mVlVCTzExbE5mSk5ld3gtbWxtSE5pR1ZZbmdWTnhEREgxcVZfWXhWR04welNJSnlTWG9JSzBJSmdMSzIzTVE?oc=5",
    "datum": "2026-12-30T05:06:06+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Vorschau: DAS! Rote Sofa • Gast DAS! Rote Sofa: Hera Lind, Schriftstellerin",
+   "quelle": "ARD Mediathek",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wN2ZuVUNaTno4eHNXZzNjeVk5d08tRVpPYTQzcHZuNWl2UGE2eXdXb0w2UzFGaEFIdnNtYW9jcU9Qbm1WVXYwQ25IVHhGRTUzRy1lRXVBc1F4b3dHWlVvV0tqSE5XdVV5ZGp4ak5MRVptUQ?oc=5",
+   "datum": "2026-12-30T05:05:02+00:00",
    "land": "DE",
    "region": null,
    "international": false
@@ -57,33 +75,6 @@
    "international": false
   },
   {
-   "titel": "Vorschau: DAS! Rote Sofa • Gast DAS! Rote Sofa: Hera Lind, Schriftstellerin",
-   "quelle": "ARD Mediathek",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wN2ZuVUNaTno4eHNXZzNjeVk5d08tRVpPYTQzcHZuNWl2UGE2eXdXb0w2UzFGaEFIdnNtYW9jcU9Qbm1WVXYwQ25IVHhGRTUzRy1lRXVBc1F4b3dHWlVvV0tqSE5XdVV5ZGp4ak5MRVptUQ?oc=5",
-   "datum": "2026-12-29T21:19:41+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "DAS! Rote Sofa - Schriftstellerin Hera Lind auf dem Roten Sofa - hier anschauen",
-   "quelle": "ARD Mediathek",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVDFLbW4xQWgxaExaNE9PSmEyTTFwSVBZZUlzVkIwbXh3NHVXcTl2STJqMnRsdUJDb24wWHYweF9yRzU4QXNOcVByWDAwS0g4OVlTOGdNNjlnU1lxQzB0SzQ2TjFQSWJ0U005N0VKRkNfcFYtRjZqbDFhSExsVG9PS2RkMGlHUkNEUHVsSG43YkNJRV9CcWIzZENkS0p2UDh1bXBWWm9lU3NQb0FmQ3Yzd0t3ZUJyOEJocUxybm5MT095bHZOa19BUEtvVkQtcXV2ZDdYV0ctRkFYUHNBSHplMVE0dkl3RkU3NHZtMjVR?oc=5",
-   "datum": "2026-12-29T19:31:17+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Ruth Maier und Gunvor Hofmo: Die Geschichte hinter „Du eneste“",
-   "quelle": "Goethe-Institut",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ibm42dzQ3dVZBTGUtTmxNZnBWeGJnTUxvV0JqME40TVJ0dkNvb1BQOENnUUhFTkg1dVJWSUhlMm45SEpUSnpyZ3JkdnNxV2xraDZ2NldUN1JmNTFBRDVnT3BrZ0dGWkxHSGY1WS1ybHo2Umk0Q0FEZQ?oc=5",
-   "datum": "2026-12-29T22:25:16+00:00",
-   "land": "CH",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Il dovere morale della letteratura di dire l'orrore",
    "quelle": "Il Foglio",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUUxqWUF1cXFZNldEVjFXVWptb2pabV92R1p0M1I2UmVEYmloTjRia2ExNGY2RFFrV0VDLTduQUJrakpGN2dBTlRsN0tmTzVlaHI5RmwxQU9idTZvalluNHpPT0drX1JIWEtYaWlmX015bTRmOFQ2a2Z0dHVHZERtUWVPTEJoczBXZkhvRnFaVi00VVVOUFdDSHRFNk02ZkZCM295ejl2bHkxdw?oc=5",
@@ -97,6 +88,15 @@
    "quelle": "La Nazione",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0VUUTk4RWZnR3ZFV3BqLUhsekFGVzM4STNydC10YWxtVC1LVWFsT2g2UE1TR3QxVVMwZlJLdHZWRnlQSnZaQXZZb1FsV2tNMmpFenhSTnVKdGlQcjAzdFlKSDFJWnBrdnp0dUp5NU1BYXhPSEpEUmZSZmJXZjZEeXV5cnhWM28?oc=5",
    "datum": "2026-12-30T04:53:13+00:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Il nostro calendario dei prossimi eventi letterari Storie Italiane, il primo festival di letteratura a Molfetta 14a Edizione, Pagine d’inverno edition 2026",
+   "quelle": "il Tacco di Bacco",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeGhWd1JOcFpiTW4xREZPanR0SFdvejJrOG1MN2tKSDJzQjdwUWNlZGtIOUxNRkRqZDdoRllnRVBRbnNEaExmanZESkU3UUZFazlaMVVOUWZObk5nQjgyaQ?oc=5",
+   "datum": "2026-12-30T04:51:26+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -120,15 +120,6 @@
    "international": false
   },
   {
-   "titel": "Sono state lasciate dietro di sé mille pagine di libri, ma sulla lapide dello scrittore Hoang Quoc Hai sono incise solo quattro righe.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzRQcFI5TWdUM3VGTWtMbzBNV2RsTnlaQ1hOVkpfMWVIM0Z2Q3N1N0dGNDBJNDFGSi0xYlQzUUVYN3RBdEU3WWZHMHNrbnlOcnRnblRQUnNHdk9VaVpDSFRsV3V3b0VWbVg2d0M4Uk80LXl0WHFLcWdJbXc0N0FidHc0UXVkUlBObzFhajJ1dDVOOTY1S2IxSw?oc=5",
-   "datum": "2026-12-30T01:57:50+00:00",
-   "land": "IT",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Il romanzo sotto accusa s’affida a Carrère e Lagioia, la letteratura si fa cura e non più disturbo vivificante",
    "quelle": "Il Mattino",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQU2N6ZGFjOThwN0t4YUp0cUtkRnZXNnBMYzBtaS02bE82ZzdGUEtQOVBTdms0V0FMQkk1WXc4TXNPX01zWGF1MFdiUzdzREkzNHhrb242dWUxTVJBbUNISEhrQW1tWHlVZEkyYVFZeFBpUGswazBlYWVsWnVMTVlObkZBQVM5TEQ5X0N2UzUxMnc4RUpkSlNpeTg3cjBtWk9mcXVoQkgxUdIBpAFBVV95cUxPWWRTTVBjRDdyVjk2bDgtV1hCdW9uaHJoUUR5NlEtTkxNV3pQdy1fZFQ4cWh0VkVGNXR1MjFLMTlNOHZ1TW9UVk03Q0QzdXhmbkgxeG5Tc0l0bEV4MDBMMm5Od08xN3JFd0Vma1dyMkVDeVhJYkhsR0hXMTFCZmo2UVRLeUtEZ3p6TWtxZWthcFdSYXpQX19YMmRxM1NJZ3ZRUzRZRQ?oc=5",
@@ -147,11 +138,20 @@
    "international": false
   },
   {
-   "titel": "Il nostro calendario dei prossimi eventi letterari Storie Italiane, il primo festival di letteratura a Molfetta 14a Edizione, Pagine d’inverno edition 2026",
-   "quelle": "il Tacco di Bacco",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PeGhWd1JOcFpiTW4xREZPanR0SFdvejJrOG1MN2tKSDJzQjdwUWNlZGtIOUxNRkRqZDdoRllnRVBRbnNEaExmanZESkU3UUZFazlaMVVOUWZObk5nQjgyaQ?oc=5",
-   "datum": "2026-12-29T23:57:34+00:00",
+   "titel": "In che modo l'esame di letteratura di decimo grado del 2027 a Ho Chi Minh City si differenzierà da quello del 2026?",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWXJOVEZCcmEtX3NZY1BtUHlSSGlaNWp6MlJXUTMzOFdKcjJWLXpFTXJfQW9NeUpua1EwQ0c3MmRhMzFIRTJYQmxUWk9ncUFrQzRCNWc3YVoyek9CMmJPUjY0OGtBRzBaSHFjdHhZNHA4dFlwNlFqRm1TNndORVk4Y0tpWTAwdFJ6T2VN?oc=5",
+   "datum": "2026-12-29T23:37:08+00:00",
    "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Patrimoine culturel : le swahili de Kisangani trouve une place dans la littérature grâce à Victoria Kabeya",
+   "quelle": "beroya fm",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZERUNXFubXdOWUZGbjJOZGtMSjI4U2phNlpZR1U3YlRnRUFldC0xem4xalVUaDZuYjN0ZW5CUldsZE9WdzRocmItQWltUGxYNjMyWlI1dXpjMW16SEE0Vk9OVVhaUXRfNDV2OXBsMWRtRWlLanNWbFdEUnhXTEs1Yndva2sxcFdFUENySGVGQ2EwaFhqcnpsTnJ0UEc2d1V5dlVOU2RDR2xxNVdiTHgxRXZITWVNUWhKZnM1bU9yVlh4X0c3?oc=5",
+   "datum": "2026-12-30T06:20:46+00:00",
+   "land": "FR",
    "region": null,
    "international": false
   },
@@ -219,11 +219,29 @@
    "international": false
   },
   {
-   "titel": "En quoi l'examen de littérature de 10e année à Hô Chi Minh-Ville en 2027 différera-t-il de celui de 2026 ?",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdmVNQ0g5a0V5WmR1dU5XVVI0X0g2TWt0aWFpSzBNcmdUanFPRGFud3M3MFdjZ212Ylh1NXlrWGhxMm5FNVdlNFk0V2tEUVlmekVSYlUwZjV1NlZ0cmdpbzBJaHNJQm9xVEtrNGV0ZTd5aDJfcHp6SHUwSmpveV93LTg5dnRmd3RPc1M4?oc=5",
-   "datum": "2026-12-29T23:29:30+00:00",
-   "land": "FR",
+   "titel": "'Madame Borges', la mujer que blindó el universo del escritor argentino",
+   "quelle": "Libertad Digital",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSDBuMW5hNFJaZjVCVXBCdjJoWTBNSnZzMHFpMExtT1k1dkdGTjJIV2hrcnZQS2t0X255RjBqVUI0aDZWOTdHUmROSjNGUGdabHE2ZEt3YTJha3c0Q20xeDFyNlBzbVVsMTA0Q3BINEk2cjN0MEJ2UjdxeFpFaEZQWTBDWU1fUWNLMUhwU3FxOHZpT2lvUW5MM2hKclZWS1pNQXRadVVvVlh2SUhnQTNYOGk5ZEdjaGhnTnN4VHJKQmhFTnNHX19qS2JjX2ZscmtM0gHbAUFVX3lxTE51MXFZazgtSTlvaXFVaVp5SE16dDd5VlU2VTBLSUJSSE1jYVpJdF9ZMFpiT2Z0U3hmY2t3ZXZIRUx1ZTJ4TXJiYWlKMGRUUnRmUW5jalJNbG9FSW04Y0RrUzBfeGI5RGFUTWlELW9yRnpwZ0RzUWtMUTgzd1hDUWNkN2J1ZkktNU91MU9wTmQwaG5saGZXR1B1UUcxbVc5VllUbThEekJTU2oxT0hsUWJ0b0tneEZXR1hnMFg2WFRiZmt1VEk0dXY5UU1TQWJZdTBGbEpqaGZka3RwMA?oc=5",
+   "datum": "2026-12-30T06:08:48+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Los 10 mejores libros del año: selección",
+   "quelle": "Todoliteratura",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcnI0U1U3SFVoaHoweG9SQWV6OWd3YzlFcXdXUzhOaE8wS0xuUTlmM2hUdEJiT3JKaFQ4TVp5YVRmWjUtcF9ncElTNWw1ZHJ3dlFQd3NXRkdNMDdoeVpNRkNlYjNRQ2VoRGsyTUw5MWhfQmxWZVdvTFJvU2gtRy1oMnhsYm1IYnJzMDVBWGF6RE5QdkwxYV9FbHBNY0lUTFVtOWs1Z3lDMGdLcDktZkJ4UmRySUwyejRhT3JoWGFDZ2w?oc=5",
+   "datum": "2026-12-30T06:07:00+00:00",
+   "land": "ES",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Manuel Francisco Reina, escritor e investigador sobre García Lorca: «Hay una pequeña cosita que es lo único que sí me enerva de 'La bola negra'»",
+   "quelle": "Mujerhoy",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcmNJc25HQXJqUkpsczFZZW5uUk1qVnJiRDRSZ3NuVlZpZXN1TTJLRHlQOFdiU0tjeDhDVE04am9JTXlfazJRQjhmZktfcGItUS1wRHM1a3lkY3hYOEJYazhFRkNYRGZHVkkwRXJaLWVkUDVUeURraDZMQlRTZ0NUVHVHNUJxWER4ZUhHM0tDS2R5TERhSjhXZnhFMFlPdFlfVXZuWi1RNWR2S002VVg4NS1xSm5Zd2N0TGN1V1lZM2UxVXE2Z0VMQmo4NWZKa2ZDOEtlRWVIMlphUdIB3wFBVV95cUxQQ1ExMXJhOXR4aENRS09QeWFJcFptaWhOa1pOal9JMUhMb1dSN2F5NGVpbndvR3o2SEFxaG4yMkgtTDFOUHloOGRiOGkxX3VuV0V6cE4wV2ZyVzVPUXQyS0xnZlk3bzBrSV9QMUdocUJFYVpMTVNRMVFEb2x3SkhDOHM1VExxbVlaOFhGblNRVHJYNU9TejFhc2ktU0xWNGpXbS1OZzVpRVlodzRCZ0dCcWJxTWxxbVZVSlVKcFdXNURGNldHNVgydmlVejlIbXhyN1k2bmFGZ085RXNHcENz?oc=5",
+   "datum": "2026-12-30T06:00:00+00:00",
+   "land": "ES",
    "region": null,
    "international": false
   },
@@ -268,33 +286,6 @@
    "quelle": "Infobae",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbjA2NWtUWDVYRU5DNTlCb2txZ1hDTVlfWTBsclVoM0JQRGJ1NEJ4S1Y5b2dpUmp2cFhGQlV3VHNybXU4aTh5dzI4bjFlSDF5bGRFbDNqWmxNZ3BlTDFvUV9nNl9Qakl1NklST01qSTRoaG9JYXBHeHZ4UnVfbk9wRkxSSG9zNEs2VUVrbmxNYS1fb1N1Tkoxc1l4VlpQcFd0WjVCQlAxMlpyVmdmZ0xIWGZoUll4WUtsSEg2STk5aUFPSGRpN1ZmV1diLTh3SWJrRjNtRE5Yd2d5LU5mUHJwRThnRXRoWDg4aFHSAYQCQVVfeXFMT0dHeHJTOW55ei1XOG5kN21SSDBMSGNnNGZaeE42Tm9vdk9vX0FpMlFrQzFDcjNrVkhOU1drTG9jX0dxVEZYZTF0VGV1blNlWG44SEFBV21VYUM3SGZKOE9Gd2F2ektXZnMxZ0J6Z2ktYlVURVpsWkx5dlk0US1neU9BMFJwTDJHSTZBUGoxYTIyWG5WOUI4MUowWG1oNTNucmtuX3BYSHhmcElsYjc4UFM2YlhpT0xyUjh2UUp6S1FSaXBLREM4Qm1vemxXRGdkejVXNEpzRlFmX0ZGaTh0TGwySkdlUVhzZEYtQ0JVeDY5NG13YUxPT3MyTWVtTnhyNlYwT3E?oc=5",
    "datum": "2026-12-30T03:05:00+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Literatura a ratos!!! Hoy con Maruja Salgado XVI (vídeo)",
-   "quelle": "InfonorteDigital",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmVob2l2RmVzMkxRWFZMbGFhd3AwTEJNZUpybzRSRWlsWXBmaHZwRUlfQ3JBU3NZOERnQ1UxT3RHUURLWC02MnNnY1RDbVdkalFWaXl2V3FWTWRacnFOaHg1VW1wRE96YklXVUNBRGJNUVVfTjh4eXh3ZzBzaDk4N09XTmNFNnY2Tm5KYXF5bTAzR2JRMWc?oc=5",
-   "datum": "2026-12-30T02:53:18+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Fallece en Miami la periodista y escritora cubanoamericana Olga Connor a los 91 años. Su trayectoria estuvo ligada a El Nuevo Herald y a la vida cultural del exilio, e incluyó libros y docencia. LEE MÁS en #DiarioDeCuba ",
-   "quelle": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTNYY1lFSGFwWDgxQkVfcVR2VDQxaWNlVVRmNUN2SE5OUldFdGxiaVFIQ3o0VlQtYzNGV0pDa2EyanJZZ19aTUpyNTlkeWUxbmtZNGVGanY4QllCeFR5QVVmRG9Kc1lUdmtfNlZaNy04RXhrZFpCRUVpS2VCQl9IODU2b0k1d0FRUGlpS0lDQTVpMEtfRTdpbUxIcEdzcWsxV3VfSk9jeVpwREI1RGpFX0NxUzdMaDdtV0RjdklQRnFtYWZTOU1VUmFCanRwSGZQZVlOdVpramVVRGM?oc=5",
-   "datum": "2026-12-30T02:03:41+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Sergio Jesús Rodríguez, el escritor mexicano que estuvo a punto de ir a prisión por su novela de vampiros habla del caso",
-   "quelle": "Quién",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMlhPaHN5LTh0WEdCSV96TXE0S3l2WExSa1BGZFdaUWFrZzlNenJQdDF3NGxzQ0RaV0gwQUxlam9wdVo5ZVhwcXhDY1RoUlpNWEoxajhJLUdpZFhVM2NnNHJudmFNUUx1cVNFSzNydWpRSm1pM085MnJ2ajVsMUZiU1VCVzFXMGJnenJ1azl3YnZzNXg2M0Fxc3BIWkprTE5PVkhCOHlmVUFrN0pQenJCdXpPU0o2UmNTU2xJUzZkd0lXRXdEYkxaR2FRbWZWTUVUaXg4UksyREtxSVc2WnlHd25SNWlKaHRKeWFXaFhFSVBRZ9IB_wFBVV95cUxPZFQwaEZvdlhva3lxdFVNOWROMjh4VlZiVDZzcjFBQWllYmNfOVJhZUQtUk5vRXNaZWFtT2gwSVRSZFhGdlVPbGhsUEZRU1VFS3pUYWh6alA5eEMxUTF6TEN1QTFpczFBN05RVzRqbXI4LUR6OVowZThQQmZhUlJYc0dJVzdMY1VrUjBTM2l5MDRkbG9TeVVzMUhpTXBjUEFYaWNpd2V5aWJGc1ZhQzc3emNibE9Qa3lGNlpvRTJ1MFRYNUVRcHVMZ3ZlQ1dWSWQ2S2NVVVdNUGN4elZVeWFmRlJaWkpRbmhuNGNLUU0zbFlnNERGd2k0M0pFc3ZEekU?oc=5",
-   "datum": "2026-12-30T01:51:21+00:00",
    "land": "ES",
    "region": null,
    "international": false
@@ -444,6 +435,15 @@
    "international": false
   },
   {
+   "titel": "If You Only Do One Thing hotlist: Mental health arts and culture festival returns, Sarah Moss’s new novel, and hikes and spa time in Waterford",
+   "quelle": "Irish Independent",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONGNYZG9acEJRZE1iNVE0UXpRNnZWcEtYRHczX0pyaGI4am52TVNQRXFSOGlPbVh3U09CNUZUdlZ3cWVxcUdsdzExX0lSNTAtVElHM1B6Wm5lbTFGaU1vXzN3Q0dGOWVuLU8zXzRadUxNWC1uZnJQYktWc3NocFlPSjA0Rkp5TXdwaTdKNlJpQ1dwRTFYbk5IRURqNnd0LUFWd1Z1VGZHRWxuYUxleUV6NXBEUzdHYlZabEJJSlQ2OEVuS3EwcFBqdU83UlZmT3hpXzROanJSdHBHb3I1bXh1MVFfMlp2dWd2Z2FKTm1tNU1aUlViQVFkdmtEaVhNQmhVLUpvOWowamFGSVFPWHhGQ3BnVkxRVzdaRnQxVklHaTNHdw?oc=5",
+   "datum": "2026-12-30T05:30:00+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Winchester author concludes her six-book island series amid rising tensions",
    "quelle": "Hampshire Chronicle",
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQmZBeWZjMUhJQy15VGpub2JweHRremFDWnJTb0RIMHlhZ21Od2V3X3hOYTZfOVhDclIwWGJLdWJHaHVqZHA2TjQ2cnN1VVEyc2dILTRSM1NYLVVxRThLdmhvR3FLZDNDczlBZ1pBTVIwb2toUzZWWG1YM3U1UzBDNWFGcGhabVVIVjdDME9RZzhoR2M0b2NEb1NhQkFZS1Zub0hOelFHa1BoOHM?oc=5",
@@ -489,6 +489,15 @@
    "international": false
   },
   {
+   "titel": "The Sun Book Club: To the heart of coyotes, virgins, jaguars",
+   "quelle": "Vancouver Sun",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOGhCQ3NoQWZTbFFYWm5FN2k3TjM0ZWFWVlJmNGx2ZHdSU0xOWlFfcnNkUkxsYlhQbjBYeXNpc1hXdWdyRHI1T285TVJudUhDR1doUlVvTkVNN3hGNzJrUzdnWFNueWZwVmlBdnV0Q3ZySzNDNFFyM1U3LU5Wd1NWWW5WRkZGUjlEbUl5dWlIaFhTeVVUaDBFZUNIdzZzZGdr?oc=5",
+   "datum": "2026-12-29T21:02:09+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Sudan: The Hardness of Stone in the Novel *Anemia of Love*",
    "quelle": "صوت الإمارات",
    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQY1lVc1FEenRXcExlbnd5c2tOUmlnYU1VdEt0Q0VQRENDQXZ4M25va2JBbDRYamphaVg1R2lQZ2tNT3lGREFnT0ZMSWNhSGtWTVRSMUNhd3IyNFBFZDNHMXdZeVZHNlBMV2hrZnhPWGxCRktsb0g3Wk10YWx2Z2cwbG5yTTBPRlp4eHdza3FxRnAtb2dpNkdaZUh5VEU0cUFyUDY5dWItMU5pYzBybHlSYnJYS0FKOW4xeXZmYVpSWnBCY3BkZGZXUEZIUzNqOGxZWVdIVnhUZ1FhWk9HZEdPdU1ZbFF2T212cjRMa25MQ3phcG4yTHE3WVdKb1NzZHNSRnJMVHpMeUZMVjE4NWw4UVNZajBtSXAyd0VvMFVhZ0V0eVhMUVhfWldWUWFUdw?oc=5",
@@ -498,28 +507,19 @@
    "international": false
   },
   {
-   "titel": "Vampire novelist accused of inspiring real-life stabbing",
-   "quelle": "RNZ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1ozcHhsWF9Cb0FhYkwzWG4xVlRWZVU3U2psWi1ncHlub3NaMWRBWFMzUDgxUmpwb19DOEVvaXI4UkVNVWwwSTlEanJNVGIxUVIwcTVvSTNXbC1uNjlQVjBiQ3BDdktmQk5FeTRZaWlxVmFiblVDbDN0cXVNVVhGOG9ZSjZkdnJUNXFEYUdIQm1MYjcyVlMyWTNpMmY5UQ?oc=5",
-   "datum": "2026-12-29T19:22:39+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Kristin Pedderson’s New Novel The Pearl Releases January 19, 2027",
-   "quelle": "Cincinnati Enquirer",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTk02Q2N6ZWEwSFowbHV2bmw1NzAtVW01bEtxZWFERlNBNFNPNnJiV3NlMlJqVGJmYU9GZlF2eE1UTE1xVXFXc2pxR25zYlFZb0pxbE1SN21zeEVCR0thZlctQ0J3TW1MMmNOUG5KajMxRVV5aWhVcVZYaEZZOVpwOExGSHdPR19qcHFkb1dxY2htV2RkNHI4cUkxWVhKakxQbVM4UDNfN3lCbGc5UUFLUFVKck5Lb2c3Smc?oc=5",
-   "datum": "2026-12-29T15:48:08+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "SBA opens submissions for three children’s book awards | Gulf Today - newspaper",
    "quelle": "Magzter",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1J3RzZtUDRtbmU1VTJkTE93MWJ0RU1oZm1MRnc3OERPbFA0bjhJSHpxNWlpZWVubkltUkJnSEdIR1BYQ0FxRV9YY2xBSVpFVnAwSGFUMFVtYjJKWFZQcHVhbGkzM19TWnZtbG5SOGROQkFpcmI2SjFKQWNqam8tR1dJRG5RZ2RXYXY1YVVJVjdaMDVjeWtONWlPV2JfV09NWjdRZExUTVRrUQ?oc=5",
    "datum": "2026-12-30T00:19:38+00:00",
+   "land": "US",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Vampire novelist accused of inspiring real-life stabbing",
+   "quelle": "RNZ",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU1ozcHhsWF9Cb0FhYkwzWG4xVlRWZVU3U2psWi1ncHlub3NaMWRBWFMzUDgxUmpwb19DOEVvaXI4UkVNVWwwSTlEanJNVGIxUVIwcTVvSTNXbC1uNjlQVjBiQ3BDdktmQk5FeTRZaWlxVmFiblVDbDN0cXVNVVhGOG9ZSjZkdnJUNXFEYUdIQm1MYjcyVlMyWTNpMmY5UQ?oc=5",
+   "datum": "2026-12-29T19:22:39+00:00",
    "land": "US",
    "region": null,
    "international": false
@@ -651,6 +651,15 @@
    "international": true
   },
   {
+   "titel": "Australian author defends work pulled over AI claims",
+   "quelle": "aapnews.aap.com.au",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWTJ4SFdVdEdlWUhHOGV4VndPRHotOUtoX1ppUVliOEZLTjZvWnlFejFDNmVXVEZQaUxJNGxDOEZwcjhubEt3UkxwODk3VXJodVpNVXNzeFpkNjZHa3R0RHN1VGc1YmFwNTdWNmJKemZ4ZlptZ2RHN0JlbTZwZEhTWXJUNENnT0FsSk9vUg?oc=5",
+   "datum": "2026-12-30T03:19:10+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
    "titel": "‘The Survivor in a Tuxedo’ examines Elie Wiesel’s choices, legacy",
    "quelle": "The Jerusalem Post",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vZ0NzZnVMR2hYMmd2ZkI2STRMZlRSckJTQlJZTzRCc3RqY3VscklCUEZVNFZ1MW9tY2cyN09GLVR0U29ueDdpUXFkdmZkTUxLWVc0RG1HVC1Oc3BhS0ZuVzhLNjYxRGs?oc=5",
@@ -705,13 +714,13 @@
    "international": true
   },
   {
-   "titel": "This Divisive Sci-Fi Tale Might Turn Out To Be the Biggest Book of 2026",
-   "quelle": "Collider",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5CdmtiR3ZBZks2c2NuSV8zTkl5NmJncjZnTnl2TldZTHJWWVlLQnJTMlJYOFMxWFFXOWs3RHNfTFkyZG1DZ1pMaVJ3S0tjeFg2UzNqNVlaQmg5QzVOblEtQzZETGwxN0RmdGZwcG1FS2NKc1FERFplZw?oc=5",
-   "datum": "2026-12-29T05:14:18+00:00",
-   "land": null,
-   "region": null,
-   "international": true
+   "titel": "…und nichts ist außer mir – Szenische Lesung mit Hagen Möckel",
+   "quelle": "urbanite",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUnpITFppMlo3TUtZWVpWUGZQVW8wRjBDVktXempxTXpEQzNBREdFSFhBV04yQ0VFNmM3WTBEdkxVSVg2UHRFYldDU3V4NXowNlZaaWFCRnBmU1c5TEl6dkV3bmtBU2hUUFZ2U0tKQkJ0cG1JQVRlMm16Qy1vSUNxaFBRbll0WW1RN21rZG1sTFVkRGVsQ2IyRg?oc=5",
+   "datum": "2026-12-29T12:23:10+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
   },
   {
    "titel": "Anna Loos & Jan Josef Liefers – Eheberatung",
@@ -783,15 +792,6 @@
    "datum": "2026-12-28T16:32:00+00:00",
    "land": "DE",
    "region": "hamburg",
-   "international": false
-  },
-  {
-   "titel": "…und nichts ist außer mir – Szenische Lesung mit Hagen Möckel",
-   "quelle": "urbanite",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUnpITFppMlo3TUtZWVpWUGZQVW8wRjBDVktXempxTXpEQzNBREdFSFhBV04yQ0VFNmM3WTBEdkxVSVg2UHRFYldDU3V4NXowNlZaaWFCRnBmU1c5TEl6dkV3bmtBU2hUUFZ2U0tKQkJ0cG1JQVRlMm16Qy1vSUNxaFBRbll0WW1RN21rZG1sTFVkRGVsQ2IyRg?oc=5",
-   "datum": "2026-12-29T12:23:10+00:00",
-   "land": "DE",
-   "region": "oldenburg",
    "international": false
   },
   {
