@@ -52,6 +52,91 @@
 <changefreq>monthly</changefreq><priority>0.6</priority>
 </url>
 <url>
+<loc>https://eu-b2r.com/rezepte.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/rezepte.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/rezepte.html"/>
+<lastmod>2026-12-30</lastmod>
+<changefreq>weekly</changefreq><priority>0.8</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/buch-werkstatt.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/buch-werkstatt.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/buch-werkstatt.html"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/kinderbuch.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/kinderbuch.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/kinderbuch.html"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/reisebericht.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/reisebericht.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/reisebericht.html"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/wissenschaft.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/wissenschaft.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/wissenschaft.html"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/tagebuch.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/tagebuch.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/tagebuch.html"/>
+<changefreq>monthly</changefreq><priority>0.7</priority>
+</url>
+<url>
+<loc>https://eu-b2r.com/literaturkreis.html</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="de-AT" href="https://at-b2r.at/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="de-CH" href="https://ch-b2r.ch/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="da-DK" href="https://dk-b2r.dk/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="sv-SE" href="https://se-b2r.com/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="en-GB" href="https://uk-b2r.com/literaturkreis.html"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://us-b2r.com/literaturkreis.html"/>
+<changefreq>monthly</changefreq><priority>0.6</priority>
+</url>
+<url>
 <loc>https://eu-b2r.com/rechte-check.html</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://eu-b2r.com/rechte-check.html"/>
 <xhtml:link rel="alternate" hreflang="de" href="https://db2r.de/rechte-check.html"/>
