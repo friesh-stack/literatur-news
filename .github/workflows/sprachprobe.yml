@@ -1,5 +1,5 @@
-name: Probe Rezept-Werkstatt
-# Schreibt zwei Beispielrezepte mit den echten Anweisungen und zeigt sie im Protokoll.
+name: Probe Stimme
+# Prüft, welche Vorlesestimme verfügbar ist.
 on: { workflow_dispatch: {} }
 permissions: { contents: read }
 jobs:
@@ -7,4 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/sprachprobe.py
+      - run: |
+          (which ffprobe || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)) >/dev/null; python3 scripts/sprachprobe.py
