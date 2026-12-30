@@ -1,10 +1,19 @@
 {
- "aktualisiert": "2026-12-30T14:47:33.633471+00:00",
+ "aktualisiert": "2026-12-30T15:07:22.247236+00:00",
  "beispiel": false,
  "meldungen": [
   {
+   "titel": "Diese 15 Bücher bleiben im Kopf: Unsere Highlights des Jahres",
+   "quelle": "MDR.de",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RzaUkxd19PZExtb2hhTDhwMzB3QmZZOWdoajJmWGdWeXh2VjF1M05jWldtTTlYSE1EdmFIcGRKYjZRNVVvUFNyVmQwQUstTkF6aXdmYTJBbGFnRDhzNGtwc2puZnJIYUd2VGJkUmNoOGhaUXBmOTNHOGoySHNJRHJHVXhwSlVWUXZOM09RM0RSbzBiNTV1R1NDdWhMUQ?oc=5",
+   "datum": "2026-12-30T14:49:44+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Die Radiomoderatorin und Schriftstellerin Paula Jacques ist tot",
-   "quelle": "nachrichten.fr",
+   "quelle": "Nachrichten.fr",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSEdwdnY3OEpJQ2ZETWFadkZGeWpEUkR0TWo0aGxGZlpNNmNfRUx4Z3VRaTZZYm9rZlVaaXRmMXg5MzFNU1dkRUZnTFF2Q1ZUa1AxYjJRTENtVTVmN0Z3RmkybVd5Y0puU0loQzQwT0k2X3Z2Wmp3RGtqMk1GR1JGeFFBcVltUTFKdlh3bXBlemw?oc=5",
    "datum": "2026-12-30T14:14:04+00:00",
    "land": "DE",
@@ -25,15 +34,6 @@
    "quelle": "SauerlandKurier",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWElhcnFfNmlLa1gtem9sYkdMNWE5S29vV0I0UjVRTHBhdFB5RW9lODFxamdHSXdSSGphOTdMWkNoWXJnbEV5cUJKc2pDQndXR25VRFlZNE9KS3MyVVQzbmlvYXlxOU9ZS2d3NENDR2tiUGdtdXIzOWNodDNnZ1FVMDllY2tuVTRIWHFVMHRvLVNaRFNjczB3VVhnS21Ia3JaUjVMdHFYRHd0ZGp6cUlrVHk0MEd4eTc2cF8taEZqb0VGZndkVmc?oc=5",
    "datum": "2026-12-30T13:00:00+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Diese 15 Bücher bleiben im Kopf: Unsere Highlights des Jahres",
-   "quelle": "MDR.de",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU1RzaUkxd19PZExtb2hhTDhwMzB3QmZZOWdoajJmWGdWeXh2VjF1M05jWldtTTlYSE1EdmFIcGRKYjZRNVVvUFNyVmQwQUstTkF6aXdmYTJBbGFnRDhzNGtwc2puZnJIYUd2VGJkUmNoOGhaUXBmOTNHOGoySHNJRHJHVXhwSlVWUXZOM09RM0RSbzBiNTV1R1NDdWhMUQ?oc=5",
-   "datum": "2026-12-30T12:22:12+00:00",
    "land": "DE",
    "region": null,
    "international": false
@@ -71,6 +71,15 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1wN2ZuVUNaTno4eHNXZzNjeVk5d08tRVpPYTQzcHZuNWl2UGE2eXdXb0w2UzFGaEFIdnNtYW9jcU9Qbm1WVXYwQ25IVHhGRTUzRy1lRXVBc1F4b3dHWlVvV0tqSE5XdVV5ZGp4ak5MRVptUQ?oc=5",
    "datum": "2026-12-30T11:05:02+00:00",
    "land": "DE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "La nonna scrittrice",
+   "quelle": "Tv2000",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GcHptRjlIU3d3bElKOTkweFp4VkxhRlJ1UGZGWjNoRVFXcmxxXzNpYmljajhjVUZPSVFRd3VqMGRzRUpFNXJuQXUyNURiUzVTN3U4OUVwcWxvNGdvc0JNOUJmcUhfMkwzZm9NbA?oc=5",
+   "datum": "2026-12-30T14:50:06+00:00",
+   "land": "IT",
    "region": null,
    "international": false
   },
@@ -129,11 +138,11 @@
    "international": false
   },
   {
-   "titel": "Addio ad Angelo Carboni, professore e studioso della lingua sarda: per oltre vent’anni ha combattuto contro la Sla",
-   "quelle": "La Nuova Sardegna",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcTlwcW5nV3F2a0JQcVlBdElCWXRYdzdqVXFSemJUM3RqZTRUYjNZaDBsNVRxZVZBNGtNOWRzcW91dTEwWnhGTFNnajBoQ1FJR3RkT2lXV2MyVnUxZkg4VnhtTDFzMW44WlkycTB0OXZ1RmhfMDJhWUdoVTZOVzVNd3VhN3VmcHZfMWJTM2UyRWRXSW1hT094NzhNQkN6bXZJQmhnQ2NNWHNIUGQzN2xmRVFTWmpLb01wRkthbWtvTTdLOHcwWjh4bFU4QVUxb3RrNTBleDJlZnhIWTBJT2gxNl9uQnJnYlVsdmw0d3NlY1J5Z2hjLWpnZ3g1dHR3elBfOHkwWGN2aFZ4b2JMQS1CMzBOcWhfUQ?oc=5",
-   "datum": "2026-12-30T11:19:00+00:00",
-   "land": "IT",
+   "titel": "Littérature | «John, fils de John»: tant de mensonges et de désirs",
+   "quelle": "L'Echo",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlhwaUVheUE1N2lTZTRfVzQ0Z3RDcmFwbWVWNlp1amJtQ3JuSUk3ZTM2YnY5Z01qZHpVcjZaUlkyYUIwc3VDNGl1dTh0LVBScEsxVndnVHZ6bTEwYjlrVkFSbURuRHhWTDl4RDdCZHk3Yjd2WmJLWHpOa1liV1paeDZiZDlTX0t6dFN4LTZqblFCalJWYWs3cnRjbFBNVG5xNWFLZXlJSjlJRHN0MnZDanZHSzBYUQ?oc=5",
+   "datum": "2026-12-30T14:52:32+00:00",
+   "land": "FR",
    "region": null,
    "international": false
   },
@@ -174,6 +183,15 @@
    "international": false
   },
   {
+   "titel": "Robert Mitchum ne revient pas de Jean Hatzfeld",
+   "quelle": "Culture 31",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaTlBMjg1eFpOLVd3UGdTZlpjZFp3Sm8xbG9hcXBTQmRwU0txWDVvd2JaQXd3XzBXbVc3RGhMNUFDYy1YX2VvcXg4SDMwbWlaYlF0LWFVNUVqVmJicGhlMjNlOTJiTm0tZklCaUUwUEM3WWdUamx0WFdHVHNaTi1malozUjREWF9z?oc=5",
+   "datum": "2026-12-30T12:56:40+00:00",
+   "land": "FR",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "L’examen national de sélection des élèves d’excellence en littérature de 2026 aborde le pouvoir de la littérature.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTXUtYl85YjY0MUFSR3drN3hiRTFBVmhlY3VlSFA5aFZRd01yWks4Y0Y2dXRhbzk5RGlxeXotZDZXNVlLR0sxWjVSN2dYdHdWNnc3LXRFS0RIWlh0aUg3NFZwQkFZMktfdm1NYWlXSU9xYmc3cHdrUWhrZm13X0w4a3JQZXhENVc0OVRtbXNaQjlWNXVoYzlUc1piZGlITGgyN2luTHYwaERTOFBPR1E?oc=5",
@@ -192,20 +210,11 @@
    "international": false
   },
   {
-   "titel": "Littérature et arts à Hanoï : liens interdisciplinaires avec l'industrie culturelle",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQczUyVTVSLWxhYmwxUTQ2TTZzOUNSUVdBZHBMWXYwUDU5aE50X0NHNWNaM1cxWGE4NkUtUU1Ta0E4Q2ctX09HM21LUktJdUhOaUpHcjJEV08zWGkzNGkycjRBOEQ3WEczWnl1NTFHbUJuLWo1aHEzOGsyOEczQVJUaVc3ekVqRVpBOEpwc2RvSDF0VWJRZXgyc1JUN3hBVHc?oc=5",
-   "datum": "2026-12-30T09:42:24+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Le premier youtubeur du monde, MrBeast, s’associe à l’écrivain (…)",
-   "quelle": "ActuaBD",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlBNNFNoU2pwbmcyU1Y4NEJfZTdRVThYMHVKVmttc2gtUldTQzljeHB2UU9hNjNVbjlEdUdwdkZvTXMyOC1qa3hQVlRUMmxCUU9weHB5ZkoyZmZNaGdtdVh0ZENxMlpXYklmNzVMaWx0U19RZURvc2ZXMEFUNUFOZExjaHF1aTk5MWI1OU96d3pvUWRIOFZVRGpZMU9kY2htaGc?oc=5",
-   "datum": "2026-12-30T08:56:58+00:00",
-   "land": "FR",
+   "titel": "Francesc Miralles, escritor: \"Ten el coraje de vivir tu vida; eso significa ser auténtica. Piensa cómo sería tu vida ideal y las cosas que cambiarías si tú fueras guionista de tu propia novela\"",
+   "quelle": "Revista CLARA",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmFSQWJsenhNUHBMaV9wLXI1bWlKcnVXVnoyZnM5NkkyMVVtY2R2MmpSMjlMVlJSRmpwek5jUDBUd3AwREVJdFduZHBxVmNGZjV0YldWYkd0UG5zdUhPNFVscmR5aU5YcnpPZ1NwQ21sU3ktYTd6eUlZSTlfLVVlXzZHd1RfT1BaNTBIckc5VG5FOFlwdDAzeDRRT2pyejdybWd4cnZzNE5CbnNVdnc?oc=5",
+   "datum": "2026-12-30T15:00:00+00:00",
+   "land": "ES",
    "region": null,
    "international": false
   },
@@ -264,19 +273,10 @@
    "international": false
   },
   {
-   "titel": "Bill Vaughan, escritor estadounidense: “Un optimista se queda despierto hasta medianoche para ver llegar el Año Nuevo, un pesimista se queda despierto para asegurarse de que el año viejo se vaya”",
-   "quelle": "Infobae",
-   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPaFREQlVyeGtzM2d2ZVE2ZXNVbGswTC1CQUdJT2laRU5IU2xfU05wR0d2OHl6eF9LenBsd0RoX3MwdDJpbWxhajRic29MRG5JSVh3OVNzYnlHdksybTJzcXBuWm5BWmRERXNqVFJQOUtndmF2emxsYTRoOHdocGJtZ2lyblZ1WnVldXNpaV8wQzN5M092bnQ5YTlINHNkcVgydUZVaG5VQXJ6eW5JREM2TGVJalEwWUxCVlZqOEVXcURTSW1XckdaM21sM3hYby04cjBidlRkV1RQX3JfYTlhMDlEbjdKYzhvUTRTRkxnaVIyVnNzYnQ5ODg5UEJaYjZkMFBpOEJOQ21EOHZpOWR6T2kyM2djc2dDNTczTm11ZVVsaVZrS0h1eTlnV1Y1SVJoaTNuT0dzMUVKWTRFNXIwMlEtamlUa0I0cjdLZzhxblVOX1hz0gHvAkFVX3lxTE1wTlBIMElyNlktYUFudV81LWlNaEt4UXhSYnI5cEhmRC10OFE5SFJvREdBcHdVZlc2Z2RhU2FMb3lvRkhjQmdRYXJ1WnBjRzlQbmVHZzk2b2RhcXpzMDdjaXAxdFYzd1FMN2huM0dtdC13T1lUVE1JMG5zMUtKZkFCTWtjSHZIWFM1NzloUnN6M3JCR2JCNjFLa0tHNGtFVlhZNzhCNEd6X0ZhZXVHdDA5Tmp6bG9MOFVkalJ5S18wbzM4dy1jX2xDV3JwUWoxN2R0MGNVcjVVOV9oUkt4ck1qT2VKQy1IbjdKZWRKeWJzV09BNGxFNlFvVFdzLTU1aWVGZ2k2ZC1IbXZHWElROTJjMC1YZ2lIcm9KbVlmREZ1cUJvY0g3a2NxYWpJajU5NGVUdnU1XzNOd0RkZG0xVkVIMmFQU2xJWTY0VDBXTjZBZFp6QmJHcE14aFVMTmtVdm9TaXBRUGJqVS1VTUszUlE?oc=5",
-   "datum": "2026-12-30T11:30:00+00:00",
-   "land": "ES",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Vuelven los cotilleos de «GOSSIP GIRL» con «BLAIR», la nueva NOVELA sobre la vida adulta de Blair Waldorf",
-   "quelle": "Vanidad",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZUkwV0Z1MXVuMllfcGE1TGxsSUdWQVNORmhhLTdLbWVQbGhVVUlMaG8wVlM0dkQ4QjhxUHRZRzJVMXlLTVVOc0FjRVhCQkxqWXMzRnNLQzJZV2dPN0VMQ1RFSlhvYXlNSFdDQk9CNXpWT3Qzem5zSkxUNjViYUIzY21qSm5mQy1vTFVQdjgtdVlDcF9QWWx5R2hMbWt6cGFwTG9KRE9BQW4ydWFnNmEwU1R5RTgzcnVwby1rQw?oc=5",
-   "datum": "2026-12-30T11:28:55+00:00",
+   "titel": "Muere Olga Connor, cronista de la vida cultural del exilio cubano en Miami",
+   "quelle": "14yMedio",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdjhpalhrWlRvZE9yeVlZNnRlbkhKLXltbDFBNkxfMkc5bEJNWXpTbGtHQnFoVk5KNzlTTm1XRlRjaWo1Qm4tdldUaENoVUFxZFVMYUpIZVdlVFlsN0hyVEN1UFR3NXhjUHdYbDFlWW4yYTdhT3RXUmdwaUZWU09BNWEzRFN2WHFSTjRlOTZaVjdBRDF1S3FfcDY1VFhsNnNKbW5FdlYxRE1hX2M1X29rOU9MOEgyZDJsSDRj?oc=5",
+   "datum": "2026-12-30T11:50:46+00:00",
    "land": "ES",
    "region": null,
    "international": false
@@ -355,9 +355,18 @@
   },
   {
    "titel": "Dags att söka Residens Sara Lidman 2027",
-   "quelle": "Umeå universitet",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUbWJiaG5DdWZ4LWR4TGNrNzk3RGtwUmNYOG9QaG1CT241dlZOQURGa2JMdkdXZ2FRbzlRbnprU0NzanY2X0JkQWxxVGd6TFFjUjFqZ3ZROG0zclpUUE1sVjhvejFqT1IxTWc5VEMwOXpBT3hBdW8tWi1B?oc=5",
-   "datum": "2026-12-30T14:33:55+00:00",
+   "quelle": "Via TT",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM2ZDamlDRGNETTBDZl9sVzc4UVJ4Y2FMVW9uT0d5bjM5T2Z3dng0eUlWMUZTMl9faFdrMjM2eWdNeHUxVF9Eb1JjTzZsNGRPLXZXMi1POVVPQWt4dWx5WDRUZ3NkVWZjYjcyUmFYTDlRam5Rb1FKUlgzNmk1X1U1MXpveG14cmM4OFAta3lMejhQZ3NFWFVKZ2ltOWRYQ0dqb1VmaE5tazlPYkVtTlE?oc=5",
+   "datum": "2026-12-30T14:49:58+00:00",
+   "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Prisad författare anklagas för att ha AI-genererat sina texter",
+   "quelle": "Dagens Nyheter",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlN4V1RzdlJubVNPSHdyLVhkbl9RdGowZ3VrNFBQOHBpc1BJYmFWZ3NpbWNlaUtZd25oT3J5eHdZanNQd3V5QTZXcjlXS3BNQ04xaUhKaHJBWW9ucHRRNWhRNzdsMHBSWjlVbjJ5cW5mWXNfWHI5VUYyeUVDUnl5T3kwNFhJYmFpeG9PSURxekRqQQ?oc=5",
+   "datum": "2026-12-30T14:28:44+00:00",
    "land": "SE",
    "region": null,
    "international": false
@@ -408,20 +417,11 @@
    "international": false
   },
   {
-   "titel": "Författare och journalister deltar i tävlingen \"Djup tacksamhet\".",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVndxZV9CeU5DbkdsRjlmOHlIYS14RTUzM1JpSnZXMnI1dWgwTi1PVVdkQmx5ZmlZdjNFLXJ0eTltU3g4MlNsajBEZGE1amR5QnRFWFpXOUZ5QnVTaFlOVnVhc1N3bXFFclk5WWxSLWIyRmJtOWVwUmlWbm85dld6eWlORW1MM0U5?oc=5",
-   "datum": "2026-12-30T12:52:24+00:00",
-   "land": "SE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Dong Thap hyllar 59 framstående journalistiska verk.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DX0FUcUFwalNwckFGR3pRT0dESERiRDVOeEJhbUp2c0QwTWR3RzY4NWM0Q2RjUnZiQTg3Um5ZaHlmUGo4MXdnbFVkN0xqSGtXNHpUVXZGMWcwdHo2NnV2V1ZucDlQVno1LVVZS3MwWVNBUTdnZ2QyNktEelZia1k?oc=5",
-   "datum": "2026-12-30T12:48:26+00:00",
-   "land": "SE",
+   "titel": "Joyce Carol Oates’ Seth Rogen Rant Has Summoned His Mother",
+   "quelle": "Reality Tea",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4zckhPZ1hCdlR1aEptUWdkcFgxcHRJZzdSdmtwaGEzQndTOTVoUWZXbjV2eldDM19wMDFIakhBRC13alQwTXBNbFcyLTJZWGNtd2I4TEF4RjhuSWpCU3o5V3NOaHk5MTA4NFFjclV6MUd1UVhuMVFSUDIzVjZHd9IBgwFBVV95cUxNbmM5Y25HWWNDanljNmJROC03TVN6S1B3R09DalNxX1pkVDEtb3EzOHZBRDVBV3AwdVI2RGZVWnZfc1NMd1k5NlYwdXlUdjBGVnNwM0diQUtSLVRIUndDeWRwaFZyTEhrWGhEY3JsVVFtam5GdEtZd1RfeHNsOUR2SUNLNA?oc=5",
+   "datum": "2026-12-30T14:02:13+00:00",
+   "land": "GB",
    "region": null,
    "international": false
   },
@@ -484,15 +484,6 @@
    "quelle": "Modern Ghana",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5RzFGSGwzUzJVeVZNYlN0c0QtbElyTWZHTDVrNW1lcUZ2dHo2dExDYlJtY0VBRjA5Q25nLWdldmJZcUpTQlpwNWphNGMyNXNUSWYyMlFBX3BwdUJSRU9RMdIBXEFVX3lxTE9USUVqMjlndG5TRGhuRTE1WFFhNGphVV9kRmFmOEUzTEpsT3I2Y0RxbVdmbTZnVTBYLVc3a3RoRHdZMFI5OEpEZHVDNGpCMkxtd1NKQnVsNjZvT0JX?oc=5",
    "datum": "2026-12-30T02:24:17+00:00",
-   "land": "GB",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Novelist – SCENES (Album)",
-   "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BQzRUX2x4NDJGZ0pWV2dOSFNwb0NFMDJHM3Z0dGVZeTNsd0JKTmJOX3JNR3JvZVRJVHhMbjJNVVhUd3dieVNrXzlXSzgzbUIyWDZyNjBNUDRNUEZmdkUxRw?oc=5",
-   "datum": "2026-12-30T00:00:00+00:00",
    "land": "GB",
    "region": null,
    "international": false
@@ -561,6 +552,15 @@
    "international": true
   },
   {
+   "titel": "Great New Historical Fiction",
+   "quelle": "NYT > Books",
+   "link": "https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.html",
+   "datum": "2026-12-30T15:01:14+00:00",
+   "land": null,
+   "region": null,
+   "international": true
+  },
+  {
    "titel": "New Thrillers Taut With Treachery and Suspense",
    "quelle": "NYT > Books",
    "link": "https://www.nytimes.com/2026/12/30/books/review/new-thriller-books.html",
@@ -583,15 +583,6 @@
    "quelle": "NYT > Books",
    "link": "https://www.nytimes.com/2026/12/30/books/review/for-these-readers-one-copy-of-a-book-wont-do.html",
    "datum": "2026-12-30T10:00:15+00:00",
-   "land": null,
-   "region": null,
-   "international": true
-  },
-  {
-   "titel": "Rich New Historical Fiction",
-   "quelle": "NYT > Books",
-   "link": "https://www.nytimes.com/2026/12/29/books/review/new-historical-fiction-books.html",
-   "datum": "2026-12-29T23:29:59+00:00",
    "land": null,
    "region": null,
    "international": true
@@ -687,19 +678,19 @@
    "international": true
   },
   {
-   "titel": "SBA opens entries for three children’s, young adult literature awards",
-   "quelle": "www.wam.ae",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVRCUi1UTE5WZmhRcnowQk9Id3B1QXUyczMyT24yWVl4WXY2M255cGFkczlDaXZKZ3FfR3VEQUhGN1d3NEJsdWRUclZWQnpybTItYVYySDBlaDRMS1JqejUxU0RMVmw1Vk81QzQtRnNVLUppcDM2TmxCSVlTLWQ2b3VGZlBqRlFYU0NsU3hCbGVLZGpOXzV6empFYUI?oc=5",
-   "datum": "2026-12-29T10:56:09+00:00",
+   "titel": "SBA opens submissions for three children’s book awards",
+   "quelle": "Gulf Today",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUS12MGJZMzQwaTlaZFV0WG9NLXhoWDJhLUMwdTZic1F2QVhqYmVHZnRTX2UxS3ZDMi10Ty1RYkFva0RsUk9SOGdkWERkNkFkYkE1YTRiRWExZURhbUhDM2FxOVRBOThnblRFc3NHQTQ2M2RGek1ESElTTDc1Q3I2Z2VSZmtzNjNCX2VWUm9FZ251QnBZR1IxUUh3?oc=5",
+   "datum": "2026-12-29T16:19:49+00:00",
    "land": null,
    "region": null,
    "international": true
   },
   {
-   "titel": "Afrocritik’s 70 Notable African Books of 2026",
-   "quelle": "Afrocritik",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXTTdDeHRjcnBmbmEzeEVGcklPb09Ta0x1eVZhV3pxbDBKMFBEVEJZWDlXaEE5R2tMNW1GR2NFNVJNRDI5dDA0d2VhUjR0SkVVWTFyMmZOS1Y0OXdIamJpd0t1LXUxdzQ?oc=5",
-   "datum": "2026-12-29T08:22:05+00:00",
+   "titel": "SBA opens entries for three children’s, young adult literature awards",
+   "quelle": "www.wam.ae",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSVRCUi1UTE5WZmhRcnowQk9Id3B1QXUyczMyT24yWVl4WXY2M255cGFkczlDaXZKZ3FfR3VEQUhGN1d3NEJsdWRUclZWQnpybTItYVYySDBlaDRMS1JqejUxU0RMVmw1Vk81QzQtRnNVLUppcDM2TmxCSVlTLWQ2b3VGZlBqRlFYU0NsU3hCbGVLZGpOXzV6empFYUI?oc=5",
+   "datum": "2026-12-29T10:56:09+00:00",
    "land": null,
    "region": null,
    "international": true
