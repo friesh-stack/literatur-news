@@ -24,7 +24,7 @@ footer{margin-top:40px;padding:20px max(5vw,16px);border-top:1px solid var(--lin
 <div class="kopf"><img src="/bilder/firmeza-sin-alzar-la-voz.jpg" alt="Portada del libro Firmeza sin alzar la voz, de Alfredo Schäfer" width="800" height="1205">
 <div><h1>Firmeza sin alzar la voz</h1><p class="sub">Autoestima, posicionamiento y comunicación para el hombre en la empresa moderna</p><p class="por">de Alfredo Schäfer · Fragmento</p><p class="por" style="margin-top:6px">🇩🇪 Original en alemán: <a href="/werk.html?id=alfredo-schafer-klare-kante-leise-starke">Klare Kante, leise Stärke</a></p></div></div>
 <p class="hinweis">🇪🇸 Traducción al español del original alemán – un ejemplo del servicio de traducción del Literarisches Trio. <span lang="de">· Spanische Übersetzung aus dem Deutschen – ein Beispiel für unseren Übersetzungsservice.</span></p>
-<div class="acts"><button type="button" class="btn dark" id="voz">🔊 Escuchar</button><a class="btn" href="/#uebersetzung">🌍 Traducir mi libro</a></div>
+<div class="acts"><a class="btn" href="/#uebersetzung">🌍 Traducir mi libro</a></div>
 <p class="lema">«Cómo marcar límites con claridad: decir que no, hacer y recibir críticas y afrontar conversaciones difíciles sin sentir que estás pidiendo un favor».</p>
 <article id="texto">
 <h2 class="kap">Prólogo: Se acabó la espera</h2>
@@ -61,11 +61,5 @@ footer{margin-top:40px;padding:20px max(5vw,16px);border-top:1px solid var(--lin
 <div class="acts"><a class="btn gold" href="/#uebersetzung">🌍 Traducir mi libro · Übersetzung anfragen</a></div>
 </main>
 <footer>© Alfredo Schäfer. Fragmento publicado con permiso del autor. · Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></footer>
-<script src="/stufen.js"></script>
-<script>
-const T={st_stop:"Detener"},t=k=>T[k]||k;
-const b=document.getElementById("voz");
-if(!window.speechSynthesis)b.hidden=true;
-else b.addEventListener("click",()=>Stufen.vorlesen(b,document.getElementById("texto").innerText,"es",t));
-</script>
+
 </body></html>
