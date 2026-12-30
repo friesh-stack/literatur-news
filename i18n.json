@@ -1072,7 +1072,11 @@
 "kb_n": "Kinderbuch",
 "tb_n": "Tagebuch",
 "fo_w_4": "Mit einem Knopf online stellen und jederzeit weiter bearbeiten",
-"wb_meine": "Meine Web-Bücher"
+"wb_meine": "Meine Web-Bücher",
+"lk_h": "Eigener Literaturkreis",
+"lk_p": "Für Leser und Hobbyautoren: eine geschlossene Gruppe mit bis zu 20 Personen. Treffen planen, Bücher besprechen, eigene Texte vorstellen und sich mit der WhatsApp-Gruppe verbinden.",
+"lk_btn": "Kreis gründen oder finden",
+"n_kreis": "Literaturkreise"
 },
 "en": {
 "n_heute": "Today",
@@ -2150,7 +2154,11 @@
 "kb_n": "Children’s book",
 "tb_n": "Diary",
 "fo_w_4": "Put it online with one button and keep editing at any time",
-"wb_meine": "My web books"
+"wb_meine": "My web books",
+"lk_h": "Your own literary circle",
+"lk_p": "For readers and hobby authors: a closed group of up to 20 people. Plan meetings, discuss books, present your own texts and link your WhatsApp group.",
+"lk_btn": "Start or find a circle",
+"n_kreis": "Literary circles"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3228,7 +3236,11 @@
 "kb_n": "Libro per bambini",
 "tb_n": "Diario",
 "fo_w_4": "Mettilo online con un pulsante e modificalo quando vuoi",
-"wb_meine": "I miei web book"
+"wb_meine": "I miei web book",
+"lk_h": "Il tuo circolo letterario",
+"lk_p": "Per lettori e autori per passione: un gruppo chiuso fino a 20 persone. Organizzate incontri, parlate di libri, presentate i vostri testi e collegate il gruppo WhatsApp.",
+"lk_btn": "Crea o trova un circolo",
+"n_kreis": "Circoli letterari"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4306,7 +4318,11 @@
 "kb_n": "Livre pour enfants",
 "tb_n": "Journal",
 "fo_w_4": "Mettez-le en ligne d’un clic et modifiez-le à tout moment",
-"wb_meine": "Mes livres web"
+"wb_meine": "Mes livres web",
+"lk_h": "Votre cercle littéraire",
+"lk_p": "Pour lecteurs et auteurs amateurs : un groupe fermé de 20 personnes maximum. Planifiez des rencontres, parlez de livres, présentez vos textes et reliez votre groupe WhatsApp.",
+"lk_btn": "Créer ou trouver un cercle",
+"n_kreis": "Cercles littéraires"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5384,7 +5400,11 @@
 "kb_n": "Libro infantil",
 "tb_n": "Diario",
 "fo_w_4": "Publícalo con un botón y sigue editándolo cuando quieras",
-"wb_meine": "Mis libros web"
+"wb_meine": "Mis libros web",
+"lk_h": "Tu propio círculo literario",
+"lk_p": "Para lectores y autores aficionados: un grupo cerrado de hasta 20 personas. Organizad encuentros, comentad libros, presentad vuestros textos y enlazad el grupo de WhatsApp.",
+"lk_btn": "Crear o encontrar un círculo",
+"n_kreis": "Círculos literarios"
 },
 "da": {
 "n_heute": "I dag",
@@ -6462,7 +6482,11 @@
 "kb_n": "Børnebog",
 "tb_n": "Dagbog",
 "fo_w_4": "Læg den online med én knap, og rediger når som helst",
-"wb_meine": "Mine webbøger"
+"wb_meine": "Mine webbøger",
+"lk_h": "Din egen litteraturkreds",
+"lk_p": "For læsere og hobbyforfattere: en lukket gruppe med op til 20 personer. Planlæg møder, tal om bøger, vis egne tekster og forbind jeres WhatsApp-gruppe.",
+"lk_btn": "Start eller find en kreds",
+"n_kreis": "Litteraturkredse"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7540,7 +7564,11 @@
 "kb_n": "Barnbok",
 "tb_n": "Dagbok",
 "fo_w_4": "Lägg ut den med en knapp och fortsätt redigera när du vill",
-"wb_meine": "Mina webböcker"
+"wb_meine": "Mina webböcker",
+"lk_h": "Din egen litteraturcirkel",
+"lk_p": "För läsare och hobbyförfattare: en sluten grupp med upp till 20 personer. Planera träffar, prata om böcker, visa egna texter och länka er WhatsApp-grupp.",
+"lk_btn": "Starta eller hitta en cirkel",
+"n_kreis": "Litteraturcirklar"
 },
 "no": {
 "n_heute": "I dag",
@@ -8618,6 +8646,10 @@
 "kb_n": "Barnebok",
 "tb_n": "Dagbok",
 "fo_w_4": "Legg den ut med én knapp og rediger når du vil",
-"wb_meine": "Mine nettbøker"
+"wb_meine": "Mine nettbøker",
+"lk_h": "Din egen litteraturkrets",
+"lk_p": "For lesere og hobbyforfattere: en lukket gruppe med opptil 20 personer. Planlegg treff, snakk om bøker, vis egne tekster og koble til WhatsApp-gruppen.",
+"lk_btn": "Start eller finn en krets",
+"n_kreis": "Litteraturkretser"
 }
 }

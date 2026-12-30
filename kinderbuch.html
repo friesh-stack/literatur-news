@@ -80,7 +80,7 @@
 </div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Zeichnungen und Texte liegen nur in Ihrem Browser.</div></footer>
 
-<script src="/mitglied.js?v=cfee2925"></script>
+<script src="/mitglied.js?v=ed20957a"></script>
 <script src="/werkstatt.js?v=45b87545"></script>
 <script src="/buchform.js?v=dd4ed25e"></script>
 <script>
@@ -157,7 +157,7 @@ async function schreiben(nur){const alle=SEITEN;if(!alle.length){$("#kiMsg").tex
       const bisher=alle.filter(s=>s.text&&!teil.includes(s)).map(s=>`Seite ${alle.indexOf(s)+1}: ${s.text}`).join("\n");
       const inhalt=[{type:"text",text:auftrag(teil.length,w)+(bisher?`\n\nSo lauten die anderen Seiten bereits (passe dich an, wiederhole nichts):\n${bisher.slice(0,3500)}`:"")}];
       for(const s of teil){inhalt.push({type:"text",text:`Seite ${alle.indexOf(s)+1}${s.notiz?" – Notiz: "+s.notiz:""}`});if(bild){const d=await WK.jpeg(s,560);const k=WK.kiBild(d);if(k)inhalt.push(k)}}
-      const j=WK.json(await WK.ki({max_tokens:Math.min(4000,teil.length*(w*3+90)+200),messages:[{role:"user",content:inhalt}]}));
+      const j=WK.json(await WK.ki({max_tokens:teil.length*(w*4+120)+400,messages:[{role:"user",content:inhalt}]}));
       (j.seiten||[]).forEach((x,k)=>{const s=teil[k];if(!s)return;s.text=String(x.text||"").trim();if(x.blase!=null)s.blase=String(x.blase).trim();if(["ol","or","ul","ur"].includes(x.pos))s.pos=x.pos});
       for(const s of teil)await db.put(s);await zeigen()}
     $("#kiMsg").textContent="Fertig – bitte lesen und nach Wunsch ändern."}

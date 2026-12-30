@@ -201,7 +201,7 @@ async function mitglied(req, env) {
   return g ? { ...g, id } : null;
 }
 /* ---------- Web-Bücher online: Entwurf wb:<mitglied>:<id>, veröffentlicht wbl:<id>, Bilder wbb:<id>:<bild> ---------- */
-const WB_ID = /^[a-f0-9]{16}$/, WB_BILD = /^[a-f0-9]{12}$/, WB_MAX = 12, WB_BILDER = 80;
+const WB_BILD = /^[a-f0-9]{12}$/, WB_MAX = 12, WB_BILDER = 80;
 function wbSauber(b) {
   const bild = x => x && WB_BILD.test(x.id || "") ? { id: x.id, unter: S(x.unter, 400), ...(x.ganz ? { ganz: true } : {}), ...(x.blase ? { blase: S(x.blase, 200), pos: ["ol", "or", "ul", "ur"].includes(x.pos) ? x.pos : "or" } : {}) } : null;
   return {
@@ -217,6 +217,46 @@ async function wbWeg(env, id, mid) {
   if (mid) await env.AUTOREN.delete("wb:" + mid + ":" + id);
 }
 async function wbAlleWeg(env, mid) { for (const k of await wbAlleKeys(env, "wb:" + mid + ":")) await wbWeg(env, k.name.split(":")[2], mid); }
+const KI_STUFEN = { einfach: "claude-haiku-5-5", mittel: "claude-sonnet-5-6", hoch: "claude-opus-5-6" };
+
+/* ---------- Literaturkreise: geschlossene Gruppen. kr:<id> Gruppe, kro:<mitglied>:<id> Zugehörigkeit, kra: offene Anfrage, krp:<id>:<zeit>-<rid> Beiträge ---------- */
+const KR_TYP = ["nachricht", "treffen", "text", "buchtipp", "angebot"], KR_ART = ["lesen", "schreiben", "beides"];
+const krKurz = n => { const t = String(n || "").trim().split(/\s+/); return t.length > 1 ? t[0] + " " + t[t.length - 1][0] + "." : t[0]; };
+const krCode = () => zufallHex(5);
+const krLink = (v, re) => { const u = S(v, 300); return re.test(u) ? u : ""; };
+const krWa = v => krLink(v, /^https:\/\/chat\.whatsapp\.com\/[A-Za-z0-9_-]{10,60}(\?[A-Za-z0-9_=&-]*)?$/);
+const krFelder = (b, g) => ({ ...g, name: S(b.name, 80), ort: S(b.ort, 80), cafe: S(b.cafe, 120), text: S(b.text, 800), rhythmus: S(b.rhythmus, 120), buch: S(b.buch, 200), art: KR_ART.includes(b.art) ? b.art : "beides", max: Math.min(20, Math.max(5, parseInt(b.max, 10) || 15)), offen: !!b.offen, wa: krWa(b.wa) });
+const krSetze = (env, g) => env.AUTOREN.put("kr:" + g.id, JSON.stringify(g), { metadata: { name: g.name, ort: g.ort, cafe: g.cafe.slice(0, 80), art: g.art, rh: g.rhythmus.slice(0, 80), text: g.text.slice(0, 160), n: g.mitglieder.length, max: g.max, offen: g.offen } });
+const krOeffentlich = (id, m) => ({ id, name: m.name, ort: m.ort, cafe: m.cafe, art: m.art, rhythmus: m.rh, text: m.text, n: m.n, max: m.max });
+function krSicht(g, mid) {
+  const leitet = g.leiter === mid;
+  return { id: g.id, name: g.name, ort: g.ort, cafe: g.cafe, text: g.text, rhythmus: g.rhythmus, buch: g.buch, art: g.art, max: g.max, offen: g.offen, wa: g.wa, code: g.code, leitet, ich: mid,
+    mitglieder: g.mitglieder.map(x => ({ id: x.id, name: x.name, ort: x.ort, leitet: x.id === g.leiter, ich: x.id === mid })), anfragen: leitet ? g.anfragen || [] : [] };
+}
+async function krLoesche(env, g) {
+  for (const k of await wbAlleKeys(env, "krp:" + g.id + ":")) await env.AUTOREN.delete(k.name);
+  for (const x of g.anfragen || []) await env.AUTOREN.delete("kra:" + x.id + ":" + g.id);
+  for (const x of g.mitglieder) await env.AUTOREN.delete("kro:" + x.id + ":" + g.id);
+  await env.AUTOREN.delete("kr:" + g.id);
+}
+/* Mitglied verlässt den Kreis; mitBeitraegen: auch eigene Beiträge und Antworten löschen (immer bei Profil-Löschung) */
+async function krRaus(env, g, mid, mitBeitraegen) {
+  g.mitglieder = g.mitglieder.filter(x => x.id !== mid);
+  await env.AUTOREN.delete("kro:" + mid + ":" + g.id);
+  if (!g.mitglieder.length) return krLoesche(env, g);
+  if (g.leiter === mid) g.leiter = g.mitglieder[0].id;
+  if (mitBeitraegen) for (const k of await wbAlleKeys(env, "krp:" + g.id + ":")) {
+    const b = await env.AUTOREN.get(k.name, "json"); if (!b) continue;
+    if (b.mid === mid) { await env.AUTOREN.delete(k.name); continue; }
+    const n = (b.antworten || []).filter(a => a.mid !== mid), z = b.zu && b.zu[mid];
+    if (n.length !== (b.antworten || []).length || z) { b.antworten = n; if (z) delete b.zu[mid]; await env.AUTOREN.put(k.name, JSON.stringify(b)); }
+  }
+  await krSetze(env, g);
+}
+async function krAlleRaus(env, mid) {
+  for (const k of await wbAlleKeys(env, "kro:" + mid + ":")) { const g = await env.AUTOREN.get("kr:" + k.name.split(":")[2], "json"); if (g) await krRaus(env, g, mid, true); else await env.AUTOREN.delete(k.name); }
+  for (const k of await wbAlleKeys(env, "kra:" + mid + ":")) { const g = await env.AUTOREN.get("kr:" + k.name.split(":")[2], "json"); if (g) { g.anfragen = (g.anfragen || []).filter(x => x.id !== mid); await krSetze(env, g); } await env.AUTOREN.delete(k.name); }
+}
 const MG_DIENSTE = ["einreichen", "kommentare", "lesungen", "wochenbrief", "autorenseite", "whatsapp"];
 const mgDienste = d => Array.isArray(d) ? MG_DIENSTE.filter(x => d.includes(x)) : null;
 const mgTelefon = t => { const n = String(t || "").replace(/[^\d+]/g, ""); return /^\+?\d{7,16}$/.test(n) ? n : ""; };
@@ -611,7 +651,7 @@ export default {
           await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
           return json(req, { ok: true, mitglied: mgOeffentlich(g) });
         }
-        await wbAlleWeg(env, id);
+        await wbAlleWeg(env, id); await krAlleRaus(env, id);
         for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
         await env.AUTOREN.delete("mitgl:" + id);
         return json(req, { ok: true });
@@ -632,13 +672,112 @@ export default {
         if (n >= parseInt(env.ERKL_LIMIT || "80", 10)) return fehler(req, 429, "zu_oft", "Tageslimit erreicht.");
         await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
         const prompt = `Erkläre einer Leserin das Wort „${wort}“ so, wie es in diesem Satz gemeint ist: „${satz}“.\nAntworte auf ${SPR[sprache]} in 20 bis 40 Wörtern, sachlich und verständlich, ohne Einleitung, ohne Anführungszeichen um die ganze Antwort. Ist es ein Eigenname (Ort, Person), sag kurz, was oder wer das ist.`;
-        const r = await fetch(env.KI_URL || "https://blue-lagune-proxy.friesh.workers.dev", { method: "POST", headers: { "Content-Type": "application/json", "Origin": "https://eu-b2r.com" }, body: JSON.stringify({ model: "claude-sonnet-5-5", max_tokens: 220, messages: [{ role: "user", content: prompt }] }) });
+        const r = await fetch(env.KI_URL || "https://blue-lagune-proxy.friesh.workers.dev", { method: "POST", headers: { "Content-Type": "application/json", "Origin": "https://eu-b2r.com" }, body: JSON.stringify({ model: "claude-sonnet-5-6", max_tokens: 500, messages: [{ role: "user", content: prompt }] }) });
         const j = await r.json().catch(() => ({}));
         const text = ((j.content || []).map(c => c.text || "").join("") || "").trim();
         if (!r.ok || !text) return fehler(req, 502, "ki", "Erklärung gerade nicht möglich.");
         await env.AUTOREN.put(ck, text.slice(0, 600), { expirationTtl: 60 * 60 * 24 * 120 });
         return json(req, { text: text.slice(0, 600), ki: true });
       }
+      /* Literaturkreise */
+      if (req.method === "GET" && p === "/kreise") return json(req, { kreise: (await wbAlleKeys(env, "kr:")).filter(k => k.metadata && k.metadata.offen).map(k => krOeffentlich(k.name.slice(3), k.metadata)) });
+      if (req.method === "GET" && (m = p.match(/^\/kreis-einladung\/([a-f0-9]{16})\/([a-f0-9]{10})$/))) {
+        const g = await env.AUTOREN.get("kr:" + m[1], "json");
+        return g && gleich(g.code, m[2]) ? json(req, { id: g.id, name: g.name, ort: g.ort, cafe: g.cafe, text: g.text, rhythmus: g.rhythmus, art: g.art, n: g.mitglieder.length, max: g.max }) : fehler(req, 404, "einladung", "Diese Einladung ist nicht mehr gültig.");
+      }
+      if (p === "/meine-kreise" || p === "/kreise" || p.startsWith("/kreis/")) {
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        if (p === "/meine-kreise" && req.method === "GET") {
+          const out = [];
+          for (const k of await wbAlleKeys(env, "kro:" + mg.id + ":")) { const g = await env.AUTOREN.get("kr:" + k.name.split(":")[2], "json"); if (g) out.push({ id: g.id, name: g.name, ort: g.ort, n: g.mitglieder.length, max: g.max, leitet: g.leiter === mg.id, anfragen: g.leiter === mg.id ? (g.anfragen || []).length : 0 }); }
+          return json(req, { kreise: out });
+        }
+        const ich = { id: mg.id, name: krKurz(mg.name), ort: S(mg.ort, 80), seit: new Date().toISOString() };
+        const zuviel = async () => (await wbAlleKeys(env, "kro:" + mg.id + ":")).length >= 8;
+        const pruefe = b => S(b.name, 80).length < 3 || !S(b.ort, 80) ? fehler(req, 400, "daten", "Bitte Name und Ort des Kreises eintragen.") : S(b.wa, 300) && !krWa(b.wa) ? fehler(req, 400, "wa", "Der WhatsApp-Link muss mit https://chat.whatsapp.com/ beginnen.") : null;
+        if (p === "/kreise" && req.method === "POST") {
+          const b = await req.json().catch(() => ({})), f = pruefe(b);
+          if (f) return f;
+          if (await zuviel()) return fehler(req, 409, "voll", "Sie sind schon in 8 Kreisen.");
+          const g = krFelder(b, { id: zufallHex(8), code: krCode(), leiter: mg.id, erstellt: new Date().toISOString(), mitglieder: [ich], anfragen: [] });
+          await krSetze(env, g); await env.AUTOREN.put("kro:" + mg.id + ":" + g.id, "1");
+          return json(req, { kreis: krSicht(g, mg.id) }, 201);
+        }
+        if ((m = p.match(/^\/kreis\/([a-f0-9]{16})(?:\/([a-z]+)(?:\/([a-z0-9-]{1,40}))?)?$/))) {
+          const g = await env.AUTOREN.get("kr:" + m[1], "json"), was = m[2] || "", ziel = m[3] || "", M = req.method;
+          if (!g) return fehler(req, 404, "fehlt", "Diesen Kreis gibt es nicht mehr.");
+          const drin = g.mitglieder.some(x => x.id === mg.id), leitet = g.leiter === mg.id, b = M === "POST" || M === "PUT" ? await req.json().catch(() => ({})) : {};
+          const sicht = () => json(req, { kreis: krSicht(g, mg.id) }), nurLeitung = () => fehler(req, 403, "leitung", "Das kann nur die Leitung.");
+          if (was === "beitreten" && M === "POST") {
+            if (drin) return sicht();
+            if (!gleich(g.code, S(b.code, 20))) return fehler(req, 403, "einladung", "Diese Einladung ist nicht mehr gültig.");
+            if (g.mitglieder.length >= g.max) return fehler(req, 409, "voll", "Dieser Kreis ist voll.");
+            if (await zuviel()) return fehler(req, 409, "voll", "Sie sind schon in 8 Kreisen.");
+            g.mitglieder.push(ich); g.anfragen = (g.anfragen || []).filter(x => x.id !== mg.id);
+            await krSetze(env, g); await env.AUTOREN.put("kro:" + mg.id + ":" + g.id, "1"); await env.AUTOREN.delete("kra:" + mg.id + ":" + g.id);
+            return sicht();
+          }
+          if (was === "anfragen" && M === "POST") {
+            if (drin) return json(req, { ok: true });
+            if (!g.offen) return fehler(req, 403, "zu", "Dieser Kreis nimmt nur eingeladene Personen auf.");
+            if (g.mitglieder.length >= g.max) return fehler(req, 409, "voll", "Dieser Kreis ist voll.");
+            if ((g.anfragen || []).length >= 30 || (await wbAlleKeys(env, "kra:" + mg.id + ":")).length >= 8) return fehler(req, 429, "zu_oft", "Zurzeit sind zu viele Anfragen offen.");
+            g.anfragen = [...(g.anfragen || []).filter(x => x.id !== mg.id), { ...ich, text: S(b.text, 400) }];
+            await krSetze(env, g); await env.AUTOREN.put("kra:" + mg.id + ":" + g.id, "1");
+            return json(req, { ok: true });
+          }
+          if (!drin) return fehler(req, 403, "geschlossen", "Dieser Kreis ist geschlossen. Sie brauchen eine Einladung.");
+          const pre = "krp:" + g.id + ":";
+          if (!was && M === "GET") {
+            const ks = (await wbAlleKeys(env, pre)).slice(-120), bs = (await Promise.all(ks.map(async k => { const x = await env.AUTOREN.get(k.name, "json"); return x && { ...x, id: k.name.slice(pre.length) }; }))).filter(Boolean).reverse();
+            return json(req, { kreis: krSicht(g, mg.id), beitraege: bs });
+          }
+          if (!was && M === "DELETE") { if (!leitet) return nurLeitung(); await krLoesche(env, g); return json(req, { ok: true }); }
+          if (!was && M === "PUT") {
+            if (!leitet) return nurLeitung();
+            const f = pruefe(b); if (f) return f;
+            const n = krFelder(b, g); n.max = Math.max(n.max, g.mitglieder.length); await krSetze(env, n);
+            return json(req, { kreis: krSicht(n, mg.id) });
+          }
+          if (was === "code" && M === "POST") { if (!leitet) return nurLeitung(); g.code = krCode(); await krSetze(env, g); return sicht(); }
+          if (was === "austritt" && M === "POST") { await krRaus(env, g, mg.id, b.beitraege === true); return json(req, { ok: true }); }
+          if (was === "mitglied" && (M === "POST" || M === "DELETE")) {
+            if (!leitet) return nurLeitung();
+            const mit = g.mitglieder.some(x => x.id === ziel);
+            if (M === "DELETE") { if (ziel === mg.id) return fehler(req, 400, "selbst", "Bitte „Kreis verlassen“ benutzen."); if (mit) { g.code = krCode(); await krRaus(env, g, ziel, false); } return sicht(); }
+            if (b.leitung === true && mit) { g.leiter = ziel; await krSetze(env, g); return sicht(); }
+            const an = (g.anfragen || []).find(x => x.id === ziel); if (!an) return fehler(req, 404, "fehlt", "Anfrage nicht gefunden.");
+            if (b.ja === true) {
+              if (g.mitglieder.length >= g.max) return fehler(req, 409, "voll", "Dieser Kreis ist voll.");
+              g.mitglieder.push({ id: an.id, name: an.name, ort: an.ort, seit: new Date().toISOString() }); await env.AUTOREN.put("kro:" + an.id + ":" + g.id, "1");
+            }
+            g.anfragen = g.anfragen.filter(x => x.id !== ziel); await env.AUTOREN.delete("kra:" + ziel + ":" + g.id); await krSetze(env, g);
+            return sicht();
+          }
+          if (was === "beitrag" && M === "POST" && !ziel) {
+            const typ = KR_TYP.includes(b.typ) ? b.typ : "nachricht", text = S(b.text, typ === "text" ? 20000 : 3000), titel = S(b.titel, 160);
+            if (!text && !titel) return fehler(req, 400, "leer", "Bitte etwas schreiben.");
+            const x = { typ, titel, text, mid: mg.id, name: ich.name, datum: new Date().toISOString(), link: krLink(b.link, /^https?:\/\/[^\s"'<>]+$/), antworten: [] };
+            if (typ === "treffen") { if (!Number.isFinite(Date.parse(b.wann))) return fehler(req, 400, "wann", "Bitte Tag und Uhrzeit angeben."); x.wann = new Date(b.wann).toISOString(); x.wo = S(b.wo, 160); x.zu = { [mg.id]: "ja" }; }
+            const ks = await wbAlleKeys(env, pre); if (ks.length >= 400) await env.AUTOREN.delete(ks[0].name);
+            const id = Date.now().toString(36).padStart(9, "0") + "-" + zufallHex(3);
+            await env.AUTOREN.put(pre + id, JSON.stringify(x));
+            return json(req, { beitrag: { ...x, id } }, 201);
+          }
+          if (["beitrag", "antwort", "zusage"].includes(was) && ziel) {
+            const x = await env.AUTOREN.get(pre + ziel, "json"); if (!x) return fehler(req, 404, "fehlt", "Beitrag nicht gefunden.");
+            if (was === "beitrag" && M === "DELETE") { if (x.mid !== mg.id && !leitet) return fehler(req, 403, "fremd", "Das ist nicht Ihr Beitrag."); await env.AUTOREN.delete(pre + ziel); return json(req, { ok: true }); }
+            if (was === "antwort" && M === "POST") { const t = S(b.text, 2000); if (!t) return fehler(req, 400, "leer", "Bitte etwas schreiben."); if (x.antworten.length >= 100) return fehler(req, 409, "voll", "Hier sind schon 100 Antworten."); x.antworten.push({ id: zufallHex(4), mid: mg.id, name: ich.name, text: t, datum: new Date().toISOString() }); }
+            else if (was === "zusage" && M === "POST" && x.typ === "treffen") x.zu = { ...(x.zu || {}), [mg.id]: ["ja", "nein", "vielleicht"].includes(b.zu) ? b.zu : "ja" };
+            else return fehler(req, 404, "route", "Unbekannt.");
+            await env.AUTOREN.put(pre + ziel, JSON.stringify(x));
+            return json(req, { beitrag: { ...x, id: ziel } });
+          }
+        }
+        return fehler(req, 404, "route", "Unbekannt.");
+      }
+
       /* Web-Bücher: öffentlich lesen */
       if (req.method === "GET" && (m = p.match(/^\/webbuch-lesen\/([a-f0-9]{16})$/))) {
         const b = await env.AUTOREN.get("wbl:" + m[1], "json");
@@ -713,13 +852,19 @@ export default {
         if (roh.length > 5 * 1024 * 1024) return fehler(req, 413, "gross", "Anfrage zu groß.");
         let x; try { x = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
         if (!Array.isArray(x.messages) || !x.messages.length) return fehler(req, 400, "daten", "Keine Nachricht.");
-        const an = { model: "claude-sonnet-5-5", max_tokens: Math.min(4000, parseInt(x.max_tokens || 1500, 10)), messages: x.messages.slice(0, 4) };
+        /* Sprachstufe → Modell. Deutsch braucht rund 3 Tokens je Wort; Haiku denkt vorab mit, daher Reserve. */
+        const stufe = Object.hasOwn(KI_STUFEN, x.stufe) ? x.stufe : "mittel", hk = "mkh:" + mg.id + ":" + tag();
+        const nh = stufe === "hoch" ? parseInt(await env.AUTOREN.get(hk) || "0", 10) : 0;
+        if (stufe === "hoch" && nh >= parseInt(env.MKI_HOCH_LIMIT || "20", 10)) return fehler(req, 429, "ki_limit", "Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.");
+        const an = { model: KI_STUFEN[stufe], max_tokens: Math.min(12000, (parseInt(x.max_tokens, 10) || 1500) + (stufe === "einfach" ? 3000 : 1000)), messages: x.messages.slice(0, 4) };
         if (typeof x.system === "string") an.system = x.system.slice(0, 4000);
         await env.AUTOREN.put(lk, String(nk + 1), { expirationTtl: 60 * 60 * 26 });
+        if (stufe === "hoch") await env.AUTOREN.put(hk, String(nh + 1), { expirationTtl: 60 * 60 * 26 });
         const r = await fetch(env.KI_URL || "https://blue-lagune-proxy.friesh.workers.dev", { method: "POST", headers: { "Content-Type": "application/json", "Origin": "https://eu-b2r.com" }, body: JSON.stringify(an) });
         const antw = await r.text();
         if (!r.ok) {
           await env.AUTOREN.put(lk, String(nk), { expirationTtl: 60 * 60 * 26 }); /* Fehlversuch nicht anrechnen */
+          if (stufe === "hoch") await env.AUTOREN.put(hk, String(nh), { expirationTtl: 60 * 60 * 26 });
           return fehler(req, 503, "ki_pause", /usage limit|credit balance|rate_limit|overloaded/i.test(antw) ? "Die KI macht gerade eine Pause. Ihre Eingaben sind gespeichert – bitte versuchen Sie es später noch einmal." : "Die KI ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.");
         }
         return new Response(antw, { status: r.status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(req) } });
@@ -1025,10 +1170,12 @@ export default {
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/mitglied\/([a-f0-9]{20})$/))) {
           const g = await env.AUTOREN.get("mitgl:" + m[1], "json");
           if (g) for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
-          await wbAlleWeg(env, m[1]);
+          await wbAlleWeg(env, m[1]); await krAlleRaus(env, m[1]);
           await env.AUTOREN.delete("mitgl:" + m[1]);
           return json(req, { ok: true });
         }
+        if (req.method === "GET" && p === "/admin/kreise") return json(req, { kreise: (await wbAlleKeys(env, "kr:")).map(k => ({ ...krOeffentlich(k.name.slice(3), k.metadata || {}), offen: !!(k.metadata && k.metadata.offen) })) });
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/kreis\/([a-f0-9]{16})$/))) { const g = await env.AUTOREN.get("kr:" + m[1], "json"); if (g) await krLoesche(env, g); return json(req, { ok: true }); }
         if (req.method === "GET" && p === "/admin/webbuecher") return json(req, { buecher: (await wbAlleKeys(env, "wbl:")).map(k => ({ id: k.name.slice(4), ...(k.metadata || {}) })).sort((x, y) => String(y.online).localeCompare(String(x.online))) });
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/webbuch\/([a-f0-9]{16})$/))) { /* nur offline nehmen, Entwurf bleibt beim Autor */
           const { metadata } = await env.AUTOREN.getWithMetadata("wbl:" + m[1], "text"); await env.AUTOREN.delete("wbl:" + m[1]);

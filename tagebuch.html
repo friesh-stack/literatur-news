@@ -68,7 +68,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 </div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser. An die KI gehen nur Datum, Ort, Ihre Notizen und – nur mit Häkchen – verkleinerte Fotos.</div></footer>
 
-<script src="/mitglied.js?v=cfee2925"></script>
+<script src="/mitglied.js?v=ed20957a"></script>
 <script src="/buchform.js?v=dd4ed25e"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -136,7 +136,7 @@ $("#schreib").addEventListener("click",async()=>{if(!Mitglied.get()){$("#kiMsg")
     const fs=FOTOS.filter(f=>f.tag===tg),info=fs.map((f,j)=>`Foto ${j+1}: ${f.datum.slice(11,16)} Uhr${f.ort?", "+f.ort:f.lat!=null?`, Koordinaten ${f.lat}, ${f.lon}`:""}${f.notiz?", Notiz: "+f.notiz:""}`).join("\n");
     const inhalt=[{type:"text",text:`Schreibe einen Tagebucheintrag für ${tagName(tg)}, ${form}, Ton: ${$("#ton").value}, Länge: genau etwa ${w} Wörter, auf Deutsch.\nAnlass: ${$("#worum").value||"(keine Angabe)"}\nFotos dieses Tages:\n${info}\nRegeln: Erfinde keine Personen, Namen oder Ereignisse, die nicht aus Notizen, Orten oder Bildern hervorgehen; bleib bei Beobachtungen und Stimmungen. Nur der Text, ohne Überschrift und ohne Datum.`}];
     if($("#erkennung").checked){for(const f of fs.slice(0,3)){const d=await klein(f,768);if(d)inhalt.unshift({type:"image",source:{type:"base64",media_type:"image/jpeg",data:d.split(",")[1]}})}}
-    try{const txt=await Mitglied.ki({max_tokens:Math.min(1500,Math.round(w*2.2)+100),messages:[{role:"user",content:inhalt}]});S.texte[tg]=txt.trim();save();zeigen()}
+    try{const txt=await Mitglied.ki({max_tokens:Math.round(w*3.6)+300,messages:[{role:"user",content:inhalt}]});S.texte[tg]=txt.trim();save();zeigen()}
     catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message;b.disabled=false;return}}
   $("#kiMsg").textContent="Fertig – bitte lesen und nach Wunsch ändern.";b.disabled=false});
 /* ---------- Export: Bilder mit Bearbeitung einbetten ---------- */

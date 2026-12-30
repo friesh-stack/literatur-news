@@ -65,7 +65,7 @@
 </div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser.</div></footer>
 
-<script src="/mitglied.js?v=cfee2925"></script>
+<script src="/mitglied.js?v=ed20957a"></script>
 <script src="/werkstatt.js?v=45b87545"></script>
 <script src="/buchform.js?v=dd4ed25e"></script>
 <script>
@@ -127,13 +127,13 @@ Regeln: Übernimm alle Erlebnisse, Fakten, Namen und die Reihenfolge aus dem Tex
 ${$("#wissen").checked?"Du darfst kurz gesichertes Allgemeinwissen über die Orte ergänzen (Geschichte, Landschaft, Besonderheiten) – keine Preise, Öffnungszeiten, Telefonnummern, Bewertungen oder Zahlen, bei denen du nicht sicher bist.":"Ergänze kein Hintergrundwissen über die Orte."}${stil()}
 Nur der Kapiteltext in Absätzen, ohne Überschrift.`}];
   if($("#erkennung").checked)for(const f of c.fotos.slice(0,4)){const k=WK.kiBild(await WK.jpeg(f,720));if(k)inhalt.unshift(k)}
-  try{const t=await WK.ki({max_tokens:Math.min(4000,Math.round(w*2.3)+200),messages:[{role:"user",content:inhalt}]});c.d.text=t.trim();save();await zeigen();$("#kiMsg").textContent=`Kapitel ${c.nr} ist fertig – bitte lesen und nach Wunsch ändern.`;return true}
+  try{const t=await WK.ki({max_tokens:Math.round(w*3.6)+400,messages:[{role:"user",content:inhalt}]});c.d.text=t.trim();save();await zeigen();$("#kiMsg").textContent=`Kapitel ${c.nr} ist fertig – bitte lesen und nach Wunsch ändern.`;return true}
   catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message;return false}}
 $("#alle").addEventListener("click",async()=>{if(!K.length){$("#kiMsg").textContent="Bitte zuerst Fotos hochladen.";return}const b=$("#alle");b.disabled=true;
   for(const c of K){if(c.d.text.trim())continue;if(!await vervollstaendigen(c))break}b.disabled=false;if(K.every(c=>c.d.text.trim()))$("#kiMsg").textContent="Alle Kapitel sind fertig – jetzt noch Einleitung und Fazit?"});
 $("#rahmen").addEventListener("click",async()=>{if(!K.some(c=>c.d.text||c.d.entwurf)){$("#kiMsg").textContent="Bitte zuerst Kapitel schreiben oder vervollständigen.";return}const b=$("#rahmen");b.disabled=true;$("#kiMsg").textContent="Die KI schreibt Einleitung und Fazit …";
   const w=Math.max(60,Math.round((+$("#woerter").value||300)*.7)),uebers=K.map(c=>`Kapitel ${c.nr} – ${c.d.titel||c.titelStd}: ${(c.d.text||c.d.entwurf).slice(0,700)}`).join("\n\n");
-  try{const j=WK.json(await WK.ki({max_tokens:Math.min(3000,w*5+200),messages:[{role:"user",content:`Reisebericht „${$("#titel").value||"Unsere Reise"}“, ${zeitraum()}, Reisende: ${$("#wer").value||"(keine Angabe)"}.\nKapitel:\n${uebers.slice(0,9000)}\n${$("#tipps").value?"Tipps des Autors: "+$("#tipps").value+"\n":""}\nSchreibe ${FORM[$("#form").value]}, Ton: ${$("#ton").value}, eine Einleitung (etwa ${w} Wörter: Anlass, Vorfreude, was die Leser erwartet) und ein Fazit (etwa ${w} Wörter: was bleibt). Erfinde nichts, was nicht in den Kapiteln steht.${stil()}\nAntworte nur mit JSON: {"einleitung":"…","fazit":"…"}`}]}));
+  try{const j=WK.json(await WK.ki({max_tokens:w*8+400,messages:[{role:"user",content:`Reisebericht „${$("#titel").value||"Unsere Reise"}“, ${zeitraum()}, Reisende: ${$("#wer").value||"(keine Angabe)"}.\nKapitel:\n${uebers.slice(0,9000)}\n${$("#tipps").value?"Tipps des Autors: "+$("#tipps").value+"\n":""}\nSchreibe ${FORM[$("#form").value]}, Ton: ${$("#ton").value}, eine Einleitung (etwa ${w} Wörter: Anlass, Vorfreude, was die Leser erwartet) und ein Fazit (etwa ${w} Wörter: was bleibt). Erfinde nichts, was nicht in den Kapiteln steht.${stil()}\nAntworte nur mit JSON: {"einleitung":"…","fazit":"…"}`}]}));
     S.einl=$("#einl").value=String(j.einleitung||"").trim();S.fazit=$("#fazit").value=String(j.fazit||"").trim();save();$("#kiMsg").textContent="Einleitung und Fazit sind fertig."}catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message}b.disabled=false});
 
 /* ---------- Export ---------- */
