@@ -17,24 +17,25 @@ figure{margin:1.6em 0;position:relative}figure .b{position:relative}figure img{w
 <div id="hinw"></div>
 <div class="leiste"><a href="/">Literarisches Trio</a><span><button id="kl" type="button" aria-label="Schrift kleiner">A−</button> <button id="gr" type="button" aria-label="Schrift größer">A+</button></span></div>
 <main id="m"><p>Das Buch wird geladen …</p></main>
-<script src="/mitglied.js?v=ed20957a"></script><script src="/buchform.js?v=dd4ed25e"></script>
+<script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
+<script src="/mitglied.js?v=74d3b3ac"></script><script src="/buchform.js?v=4cf9103c"></script>
 <script>
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const q=new URLSearchParams(location.search),ID=(q.get("id")||"").match(/^[a-f0-9]{16}$/)?q.get("id"):"",ENT=q.get("entwurf")==="1",$=s=>document.querySelector(s);
 const absatz=t=>String(t||"").split(/\n\s*\n/).map(p=>p.trim()).filter(Boolean).map(p=>/^###\s/.test(p)?`<h3>${esc(p.replace(/^###\s+/,""))}</h3>`:`<p>${esc(p).replace(/\n/g,"<br>")}</p>`);
 let gr=1;const setzeGr=()=>document.body.style.fontSize=(19*gr)+"px";try{gr=+localStorage.getItem("lz_buch_gr")||1}catch(e){}setzeGr();
 const g=d=>{gr=Math.min(1.7,Math.max(.8,+(gr+d).toFixed(2)));setzeGr();try{localStorage.setItem("lz_buch_gr",gr)}catch(e){}};$("#kl").onclick=()=>g(-.1);$("#gr").onclick=()=>g(.1);
-(async()=>{const m=$("#m");try{if(!ID)throw new Error("Dieser Link ist unvollständig.");const api=await Mitglied.api();
+(async()=>{const m=$("#m");try{if(!ID)throw new Error(TR("Dieser Link ist unvollständig."));const api=await Mitglied.api();
   const b=ENT?(await BF.sende("/webbuch/"+ID)).buch:(await BF.sende("/webbuch-lesen/"+ID)).buch,bild=i=>esc(`${api}/webbuch-bild/${ID}/${i}`);
   document.title=b.titel+(b.autor?" – "+b.autor:"");document.documentElement.lang=b.sprache||"de";document.body.className=b.farbe||"papier";
-  if(ENT)$("#hinw").innerHTML=`<div class="entwurf">Vorschau Ihres Entwurfs, nur für Sie sichtbar. <a href="/webbuch-editor.html?id=${ID}">Zurück zum Bearbeiten</a></div>`;
+  if(ENT)$("#hinw").innerHTML=`<div class="entwurf">${TR("Vorschau Ihres Entwurfs, nur für Sie sichtbar.")} <a href="/webbuch-editor.html?id=${ID}">${TR("Zurück zum Bearbeiten")}</a></div>`;
   window.GLOSSAR=Object.fromEntries(String(b.glossar||"").split("\n").map(z=>z.match(/^\s*([^:=]{2,60})\s*[:=]\s*(.+)$/)).filter(Boolean).map(z=>[z[1].trim().toLowerCase(),z[2].trim()]));
   const fig=x=>`<figure><div class="b"><img src="${bild(x.id)}" alt="${esc(x.unter)}" loading="lazy">${x.blase?`<div class="bl ${esc(x.pos)}">${esc(x.blase)}</div>`:""}</div>${x.unter?`<figcaption>${esc(x.unter)}</figcaption>`:""}</figure>`;
   const kap=b.teile.map((t,i)=>{const a=absatz(t.text),B=t.bilder||[];let h=t.titel?`<h2 id="k${i+1}">${esc(t.titel)}</h2>`:`<span id="k${i+1}"></span>`;if(B.length)h+=fig(B[0]);const rest=B.slice(1),je=rest.length?Math.max(1,Math.floor(a.length/(rest.length+1))):0;let r=0;a.forEach((p,k)=>{h+=p;if(je&&(k+1)%je===0&&r<rest.length)h+=fig(rest[r++])});while(r<rest.length)h+=fig(rest[r++]);return`<section>${h}</section>`}).join("");
   const mit=b.teile.map((t,i)=>[t.titel,i]).filter(x=>x[0]);
-  m.innerHTML=`${b.cover?`<img class="cover" src="${bild(b.cover)}" alt="Titelbild">`:""}<h1>${esc(b.titel)}</h1>${b.untertitel?`<p class="unter">${esc(b.untertitel)}</p>`:""}${b.autor?`<p class="von" data-nv>von ${esc(b.autor)}</p>`:""}${mit.length>1?`<nav class="toc" aria-label="Inhalt">${mit.map(([t,i])=>`<a href="#k${i+1}">${esc(t)}</a>`).join("")}</nav>`:""}${kap}
-  <div class="fuss" data-nv><p data-nv>© ${esc(b.autor||"")}${b.ki?" · Beim Schreiben hat KI geholfen.":""} · Für den Inhalt ist die Autorin oder der Autor verantwortlich.</p><p data-nv>Veröffentlicht mit der Buch-Werkstatt des <a href="/">Literarischen Trios</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a>${ENT?"":` · <button type="button" id="meld">Inhalt melden</button>`}</p><div id="mf"></div></div>`;
+  m.innerHTML=`${b.cover?`<img class="cover" src="${bild(b.cover)}" alt="${TR("Titelbild")}">`:""}<h1>${esc(b.titel)}</h1>${b.untertitel?`<p class="unter">${esc(b.untertitel)}</p>`:""}${b.autor?`<p class="von" data-nv>${TR("von {1}",[esc(b.autor)])}</p>`:""}${mit.length>1?`<nav class="toc" aria-label="${TR("Inhalt")}">${mit.map(([t,i])=>`<a href="#k${i+1}">${esc(t)}</a>`).join("")}</nav>`:""}${kap}
+  <div class="fuss" data-nv><p data-nv>${TR("© {1}{2} · Für den Inhalt ist die Autorin oder der Autor verantwortlich.",[esc(b.autor||""),b.ki?(" "+TR("· Beim Schreiben hat KI geholfen.")):""])}</p><p data-nv>${TR("Veröffentlicht mit der Buch-Werkstatt des")} <a href="/">${TR("Literarischen Trios")}</a> · <a href="/rechtliches.html#impressum">${TR("Impressum")}</a> · <a href="/rechtliches.html#werkzeuge">${TR("Datenschutz")}</a>${ENT?"":` · <button type="button" id="meld">${TR("Inhalt melden")}</button>`}</p><div id="mf"></div></div>`;
   BF.leser();if(location.hash){const e=document.getElementById(location.hash.slice(1));e&&e.scrollIntoView()}
-  const md=$("#meld");if(md)md.onclick=()=>{$("#mf").innerHTML='<label>Was stimmt nicht?<textarea rows="3"></textarea></label><p><button type="button">Meldung absenden</button></p>';$("#mf button").onclick=async()=>{const t=$("#mf textarea").value.trim();if(!t)return;try{await BF.sende("/melden","POST",{slug:"webbuch-"+ID,grund:t});$("#mf").textContent="Danke, wir prüfen das."}catch(e){$("#mf").append(" "+e.message)}}};
-}catch(e){m.innerHTML=`<h1 style="font-size:30px">${esc(e.message)}</h1><p><a href="/#buchwerkstatt">Zur Buch-Werkstatt</a></p>`}})();
+  const md=$("#meld");if(md)md.onclick=()=>{$("#mf").innerHTML=TR("<label>Was stimmt nicht?<textarea rows=\"3\"></textarea></label><p><button type=\"button\">Meldung absenden</button></p>");$("#mf button").onclick=async()=>{const t=$("#mf textarea").value.trim();if(!t)return;try{await BF.sende("/melden","POST",{slug:"webbuch-"+ID,grund:t});$("#mf").textContent=TR("Danke, wir prüfen das.")}catch(e){$("#mf").append(" "+e.message)}}};
+}catch(e){m.innerHTML=`<h1 style="font-size:30px">${esc(e.message)}</h1><p><a href="/#buchwerkstatt">${TR("Zur Buch-Werkstatt")}</a></p>`}})();
 </script></body></html>

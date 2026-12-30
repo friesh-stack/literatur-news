@@ -68,12 +68,13 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 </div></section>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Fotos und Texte liegen nur in Ihrem Browser. An die KI gehen nur Datum, Ort, Ihre Notizen und – nur mit Häkchen – verkleinerte Fotos.</div></footer>
 
-<script src="/mitglied.js?v=ed20957a"></script>
-<script src="/buchform.js?v=dd4ed25e"></script>
+<script src="/ws-sprache.js?v=94e26066"></script><script>WSL.statisch()</script>
+<script src="/mitglied.js?v=74d3b3ac"></script>
+<script src="/buchform.js?v=4cf9103c"></script>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-let I18N={};const t=(k,v={})=>{let x=(I18N.de&&I18N.de[k])||k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+let I18N={};const t=(k,v={})=>{let x=(I18N[WSL.l]||I18N.de||{})[k]||k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
 /* ---------- Speicher: IndexedDB (Fotos) + localStorage (Einstellungen, Texte) ---------- */
 const DB=new Promise((ok,no)=>{const r=indexedDB.open("lz_tagebuch",1);r.onupgradeneeded=()=>r.result.createObjectStore("fotos",{keyPath:"id"});r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)});
 const tx=async(m,f)=>{const d=await DB;return new Promise((ok,no)=>{const x=d.transaction("fotos",m),s=x.objectStore("fotos");const r=f(s);x.oncomplete=()=>ok(r&&r.result);x.onerror=()=>no(x.error)})};
@@ -93,66 +94,66 @@ function exif(buf){try{const v=new DataView(buf);if(v.getUint16(0)!==0xFFD8)retu
     if(i0[0x8825]){const g=ifd(b+u32(i0[0x8825].off));if(g[2]&&g[4]){const d=e=>rat(e,0)+rat(e,1)/60+rat(e,2)/3600;let la=d(g[2]),lo=d(g[4]);if(g[1]&&str(g[1])==="S")la=-la;if(g[3]&&str(g[3])==="W")lo=-lo;if(isFinite(la)&&isFinite(lo)&&(la||lo)){out.lat=+la.toFixed(5);out.lon=+lo.toFixed(5)}}}
     return out}o+=2+l}}catch(e){}return{}}
 /* ---------- Bildbearbeitung nach Anweisung (lokal) ---------- */
-function filterAus(a){a=String(a||"").toLowerCase();if(/original/.test(a))return{css:"",q:false};let br=1,co=1,sa=1,se=0,gr=0,hu=0,bl=0;
+function filterAus(a){a=WSL.zurueck(String(a||"").toLowerCase());if(/original/.test(a))return{css:"",q:false};let br=1,co=1,sa=1,se=0,gr=0,hu=0,bl=0;
   if(/heller|aufhell/.test(a))br+=.15;if(/dunkler/.test(a))br-=.12;if(/kontrast/.test(a))co+=.18;if(/kräftig|leuchtend|satt/.test(a))sa+=.3;if(/blass|entsättig/.test(a))sa-=.3;
   if(/wärmer|warm/.test(a)){se+=.18;sa+=.08}if(/kühler|kälter|kühl/.test(a))hu-=12;if(/schwarz.?weiß|schwarzweiß|s\/w/.test(a))gr=1;if(/sepia|vintage|alt/.test(a))se=.75;if(/weich/.test(a))bl=.6;
   const css=[br!==1&&`brightness(${br})`,co!==1&&`contrast(${co})`,sa!==1&&`saturate(${sa})`,se&&`sepia(${se})`,gr&&`grayscale(1)`,hu&&`hue-rotate(${hu}deg)`,bl&&`blur(${bl}px)`].filter(Boolean).join(" ");
   return{css,q:/quadrat/.test(a)}}
-$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const el=$("#anw");el.value=b.textContent==="Original"?"Original":[el.value,b.textContent].filter(Boolean).join(", ");S.anw=el.value;save();zeigen()});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const el=$("#anw");el.value=b.textContent===TR(TR("Original"))?TR("Original"):[el.value,b.textContent].filter(Boolean).join(", ");S.anw=el.value;save();zeigen()});
 /* ---------- Fotos aufnehmen ---------- */
 async function aufnehmen(files){const fs=[...files].filter(f=>f.type.startsWith("image/"));if(!fs.length)return;let n=0;
-  for(const f of fs){$("#upMsg").textContent=`Fotos werden gelesen … ${++n} von ${fs.length}`;const buf=await f.arrayBuffer(),x=exif(buf);
+  for(const f of fs){$("#upMsg").textContent=`${TR("Fotos werden gelesen … {1} von {2}",[++n,fs.length])}`;const buf=await f.arrayBuffer(),x=exif(buf);
     const datum=x.datum||new Date(f.lastModified).toISOString().slice(0,16);
     await put({id:Date.now().toString(36)+Math.random().toString(36).slice(2,7),name:f.name,blob:new Blob([buf],{type:f.type}),datum,tag:datum.slice(0,10),lat:x.lat,lon:x.lon,ort:"",notiz:"",exif:!!x.datum})}
-  $("#upMsg").textContent=`${fs.length} Foto${fs.length>1?"s":""} aufgenommen.`;zeigen()}
+  $("#upMsg").textContent=`${TR("Fotos aufgenommen: {1}",[fs.length])}`;zeigen()}
 $("#up").addEventListener("change",e=>{aufnehmen(e.target.files);e.target.value=""});
 const dz=$("#drop");["dragover","dragenter"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.add("over")}));["dragleave","drop"].forEach(ev=>dz.addEventListener(ev,e=>{e.preventDefault();dz.classList.remove("over")}));dz.addEventListener("drop",e=>aufnehmen(e.dataTransfer.files));
 /* ---------- Anzeige nach Tagen ---------- */
 const URLS=new Map();const bildUrl=f=>{if(!URLS.has(f.id))URLS.set(f.id,URL.createObjectURL(f.blob));return URLS.get(f.id)};
-const tagName=d=>new Date(d+"T12:00").toLocaleDateString("de-DE",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+const tagName=d=>new Date(d+"T12:00").toLocaleDateString(WSL.loc,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
 let FOTOS=[];
 async function zeigen(){FOTOS=(await alle()).sort((a,b)=>a.datum.localeCompare(b.datum));const fl=filterAus($("#anw").value);
-  if(!FOTOS.length){$("#tage").innerHTML=`<p class="muted">Noch keine Fotos – laden Sie oben welche hoch.</p>`;return}
+  if(!FOTOS.length){$("#tage").innerHTML=`<p class="muted">${TR("Noch keine Fotos – laden Sie oben welche hoch.")}</p>`;return}
   const tage=[...new Set(FOTOS.map(f=>f.tag))];
   $("#tage").innerHTML=tage.map(tg=>{const fs=FOTOS.filter(f=>f.tag===tg),orte=[...new Set(fs.map(f=>f.ort).filter(Boolean))];
-    return `<div class="tag" data-tag="${tg}"><h3>${esc(tagName(tg))}<small>${fs.length} Foto${fs.length>1?"s":""}${orte.length?" · "+esc(orte.join(", ")):""}</small></h3>
-    <div class="fotos">${fs.map(f=>`<div class="foto${fl.q?" q":""}" data-id="${f.id}"><img src="${bildUrl(f)}" alt="" style="filter:${fl.css||"none"}" loading="lazy"><div class="in"><span class="meta">${esc(f.datum.slice(11,16))} Uhr${f.lat!=null?" · 📍 "+esc(f.ort||(f.lat+", "+f.lon)):""}${f.exif?"":" · Datum aus Datei"}</span><input data-notiz placeholder="Notiz (freiwillig)" value="${esc(f.notiz)}"><button type="button" data-weg>Entfernen</button></div></div>`).join("")}</div>
-    <textarea class="eintrag" data-text="${tg}" placeholder="Hier entsteht der Text zu diesem Tag – lassen Sie ihn schreiben oder schreiben Sie selbst.">${esc(S.texte[tg]||"")}</textarea></div>`}).join("")}
+    return `<div class="tag" data-tag="${tg}"><h3>${esc(tagName(tg))}<small>${TR("Fotos: {1}",[fs.length])}${orte.length?" · "+esc(orte.join(", ")):""}</small></h3>
+    <div class="fotos">${fs.map(f=>`<div class="foto${fl.q?" q":""}" data-id="${f.id}"><img src="${bildUrl(f)}" alt="" style="filter:${fl.css||"none"}" loading="lazy"><div class="in"><span class="meta">${TR("{1} Uhr",[esc(f.datum.slice(11,16))])}${f.lat!=null?" · 📍 "+esc(f.ort||(f.lat+", "+f.lon)):""}${f.exif?"":(" "+TR("· Datum aus Datei"))}</span><input data-notiz placeholder="${TR("Notiz (freiwillig)")}" value="${esc(f.notiz)}"><button type="button" data-weg>${TR("Entfernen")}</button></div></div>`).join("")}</div>
+    <textarea class="eintrag" data-text="${tg}" placeholder="${TR("Hier entsteht der Text zu diesem Tag – lassen Sie ihn schreiben oder schreiben Sie selbst.")}">${esc(S.texte[tg]||"")}</textarea></div>`}).join("")}
 $("#tage").addEventListener("input",async e=>{if(e.target.dataset.text!==undefined){S.texte[e.target.dataset.text]=e.target.value;save();return}
   if(e.target.matches("[data-notiz]")){const id=e.target.closest(".foto").dataset.id,f=FOTOS.find(x=>x.id===id);f.notiz=e.target.value;await put(f)}});
-$("#tage").addEventListener("click",async e=>{const b=e.target.closest("[data-weg]");if(!b)return;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich entfernen?";return}await del(b.closest(".foto").dataset.id);zeigen()});
+$("#tage").addEventListener("click",async e=>{const b=e.target.closest("[data-weg]");if(!b)return;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich entfernen?");return}await del(b.closest(".foto").dataset.id);zeigen()});
 /* ---------- Orte (OpenStreetMap, nur Koordinaten) ---------- */
-$("#orteGo").addEventListener("click",async()=>{if(!$("#orteOk").checked){$("#kiMsg").textContent="Bitte zuerst oben „Ortsnamen ermitteln“ anhaken.";return}
-  const ohne=FOTOS.filter(f=>f.lat!=null&&!f.ort);if(!ohne.length){$("#kiMsg").textContent="Keine Fotos mit Koordinaten ohne Ortsnamen.";return}const cache={};let n=0;
-  for(const f of ohne){const k=f.lat.toFixed(2)+","+f.lon.toFixed(2);$("#kiMsg").textContent=`Orte werden ermittelt … ${++n} von ${ohne.length}`;
-    if(!(k in cache)){try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&accept-language=de&lat=${f.lat}&lon=${f.lon}`);const j=await r.json(),a=j.address||{};cache[k]=a.village||a.town||a.city||a.municipality||a.county||j.name||""}catch(e){cache[k]=""}await new Promise(r=>setTimeout(r,1100))}
-    f.ort=cache[k];await put(f)}$("#kiMsg").textContent="Orte ermittelt.";zeigen()});
+$("#orteGo").addEventListener("click",async()=>{if(!$("#orteOk").checked){$("#kiMsg").textContent=TR("Bitte zuerst oben „Ortsnamen ermitteln“ anhaken.");return}
+  const ohne=FOTOS.filter(f=>f.lat!=null&&!f.ort);if(!ohne.length){$("#kiMsg").textContent=TR("Keine Fotos mit Koordinaten ohne Ortsnamen.");return}const cache={};let n=0;
+  for(const f of ohne){const k=f.lat.toFixed(2)+","+f.lon.toFixed(2);$("#kiMsg").textContent=`${TR("Orte werden ermittelt … {1} von {2}",[++n,ohne.length])}`;
+    if(!(k in cache)){try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=jsonv2&zoom=14&accept-language=${WSL.l}&lat=${f.lat}&lon=${f.lon}`);const j=await r.json(),a=j.address||{};cache[k]=a.village||a.town||a.city||a.municipality||a.county||j.name||""}catch(e){cache[k]=""}await new Promise(r=>setTimeout(r,1100))}
+    f.ort=cache[k];await put(f)}$("#kiMsg").textContent=TR("Orte ermittelt.");zeigen()});
 /* ---------- KI-Texte ---------- */
 const klein=(f,max)=>new Promise(ok=>{const im=new Image();im.onload=()=>{const s=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);c.getContext("2d").drawImage(im,0,0,c.width,c.height);ok(c.toDataURL("image/jpeg",.78))};im.onerror=()=>ok("");im.src=bildUrl(f)});
-$("#schreib").addEventListener("click",async()=>{if(!Mitglied.get()){$("#kiMsg").textContent="Bitte tragen Sie zuerst Ihre Daten ein (Trio-Profil).";return}
-  if(!FOTOS.length){$("#kiMsg").textContent="Bitte zuerst Fotos hochladen.";return}const b=$("#schreib");b.disabled=true;
-  const tage=[...new Set(FOTOS.map(f=>f.tag))],w=Math.max(20,Math.min(600,+$("#woerter").value||120)),form={ich:"in der Ich-Form",wir:"in der Wir-Form",er:"erzählend in der dritten Person"}[$("#form").value];
-  for(let i=0;i<tage.length;i++){const tg=tage[i];if(S.texte[tg]&&S.texte[tg].trim())continue;$("#kiMsg").textContent=`Die KI schreibt Tag ${i+1} von ${tage.length} …`;
-    const fs=FOTOS.filter(f=>f.tag===tg),info=fs.map((f,j)=>`Foto ${j+1}: ${f.datum.slice(11,16)} Uhr${f.ort?", "+f.ort:f.lat!=null?`, Koordinaten ${f.lat}, ${f.lon}`:""}${f.notiz?", Notiz: "+f.notiz:""}`).join("\n");
-    const inhalt=[{type:"text",text:`Schreibe einen Tagebucheintrag für ${tagName(tg)}, ${form}, Ton: ${$("#ton").value}, Länge: genau etwa ${w} Wörter, auf Deutsch.\nAnlass: ${$("#worum").value||"(keine Angabe)"}\nFotos dieses Tages:\n${info}\nRegeln: Erfinde keine Personen, Namen oder Ereignisse, die nicht aus Notizen, Orten oder Bildern hervorgehen; bleib bei Beobachtungen und Stimmungen. Nur der Text, ohne Überschrift und ohne Datum.`}];
+$("#schreib").addEventListener("click",async()=>{if(!Mitglied.get()){$("#kiMsg").textContent=TR("Bitte tragen Sie zuerst Ihre Daten ein (Trio-Profil).");return}
+  if(!FOTOS.length){$("#kiMsg").textContent=TR("Bitte zuerst Fotos hochladen.");return}const b=$("#schreib");b.disabled=true;
+  const tage=[...new Set(FOTOS.map(f=>f.tag))],w=Math.max(20,Math.min(600,+$("#woerter").value||120)),form={ich:TR("in der Ich-Form"),wir:TR("in der Wir-Form"),er:TR("erzählend in der dritten Person")}[$("#form").value];
+  for(let i=0;i<tage.length;i++){const tg=tage[i];if(S.texte[tg]&&S.texte[tg].trim())continue;$("#kiMsg").textContent=`${TR("Die KI schreibt Tag {1} von {2} …",[i+1,tage.length])}`;
+    const fs=FOTOS.filter(f=>f.tag===tg),info=fs.map((f,j)=>`${TR("Foto {1}: {2} Uhr",[j+1,f.datum.slice(11,16)])}${f.ort?", "+f.ort:f.lat!=null?`${TR(", Koordinaten {1}, {2}",[f.lat,f.lon])}`:""}${f.notiz?(TR(", Notiz:")+" ")+f.notiz:""}`).join("\n");
+    const inhalt=[{type:"text",text:`${TR("Schreibe einen Tagebucheintrag für {1}, {2}, Ton: {3}, Länge: genau etwa {4} Wörter, auf Deutsch.\nAnlass: {5}\nFotos dieses Tages:\n{6}\nRegeln: Erfinde keine Personen, Namen oder Ereignisse, die nicht aus Notizen, Orten oder Bildern hervorgehen; bleib bei Beobachtungen und Stimmungen. Nur der Text, ohne Überschrift und ohne Datum.",[tagName(tg),form,$("#ton").value,w,$("#worum").value||TR("(keine Angabe)"),info])}`}];
     if($("#erkennung").checked){for(const f of fs.slice(0,3)){const d=await klein(f,768);if(d)inhalt.unshift({type:"image",source:{type:"base64",media_type:"image/jpeg",data:d.split(",")[1]}})}}
     try{const txt=await Mitglied.ki({max_tokens:Math.round(w*3.6)+300,messages:[{role:"user",content:inhalt}]});S.texte[tg]=txt.trim();save();zeigen()}
-    catch(e){$("#kiMsg").textContent="Das hat nicht geklappt: "+e.message;b.disabled=false;return}}
-  $("#kiMsg").textContent="Fertig – bitte lesen und nach Wunsch ändern.";b.disabled=false});
+    catch(e){$("#kiMsg").textContent=(TR("Das hat nicht geklappt:")+" ")+e.message;b.disabled=false;return}}
+  $("#kiMsg").textContent=TR("Fertig – bitte lesen und nach Wunsch ändern.");b.disabled=false});
 /* ---------- Export: Bilder mit Bearbeitung einbetten ---------- */
 const bearbeitet=(f,max)=>new Promise(ok=>{const fl=filterAus($("#anw").value),im=new Image();im.onload=()=>{let sw=im.width,sh=im.height,sx=0,sy=0;if(fl.q){const m=Math.min(sw,sh);sx=(sw-m)/2;sy=(sh-m)/2;sw=sh=m}
   const s=Math.min(1,max/Math.max(sw,sh)),c=document.createElement("canvas");c.width=Math.round(sw*s);c.height=Math.round(sh*s);const x=c.getContext("2d");x.filter=fl.css||"none";x.drawImage(im,sx,sy,sw,sh,0,0,c.width,c.height);ok(c.toDataURL("image/jpeg",.84))};im.onerror=()=>ok("");im.src=bildUrl(f)});
-async function htmlTagebuch(){const tage=[...new Set(FOTOS.map(f=>f.tag))];let h="";$("#kiMsg").textContent="Tagebuch wird zusammengestellt …";
+async function htmlTagebuch(){const tage=[...new Set(FOTOS.map(f=>f.tag))];let h="";$("#kiMsg").textContent=TR("Tagebuch wird zusammengestellt …");
   for(const tg of tage){const fs=FOTOS.filter(f=>f.tag===tg),orte=[...new Set(fs.map(f=>f.ort).filter(Boolean))];h+=`<section><h2>${esc(tagName(tg))}</h2>${orte.length?`<p class="o">📍 ${esc(orte.join(", "))}</p>`:""}<div class="g">`;
     for(const f of fs){const d=await bearbeitet(f,1400);h+=`<figure><img src="${d}" alt="">${f.notiz?`<figcaption>${esc(f.notiz)}</figcaption>`:""}</figure>`}
     h+=`</div>${(S.texte[tg]||"").split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join("")}</section>`}
-  $("#kiMsg").textContent="";const titel=($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80);
-  return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.7 Georgia,serif}main{max-width:760px;margin:0 auto;padding:5vh 18px}h1{font-size:40px;line-height:1.1}h2{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1>${h}<p data-nv style="margin-top:4em;font-size:13px;color:#888">Erstellt mit dem Tagebuch des Literarischen Trios.</p></main></body></html>`}
+  $("#kiMsg").textContent="";const titel=($("#worum").value||TR("Mein Tagebuch")).split("\n")[0].slice(0,80);
+  return `<!DOCTYPE html><html lang="${WSL.l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel)}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:18px/1.7 Georgia,serif}main{max-width:760px;margin:0 auto;padding:5vh 18px}h1{font-size:40px;line-height:1.1}h2{margin-top:2em;border-top:1px solid #ddd;padding-top:1em}.o{color:#777;margin-top:-.4em}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}figure{margin:0}img{width:100%;border-radius:8px;display:block}figcaption{font-size:14px;color:#666}@media print{h2{page-break-before:always}}</style></head><body><main><h1>${esc(titel)}</h1>${h}<p data-nv style="margin-top:4em;font-size:13px;color:#888">${TR("Erstellt mit dem Tagebuch des Literarischen Trios.")}</p></main></body></html>`}
 $("#exWeb").addEventListener("click",async()=>{if(!FOTOS.length)return;const h=BF.web(await htmlTagebuch()),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([h],{type:"text/html;charset=utf-8"}));a.download="tagebuch.html";document.body.append(a);a.click();a.remove()});
 $("#exPrint").addEventListener("click",async()=>{if(!FOTOS.length)return;const w=window.open("","_blank");if(!w)return;w.document.write("<p style='font:16px sans-serif;padding:20px'>Wird vorbereitet …</p>");const h=await htmlTagebuch();w.document.open();w.document.write(h);w.document.close();setTimeout(()=>w.print(),700)});
-$("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await leer();S={texte:{}};save();location.reload()});
+$("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich alle Fotos und Texte löschen?");return}await leer();S={texte:{}};save();location.reload()});
 /* ---------- Videobuch ---------- */
-const BF_OPT={ziel:"#videobuch",name:"tagebuch-video",bilder:"Ihre Fotos mit Kamerafahrt",buch:async leicht=>{const t=[];for(const tg of [...new Set(FOTOS.map(f=>f.tag))]){const b=[];for(const f of FOTOS.filter(f=>f.tag===tg))b.push({src:leicht?"":await bearbeitet(f,1200),unter:f.notiz||""});t.push({titel:tagName(tg),text:S.texte[tg]||"",bilder:b})}return{titel:($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80),autor:"",teile:t}}};
+const BF_OPT={ziel:"#videobuch",name:"tagebuch-video",bilder:TR("Ihre Fotos mit Kamerafahrt"),buch:async leicht=>{const t=[];for(const tg of [...new Set(FOTOS.map(f=>f.tag))]){const b=[];for(const f of FOTOS.filter(f=>f.tag===tg))b.push({src:leicht?"":await bearbeitet(f,1200),unter:f.notiz||""});t.push({titel:tagName(tg),text:S.texte[tg]||"",bilder:b})}return{titel:($("#worum").value||TR("Mein Tagebuch")).split("\n")[0].slice(0,80),autor:"",teile:t}}};
 BF.video(BF_OPT);BF.online(BF_OPT);
 /* ---------- Start ---------- */
 (async()=>{try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}

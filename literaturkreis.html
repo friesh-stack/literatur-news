@@ -39,7 +39,7 @@
 <section class="band" style="padding-top:8px"><div class="wrap"><div class="tabs" role="tablist" id="tabs"></div><div id="hin"></div>
 <div id="schreib" class="card" style="margin-top:14px"></div><p class="msg" id="kMsg" role="status"></p><div id="inhalt"></div></div></section></div>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#literaturkreise">Datenschutz</a></div></footer>
-<script src="/mitglied.js?v=ed20957a"></script><script src="/werkstatt.js?v=45b87545"></script><script src="/buchform.js?v=dd4ed25e"></script>
+<script src="/mitglied.js?v=74d3b3ac"></script><script src="/werkstatt.js?v=b0fcedfc"></script><script src="/buchform.js?v=4cf9103c"></script>
 <script>
 const SITELANG=(()=>{const m=location.hostname.toLowerCase().replace(/^www\./,"").match(/^([a-z-]*?)b2r\.([a-z]{2,3})$/),n=(navigator.language||"").slice(0,2),T={de:"de",at:"de",ch:["fr","it"].includes(n)?n:"de"},u=document.referrer.startsWith(location.origin)&&new URL(document.referrer).pathname.match(/^\/(it|fr|es|no)\//);if(u)try{localStorage.getItem("lz_sprache")||localStorage.setItem("lz_sprache",JSON.stringify(u[1]))}catch(e){}return u?u[1]:m&&({"se-":"sv","dk-":"da","at-":"de"}[m[1]]||T[m[2]])||"en"})();
 let LANG=(()=>{const l=new URLSearchParams(location.search).get("lang");if(l)return l;try{return JSON.parse(localStorage.getItem("lz_sprache")||"null")}catch(e){return null}})()||SITELANG,TX={},I18={};if(!["de","en","it","fr","es","da","sv","no"].includes(LANG))LANG="en";
