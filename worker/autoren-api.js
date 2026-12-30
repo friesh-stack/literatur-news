@@ -599,6 +599,45 @@ export default {
         return json(req, { ok: true });
       }
 
+      /* Wort-Erklärung im Web-Buch: 20–40 Wörter, passend zum Satz; Zwischenspeicher je Wort und Satz */
+      if (req.method === "POST" && p === "/erklaeren") {
+        const b = await req.json().catch(() => ({}));
+        const wort = S(b.wort, 60).replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, ""), satz = S(b.satz, 400);
+        const SPR = { de: "Deutsch", en: "Englisch", it: "Italienisch", fr: "Französisch", es: "Spanisch", da: "Dänisch", sv: "Schwedisch", no: "Norwegisch" };
+        const sprache = SPR[b.sprache] ? b.sprache : "de";
+        if (!wort || wort.length < 2) return fehler(req, 400, "wort", "Kein Wort.");
+        const ck = "erkl:" + sprache + ":" + (await hexSha(wort.toLowerCase() + "|" + satz.toLowerCase())).slice(0, 24);
+        const alt = await env.AUTOREN.get(ck);
+        if (alt) return json(req, { text: alt, ki: true, cache: true });
+        const ip = req.headers.get("CF-Connecting-IP") || "x", rl = "erl:" + (await hmacHex(env.ADMIN_KEY || "x", ip)).slice(0, 16) + ":" + tag();
+        const n = parseInt(await env.AUTOREN.get(rl) || "0", 10);
+        if (n >= parseInt(env.ERKL_LIMIT || "80", 10)) return fehler(req, 429, "zu_oft", "Tageslimit erreicht.");
+        await env.AUTOREN.put(rl, String(n + 1), { expirationTtl: 60 * 60 * 26 });
+        const prompt = `Erkläre einer Leserin das Wort „${wort}“ so, wie es in diesem Satz gemeint ist: „${satz}“.\nAntworte auf ${SPR[sprache]} in 20 bis 40 Wörtern, sachlich und verständlich, ohne Einleitung, ohne Anführungszeichen um die ganze Antwort. Ist es ein Eigenname (Ort, Person), sag kurz, was oder wer das ist.`;
+        const r = await fetch(env.KI_URL || "https://blue-lagune-proxy.friesh.workers.dev", { method: "POST", headers: { "Content-Type": "application/json", "Origin": "https://eu-b2r.com" }, body: JSON.stringify({ model: "claude-sonnet-5-5", max_tokens: 220, messages: [{ role: "user", content: prompt }] }) });
+        const j = await r.json().catch(() => ({}));
+        const text = ((j.content || []).map(c => c.text || "").join("") || "").trim();
+        if (!r.ok || !text) return fehler(req, 502, "ki", "Erklärung gerade nicht möglich.");
+        await env.AUTOREN.put(ck, text.slice(0, 600), { expirationTtl: 60 * 60 * 24 * 120 });
+        return json(req, { text: text.slice(0, 600), ki: true });
+      }
+      /* KI für Menschen mit Trio-Profil: Buch-Werkstatt und Tagebuch */
+      if (req.method === "POST" && p === "/mitglied/ki") {
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        const lk = "mki:" + mg.id + ":" + tag(), nk = parseInt(await env.AUTOREN.get(lk) || "0", 10);
+        if (nk >= parseInt(env.MKI_LIMIT || "60", 10)) return fehler(req, 429, "ki_limit", "Tageslimit erreicht – morgen geht es weiter.");
+        const roh = await req.text();
+        if (roh.length > 5 * 1024 * 1024) return fehler(req, 413, "gross", "Anfrage zu groß.");
+        let x; try { x = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
+        if (!Array.isArray(x.messages) || !x.messages.length) return fehler(req, 400, "daten", "Keine Nachricht.");
+        const an = { model: "claude-sonnet-5-5", max_tokens: Math.min(4000, parseInt(x.max_tokens || 1500, 10)), messages: x.messages.slice(0, 4) };
+        if (typeof x.system === "string") an.system = x.system.slice(0, 4000);
+        await env.AUTOREN.put(lk, String(nk + 1), { expirationTtl: 60 * 60 * 26 });
+        const r = await fetch(env.KI_URL || "https://blue-lagune-proxy.friesh.workers.dev", { method: "POST", headers: { "Content-Type": "application/json", "Origin": "https://eu-b2r.com" }, body: JSON.stringify(an) });
+        return new Response(await r.text(), { status: r.status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...cors(req) } });
+      }
+
       if (req.method === "GET" && p === "/events") {
         const out = [];
         for (const k of (await env.AUTOREN.list({ prefix: "ev:" })).keys) {

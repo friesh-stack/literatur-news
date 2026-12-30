@@ -37,7 +37,10 @@ a{color:inherit}
 .book{max-width:680px;margin:0 auto;padding:22px 18px 120px;font:19px/1.8 Georgia,"Times New Roman",serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .book h2{font-size:28px;margin:44px 0 6px}.book .au{font:500 14px Inter,sans-serif;color:var(--muted);margin:0 0 16px}
 .book p{margin:0 0 1em}
-.w{border-radius:3px;transition:background .15s,opacity .25s}
+.w{border-radius:3px;transition:background .15s,opacity .25s;cursor:pointer}.w.g{text-decoration:underline dotted 2px;text-underline-offset:4px;text-decoration-color:var(--accent,#e9a42a)}.w.sel{background:light-dark(#fff1c9,#3a2f12)}
+#erkl{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);width:min(560px,calc(100% - 24px));z-index:60;background:light-dark(#fffdf8,#18211e);color:inherit;border:1px solid light-dark(#0002,#fff2);border-radius:16px;box-shadow:0 18px 50px -12px #0007;padding:14px 16px 12px;font:15.5px/1.5 Inter,system-ui,sans-serif}
+#erkl b{font:700 19px/1.2 "Playfair Display",Georgia,serif}#erkl .q{display:inline-block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px 8px;border-radius:999px;background:light-dark(#e3ece6,#1c2e2a);margin-left:8px;vertical-align:3px}#erkl p{margin:6px 0 0}#erkl button{position:absolute;top:8px;right:10px;border:0;background:none;font-size:22px;cursor:pointer;color:inherit}
+.tip{font:13px Inter,sans-serif;opacity:.75;margin:4px 0 0}
 .w.on{background:var(--hl);box-shadow:0 0 0 2px var(--hl)}
 .s-on .w,.w.s-on{background:light-dark(#fff4d6,#3a2f12)}
 .lm .w{opacity:.32}.lm .w.ln{opacity:1;background:light-dark(#fff4d6,#3a2f12);box-shadow:0 0 0 2px light-dark(#fff4d6,#3a2f12)}
@@ -84,7 +87,8 @@ footer{background:var(--brand-deep);color:#c9d6cf;font-size:14px;padding:24px ma
   <div class="row" role="group" id="views"><span class="lb" id="tView"></span>
     <button class="b" data-v="scroll"></button><button class="b" data-v="pages"></button><button class="b" id="anim" aria-pressed="true"></button></div>
 </div></div>
-<main class="book" id="book"><div id="flow"></div></main>
+<main class="book" id="book"><p class="tip" id="erklTip"></p><div id="flow"></div></main>
+<div id="erkl" role="dialog" aria-live="polite" hidden></div>
 <div class="pnav" id="pnav"><div class="in">
   <button class="b" id="prev" aria-label="‹">‹</button><span class="num" id="pnum"></span><button class="b" id="next" aria-label="›">›</button>
   <input id="pin" type="number" inputmode="numeric" min="1" aria-label="Seite"><button class="b" id="pgo"></button></div></div>
@@ -137,7 +141,7 @@ function render(){
     });
   });
   h+=`<div class="wz">${esc(u("wz"))}</div>`;
-  $("#flow").innerHTML=h;words=$$("#flow .w");animSet();
+  $("#flow").innerHTML=h;words=$$("#flow .w");animSet();glossarMarken();
   $$("#flow img").forEach(im=>im.addEventListener("load",()=>{if(st.view==="pages")layout()}));
   if(st.idx&&words[st.idx])pos=st.idx;
   setView(false);
@@ -216,6 +220,31 @@ $("#modes").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if
 $("#speeds").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const was=run;st.speed=+b.dataset.s;save();$$("#speeds .sp").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));if(was&&st.mode!=="auto")start();else if(was&&st.view==="pages")start()});
 $("#views").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;if(run)stop();if(pos==null)pos=firstVisible();st.view=b.dataset.v;save();$$("#views [data-v]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));setView(true)});
 $("#go").addEventListener("click",()=>run?stop():start());
+/* ---------- Wörter antippen: Glossar der Autorin, sonst KI-Erklärung (20–40 Wörter) ---------- */
+const GLOSSAR={
+ vaporetto:{de:"Wasserbus in Venedig: Die Linienschiffe verbinden die Inseln der Lagune miteinander und ersetzen dort Bus und Straßenbahn. Das letzte Vaporetto des Abends bringt die Tagesgäste zurück.",en:"Venice’s water bus: these scheduled boats link the islands of the lagoon and take the place of buses and trams. The last vaporetto of the evening takes the day visitors home."},
+ burano:{de:"Kleine Insel in der Lagune von Venedig, bekannt für ihre bunt gestrichenen Fischerhäuser und die Spitzenklöppelei. Mit dem Wasserbus ist man von Venedig in etwa 40 Minuten dort.",en:"A small island in the Venetian lagoon, known for its brightly painted fishermen’s houses and its lace-making. By water bus it takes about 40 minutes from Venice."},
+ klöppelt:{de:"Klöppeln ist eine alte Handarbeit: Mit vielen kleinen Holzspulen, den Klöppeln, werden Fäden verkreuzt und verdreht, bis feine Spitze entsteht – auf Burano eine jahrhundertealte Tradition.",en:"Bobbin lacemaking is an old craft: many small wooden bobbins cross and twist threads until fine lace appears – a centuries-old tradition on Burano."},
+ reetdach:{de:"Dach aus getrocknetem Schilfrohr, das dicht gebündelt verlegt wird. Typisch für alte Häuser an Nord- und Ostsee; es hält Wärme und Regen ab und kann viele Jahrzehnte halten.",en:"A roof made of dried reed laid in dense bundles, typical of old houses on the North Sea and Baltic coasts; it keeps out cold and rain and can last for decades."},
+ fensterläden:{de:"Klappen aus Holz oder Metall außen am Fenster. Man schließt sie gegen Sonne, Sturm oder neugierige Blicke; graue, verblichene Läden zeigen, dass ein Haus lange leer stand.",en:"Wooden or metal shutters outside a window, closed against sun, storms or prying eyes; grey, faded shutters show that a house has stood empty for a long time."},
+ gemeinderaum:{de:"Raum, den eine Gemeinde oder Kirchengemeinde für Treffen zur Verfügung stellt – etwa für Lesekreise, Vereine oder Feiern. Oft schlicht eingerichtet, mit Tischen, Stühlen und einer kleinen Küche.",en:"A room a parish or local council provides for meetings – book clubs, societies or celebrations; usually plainly furnished with tables, chairs and a small kitchen."}};
+const ERK={de:["Glossar","KI-Erklärung","Wird erklärt …","Gerade nicht möglich – bitte später noch einmal.","Tipp: Wörter antippen – gepunktet unterstrichene erklärt die Autorin selbst."],en:["Glossary","AI explanation","Explaining …","Not possible right now – please try again later.","Tip: tap any word – dotted ones are explained by the author."],it:["Glossario","Spiegazione IA","Spiego …","Al momento non è possibile – riprova più tardi.","Suggerimento: tocca una parola – quelle sottolineate a puntini le spiega l’autrice."],fr:["Glossaire","Explication IA","Explication …","Impossible pour le moment – réessayez plus tard.","Astuce : touchez un mot – ceux soulignés en pointillés sont expliqués par l’autrice."],es:["Glosario","Explicación IA","Explicando …","Ahora no es posible; inténtalo más tarde.","Consejo: toca cualquier palabra; las subrayadas con puntos las explica la autora."],da:["Ordliste","AI-forklaring","Forklarer …","Ikke muligt lige nu – prøv igen senere.","Tip: tryk på et ord – prikket understregede forklarer forfatteren selv."],sv:["Ordlista","AI-förklaring","Förklarar …","Inte möjligt just nu – försök igen senare.","Tips: tryck på ett ord – prickigt understrukna förklarar författaren själv."],no:["Ordliste","KI-forklaring","Forklarer …","Ikke mulig akkurat nå – prøv igjen senere.","Tips: trykk på et ord – prikket understrekede forklarer forfatteren selv."]};
+const ek=i=>(ERK[LANG]||ERK.en)[i];
+const norm=w=>String(w).toLowerCase().replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,"");
+function glossarMarken(){$$("#flow .w").forEach(x=>x.classList.toggle("g",!!GLOSSAR[norm(x.textContent)]));const t=$("#erklTip");if(t)t.textContent=ek(4)}
+function satzUm(el){const p=el.parentElement,ws=[...p.querySelectorAll(".w")],i=ws.indexOf(el);let a=i,b=i;while(a>0&&!/[.!?…:]["“”»«]?$/.test(ws[a-1].textContent))a--;while(b<ws.length-1&&!/[.!?…]["“”»«]?$/.test(ws[b].textContent))b++;return ws.slice(a,b+1).map(x=>x.textContent).join(" ")}
+let ERKAPI="",erklN=0;
+async function erklaeren(el){
+  const wort=norm(el.textContent);if(!wort)return;$$("#flow .w.sel").forEach(x=>x.classList.remove("sel"));el.classList.add("sel");
+  const box=$("#erkl"),n=++erklN;box.hidden=false;
+  const zeig=(q,txt)=>{if(n!==erklN)return;box.innerHTML=`<button type="button" aria-label="×" id="erklX">×</button><b>${esc(el.textContent.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu,""))}</b>${q?`<span class="q">${esc(q)}</span>`:""}<p>${esc(txt)}</p>`};
+  const g=GLOSSAR[wort];if(g&&(g[LANG]||g.de)){zeig(ek(0),g[LANG]||g.de);return}
+  zeig("",ek(2));
+  try{if(!ERKAPI){const d=await load("dienste.json",{});ERKAPI=String(d.autoren_api||"").replace(/\/$/,"")}
+    const r=await fetch(ERKAPI+"/erklaeren",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({wort,satz:satzUm(el),sprache:LANG})});const j=await r.json();
+    if(!r.ok||!j.text)throw 0;zeig(ek(1),j.text)}catch(e){zeig("",ek(3))}}
+$("#flow").addEventListener("click",e=>{const w=e.target.closest(".w");if(!w||run)return;e.stopPropagation();erklaeren(w)});
+document.addEventListener("click",e=>{if(e.target.closest("#erklX")||(!e.target.closest("#erkl")&&!e.target.closest("#flow .w"))){const b=$("#erkl");if(b&&!b.hidden){b.hidden=true;$$("#flow .w.sel").forEach(x=>x.classList.remove("sel"))}}});
 $("#anim").addEventListener("click",()=>{st.anim=!st.anim;save();$("#anim").setAttribute("aria-pressed",String(st.anim));animSet()});
 $("#prev").addEventListener("click",()=>userPage(page-1));$("#next").addEventListener("click",()=>userPage(page+1));
 const jump=()=>{const n=parseInt($("#pin").value,10);if(n>=1){userPage(Math.min(pages,n)-1);$("#pin").value=""}};
