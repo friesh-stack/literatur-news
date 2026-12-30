@@ -9,6 +9,9 @@ URL="https://blue-lagune-proxy.friesh.workers.dev"
 NICHT=re.compile(r"^(\.bfv|Abb$|et al\.|<small|Schreibe |Du darfst|Du vervoll|Ergänze kein|WERK:|BISHERIGE|Schon an anderer|Inhalt: ?$|So lauten|Ende des vorigen|, Notiz|– Notiz|, Koordinaten|Foto \{1\}:|Kapitel \{1\}[:: –].*\{3\}$|Seite \{1\}: \{2\}|Kapitel „|Schluss:|\(kein eigener|APA|Harvard|Literarisches Trio|URL$|Deutsch$)")
 # Meldungen des Servers
 EXTRA=["Bitte tragen Sie zuerst Ihre Daten ein.","Tageslimit erreicht – morgen geht es weiter.","Die KI macht gerade eine Pause. Ihre Eingaben sind gespeichert – bitte versuchen Sie es später noch einmal.","Die KI ist gerade nicht erreichbar. Bitte versuchen Sie es später noch einmal.","Die Texte in Hochsprache sind für heute aufgebraucht. Morgen geht es weiter, oder wählen Sie die mittlere Sprache.","Dieses Web-Buch ist nicht (mehr) online.","Web-Buch nicht gefunden.","Sie haben schon 12 Web-Bücher. Bitte löschen Sie zuerst eines.","Der Text ist zu lang.","Das Buch wurde inzwischen auf einem anderen Gerät geändert.","Bitte JPG, PNG oder WebP.","Das Bild ist zu groß (höchstens 2 MB).","Höchstens 80 Bilder je Web-Buch.","Bitte bestätigen Sie, dass Sie die Rechte an Text und Bildern haben.","Das Buch ist noch leer.","Der Text wurde zu lang und brach ab. Bitte weniger Wörter wählen.","Verbindung nicht möglich.","Anfrage zu groß.","dunkler"]
+# feste Kürzel für Literaturangaben
+FEST={"S.":["p.","p.","p.","p.","s.","s.","s."],"o. J.":["n.d.","s.d.","s. d.","s. f.","u.å.","u.å.","u.å."],"o. A.":["Anon.","Anon.","Anon.","Anón.","Anon.","Anon.","Anon."],"und":["and","e","et","y","og","och","og"],"von":["from","da","sur","de","fra","från","fra"],
+"[Beleg fehlt:{1}]":["[Source needed:{1}]","[Fonte mancante:{1}]","[Source manquante :{1}]","[Falta fuente:{1}]","[Kilde mangler:{1}]","[Källa saknas:{1}]","[Kilde mangler:{1}]"],"[Beleg fehlt …]":["[Source needed …]","[Fonte mancante …]","[Source manquante …]","[Falta fuente …]","[Kilde mangler …]","[Källa saknas …]","[Kilde mangler …]"]}
 class P(HTMLParser):
     def __init__(s): super().__init__(convert_charrefs=True);s.t=[];s.aus=0;s.b=False;s.x=""
     def leer(s):
@@ -33,7 +36,7 @@ def schluessel():
             p=P();p.feed(t);K+=[k.split(" | ")[0] for k in p.t]
         K+=[json.loads('"'+m+'"') for m in re.findall(r'\bTR\("((?:[^"\\]|\\.)*)"',t)]
         if f=="ws-sprache.js": K+=json.loads("["+re.search(r"const W=\[(.*?)\]",t)[1]+"]")
-    return [k for k in dict.fromkeys(K+EXTRA) if re.search(r"[A-Za-zÄÖÜäöüß]{2}",re.sub(r"\{\d+\}","",k)) and not NICHT.match(k.strip())]
+    return [k for k in dict.fromkeys(K+EXTRA) if k not in FEST and re.search(r"[A-Za-zÄÖÜäöüß]{2}",re.sub(r"\{\d+\}","",k)) and not NICHT.match(k.strip())]
 def ki(l,teil):
     auf=f"""Übersetze die Oberflächentexte einer Webseite, auf der Hobbyautoren mit KI-Hilfe Bücher schreiben (Roman, Kinderbuch, Reisebericht, Sachbuch, Tagebuch, Web-Buch, Videobuch), aus dem Deutschen ins {SPR[l]}.
 Regeln:
@@ -56,7 +59,7 @@ def ok(k,v):
     ph=lambda s:sorted(re.findall(r"\{\d+\}",s))
     return isinstance(v,str) and v.strip() and ph(k)==ph(v) and ("<" in k or '"' not in v) and sorted(re.findall(r"<[^>]+>",k))==sorted(re.findall(r"<[^>]+>",v))
 def lauf(l,K):
-    f=f"texte/ws-{l}.json";D=json.load(open(f)) if os.path.isfile(f) else {};D={k:v for k,v in D.items() if k in K};aus=[0,0]
+    f=f"texte/ws-{l}.json";D=json.load(open(f)) if os.path.isfile(f) else {};D={k:v for k,v in D.items() if k in K or k in FEST};D.update({k:v[list(SPR).index(l)] for k,v in FEST.items()});aus=[0,0]
     for runde in range(3):
         fehlt=[k for k in K if k not in D]
         if not fehlt: break
