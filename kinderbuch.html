@@ -76,6 +76,7 @@
 <div class="grid3" style="margin-top:0">
 <label class="f">Format<select id="format"><option value="9x16">Hochformat 9:16 (Handy, Reels)</option><option value="16x9">Querformat 16:9</option><option value="1x1">Quadrat 1:1</option></select></label>
 <label class="f">Bewegung<select id="bewegung"><option value="fahrt">Kamerafahrt</option><option value="wackel">Lebendige Linien (Zeichentrick)</option><option value="huepf">Hüpfen</option><option value="ruhig">Ruhig</option></select></label>
+<label class="f">Länge<select id="laenge"><option value="0">Ganzes Buch</option><option value="30">Kurzfassung 30 Sekunden (TikTok, Reels)</option><option value="60">Kurzfassung 60 Sekunden (Shorts)</option></select></label>
 <label class="f">Sekunden pro Seite<input type="number" id="sek" min="2" max="12" step="0.5" value="5"></label>
 </div>
 <div class="acts"><button class="btn gold" id="spiel" type="button">▶ Abspielen</button><button class="btn dark" id="video" type="button">⏺ Als Video speichern</button></div>
@@ -97,7 +98,7 @@ const [S,save]=WK.lager("lz_kinderbuch",{stil:"comic",layout:"buch",blasen:true,
 const STILE=[["sauber",TR("Original, aufgehellt"),TR("Papier wird weiß, Farben kräftiger")],["comic",TR("Comic"),TR("klare schwarze Konturen, flächige Farben")],["pop",TR("Pop-Art"),TR("Comic mit Rasterpunkten")],["aquarell",TR("Aquarell"),TR("weiche Farben, zarte Linien")],["kreide",TR("Buntstift"),TR("körnig, wie mit Stiften gemalt")]];
 $("#stile").innerHTML=STILE.map(([k,n,b])=>`<button type="button" class="stil" data-stil="${k}" aria-pressed="${S.stil===k}"><b>${n}</b><small>${b}</small></button>`).join("");
 $("#stile").addEventListener("click",e=>{const b=e.target.closest("[data-stil]");if(!b)return;S.stil=b.dataset.stil;save();$$(".stil").forEach(x=>x.setAttribute("aria-pressed",x===b));zeigen()});
-WK.binde(S,save,["titel","autor","alter","woerter","figuren","botschaft","idee","blasen","reim","erkennung","layout","format","bewegung","sek"],k=>{if(k==="layout"||k==="blasen")zeigen();if(k==="format")filmGroesse()});
+WK.binde(S,save,["titel","autor","alter","woerter","figuren","botschaft","idee","blasen","reim","erkennung","layout","format","bewegung","sek","laenge"],k=>{if(k==="layout"||k==="blasen")zeigen();if(k==="format")filmGroesse()});
 
 /* ---------- Bildbearbeitung: Papier aufhellen + Stil (alles lokal) ---------- */
 const CACHE=new Map();
@@ -197,7 +198,7 @@ function titelBild(alpha=1){const W=film.width,H=film.height;papier();fx.globalA
   const z=zeilen($("#titel").value||TR("Mein Kinderbuch"),W*.84);z.forEach((l,i)=>fx.fillText(l,W/2,H*.44+(i-(z.length-1)/2)*fs*1.15));fx.font=`500 ${Math.round(W*.04)}px Inter,sans-serif`;fx.fillStyle="#56645f";if($("#autor").value)fx.fillText("von "+$("#autor").value,W/2,H*.44+z.length*fs*.7+W*.06);fx.globalAlpha=1}
 let BILDER=[];
 async function vorbereiten(){BILDER=[];for(const s of SEITEN)BILDER.push(await aufbereiten(s,S.stil))}
-function seiteMalen(i,t,dur){const W=film.width,H=film.height,s=SEITEN[i],c=BILDER[i],hoch=H>W,band=hoch?H*.27:H*.24,bw=W,bh=hoch?H-band:H;papier();if(!c)return;
+function seiteMalen(i,t,dur){const W=film.width,H=film.height,s=KURZ?{...SEITEN[i],text:ersterSatz(SEITEN[i].text)}:SEITEN[i],c=BILDER[i],hoch=H>W,band=hoch?H*.27:H*.24,bw=W,bh=hoch?H-band:H;papier();if(!c)return;
   const mv=$("#bewegung").value,sc0=Math.min(bw/c.width,bh/c.height)*(hoch?.94:1);let sc=sc0,dx=0,dy=0,rot=0;
   if(mv==="fahrt"){const p=t/dur,z=i%2?1.14-.14*p:1+.14*p;sc=sc0*z;dx=(i%2?-1:1)*(p-.5)*W*.04}
   if(mv==="wackel"){const k=Math.floor(t/.13)+i*50;rot=(rnd(k)-.5)*.02;dx=(rnd(k+.3)-.5)*5;dy=(rnd(k+.7)-.5)*5;sc=sc0*(1.02+.01*Math.sin(t*2))}
@@ -215,10 +216,12 @@ function seiteMalen(i,t,dur){const W=film.width,H=film.height,s=SEITEN[i],c=BILD
     fx.fillStyle="#1b1b1b";fx.textAlign="left";fx.textBaseline="top";let rest=n;const y0=(hoch?by:H-boxH-W*.02)+f*.45;z.forEach((l,j)=>{if(rest<=0)return;fx.fillText(l.slice(0,rest),W*.07,y0+j*f*1.3);rest-=l.length+1})}
   fx.font=`600 ${Math.round(W*.026)}px Inter`;fx.fillStyle="#9aa";fx.textAlign="right";fx.textBaseline="top";fx.fillText(String(i+1),W*.96,W*.03)}
 function endeBild(t){papier();const W=film.width,H=film.height;fx.globalAlpha=Math.min(1,t/.4);fx.fillStyle="#17423b";fx.textAlign="center";fx.textBaseline="middle";fx.font=`700 ${Math.round(W*.1)}px "Playfair Display",Georgia,serif`;fx.fillText(TR("Ende"),W/2,H*.46);fx.font=`500 ${Math.round(W*.026)}px Inter`;fx.fillStyle="#8a9590";fx.fillText(TR("Literarisches Trio · Kinderbuch-Werkstatt"),W/2,H*.56);fx.globalAlpha=1}
-let lauf=0;
-function abspielen(){return new Promise(fertig=>{const dur=Math.max(2,Math.min(12,+$("#sek").value||5)),T0=2.5,ges=T0+SEITEN.length*dur+2.2,start=performance.now(),me=++lauf;
+let lauf=0,KURZ=false;
+/* Kurzfassung: gleichmäßig ausgewählte Seiten, je nur der erste Satz */
+const ersterSatz=t=>{const s=(String(t||"").trim().match(/^.*?[.!?…]+["“»]*(?=\s|$)/s)||[t||""])[0],w=s.split(/\s+/);return w.length>16?w.slice(0,15).join(" ")+" …":s};
+function abspielen(){return new Promise(fertig=>{const S0=+$("#laenge").value||0,N=S0?Math.min(SEITEN.length,S0>30?10:5):SEITEN.length,W=Array.from({length:N},(_,i)=>Math.floor(i*SEITEN.length/N)),T0=2.5,dur=S0?Math.min(8,(S0-T0-2.2)/N):Math.max(2,Math.min(12,+$("#sek").value||5)),ges=T0+N*dur+2.2;KURZ=!!S0;const start=performance.now(),me=++lauf;
   const schritt=()=>{if(me!==lauf)return fertig(false);const t=(performance.now()-start)/1000;
-    if(t<T0)titelBild(Math.min(1,t/.5));else if(t<T0+SEITEN.length*dur){const u=t-T0,i=Math.floor(u/dur);seiteMalen(i,u-i*dur,dur)}else if(t<ges)endeBild(t-T0-SEITEN.length*dur);else return fertig(true);
+    if(t<T0)titelBild(Math.min(1,t/.5));else if(t<T0+N*dur){const u=t-T0,i=Math.floor(u/dur);seiteMalen(W[i],u-i*dur,dur)}else if(t<ges)endeBild(t-T0-N*dur);else return fertig(true);
     $("#filmMsg").dataset.t=Math.round(t/ges*100);requestAnimationFrame(schritt)};requestAnimationFrame(schritt)})}
 $("#spiel").addEventListener("click",async()=>{if(!SEITEN.length){$("#filmMsg").textContent=TR("Bitte zuerst Zeichnungen hochladen.");return}$("#filmMsg").textContent=TR("Bilder werden vorbereitet …");await vorbereiten();$("#filmMsg").textContent="";await abspielen()});
 $("#video").addEventListener("click",async()=>{if(!SEITEN.length){$("#filmMsg").textContent=TR("Bitte zuerst Zeichnungen hochladen.");return}

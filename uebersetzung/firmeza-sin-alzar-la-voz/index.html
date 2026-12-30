@@ -24,7 +24,8 @@ footer{margin-top:40px;padding:20px max(5vw,16px);border-top:1px solid var(--lin
 <div class="kopf"><img src="/bilder/firmeza-sin-alzar-la-voz.jpg" alt="Portada del libro Firmeza sin alzar la voz, de Alfredo Schäfer" width="800" height="1205">
 <div><h1>Firmeza sin alzar la voz</h1><p class="sub">Autoestima, posicionamiento y comunicación para el hombre en la empresa moderna</p><p class="por">de Alfredo Schäfer · Fragmento</p><p class="por" style="margin-top:6px">🇩🇪 Original en alemán: <a href="/werk.html?id=alfredo-schafer-klare-kante-leise-starke">Klare Kante, leise Stärke</a></p></div></div>
 <p class="hinweis">🇪🇸 Traducción al español del original alemán – un ejemplo del servicio de traducción del Literarisches Trio. <span lang="de">· Spanische Übersetzung aus dem Deutschen – ein Beispiel für unseren Übersetzungsservice.</span></p>
-<div class="acts"><a class="btn" href="/#uebersetzung">🌍 Traducir mi libro</a></div>
+<div class="acts"><button type="button" class="btn dark" id="voz" hidden>🔊 Escuchar</button><select class="btn" id="vozS" aria-label="Voz" hidden></select><a class="btn" href="/#uebersetzung">🌍 Traducir mi libro</a></div>
+<p class="por" id="vozN" style="font-weight:400" hidden>Voz generada con inteligencia artificial. Toca un párrafo para escuchar desde ahí. <span lang="de">· KI-Stimme. Absatz antippen, um ab dort zu hören.</span></p>
 <p class="lema">«Cómo marcar límites con claridad: decir que no, hacer y recibir críticas y afrontar conversaciones difíciles sin sentir que estás pidiendo un favor».</p>
 <article id="texto">
 <h2 class="kap">Prólogo: Se acabó la espera</h2>
@@ -62,4 +63,20 @@ footer{margin-top:40px;padding:20px max(5vw,16px);border-top:1px solid var(--lin
 </main>
 <footer>© Alfredo Schäfer. Fragmento publicado con permiso del autor. · Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></footer>
 
+<style>[hidden]{display:none!important}.vw.an{background:#ffd873;color:#14201d;border-radius:4px;box-shadow:0 0 0 2px #ffd873}#vozB{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;box-shadow:0 8px 28px #0006}</style>
+<button type="button" class="btn dark" id="vozB" hidden>❚❚ Pausa</button>
+<script>
+/* Eingelesenes Buch abspielen; das gesprochene Wort wird nach Wortlänge und Pausen geschätzt markiert */
+(async()=>{let J;try{const r=await fetch("voz/voz.json",{cache:"no-cache"});if(!r.ok)return;J=await r.json()}catch(e){return}
+const $=i=>document.getElementById(i),P=[...document.querySelectorAll("#texto h2,#texto h3,#texto p,#texto li")],NAM={cedar:"Voz masculina",marin:"Voz femenina"},V=Object.keys(J.stimmen).filter(k=>J.stimmen[k].length===P.length);if(!V.length)return;
+const W=P.map(p=>{const w=p.textContent.split(/\s+/).filter(Boolean);p.textContent="";const s=w.map((x,i)=>{const e=document.createElement("span");e.className="vw";e.textContent=x;p.append(e,i<w.length-1?" ":"");return e});let c=0;const g=w.map(x=>c+=2+x.length+(/[,;:]$/.test(x)?3:/[.!?…»]$/.test(x)?7:0));p.style.cursor="pointer";return{s,g:g.map(x=>x/c)}});
+const A=new Audio(),N=new Audio();N.preload="auto";let k=0,wort=null,raf=0;$("vozS").innerHTML=V.map(v=>`<option value="${v}">${NAM[v]||v}</option>`).join("");$("voz").hidden=$("vozN").hidden=false;$("vozS").hidden=V.length<2;
+const src=i=>"voz/"+J.stimmen[$("vozS").value][i].d,mark=e=>{if(e===wort)return;wort&&wort.classList.remove("an");wort=e;if(e){e.classList.add("an");const r=e.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-110)e.scrollIntoView({block:"center",behavior:"smooth"})}};
+const knopf=()=>{const l=!A.paused;$("voz").textContent=l?"❚❚ Pausa":k||A.currentTime?"▶ Continuar":"🔊 Escuchar";$("vozB").textContent=l?"❚❚ Pausa":"▶ Continuar";$("vozB").hidden=!l&&!wort};
+const lauf=()=>{if(A.paused)return;const d=A.duration;if(d){const p=Math.max(0,(A.currentTime-.12)/(d-.3)),i=W[k].g.findIndex(x=>p<x);mark(W[k].s[i<0?W[k].s.length-1:i])}raf=requestAnimationFrame(lauf)};
+const ab=i=>{k=i;A.src=src(k);A.play().catch(()=>{});if(k+1<P.length)N.src=src(k+1)};
+A.onplay=()=>{knopf();cancelAnimationFrame(raf);lauf()};A.onpause=knopf;A.onended=()=>{if(k+1<P.length)setTimeout(()=>ab(k+1),/^H/.test(P[k].tagName)?600:350);else{k=0;mark(null);A.removeAttribute("src");knopf()}};
+$("voz").onclick=$("vozB").onclick=()=>{if(!A.paused)A.pause();else if(A.getAttribute("src")&&!A.ended)A.play();else ab(k)};$("vozS").onchange=()=>{const l=!A.paused;A.pause();A.removeAttribute("src");if(l)ab(k)};
+P.forEach((p,i)=>p.addEventListener("click",()=>{if(!getSelection().toString())ab(i)}))})();
+</script>
 </body></html>

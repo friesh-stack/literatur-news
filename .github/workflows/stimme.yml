@@ -1,0 +1,26 @@
+name: Buch einlesen (OpenAI-Stimme)
+# Liest das spanische Buch einmalig mit einer OpenAI-Live-Stimme ein. Benötigt das Repository-Secret OPENAI_KEY.
+on:
+  workflow_dispatch:
+    inputs:
+      stimmen: { description: "Stimmen, mit Komma getrennt", default: "cedar,marin" }
+permissions: { contents: write }
+concurrency: stimme
+jobs:
+  einlesen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          (which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)) >/dev/null
+          pip install -q "websockets>=14"
+      - env:
+          OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
+          STIMMEN: ${{ inputs.stimmen }}
+        run: python3 scripts/stimme.py uebersetzung/firmeza-sin-alzar-la-voz es "$STIMMEN"
+      - run: |
+          git config user.name "friesh-stack"; git config user.email "friesh-stack@users.noreply.github.com"
+          git add uebersetzung; git diff --cached --quiet && exit 0
+          git commit -qm "Spanisches Buch: eingelesen"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1

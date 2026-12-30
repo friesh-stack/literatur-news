@@ -177,9 +177,9 @@ async function htmlBuch(){const T=buchTitel(),A=$("#autor").value.trim();let h="
 const da=()=>{if(volle().length)return true;$("#exMsg").textContent=TR("Bitte zuerst ein Rezept erstellen.");return false};
 $("#exWeb").addEventListener("click",async()=>{if(da())WK.laden("kochbuch.html",BF.web(await htmlBuch()))});
 $("#exPrint").addEventListener("click",()=>{if(da())WK.drucken(htmlBuch)});
-const BF_OPT={ziel:"#videobuch",name:"kochbuch-video",bilder:TR("Ihre Fotos mit Kamerafahrt"),buch:async leicht=>{const t=[];if($("#vorwort").value.trim())t.push({titel:TR("Vorwort"),text:$("#vorwort").value,bilder:[]});
+const BF_OPT={ziel:"#videobuch",name:"kochbuch-video",bilder:TR("Ihre Fotos mit Kamerafahrt"),buch:async leicht=>{const t=[];if($("#vorwort").value.trim())t.push({titel:TR("Vorwort"),text:$("#vorwort").value,bilder:[],nichtKurz:true});
   for(const r of volle()){const z=zutaten(r),s=zeilen(r.schritte);t.push({titel:r.titel,text:[r.kurz,TR("Zutaten")+": "+z.map(x=>x.gr?x.gr+":":x.z).join(", ")+".",...s].filter(Boolean).map(x=>/[.!?…:]$/.test(x)?x:x+".").join(" "),web:[r.kurz,eckdaten(r),"### "+TR("Zutaten"),z.map(x=>x.gr?x.gr+":":"• "+x.z).join("\n"),"### "+TR("Zubereitung"),...s.map((x,i)=>i+1+". "+x),r.tipp?TR("Tipp")+": "+r.tipp:""].filter(Boolean).join("\n\n"),bilder:r.foto?[{src:leicht?"":await dataUrl(r.foto.blob),unter:r.titel}]:[]})}
-  return{titel:buchTitel(),autor:$("#autor").value.trim(),teile:t}}};
+  return{titel:buchTitel(),autor:$("#autor").value.trim(),kurzTitel:true,teile:t}}};
 const FEHLT=()=>zeilen($("#fehlt").value).slice(0,40);
 Kauf.init({art:"kochbuch",name:TR("Kochbuch"),knopf:TR("Kochbuch fertigstellen"),titel:()=>$("#titel").value.trim(),stufe:()=>"klein",pruefe:()=>FEHLT().length||volle().length?"":TR("Bitte erst ein Rezept erstellen oder oben Gerichte eintragen, die noch fehlen."),
  umfang:()=>{const n=FEHLT().length,v=$("#vorwort").value.trim()?0:1;return{schritte:n+v,worte:n*350+v*150}},
