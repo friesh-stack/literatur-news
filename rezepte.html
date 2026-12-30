@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rezepte erstellen und eigenes Kochbuch gestalten | Literarisches Trio</title>
+<meta name="description" content="Rezepte aus den Zutaten, die Sie im Haus haben, nach Ihrer Idee oder vom alten Familienzettel. Mit Mengenrechner, Einkaufsliste, Kochmodus und eigenem Kochbuch als Web-Buch, Video oder Druck.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css">
+<style>
+.wege{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:10px;margin-top:12px}
+.weg{border:2px solid var(--line);border-radius:14px;background:var(--bg);color:inherit;padding:12px;text-align:left;cursor:pointer;font:inherit}.weg b{display:block}.weg small{color:var(--muted);font-size:14px}.weg[aria-pressed="true"]{border-color:var(--accent);box-shadow:0 0 0 3px #e9a42a33}
+.rz{border:1px solid var(--line);border-radius:16px;background:var(--bg);margin-top:14px;overflow:hidden}
+.rz>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:72px minmax(0,1fr);gap:12px;align-items:center;padding:10px}.rz>summary::-webkit-details-marker{display:none}
+.rz .bi{width:72px;height:72px;border-radius:12px;object-fit:cover;background:var(--paper);display:grid;place-items:center;font-size:30px}
+.rz>summary b{font:700 19px/1.2 "Playfair Display",Georgia,serif;display:block}.rz .in{padding:0 14px 16px;display:grid;gap:12px}
+.zwei{display:grid;gap:14px}@media(min-width:800px){.zwei{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}}
+.por{display:flex;gap:8px;align-items:center;font-weight:600}.por button{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit;font:700 20px Inter;cursor:pointer}
+.zl{list-style:none;margin:8px 0 0;padding:0}.zl li{padding:6px 0;border-bottom:1px solid var(--line)}.zl li.gr{font-weight:700;border:0;padding-top:12px}
+ol.sl{margin:8px 0 0;padding-left:26px}ol.sl li{margin-bottom:10px}
+.ideen{display:grid;gap:8px;margin-top:10px}.ideen button{text-align:left;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:inherit;padding:10px 12px;font:inherit;cursor:pointer}.ideen b{display:block}
+#koch{position:fixed;inset:0;z-index:80;background:var(--bg);display:grid;grid-template-rows:auto 1fr auto;padding:max(14px,env(safe-area-inset-top)) max(16px,4vw) max(16px,env(safe-area-inset-bottom))}#koch[hidden]{display:none}
+#koch .mitte{overflow:auto;display:grid;align-content:center;gap:16px}#koch .gross{font:500 clamp(24px,5.4vw,42px)/1.4 Georgia,serif;margin:0}#koch .uhr{font:700 40px Inter;font-variant-numeric:tabular-nums}
+</style></head><body>
+<div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/#buchwerkstatt">✍️ Buch-Werkstatt</a></div>
+<nav class="wknav" id="wkNav" aria-label="Werkstätten"></nav>
+<section class="hero"><div class="wrap"><p class="kick">Rezepte</p><h1>Rezepte erstellen und zum eigenen Kochbuch machen</h1>
+<p>Sagen Sie, was im Kühlschrank liegt oder worauf Sie Appetit haben. Oder fotografieren Sie Omas handgeschriebenen Rezeptzettel. Sie bekommen ein fertiges Rezept mit Mengen, Schritten und Zeiten, und aus allen Rezepten zusammen wird Ihr Kochbuch.</p></div></section>
+
+<section class="band"><div class="wrap">
+<h2>1 · Neues Rezept</h2>
+<div class="wege" id="wege"></div>
+<label class="f" style="margin-top:14px" id="wasL"><span id="wasT">Welche Zutaten haben Sie im Haus?</span><textarea id="was" rows="3" maxlength="1500"></textarea></label>
+<div id="zettel" hidden><div class="drop"><label class="btn gold"><input type="file" id="zUp" accept="image/*" multiple hidden>📷 Rezeptzettel fotografieren oder auswählen</label><p class="small muted" style="margin:10px 0 0">Bis zu 3 Bilder für ein Rezept. Zum Lesen werden sie verkleinert an die KI geschickt, gespeichert werden sie dort nicht von uns.</p><p class="msg" id="zMsg" role="status"></p></div></div>
+<div class="grid3">
+<label class="f">Personen<input type="number" id="pers" min="1" max="20" value="4"></label>
+<label class="f">Art<select id="art"><option value="">egal</option><option>Hauptgericht</option><option>Vorspeise</option><option>Suppe oder Eintopf</option><option>Salat</option><option>Beilage</option><option>Dessert</option><option>Kuchen und Gebäck</option><option>Brot</option><option>Frühstück</option><option>Snack</option><option>Getränk</option></select></label>
+<label class="f">Zeit<select id="zeit"><option value="">egal</option><option>höchstens 20 Minuten</option><option>höchstens 40 Minuten</option><option>höchstens 60 Minuten</option></select></label>
+<label class="f">Ernährung<select id="diaet"><option value="">alles</option><option>vegetarisch</option><option>vegan</option><option>ohne Schweinefleisch</option><option>glutenfrei</option><option>laktosefrei</option></select></label>
+<label class="f">Küche <small>freiwillig</small><input id="kueche" maxlength="80" placeholder="z. B. norddeutsch, italienisch"></label>
+<label class="f">Nicht verwenden <small>freiwillig</small><input id="ohne" maxlength="200" placeholder="z. B. Nüsse, Koriander"></label>
+</div>
+<div id="kiSperre"></div>
+<div class="acts"><button class="btn gold" id="mach" type="button">🍳 Rezept erstellen</button><button class="btn" id="vor" type="button">💡 Erst 4 Ideen zeigen</button><button class="btn" id="selbst" type="button">✏️ Selbst schreiben</button></div>
+<p class="msg" id="kiMsg" role="status"></p><div class="ideen" id="ideen"></div>
+</div></section>
+
+<section class="band alt" id="meine"><div class="wrap">
+<h2>2 · Meine Rezepte</h2>
+<p class="muted" style="margin:0">Tippen Sie ein Rezept an zum Lesen, Kochen und Ändern. Alles bleibt auf diesem Gerät gespeichert.</p>
+<div id="liste"></div>
+<p class="hinweis">Die KI hat das Rezept nicht gekocht. Prüfen Sie Mengen, Garzeiten und vor allem Zutaten bei Allergien selbst, auch auf den Packungen. Geflügel und Hackfleisch immer ganz durchgaren.</p>
+</div></section>
+
+<section class="band" id="einkauf"><div class="wrap">
+<h2>🛒 Einkaufsliste</h2>
+<p class="muted" style="margin:0">Setzen Sie bei Ihren Rezepten das Häkchen „Auf die Einkaufsliste“. Gleiche Zutaten werden zusammengezählt.</p>
+<ul class="zl" id="el"></ul>
+<div class="acts"><a class="btn gold" id="wa" target="_blank" rel="noopener">Per WhatsApp senden</a><button class="btn" id="kop" type="button">Kopieren</button></div><p class="msg" id="elMsg" role="status"></p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>3 · Ihr Kochbuch</h2>
+<div class="grid3"><label class="f">Titel<input id="titel" maxlength="120" placeholder="z. B. Omas Küche in Lurup"></label><label class="f">Von<input id="autor" maxlength="80" placeholder="Ihr Name"></label></div>
+<label class="f" style="margin-top:14px">Vorwort <small>freiwillig</small><textarea id="vorwort" rows="4" placeholder="Wer hat so gekocht? Zu welchen Festen gab es das?"></textarea></label>
+<label class="f" style="margin-top:14px">Diese Rezepte fehlen noch <small>Ein Gericht je Zeile. Mit „Kochbuch fertigstellen“ schreibt die KI sie nacheinander.</small><textarea id="fehlt" rows="4" placeholder="Labskaus&#10;Rote Grütze&#10;Franzbrötchen"></textarea></label>
+<div class="acts"><button class="btn dark" id="exWeb" type="button">📖 Als Web-Buch (HTML)</button><button class="btn" id="exPrint" type="button">🖨 Drucken / PDF</button></div>
+<p class="msg" id="exMsg" role="status"></p>
+</div></section>
+
+<section class="band" id="fertig"><div class="wrap">
+<h2>📘 Kochbuch fertigstellen</h2>
+<div id="fertigBox"></div>
+</div></section>
+
+<section class="band alt" id="video"><div class="wrap"><h2>🎬 Videobuch</h2><div id="videobuch"></div></div></section>
+<div id="koch" role="dialog" aria-modal="true" aria-label="Kochmodus" hidden></div>
+<footer><div class="wrap">Literarisches Trio · <a href="/widerruf.html">Vertrag widerrufen</a> · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a> · Rezepte und Fotos liegen nur in Ihrem Browser.</div></footer>
+
+<script src="/ws-sprache.js"></script><script>WSL.statisch()</script>
+<script src="/mitglied.js"></script>
+<script src="/werkstatt.js"></script>
+<script src="/buchform.js"></script>
+<script src="/buchkauf.js"></script>
+<script>
+const {$,$$,esc}=WK,db=WK.idb("lz_rezepte","rezepte"),[S,save]=WK.lager("lz_rezepte",{weg:"haus"});
+let R=[],ZETTEL=[],OFFEN="";
+const zeilen=t=>String(t||"").split("\n").map(s=>s.trim()).filter(Boolean);
+const WEGE=[["haus","🧺",TR("Aus dem, was da ist"),TR("Zutaten nennen, Rezept bekommen")],["idee","💭",TR("Nach Ihrer Idee"),TR("Gericht, Anlass oder Appetit beschreiben")],["zettel","📜",TR("Vom Rezeptzettel"),TR("Handschrift fotografieren, die KI schreibt sie ab")]];
+function weg(){$("#wege").innerHTML=WEGE.map(([k,i,n,b])=>`<button type="button" class="weg" data-weg="${k}" aria-pressed="${S.weg===k}"><b>${i} ${n}</b><small>${b}</small></button>`).join("");const z=S.weg==="zettel";$("#zettel").hidden=!z;$("#vor").hidden=z;
+  $("#wasT").textContent=z?TR("Hinweise zum Zettel (freiwillig)"):S.weg==="idee"?TR("Worauf haben Sie Appetit?"):TR("Welche Zutaten haben Sie im Haus?");
+  $("#was").placeholder=z?TR("z. B. von Oma Frieda, die Menge Mehl ist verwischt"):S.weg==="idee"?TR("z. B. Etwas Warmes mit Fisch für einen Sonntag mit Gästen"):TR("z. B. Kartoffeln, 3 Eier, halber Blumenkohl, Reste vom Schinken")}
+$("#wege").addEventListener("click",e=>{const b=e.target.closest("[data-weg]");if(b){S.weg=b.dataset.weg;save();weg()}});weg();
+WK.binde(S,save,["was","pers","art","zeit","diaet","kueche","ohne","titel","autor","vorwort","fehlt"]);
+$("#zUp").addEventListener("change",async e=>{ZETTEL=[...e.target.files].filter(f=>f.type.startsWith("image/")).slice(0,3).map(f=>({id:WK.id(),blob:f}));e.target.value="";$("#zMsg").textContent=ZETTEL.length?TR("Bilder ausgewählt: {1}. Jetzt auf „Rezept erstellen“ tippen.",[ZETTEL.length]):""});
+
+/* ---------- Mengen: Zahl am Zeilenanfang erkennen, umrechnen, zusammenzählen ---------- */
+const BR={"½":.5,"¼":.25,"¾":.75,"⅓":1/3,"⅔":2/3,"⅛":.125},NUM="(?:\\d+\\s*[½¼¾⅓⅔⅛]|\\d+\\s+\\d+/\\d+|\\d+/\\d+|\\d+(?:[.,]\\d+)?|[½¼¾⅓⅔⅛])",RE=new RegExp("^("+NUM+")(?:\\s*[-–]\\s*("+NUM+"))?\\s*(.*)$");
+const wert=s=>{s=String(s).trim();let m=s.match(/^(\d+)?\s*([½¼¾⅓⅔⅛])$/);if(m)return(+m[1]||0)+BR[m[2]];m=s.match(/^(?:(\d+)\s+)?(\d+)\/(\d+)$/);if(m)return(+m[1]||0)+m[2]/m[3];return parseFloat(s.replace(",","."))};
+const rund=n=>n>=100?Math.round(n/5)*5:n>=20?Math.round(n):n>=5?Math.round(n*2)/2:Math.round(n*4)/4||Math.round(n*100)/100;
+const zahl=n=>{const g=Math.floor(n+.001),r=n-g,b={.25:"¼",.5:"½",.75:"¾"}[Math.round(r*100)/100];return b?(g||"")+b:n.toLocaleString(WSL.loc,{maximumFractionDigits:2})};
+function menge(z,f){const m=z.match(RE);if(!m||f===1)return z;const q=n=>EI.test(m[3])?Math.max(1,Math.round(n*f)):rund(n*f),a=q(wert(m[1])),b=m[2]?q(wert(m[2])):a;return zahl(a)+(b>a?"–"+zahl(b):"")+" "+m[3]}
+/* Eier gibt es nur ganz */
+const EI=/^(?:\S+\s)?(?:ei|eier|eggs?|uov[oa]|(?:œ|oe)ufs?|huevos?|æg|ägg|egg)(?=\s|,|\(|$)/i;
+const faktor=r=>(r.jetzt||r.portionen||1)/(r.portionen||1);
+const zutaten=r=>zeilen(r.zutaten).map(z=>/:$/.test(z)?{gr:z.slice(0,-1)}:{z:menge(z,faktor(r))});
+function einkauf(){const M=new Map();for(const r of R.filter(r=>r.kauf))for(const x of zutaten(r)){if(!x.z)continue;const m=x.z.match(RE);const k=(m?m[3]:x.z).toLowerCase().trim(),o=M.get(k)||{n:0,t:m?m[3]:x.z,z:false};if(m){o.n+=wert(m[2]||m[1]);o.z=true}M.set(k,o)}return[...M.values()].map(o=>o.z?zahl(Math.round(o.n*100)/100)+" "+o.t:o.t)}
+function zeigeEinkauf(){const l=einkauf();$("#el").innerHTML=l.length?l.map(z=>`<li><label class="ck"><input type="checkbox"><span>${esc(z)}</span></label></li>`).join(""):`<li class="muted">${TR("Noch nichts auf der Liste.")}</li>`;$("#wa").href="https://wa.me/?text="+encodeURIComponent(TR("Einkaufsliste")+"\n"+l.map(z=>"• "+z).join("\n"));$("#wa").hidden=$("#kop").hidden=!l.length}
+$("#kop").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(einkauf().join("\n"));$("#elMsg").textContent=TR("Kopiert.")}catch(e){$("#elMsg").textContent=TR("Kopieren ist hier nicht möglich.")}});
+
+/* ---------- Liste ---------- */
+const eckdaten=r=>[r.portionen?TR("{1} Portionen",[zahl(r.jetzt||r.portionen)]):"",r.vorb?TR("Vorbereitung {1} Min.",[r.vorb]):"",r.gar?TR("Garen {1} Min.",[r.gar]):"",r.schwer||""].filter(Boolean).join(" · ");
+const bildVon=r=>r.foto?WK.url(r.foto):"";
+function lesen(r){return`<div class="zwei"><div><div class="por"><button type="button" data-a="min" aria-label="${TR("weniger Portionen")}">−</button><span>${TR("{1} Portionen",[zahl(r.jetzt||r.portionen)])}</span><button type="button" data-a="plus" aria-label="${TR("mehr Portionen")}">+</button></div><ul class="zl">${zutaten(r).map(x=>x.gr?`<li class="gr">${esc(x.gr)}</li>`:`<li>${esc(x.z)}</li>`).join("")}</ul></div><div>${r.kurz?`<p style="margin:0;font:17px/1.6 Georgia,serif">${esc(r.kurz)}</p>`:""}<ol class="sl">${zeilen(r.schritte).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${r.tipp?`<p class="hinweis"><b>${TR("Tipp")}:</b> ${esc(r.tipp)}</p>`:""}${r.allergene?`<p class="small muted">${TR("Enthält vermutlich: {1}. Bitte selbst prüfen.",[esc(r.allergene)])}</p>`:""}</div></div>`}
+async function zeigen(){R=(await db.alle()).sort((a,b)=>(a.ord??0)-(b.ord??0)||a.id.localeCompare(b.id));
+  $("#liste").innerHTML=R.length?R.map((r,i)=>`<details class="rz" data-id="${r.id}"${r.id===OFFEN?" open":""}><summary>${r.foto?`<img class="bi" src="${bildVon(r)}" alt="">`:`<span class="bi" aria-hidden="true">🍽</span>`}<span><b>${esc(r.titel||TR("Ohne Titel"))}</b><span class="small muted">${esc(eckdaten(r))}</span></span></summary><div class="in">
+   <div class="row"><button class="btn gold" type="button" data-a="koch">👩‍🍳 ${TR("Kochen")}</button><label class="btn"><input type="file" accept="image/*" hidden data-foto>📷 ${TR("Foto")}</label><button class="mini" type="button" data-a="hoch"${i?"":" disabled"} aria-label="${TR("nach vorn")}">↑</button><button class="mini" type="button" data-a="runter"${i<R.length-1?"":" disabled"} aria-label="${TR("nach hinten")}">↓</button></div>
+   <label class="ck"><input type="checkbox" data-kauf${r.kauf?" checked":""}><span>${TR("Auf die Einkaufsliste")}</span></label>
+   <div data-lesen>${lesen(r)}</div>
+   <div class="row"><input data-wunsch maxlength="300" placeholder="${TR("Ändern, z. B. ohne Sahne, für den Backofen, schneller")}" style="flex:1 1 220px"><button class="btn" type="button" data-a="wunsch">✨ ${TR("Anpassen")}</button></div>
+   <details class="mehr"${r.neu?" open":""}><summary>✏️ ${TR("Selbst bearbeiten")}</summary><div style="display:grid;gap:10px;margin-top:10px">
+    <label class="f">${TR("Name")}<input data-f="titel" value="${esc(r.titel)}"></label><label class="f">${TR("Kurze Geschichte oder Beschreibung")}<textarea data-f="kurz" rows="2">${esc(r.kurz)}</textarea></label>
+    <div class="grid3" style="margin:0"><label class="f">${TR("Portionen")}<input type="number" min="1" max="50" data-f="portionen" value="${r.portionen||4}"></label><label class="f">${TR("Vorbereitung (Min.)")}<input type="number" min="0" data-f="vorb" value="${r.vorb||""}"></label><label class="f">${TR("Garen (Min.)")}<input type="number" min="0" data-f="gar" value="${r.gar||""}"></label></div>
+    <label class="f">${TR("Zutaten")} <small>${TR("Eine je Zeile, Menge zuerst. Eine Zeile mit Doppelpunkt am Ende wird zur Zwischenüberschrift.")}</small><textarea data-f="zutaten" rows="7">${esc(r.zutaten)}</textarea></label>
+    <label class="f">${TR("Schritte")} <small>${TR("Einer je Zeile.")}</small><textarea data-f="schritte" rows="7">${esc(r.schritte)}</textarea></label><label class="f">${TR("Tipp")}<input data-f="tipp" value="${esc(r.tipp)}"></label>
+    <div><button class="mini warn" type="button" data-a="weg">${TR("Rezept löschen")}</button></div></div></details>
+   <p class="msg" role="status" data-m></p></div></details>`).join(""):`<p class="muted">${TR("Noch keine Rezepte. Erstellen Sie oben Ihr erstes.")}</p>`;zeigeEinkauf()}
+const zu=e=>{const el=e.target.closest(".rz");return el&&{el,r:R.find(r=>r.id===el.dataset.id)}};
+$("#liste").addEventListener("toggle",e=>{if(e.target.classList.contains("rz"))OFFEN=e.target.open?e.target.dataset.id:OFFEN===e.target.dataset.id?"":OFFEN},true);
+$("#liste").addEventListener("input",e=>{const f=e.target.dataset.f;if(!f)return;const {el,r}=zu(e);r[f]=["portionen","vorb","gar"].includes(f)?Math.max(0,+e.target.value||0):e.target.value;if(f==="portionen"){r.portionen=r.portionen||1;r.jetzt=0}db.put(r);el.querySelector("[data-lesen]").innerHTML=lesen(r);el.querySelector("summary b").textContent=r.titel||TR("Ohne Titel");el.querySelector("summary .small").textContent=eckdaten(r);if(r.kauf)zeigeEinkauf()});
+$("#liste").addEventListener("change",async e=>{const x=zu(e);if(!x)return;if(e.target.dataset.kauf!==undefined){x.r.kauf=e.target.checked;await db.put(x.r);zeigeEinkauf()}
+  if(e.target.dataset.foto!==undefined&&e.target.files[0]){const c=await WK.leinwand({id:WK.id(),blob:e.target.files[0]},1400);if(!c){x.el.querySelector("[data-m]").textContent=TR("Dieses Bild kann der Browser nicht öffnen.");return}const bl=await new Promise(o=>c.toBlob(o,"image/jpeg",.86));x.r.foto={id:WK.id(),blob:bl};await db.put(x.r);OFFEN=x.r.id;zeigen()}});
+$("#liste").addEventListener("click",async e=>{const b=e.target.closest("[data-a]");if(!b)return;const {el,r}=zu(e),a=b.dataset.a;
+  if(a==="min"||a==="plus"){r.jetzt=Math.max(1,Math.min(50,(r.jetzt||r.portionen)+(a==="plus"?1:-1)));await db.put(r);el.querySelector("[data-lesen]").innerHTML=lesen(r);el.querySelector("summary .small").textContent=eckdaten(r);if(r.kauf)zeigeEinkauf();return}
+  if(a==="hoch"||a==="runter"){const i=R.indexOf(r),j=i+(a==="hoch"?-1:1);if(!R[j])return;[R[i],R[j]]=[R[j],R[i]];for(let k=0;k<R.length;k++){R[k].ord=k;await db.put(R[k])}OFFEN=r.id;zeigen();return}
+  if(a==="weg"){if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent=TR("Wirklich?");return}await db.del(r.id);zeigen();return}
+  if(a==="koch"){kochen(r);return}
+  if(a==="wunsch"){const w=el.querySelector("[data-wunsch]").value.trim(),m=el.querySelector("[data-m]");if(!w){m.textContent=TR("Bitte schreiben Sie kurz, was anders werden soll.");return}b.disabled=true;m.textContent=TR("Das Rezept wird angepasst …");
+    try{const n=await frage([{type:"text",text:`Hier ist ein Rezept:\n${alsText(r)}\n\nÄndere es nach diesem Wunsch: ${w}\nLass alles andere möglichst unverändert, passe aber Mengen, Zeiten und Schritte an, wo der Wunsch es nötig macht.\n${REGELN}`}]);Object.assign(r,n,{jetzt:0});await db.put(r);OFFEN=r.id;await zeigen()}catch(x){m.textContent=x.message;b.disabled=false}}});
+
+/* ---------- KI ---------- */
+const REGELN=`Regeln: Schreibe auf Deutsch, in eigenen Worten, und übernimm keinen Text aus Kochbüchern oder Webseiten. Mengen realistisch und metrisch (g, ml, EL, TL, Stück). Jede Zutat kommt in den Schritten vor und umgekehrt. Schritte kurz und klar, mit Hitze, Garzeit in Minuten und woran man erkennt, dass es fertig ist. Lebensmittelsicherheit: Geflügel, Hackfleisch und Bohnen ganz durchgaren, rohe Eier und rohen Fisch benennen, keine selbst gesammelten Pilze oder Wildpflanzen als sicher darstellen, beim Einkochen nur sichere Verfahren. Keine Gesundheits- oder Heilversprechen. Zutaten, die nicht verwendet werden sollen, dürfen auch nicht versteckt vorkommen (z. B. in Fertigprodukten).
+Antworte nur mit JSON: {"titel":"…","kurz":"ein bis zwei einladende Sätze ohne Übertreibung","portionen":4,"vorb":15,"gar":30,"schwer":"leicht","zutaten":["250 g Mehl","1 Prise Salz"],"schritte":["…"],"tipp":"…","allergene":"Gluten, Ei"}
+Bei mehreren Bestandteilen darf in "zutaten" eine Zeile wie "Für die Soße:" als Zwischenüberschrift stehen. "allergene" nennt die kennzeichnungspflichtigen Allergene, die üblicherweise enthalten sind. Ergibt der Wunsch kein essbares, sicheres Gericht, antworte stattdessen mit {"hinweis":"kurze freundliche Begründung"}.`;
+const alsText=r=>`${r.titel}\n${r.kurz||""}\nPortionen: ${r.portionen}\nZutaten:\n${r.zutaten}\nSchritte:\n${r.schritte}\nTipp: ${r.tipp||""}`;
+const liste=x=>(Array.isArray(x)?x:zeilen(x)).map(z=>String(z).replace(/\s*\n\s*/g," ").trim()).filter(Boolean).join("\n");
+async function frage(inhalt){const j=WK.json(await WK.ki({max_tokens:3500,messages:[{role:"user",content:inhalt}]}));if(j.hinweis&&!j.zutaten)throw new Error(String(j.hinweis));const z=liste(j.zutaten),s=liste(j.schritte);if(!j.titel||!z||!s)throw new Error(TR("Antwort unvollständig"));
+  return{titel:String(j.titel).slice(0,140),kurz:String(j.kurz||""),portionen:Math.max(1,Math.min(50,Math.round(+j.portionen)||4)),vorb:Math.max(0,Math.round(+j.vorb)||0),gar:Math.max(0,Math.round(+j.gar)||0),schwer:String(j.schwer||"").slice(0,30),zutaten:z,schritte:s,tipp:String(j.tipp||""),allergene:Array.isArray(j.allergene)?j.allergene.join(", "):String(j.allergene||"")}}
+const rahmen=()=>`Personen: ${$("#pers").value||4}\n${[["Art","art"],["Zeit","zeit"],["Ernährung","diaet"],["Küche","kueche"],["Auf keinen Fall verwenden","ohne"]].map(([n,k])=>$("#"+k).value?`${n}: ${$("#"+k).value}`:"").filter(Boolean).join("\n")}`;
+const wunsch=g=>g?`Schreibe ein gut gelingendes Rezept für: ${g}`:S.weg==="idee"?`Schreibe ein gut gelingendes Rezept zu diesem Wunsch: ${$("#was").value.trim()}`:`Schreibe ein gut gelingendes Rezept aus diesen vorhandenen Zutaten: ${$("#was").value.trim()}\nEs müssen nicht alle verwendet werden. Übliche Vorräte (Salz, Pfeffer, Öl, Mehl, Zucker, Gewürze) sind da. Muss etwas eingekauft werden, dann höchstens zwei einfache Zutaten; nenne sie im Tipp.`;
+async function anlegen(n){const r={id:WK.id(),ord:R.length?Math.max(...R.map(x=>x.ord||0))+1:0,...n};await db.put(r);OFFEN=r.id;await zeigen();return r}
+async function erstelle(gericht){const m=$("#kiMsg"),z=S.weg==="zettel"&&!gericht;if(z&&!ZETTEL.length){m.textContent=TR("Bitte zuerst den Rezeptzettel fotografieren oder auswählen.");return false}if(!z&&!gericht&&!$("#was").value.trim()){m.textContent=TR("Bitte schreiben Sie oben kurz, was Sie haben oder möchten.");$("#was").focus();return false}
+  const b=$$("#mach,#vor");b.forEach(x=>x.disabled=true);m.textContent=z?TR("Die Handschrift wird gelesen …"):TR("Das Rezept wird geschrieben …");let ok=false;
+  try{let inhalt;if(z){inhalt=[{type:"text",text:`Auf den Bildern steht ein privates, meist handgeschriebenes Rezept. Schreibe es sauber ab und ordne es: Mengen, Zutaten und Reihenfolge genau wie auf dem Zettel, alte Maße zusätzlich in heutigen Angaben. Erfinde nichts dazu. Ist etwas unleserlich oder fehlt eine Menge, eine Temperatur oder eine Zeit, setze einen üblichen Wert mit dem Zusatz „(ergänzt)“ ein. Die Portionen schätzt du.\n${$("#was").value.trim()?"Hinweise: "+$("#was").value.trim()+"\n":""}${REGELN}`}];for(const f of ZETTEL){const k=WK.kiBild(await WK.jpeg(f,1300));if(k)inhalt.push(k)}if(inhalt.length<2)throw new Error(TR("Dieses Bild kann der Browser nicht öffnen."))}
+    else inhalt=[{type:"text",text:`${wunsch(gericht)}\n${rahmen()}\n${R.length?`Diese Rezepte gibt es schon, bitte nicht wiederholen: ${R.map(r=>r.titel).join("; ").slice(0,900)}\n`:""}${REGELN}`}];
+    await anlegen(await frage(inhalt));ok=true;m.textContent=TR("Fertig. Ihr Rezept steht unten bei „Meine Rezepte“.");$("#ideen").innerHTML="";if(z){ZETTEL=[];$("#zMsg").textContent=""}if(!Kauf.laeuft())$(`.rz[data-id="${OFFEN}"]`).scrollIntoView({behavior:"smooth",block:"start"})}
+  catch(e){m.textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.forEach(x=>x.disabled=false);return ok}
+$("#mach").addEventListener("click",()=>erstelle());
+$("#vor").addEventListener("click",async()=>{const m=$("#kiMsg");if(!$("#was").value.trim()){m.textContent=TR("Bitte schreiben Sie oben kurz, was Sie haben oder möchten.");return}const b=$("#vor");b.disabled=true;m.textContent=TR("Ideen werden gesammelt …");
+  try{const j=WK.json(await WK.ki({max_tokens:900,messages:[{role:"user",content:`Nenne auf Deutsch 4 deutlich verschiedene, alltagstaugliche Gerichte. ${S.weg==="idee"?"Wunsch":"Vorhandene Zutaten"}: ${$("#was").value.trim()}\n${rahmen()}\nAntworte nur mit JSON: {"ideen":[{"titel":"…","kurz":"höchstens 15 Wörter"}]}`}]}));$("#ideen").innerHTML=(j.ideen||[]).slice(0,4).map(x=>`<button type="button" data-g="${esc(x.titel)}"><b>${esc(x.titel)}</b>${esc(x.kurz||"")}</button>`).join("");m.textContent=TR("Tippen Sie an, was Sie kochen möchten.")}catch(e){m.textContent=(TR("Das hat nicht geklappt:")+" ")+e.message}b.disabled=false});
+$("#ideen").addEventListener("click",e=>{const b=e.target.closest("[data-g]");if(b)erstelle(b.dataset.g+(S.weg==="haus"?` (vorhandene Zutaten: ${$("#was").value.trim()})`:""))});
+$("#selbst").addEventListener("click",async()=>{await anlegen({titel:"",kurz:"",portionen:+$("#pers").value||4,vorb:0,gar:0,schwer:"",zutaten:"",schritte:"",tipp:"",allergene:"",neu:true});const el=$(`.rz[data-id="${OFFEN}"]`);el.scrollIntoView({behavior:"smooth"});el.querySelector('[data-f="titel"]').focus({preventScroll:true})});
+
+/* ---------- Kochmodus ---------- */
+let kw=null,kt=0;
+async function kochen(r){const K=$("#koch"),st=zeilen(r.schritte);if(!st.length)return;let i=-1,ende=0;try{kw=await navigator.wakeLock.request("screen")}catch(e){}
+  const stumm=()=>window.speechSynthesis&&speechSynthesis.cancel(),schluss=()=>{K.hidden=true;clearInterval(kt);stumm();document.body.style.overflow="";document.removeEventListener("keydown",taste);if(kw){kw.release().catch(()=>{});kw=null}};
+  const taste=e=>{if(e.key==="Escape")schluss();if(e.key==="ArrowRight"&&i<st.length-1){i++;mal()}if(e.key==="ArrowLeft"&&i>-1){i--;mal()}};
+  const min=s=>{const m=s.match(/(\d+)(?:\s*(?:[-–]|bis|to|à|a|til|till)\s*(\d+))?\s*min/i);return m?+m[1]:0};
+  function mal(){clearInterval(kt);stumm();const m=i>=0?min(st[i]):0;K.innerHTML=`<div class="row"><b style="flex:1">${esc(r.titel)}</b><button class="btn" type="button" data-k="zu">✕ ${TR("Schließen")}</button></div><div class="mitte">${i<0?`<h2>${TR("Bereitlegen")}</h2><ul class="zl" style="font-size:19px">${zutaten(r).map(x=>x.gr?`<li class="gr">${esc(x.gr)}</li>`:`<li><label class="ck" style="font-size:19px"><input type="checkbox"><span>${esc(x.z)}</span></label></li>`).join("")}</ul>`:`<p class="muted" style="margin:0">${TR("Schritt {1} von {2}",[i+1,st.length])}</p><p class="gross">${esc(st[i])}</p><div class="row"><button class="btn" type="button" data-k="sag">🔊 ${TR("Vorlesen")}</button>${m?`<button class="btn" type="button" data-k="uhr">⏱ ${TR("{1} Min. stellen",[m])}</button>`:""}<span class="uhr" role="timer"></span></div>`}</div><div class="row"><button class="btn" type="button" data-k="vor"${i<0?" disabled":""} style="flex:1">← ${TR("Zurück")}</button><button class="btn gold" type="button" data-k="${i<st.length-1?"next":"zu"}" style="flex:2">${i<0?TR("Los geht’s"):i<st.length-1?TR("Weiter")+" →":TR("Guten Appetit!")}</button></div>`;K.querySelector(".mitte").scrollTop=0}
+  K.onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;if(k==="zu")return schluss();if(k==="next"){i++;mal()}if(k==="vor"){i--;mal()}
+    if(k==="sag"&&window.speechSynthesis){stumm();const u=new SpeechSynthesisUtterance(st[i]);u.lang=WSL.loc;const v=speechSynthesis.getVoices().find(v=>v.lang.toLowerCase().startsWith(WSL.l));if(v)u.voice=v;speechSynthesis.speak(u)}
+    if(k==="uhr"){ende=Date.now()+min(st[i])*6e4;b.hidden=true;const u=K.querySelector(".uhr"),t=()=>{const s=Math.max(0,Math.round((ende-Date.now())/1000));u.textContent=Math.floor(s/60)+":"+String(s%60).padStart(2,"0");if(!s){clearInterval(kt);u.textContent="⏰ "+TR("Zeit ist um!");navigator.vibrate&&navigator.vibrate([400,200,400,200,400]);try{const c=new AudioContext();[0,.5,1].forEach(d=>{const o=c.createOscillator();o.frequency.value=880;o.connect(c.destination);o.start(c.currentTime+d);o.stop(c.currentTime+d+.25)})}catch(x){}}};t();kt=setInterval(t,500)}};
+  document.addEventListener("keydown",taste);document.body.style.overflow="hidden";K.hidden=false;mal();K.querySelector('[data-k="next"]').focus()}
+
+/* ---------- Kochbuch ---------- */
+const volle=()=>R.filter(r=>r.titel&&r.zutaten&&r.schritte),dataUrl=b=>new Promise(o=>{const f=new FileReader();f.onload=()=>o(f.result);f.readAsDataURL(b)});
+const buchTitel=()=>$("#titel").value.trim()||TR("Mein Kochbuch");
+async function htmlBuch(){const T=buchTitel(),A=$("#autor").value.trim();let h="";const L=volle();for(const [i,r] of L.entries()){h+=`<section class="r" id="r${i+1}"><h2>${esc(r.titel)}</h2><p class="eck">${esc(eckdaten(r))}</p>${r.foto?`<img src="${await dataUrl(r.foto.blob)}" alt="${esc(r.titel)}">`:""}${r.kurz?`<p>${esc(r.kurz)}</p>`:""}<div class="z"><div><h3>${TR("Zutaten")}</h3><ul>${zutaten(r).map(x=>x.gr?`<li class="gr">${esc(x.gr)}</li>`:`<li>${esc(x.z)}</li>`).join("")}</ul></div><div><h3>${TR("Zubereitung")}</h3><ol>${zeilen(r.schritte).map(s=>`<li>${esc(s)}</li>`).join("")}</ol></div></div>${r.tipp?`<p class="tipp"><b>${TR("Tipp")}:</b> ${esc(r.tipp)}</p>`:""}</section>`}
+  return `<!DOCTYPE html><html lang="${WSL.l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(T)}</title><style>body{margin:0;background:#fffdf8;color:#1b2320;font:18px/1.65 Georgia,serif}main{max-width:860px;margin:0 auto;padding:5vh 18px 90px}h1{font-size:46px;line-height:1.1;text-align:center;margin:16vh 0 .3em}.von{text-align:center;color:#666;margin-bottom:14vh}h2{font-size:32px;line-height:1.2;margin:0}h3{font-size:19px;margin:0 0 6px}nav a{display:block;padding:7px 0;border-bottom:1px solid #e5e0d2;color:inherit;text-decoration:none}.r{margin-top:9vh;break-before:page}.r img{width:100%;max-height:460px;object-fit:cover;border-radius:12px;margin:12px 0}.eck{color:#6b5a2c;font:600 14px sans-serif;margin:6px 0}.z{display:grid;gap:22px;margin-top:14px}@media(min-width:700px){.z{grid-template-columns:1fr 1.7fr}}@media print{.z{grid-template-columns:1fr 1.7fr}.r{margin-top:0}main{padding:0}body{font-size:12pt}.r img{max-height:75mm}}ul{list-style:none;padding:0;margin:0}ul li{padding:5px 0;border-bottom:1px solid #e5e0d2}li.gr{font-weight:700;border:0;padding-top:12px}ol{margin:0;padding-left:22px}ol li{margin-bottom:9px}.tipp{background:#fbf1d8;border-radius:10px;padding:10px 14px}</style></head><body><main><h1>${esc(T)}</h1>${A?`<p class="von">${TR("von {1}",[esc(A)])}</p>`:""}${$("#vorwort").value.trim()?`<section class="r"><h2>${TR("Vorwort")}</h2>${WK.absaetze($("#vorwort").value).map(p=>`<p>${esc(p)}</p>`).join("")}</section>`:""}<nav class="r"><h2>${TR("Inhalt")}</h2>${L.map((r,i)=>`<a href="#r${i+1}">${esc(r.titel)}</a>`).join("")}</nav>${h}<p data-nv style="text-align:center;font-size:13px;color:#888;margin-top:8vh">${TR("Erstellt mit der Rezept-Werkstatt des Literarischen Trios. Mengen, Garzeiten und Allergene bitte selbst prüfen.")}</p></main></body></html>`}
+const da=()=>{if(volle().length)return true;$("#exMsg").textContent=TR("Bitte zuerst ein Rezept erstellen.");return false};
+$("#exWeb").addEventListener("click",async()=>{if(da())WK.laden("kochbuch.html",BF.web(await htmlBuch()))});
+$("#exPrint").addEventListener("click",()=>{if(da())WK.drucken(htmlBuch)});
+const BF_OPT={ziel:"#videobuch",name:"kochbuch-video",bilder:TR("Ihre Fotos mit Kamerafahrt"),buch:async leicht=>{const t=[];if($("#vorwort").value.trim())t.push({titel:TR("Vorwort"),text:$("#vorwort").value,bilder:[]});
+  for(const r of volle()){const z=zutaten(r),s=zeilen(r.schritte);t.push({titel:r.titel,text:[r.kurz,TR("Zutaten")+": "+z.map(x=>x.gr?x.gr+":":x.z).join(", ")+".",...s].filter(Boolean).map(x=>/[.!?…:]$/.test(x)?x:x+".").join(" "),web:[r.kurz,eckdaten(r),"### "+TR("Zutaten"),z.map(x=>x.gr?x.gr+":":"• "+x.z).join("\n"),"### "+TR("Zubereitung"),...s.map((x,i)=>i+1+". "+x),r.tipp?TR("Tipp")+": "+r.tipp:""].filter(Boolean).join("\n\n"),bilder:r.foto?[{src:leicht?"":await dataUrl(r.foto.blob),unter:r.titel}]:[]})}
+  return{titel:buchTitel(),autor:$("#autor").value.trim(),teile:t}}};
+const FEHLT=()=>zeilen($("#fehlt").value).slice(0,40);
+Kauf.init({art:"kochbuch",name:TR("Kochbuch"),knopf:TR("Kochbuch fertigstellen"),titel:()=>$("#titel").value.trim(),stufe:()=>"klein",pruefe:()=>FEHLT().length||volle().length?"":TR("Bitte erst ein Rezept erstellen oder oben Gerichte eintragen, die noch fehlen."),
+ umfang:()=>{const n=FEHLT().length,v=$("#vorwort").value.trim()?0:1;return{schritte:n+v,worte:n*350+v*150}},
+ schritte:()=>[...FEHLT().map(g=>({name:TR("Rezept: {1}",[g]),tun:async()=>{if(!await erstelle(g))throw new Error($("#kiMsg").textContent);const t=zeilen($("#fehlt").value);t.splice(t.indexOf(g),1);$("#fehlt").value=S.fehlt=t.join("\n");save()}})),...($("#vorwort").value.trim()?[]:[{name:TR("Vorwort"),tun:async()=>{$("#vorwort").value=S.vorwort=(await WK.ki({max_tokens:900,messages:[{role:"user",content:`Schreibe auf Deutsch ein warmes, schlichtes Vorwort von etwa 120 Wörtern für das private Kochbuch „${buchTitel()}“. Rezepte darin: ${volle().map(r=>r.titel).join("; ").slice(0,1500)}. Erfinde keine Personen, Erlebnisse oder Familiengeschichten. Antworte nur mit dem Text.`}]})).trim();save()}}])],
+ ende:TR("🎉 Ihr Kochbuch ist fertig! Bitte lesen Sie es in Ruhe durch und ergänzen Sie Fotos. Danach können Sie es herunterladen, drucken oder online stellen.")});
+BF.video(BF_OPT);BF.online(BF_OPT);
+WK.start("#kiSperre","#mach,#vor",zeigen);
+</script></body></html>

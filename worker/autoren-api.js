@@ -260,8 +260,8 @@ async function krAlleRaus(env, mid) {
 }
 /* ---------- Buch-Werkstatt: Kauf je Buch. kauf:<mitglied>:<id>; Probe mkp:<mitglied>. Verkauf läuft erst mit Secret STRIPE_SECRET_KEY UND Variable BUCH_VERKAUF = an ---------- */
 const BK_PREIS = { buch: { einfach: 1900, mittel: 2900, hoch: 4900 }, klein: { klein: 990 } };
-const BK_ART = { roman: "buch", sachbuch: "buch", reise: "buch", kinderbuch: "klein", tagebuch: "klein" };
-const BK_NAME = { roman: "Buch", sachbuch: "Sachbuch", reise: "Reisebericht", kinderbuch: "Kinderbuch", tagebuch: "Tagebuch" };
+const BK_ART = { roman: "buch", sachbuch: "buch", reise: "buch", kinderbuch: "klein", tagebuch: "klein", kochbuch: "klein" };
+const BK_NAME = { roman: "Buch", sachbuch: "Sachbuch", reise: "Reisebericht", kinderbuch: "Kinderbuch", tagebuch: "Tagebuch", kochbuch: "Kochbuch" };
 const BK_STUFE = { einfach: "einfache Sprache", mittel: "mittlere Sprache", hoch: "Hochsprache", klein: "" };
 const BK_WORTE = { buch: 50000, klein: 10000 }, BK_KI = { buch: 150000, klein: 30000 }, BK_PROBE = 5, BK_RANG = { einfach: 1, mittel: 2, hoch: 3 };
 const bkAn = env => !!env.STRIPE_SECRET_KEY && String(env.BUCH_VERKAUF || "").toLowerCase() === "an";

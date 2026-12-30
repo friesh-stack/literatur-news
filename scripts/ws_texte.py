@@ -3,7 +3,7 @@ Aufruf: ws_texte.py            → übersetzt und schreibt texte/ws-<sprache>.js
         ws_texte.py --liste    → schreibt nur texte/ws-de.json (alle Schlüssel)"""
 import re,json,sys,os,hashlib,urllib.request,concurrent.futures as cf
 from html.parser import HTMLParser
-SEITEN=["buch-werkstatt.html","tagebuch.html","kinderbuch.html","reisebericht.html","wissenschaft.html","webbuch-editor.html","buch.html","widerruf.html"]
+SEITEN=["buch-werkstatt.html","tagebuch.html","kinderbuch.html","reisebericht.html","wissenschaft.html","webbuch-editor.html","buch.html","widerruf.html","rezepte.html"]
 SPR={"en":"Englisch (britisch)","it":"Italienisch","fr":"Französisch","es":"Spanisch","da":"Dänisch","sv":"Schwedisch","no":"Norwegisch (Bokmål)"}
 URL="https://blue-lagune-proxy.friesh.workers.dev"
 NICHT=re.compile(r"^(\.bfv|Abb$|et al\.|<small|Schreibe |Du darfst|Du vervoll|Ergänze kein|WERK:|BISHERIGE|Schon an anderer|Inhalt: ?$|So lauten|Ende des vorigen|, Notiz|– Notiz|, Koordinaten|Foto \{1\}:|Kapitel \{1\}[:: –].*\{3\}$|Seite \{1\}: \{2\}|Kapitel „|Schluss:|\(kein eigener|APA|Harvard|Literarisches Trio|URL$|Deutsch$)")

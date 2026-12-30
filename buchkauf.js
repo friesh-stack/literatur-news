@@ -2,8 +2,8 @@
 window.Kauf=(()=>{
 let O=null,P=null,L=[],PROBE=0,sel="",halt=false,laeuft=false,host=null,DLG=false;
 const esc=v=>String(v??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const KLASSE={roman:"buch",sachbuch:"buch",reise:"buch",kinderbuch:"klein",tagebuch:"klein"},RANG={einfach:1,mittel:2,hoch:3},TEMPO={einfach:50,mittel:42,hoch:35};
-const NAME=()=>({einfach:TR("Einfache Sprache"),mittel:TR("Mittlere Sprache"),hoch:TR("Hochsprache"),klein:O&&O.art==="tagebuch"?TR("Tagebuch"):TR("Kinderbuch")});
+const KLASSE={roman:"buch",sachbuch:"buch",reise:"buch",kinderbuch:"klein",tagebuch:"klein",kochbuch:"klein"},RANG={einfach:1,mittel:2,hoch:3},TEMPO={einfach:50,mittel:42,hoch:35};
+const NAME=()=>({einfach:TR("Einfache Sprache"),mittel:TR("Mittlere Sprache"),hoch:TR("Hochsprache"),klein:O&&O.name||TR("Kinderbuch")});
 const euro=c=>(c/100).toLocaleString(WSL.loc,{style:"currency",currency:"EUR"}),zahl=n=>Number(n).toLocaleString(WSL.loc);
 const klasse=()=>KLASSE[O?O.art:""]||"";
 const passt=k=>k.gilt&&(!O||k.klasse===klasse());
@@ -15,7 +15,7 @@ async function lade(){try{P=P||await BF.sende("/buchpreise");if(window.Mitglied&
 function init(o){O=o;host=document.querySelector(o.ziel||"#fertigBox");try{sel=localStorage.getItem("lz_kauf_"+o.art)||""}catch(e){}
   const st=document.createElement("style");st.textContent=".fk{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px;margin-top:12px}.fk>div{border:2px solid var(--line);border-radius:14px;padding:10px;font-size:14px;line-height:1.35;background:var(--bg)}#fertigBox .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400}#fertigBox .ck input{width:22px;height:22px;flex:none;margin:2px 0 0}.fk>div.an{border-color:var(--accent);box-shadow:0 0 0 3px #e9a42a33}.fk b{display:block}.fk strong{font:700 21px 'Playfair Display',Georgia,serif}.fs{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:6px}.fs li{display:flex;gap:10px;align-items:baseline;padding:8px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}.fs li span:nth-child(2){flex:1}.fs li.lauf{border-color:var(--accent)}.fb{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:12px}.fb i{display:block;height:100%;background:var(--accent);width:0;transition:width .5s}.fd{border:2px solid var(--accent);border-radius:16px;padding:16px;margin-top:14px;background:var(--bg)}";document.head.append(st);
   const u=new URL(location.href),z=u.searchParams.get("kauf");if(z){u.searchParams.delete("kauf");history.replaceState(null,"",u)}
-  (async()=>{await lade();if(z&&/^[a-f0-9]{12}$/.test(z)){for(let i=0;i<8;i++){const k=L.find(x=>x.id===z);if(k&&k.gilt){merke(z);break}zeige(TR("Ihre Zahlung wird geprüft …"));await new Promise(r=>setTimeout(r,2500));await lade()}const k=L.find(x=>x.id===z);zeige(k&&k.gilt?TR("✅ Vielen Dank! Ihre Bestellung ist bezahlt. Tippen Sie jetzt auf „Buch fertigstellen“."):TR("Die Zahlung ist noch nicht angekommen. Bei einer Überweisung oder Lastschrift kann das dauern. Diese Seite zeigt es an, sobald sie da ist."));host.scrollIntoView()}else{zeige(z==="abbruch"?TR("Die Bestellung wurde abgebrochen. Es wurde nichts berechnet."):"");if(z)host.scrollIntoView()}})();
+  (async()=>{await lade();if(z&&/^[a-f0-9]{12}$/.test(z)){for(let i=0;i<8;i++){const k=L.find(x=>x.id===z);if(k&&k.gilt){merke(z);break}zeige(TR("Ihre Zahlung wird geprüft …"));await new Promise(r=>setTimeout(r,2500));await lade()}const k=L.find(x=>x.id===z);zeige(k&&k.gilt?TR("✅ Vielen Dank! Ihre Bestellung ist bezahlt. Tippen Sie jetzt auf den gelben Knopf, dann geht es los."):TR("Die Zahlung ist noch nicht angekommen. Bei einer Überweisung oder Lastschrift kann das dauern. Diese Seite zeigt es an, sobald sie da ist."));host.scrollIntoView()}else{zeige(z==="abbruch"?TR("Die Bestellung wurde abgebrochen. Es wurde nichts berechnet."):"");if(z)host.scrollIntoView()}})();
   document.addEventListener("mitglied",async()=>{await lade();if(!laeuft&&!DLG)frisch()});let tm;document.addEventListener("input",e=>{if(host.contains(e.target))return;clearTimeout(tm);tm=setTimeout(()=>{if(!laeuft&&!DLG)frisch()},700)});document.addEventListener("click",e=>{if(host.contains(e.target))return;clearTimeout(tm);tm=setTimeout(()=>{if(!laeuft&&!DLG)frisch()},300)})}
 /* Anzeige auffrischen, ohne Meldung und Schrittliste zu löschen */
 function frisch(){const q=x=>host.querySelector(`[data-f="${x}"]`),m=q("msg")?q("msg").innerHTML:"",l=q("lauf")?q("lauf").innerHTML:"";zeige();q("msg").innerHTML=m;q("lauf").innerHTML=l}
@@ -53,4 +53,4 @@ async function arbeite(){laeuft=true;halt=false;let wl=null;try{wl=await navigat
   host.querySelector('[data-f="lauf"]').innerHTML=liste.replace(/<div class="acts">.*?<\/div>/,"")+(O.bericht?O.bericht():"")}
 /* auch ohne Kasten (Web-Buch-Editor): vorhandenen Kauf nutzen */
 if(document.currentScript&&document.currentScript.dataset.nur!==undefined)addEventListener("load",lade);
-return{init,zusatz,kauf,lade}})();
+return{init,zusatz,kauf,lade,laeuft:()=>laeuft}})();
