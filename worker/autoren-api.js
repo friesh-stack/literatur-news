@@ -200,6 +200,23 @@ async function mitglied(req, env) {
   const g = id && await env.AUTOREN.get("mitgl:" + id, "json");
   return g ? { ...g, id } : null;
 }
+/* ---------- Web-Bücher online: Entwurf wb:<mitglied>:<id>, veröffentlicht wbl:<id>, Bilder wbb:<id>:<bild> ---------- */
+const WB_ID = /^[a-f0-9]{16}$/, WB_BILD = /^[a-f0-9]{12}$/, WB_MAX = 12, WB_BILDER = 80;
+function wbSauber(b) {
+  const bild = x => x && WB_BILD.test(x.id || "") ? { id: x.id, unter: S(x.unter, 400), ...(x.ganz ? { ganz: true } : {}), ...(x.blase ? { blase: S(x.blase, 200), pos: ["ol", "or", "ul", "ur"].includes(x.pos) ? x.pos : "or" } : {}) } : null;
+  return {
+    titel: S(b.titel, 160) || "Ohne Titel", untertitel: S(b.untertitel, 240), autor: S(b.autor, 120), farbe: ["papier", "weiss", "nacht"].includes(b.farbe) ? b.farbe : "papier",
+    sprache: /^[a-z]{2}$/.test(b.sprache || "") ? b.sprache : "de", ki: !!b.ki, cover: WB_BILD.test(b.cover || "") ? b.cover : "", glossar: S(b.glossar, 12000),
+    teile: (Array.isArray(b.teile) ? b.teile : []).slice(0, 120).map(t => ({ titel: S(t && t.titel, 200), text: S(t && t.text, 80000), bilder: (Array.isArray(t && t.bilder) ? t.bilder : []).slice(0, 40).map(bild).filter(Boolean) })),
+  };
+}
+const wbAlleKeys = async (env, prefix) => { const out = []; let cursor; do { const l = await env.AUTOREN.list({ prefix, cursor }); out.push(...l.keys); cursor = l.list_complete ? null : l.cursor; } while (cursor); return out; };
+async function wbWeg(env, id, mid) {
+  await env.AUTOREN.delete("wbl:" + id);
+  for (const k of await wbAlleKeys(env, "wbb:" + id + ":")) await env.AUTOREN.delete(k.name);
+  if (mid) await env.AUTOREN.delete("wb:" + mid + ":" + id);
+}
+async function wbAlleWeg(env, mid) { for (const k of await wbAlleKeys(env, "wb:" + mid + ":")) await wbWeg(env, k.name.split(":")[2], mid); }
 const MG_DIENSTE = ["einreichen", "kommentare", "lesungen", "wochenbrief", "autorenseite", "whatsapp"];
 const mgDienste = d => Array.isArray(d) ? MG_DIENSTE.filter(x => d.includes(x)) : null;
 const mgTelefon = t => { const n = String(t || "").replace(/[^\d+]/g, ""); return /^\+?\d{7,16}$/.test(n) ? n : ""; };
@@ -594,6 +611,7 @@ export default {
           await env.AUTOREN.put("mitgl:" + id, JSON.stringify(g));
           return json(req, { ok: true, mitglied: mgOeffentlich(g) });
         }
+        await wbAlleWeg(env, id);
         for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
         await env.AUTOREN.delete("mitgl:" + id);
         return json(req, { ok: true });
@@ -621,6 +639,70 @@ export default {
         await env.AUTOREN.put(ck, text.slice(0, 600), { expirationTtl: 60 * 60 * 24 * 120 });
         return json(req, { text: text.slice(0, 600), ki: true });
       }
+      /* Web-Bücher: öffentlich lesen */
+      if (req.method === "GET" && (m = p.match(/^\/webbuch-lesen\/([a-f0-9]{16})$/))) {
+        const b = await env.AUTOREN.get("wbl:" + m[1], "json");
+        return b ? json(req, { buch: b }) : fehler(req, 404, "fehlt", "Dieses Web-Buch ist nicht (mehr) online.");
+      }
+      if (req.method === "GET" && (m = p.match(/^\/webbuch-bild\/([a-f0-9]{16})\/([a-f0-9]{12})$/))) {
+        const { value, metadata } = await env.AUTOREN.getWithMetadata("wbb:" + m[1] + ":" + m[2], "arrayBuffer");
+        if (!value) return fehler(req, 404, "fehlt", "Bild nicht gefunden.");
+        return new Response(value, { headers: { ...cors(req), "Content-Type": (metadata && metadata.typ) || "image/jpeg", "X-Content-Type-Options": "nosniff", "Cache-Control": "public, max-age=86400" } });
+      }
+      /* Web-Bücher: eigene bearbeiten (Trio-Profil) */
+      if (p === "/webbuecher" || p.startsWith("/webbuch/")) {
+        const mg = await mitglied(req, env);
+        if (!mg) return mgFehlt(req);
+        const pre = "wb:" + mg.id + ":";
+        const setze = (id, d) => env.AUTOREN.put(pre + id, JSON.stringify(d), { metadata: { titel: d.buch.titel.slice(0, 120), stand: d.stand, online: d.online || "", kap: d.buch.teile.length } });
+        if (p === "/webbuecher" && req.method === "GET") return json(req, { buecher: (await wbAlleKeys(env, pre)).map(k => ({ id: k.name.split(":")[2], ...(k.metadata || {}) })).sort((x, y) => String(y.stand).localeCompare(String(x.stand))) });
+        if (p === "/webbuecher" && req.method === "POST") {
+          if ((await wbAlleKeys(env, pre)).length >= WB_MAX) return fehler(req, 409, "voll", "Sie haben schon " + WB_MAX + " Web-Bücher. Bitte löschen Sie zuerst eines.");
+          const id = zufallHex(8), d = { v: 1, stand: new Date().toISOString(), online: "", buch: wbSauber(await req.json().catch(() => ({}))) };
+          await setze(id, d);
+          return json(req, { id, ...d }, 201);
+        }
+        if ((m = p.match(/^\/webbuch\/([a-f0-9]{16})(?:\/(bild|online))?$/))) {
+          const id = m[1], teil = m[2] || "", d = await env.AUTOREN.get(pre + id, "json");
+          if (!d) return fehler(req, 404, "fehlt", "Web-Buch nicht gefunden.");
+          if (!teil && req.method === "GET") return json(req, { id, ...d });
+          if (!teil && req.method === "PUT") {
+            const roh = await req.text();
+            if (roh.length > 4 * 1024 * 1024) return fehler(req, 413, "gross", "Der Text ist zu lang.");
+            let b; try { b = JSON.parse(roh); } catch (e) { return fehler(req, 400, "json", "Ungültige Daten."); }
+            if (b.v !== d.v) return fehler(req, 409, "stand", "Das Buch wurde inzwischen auf einem anderen Gerät geändert.");
+            d.buch = wbSauber(b.buch || {}); d.v++; d.stand = new Date().toISOString();
+            await setze(id, d);
+            return json(req, { v: d.v, stand: d.stand });
+          }
+          if (!teil && req.method === "DELETE") { await wbWeg(env, id, mg.id); return json(req, { ok: true }); }
+          if (teil === "bild" && req.method === "POST") {
+            const typ = (req.headers.get("Content-Type") || "").split(";")[0];
+            if (!["image/jpeg", "image/png", "image/webp"].includes(typ)) return fehler(req, 415, "typ", "Bitte JPG, PNG oder WebP.");
+            const buf = await req.arrayBuffer();
+            if (!buf.byteLength || buf.byteLength > 2 * 1024 * 1024) return fehler(req, 413, "gross", "Das Bild ist zu groß (höchstens 2 MB).");
+            if ((await wbAlleKeys(env, "wbb:" + id + ":")).length >= WB_BILDER) return fehler(req, 409, "voll", "Höchstens " + WB_BILDER + " Bilder je Web-Buch.");
+            const bid = zufallHex(6);
+            await env.AUTOREN.put("wbb:" + id + ":" + bid, buf, { metadata: { typ } });
+            return json(req, { id: bid }, 201);
+          }
+          if (teil === "online" && req.method === "POST") {
+            const b = await req.json().catch(() => ({}));
+            if (b.rechte !== true) return fehler(req, 400, "rechte", "Bitte bestätigen Sie, dass Sie die Rechte an Text und Bildern haben.");
+            if (!d.buch.teile.some(t => t.text || t.bilder.length)) return fehler(req, 400, "leer", "Das Buch ist noch leer.");
+            d.online = new Date().toISOString();
+            await env.AUTOREN.put("wbl:" + id, JSON.stringify({ ...d.buch, online: d.online }), { metadata: { titel: d.buch.titel.slice(0, 120), autor: d.buch.autor.slice(0, 80), online: d.online, mid: mg.id } });
+            await setze(id, d);
+            /* nicht mehr verwendete Bilder entfernen */
+            const benutzt = new Set([d.buch.cover, ...d.buch.teile.flatMap(t => t.bilder.map(x => x.id))]);
+            for (const k of await wbAlleKeys(env, "wbb:" + id + ":")) if (!benutzt.has(k.name.split(":")[2])) await env.AUTOREN.delete(k.name);
+            return json(req, { online: d.online });
+          }
+          if (teil === "online" && req.method === "DELETE") { await env.AUTOREN.delete("wbl:" + id); d.online = ""; await setze(id, d); return json(req, { ok: true }); }
+        }
+        return fehler(req, 404, "route", "Unbekannt.");
+      }
+
       /* KI für Menschen mit Trio-Profil: Buch-Werkstatt und Tagebuch */
       if (req.method === "POST" && p === "/mitglied/ki") {
         const mg = await mitglied(req, env);
@@ -943,7 +1025,15 @@ export default {
         if (req.method === "DELETE" && (m = p.match(/^\/admin\/mitglied\/([a-f0-9]{20})$/))) {
           const g = await env.AUTOREN.get("mitgl:" + m[1], "json");
           if (g) for (const h of g.keys || []) await env.AUTOREN.delete("mkey:" + h);
+          await wbAlleWeg(env, m[1]);
           await env.AUTOREN.delete("mitgl:" + m[1]);
+          return json(req, { ok: true });
+        }
+        if (req.method === "GET" && p === "/admin/webbuecher") return json(req, { buecher: (await wbAlleKeys(env, "wbl:")).map(k => ({ id: k.name.slice(4), ...(k.metadata || {}) })).sort((x, y) => String(y.online).localeCompare(String(x.online))) });
+        if (req.method === "DELETE" && (m = p.match(/^\/admin\/webbuch\/([a-f0-9]{16})$/))) { /* nur offline nehmen, Entwurf bleibt beim Autor */
+          const { metadata } = await env.AUTOREN.getWithMetadata("wbl:" + m[1], "text"); await env.AUTOREN.delete("wbl:" + m[1]);
+          const k = metadata && metadata.mid && "wb:" + metadata.mid + ":" + m[1], d = k && await env.AUTOREN.get(k, "json");
+          if (d) { d.online = ""; await env.AUTOREN.put(k, JSON.stringify(d), { metadata: { titel: d.buch.titel.slice(0, 120), stand: d.stand, online: "", kap: d.buch.teile.length } }); }
           return json(req, { ok: true });
         }
         if (req.method === "GET" && p === "/admin/events") {

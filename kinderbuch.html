@@ -221,6 +221,7 @@ $("#video").addEventListener("click",async()=>{if(!SEITEN.length){$("#filmMsg").
   const iv=setInterval(()=>$("#filmMsg").textContent=`Video wird aufgenommen … ${$("#filmMsg").dataset.t||0} %`,500);rec.start(500);const ok=await abspielen();rec.stop();await new Promise(r=>rec.onstop=r);clearInterval(iv);b.disabled=false;
   if(!ok){$("#filmMsg").textContent="Aufnahme abgebrochen.";return}const mime=(typ||"video/webm").split(";")[0];WK.laden("kinderbuch-film."+(mime.includes("mp4")?"mp4":"webm"),new Blob(teile,{type:mime}));$("#filmMsg").textContent="Video gespeichert."});
 
+BF.online({buch:async()=>{const t=[];for(const s of SEITEN)t.push({titel:"",text:s.text||"",bilder:[{src:await bildUrl(s),unter:"",ganz:true,blase:$("#blasen").checked?s.blase||"":"",pos:s.pos||"or"}]});return{titel:$("#titel").value||"Mein Kinderbuch",autor:$("#autor").value,teile:t}}});
 WK.start("#kiSperre","#schreib",()=>{filmGroesse();zeigen();document.fonts&&document.fonts.ready.then(titelBild)});
 </script>
 </body></html>

@@ -28,7 +28,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 .wknav{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:light-dark(#e9e6dc,#122320);scrollbar-width:none}.wknav a{flex:0 0 auto;padding:7px 12px;border-radius:999px;font:600 13.5px Inter;text-decoration:none;border:1px solid var(--line);background:var(--bg)}.wknav a.on{background:var(--accent);border-color:var(--accent);color:#1d1503}
 </style></head><body>
 <div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/tagebuch.html">📔 Eigenes Tagebuch</a></div>
-<nav class="wknav" aria-label="Werkstätten"><a href="/buch-werkstatt.html" class="on" aria-current="page">📖 Roman</a><a href="/kinderbuch.html">🖍 Kinderbuch</a><a href="/reisebericht.html">🧭 Reisebericht</a><a href="/wissenschaft.html">🔬 Sachbuch & Wissenschaft</a><a href="/tagebuch.html">📔 Tagebuch</a></nav>
+<nav class="wknav" aria-label="Werkstätten"><a href="/buch-werkstatt.html" class="on" aria-current="page">📖 Roman</a><a href="/kinderbuch.html">🖍 Kinderbuch</a><a href="/reisebericht.html">🧭 Reisebericht</a><a href="/wissenschaft.html">🔬 Sachbuch & Wissenschaft</a><a href="/tagebuch.html">📔 Tagebuch</a><a href="/webbuch-editor.html">🌐 Meine Web-Bücher</a></nav>
 <section class="hero"><div class="wrap"><p class="kick">Buch-Werkstatt</p><h1>Ihr eigenes Buch schreiben</h1>
 <p>Wählen Sie den Aufbau Ihres Buches und den Spannungsbogen, legen Sie die Sprache fest – einfach, mittel, wissenschaftlich oder in Ihrer eigenen Handschrift – und lassen Sie sich von der KI Gliederung und erste Kapitel entwerfen. Sie überarbeiten alles selbst; Ihr Entwurf bleibt auf Ihrem Gerät gespeichert.</p>
 <div class="steps"><a href="#aufbau">1 · Aufbau</a><a href="#sprache">2 · Sprache</a><a href="#buch">3 · Ihr Buch</a><a href="#kapitel">4 · Gliederung &amp; Kapitel</a><a href="#export">5 · Fertig</a></div></div></section>
@@ -158,7 +158,8 @@ $("#exWeb").addEventListener("click",()=>{const p=s=>esc(s).split(/\n\s*\n/).map
 $("#exPrint").addEventListener("click",()=>{const w=window.open("","_blank");if(!w)return;w.document.write(`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>${esc(titel())}</title><style>body{font:12pt/1.6 Georgia,serif;max-width:16cm;margin:2cm auto}h2{page-break-before:always}</style></head><body><h1>${esc(titel())}</h1>${S.kap.map((k,i)=>`<h2>${i+1}. ${esc(k.titel)}</h2>${esc(k.text||k.inhalt).split(/\n\s*\n/).map(x=>`<p>${x}</p>`).join("")}`).join("")}</body></html>`);w.document.close();w.focus();setTimeout(()=>w.print(),400)});
 $("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alles löschen?";return}S={aufbau:"drei",sprache:"mittel",kap:[]};save();location.reload()});
 /* ---------- Videobuch ---------- */
-BF.video({ziel:"#videobuch",name:"videobuch",hochladen:true,bilder:"auf Wunsch eigene Bilder mit Kamerafahrt",leer:"Bitte zuerst Kapitel schreiben.",buch:async()=>({titel:titel(),autor:"",teile:S.kap.map((k,i)=>({titel:k.titel||"Kapitel "+(i+1),text:k.text||"",bilder:[]}))})});
+const BF_OPT={ziel:"#videobuch",name:"videobuch",hochladen:true,bilder:"auf Wunsch eigene Bilder mit Kamerafahrt",leer:"Bitte zuerst Kapitel schreiben.",buch:async()=>({titel:titel(),autor:"",teile:S.kap.map((k,i)=>({titel:k.titel||"Kapitel "+(i+1),text:k.text||"",bilder:[]}))})};
+BF.video(BF_OPT);BF.online(BF_OPT);
 /* ---------- Start ---------- */
 (async()=>{try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
   zeigeAufbauten();zeigeSprachen();zeigeKapitel();

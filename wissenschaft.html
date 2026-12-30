@@ -226,8 +226,9 @@ $("#exWeb").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.htm
 $("#exPrint").addEventListener("click",()=>{if(S.kap.length)WK.drucken(async()=>htmlWerk())});
 $("#exMd").addEventListener("click",()=>{if(S.kap.length)WK.laden("sachbuch.md",markdown(),"text/markdown;charset=utf-8")});
 $("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alles löschen?";return}localStorage.removeItem("lz_wissen");location.reload()});
-BF.video({ziel:"#videobuch",name:"sachbuch-video",hochladen:true,bilder:"Ihre Diagramme und auf Wunsch eigene Bilder",leer:"Bitte zuerst Kapitel schreiben.",buch:async()=>({titel:$("#titel").value||"Ohne Titel",autor:$("#autor").value,teile:alles().ks.map(({k,html,st})=>{const d=document.createElement("div");d.innerHTML=html;d.querySelectorAll("figure").forEach(f=>f.remove());
-  return{titel:k.titel,text:[...d.children].map(e=>e.textContent.trim()).map(s=>/[.!?…:]$/.test(s)?s:s+".").join(" "),bilder:[...new Set(st.abb.filter(a=>a.startsWith("Abb")))].map(a=>S.daten[+a.slice(3)]).map(z=>({src:BF.svgUrl(diagramm(parse(z),z)),unter:z.name||"",ganz:true}))}})})});
+const BF_OPT={ziel:"#videobuch",name:"sachbuch-video",hochladen:true,bilder:"Ihre Diagramme und auf Wunsch eigene Bilder",leer:"Bitte zuerst Kapitel schreiben.",buch:async()=>({titel:$("#titel").value||"Ohne Titel",autor:$("#autor").value,teile:[...alles().ks.map(({k,html,st})=>{const d=document.createElement("div");d.innerHTML=html;d.querySelectorAll("figure").forEach(f=>f.remove());
+  return{titel:k.titel,web:[...d.children].map(e=>(e.tagName==="H4"?"### ":"")+e.textContent.trim()).join("\n\n"),text:[...d.children].map(e=>e.textContent.trim()).map(s=>/[.!?…:]$/.test(s)?s:s+".").join(" "),bilder:[...new Set(st.abb.filter(a=>a.startsWith("Abb")))].map(a=>S.daten[+a.slice(3)]).map(z=>({src:BF.svgUrl(diagramm(parse(z),z)),unter:z.name||"",ganz:true}))}}),...(S.quellen.length?[{nurWeb:true,titel:"Literaturverzeichnis",text:(()=>{const d=document.createElement("div");d.innerHTML=bib(alles().benutzt);return[...d.querySelectorAll("p")].map(p=>p.textContent).join("\n\n")})()}]:[])]})};
+BF.video(BF_OPT);BF.online(BF_OPT);
 WK.start("#kiSperre","#alle",()=>{quellen();daten();glied();texte()});
 </script>
 </body></html>

@@ -27,7 +27,7 @@ footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13p
 .wknav{display:flex;gap:6px;overflow-x:auto;padding:8px max(5vw,16px);background:light-dark(#e9e6dc,#122320);scrollbar-width:none}.wknav a{flex:0 0 auto;padding:7px 12px;border-radius:999px;font:600 13.5px Inter;text-decoration:none;border:1px solid var(--line);background:var(--bg)}.wknav a.on{background:var(--accent);border-color:var(--accent);color:#1d1503}
 </style></head><body>
 <div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/#buchwerkstatt">✍️ Buch-Werkstatt</a></div>
-<nav class="wknav" aria-label="Werkstätten"><a href="/buch-werkstatt.html">📖 Roman</a><a href="/kinderbuch.html">🖍 Kinderbuch</a><a href="/reisebericht.html">🧭 Reisebericht</a><a href="/wissenschaft.html">🔬 Sachbuch & Wissenschaft</a><a href="/tagebuch.html" class="on" aria-current="page">📔 Tagebuch</a></nav>
+<nav class="wknav" aria-label="Werkstätten"><a href="/buch-werkstatt.html">📖 Roman</a><a href="/kinderbuch.html">🖍 Kinderbuch</a><a href="/reisebericht.html">🧭 Reisebericht</a><a href="/wissenschaft.html">🔬 Sachbuch & Wissenschaft</a><a href="/tagebuch.html" class="on" aria-current="page">📔 Tagebuch</a><a href="/webbuch-editor.html">🌐 Meine Web-Bücher</a></nav>
 <section class="hero"><div class="wrap"><p class="kick">Tagebuch</p><h1>Ihr Tagebuch aus Fotos</h1>
 <p>Laden Sie Ihre Fotos hoch – von der Reise, vom Sommer, vom Jahr. Sie werden nach Datum sortiert und, wenn das Foto es verrät, nach Ort. Die Bilder werden so bearbeitet, wie Sie es wünschen, und die KI schreibt zu jedem Tag einen Text in der Länge, die Sie vorgeben. Ihre Fotos bleiben auf Ihrem Gerät.</p></div></section>
 
@@ -152,7 +152,8 @@ $("#exWeb").addEventListener("click",async()=>{if(!FOTOS.length)return;const h=B
 $("#exPrint").addEventListener("click",async()=>{if(!FOTOS.length)return;const w=window.open("","_blank");if(!w)return;w.document.write("<p style='font:16px sans-serif;padding:20px'>Wird vorbereitet …</p>");const h=await htmlTagebuch();w.document.open();w.document.write(h);w.document.close();setTimeout(()=>w.print(),700)});
 $("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await leer();S={texte:{}};save();location.reload()});
 /* ---------- Videobuch ---------- */
-const VB=BF.video({ziel:"#videobuch",name:"tagebuch-video",bilder:"Ihre Fotos mit Kamerafahrt",buch:async leicht=>{const t=[];for(const tg of [...new Set(FOTOS.map(f=>f.tag))]){const b=[];for(const f of FOTOS.filter(f=>f.tag===tg))b.push({src:leicht?"":await bearbeitet(f,1200),unter:f.notiz||""});t.push({titel:tagName(tg),text:S.texte[tg]||"",bilder:b})}return{titel:($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80),autor:"",teile:t}}});
+const BF_OPT={ziel:"#videobuch",name:"tagebuch-video",bilder:"Ihre Fotos mit Kamerafahrt",buch:async leicht=>{const t=[];for(const tg of [...new Set(FOTOS.map(f=>f.tag))]){const b=[];for(const f of FOTOS.filter(f=>f.tag===tg))b.push({src:leicht?"":await bearbeitet(f,1200),unter:f.notiz||""});t.push({titel:tagName(tg),text:S.texte[tg]||"",bilder:b})}return{titel:($("#worum").value||"Mein Tagebuch").split("\n")[0].slice(0,80),autor:"",teile:t}}};
+BF.video(BF_OPT);BF.online(BF_OPT);
 /* ---------- Start ---------- */
 (async()=>{try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
   const gate=()=>{const m=Mitglied.get();$("#kiSperre").innerHTML=m?"":Mitglied.sperre(t,s=>esc(s));$("#schreib").disabled=!m};gate();document.addEventListener("mitglied",gate);Mitglied.start();zeigen()})();

@@ -146,8 +146,9 @@ async function htmlReise(){const fl=WK.filterAus($("#anw").value),titel=$("#tite
 $("#exWeb").addEventListener("click",async()=>{if(FOTOS.length)WK.laden("reisebericht.html",BF.web(await htmlReise()))});
 $("#exPrint").addEventListener("click",()=>{if(FOTOS.length)WK.drucken(htmlReise)});
 $("#neu").addEventListener("click",async e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alle Fotos und Texte löschen?";return}await db.leer();localStorage.removeItem("lz_reise");location.reload()});
-BF.video({ziel:"#videobuch",name:"reise-video",bilder:"Ihre Fotos mit Kamerafahrt, die Routenskizze",buch:async leicht=>{const fl=WK.filterAus($("#anw").value),r=routeSvg(),t=[];if($("#einl").value||r)t.push({titel:"Die Reise",text:$("#einl").value,bilder:r?[{src:BF.svgUrl(r),unter:"",ganz:true}]:[]});
-  for(const c of K){const b=[];for(const f of c.fotos)b.push({src:leicht?"":await WK.jpeg(f,1200,{filter:fl.css,quadrat:fl.q}),unter:f.notiz||""});t.push({titel:c.d.titel||c.titelStd,text:c.d.text||c.d.entwurf,bilder:b})}if($("#fazit").value)t.push({titel:"Fazit",text:$("#fazit").value,bilder:[]});return{titel:$("#titel").value||"Unsere Reise",autor:"",teile:t}}});
+const BF_OPT={ziel:"#videobuch",name:"reise-video",bilder:"Ihre Fotos mit Kamerafahrt, die Routenskizze",buch:async leicht=>{const fl=WK.filterAus($("#anw").value),r=routeSvg(),t=[];if($("#einl").value||r)t.push({titel:"Die Reise",text:$("#einl").value,bilder:r?[{src:BF.svgUrl(r),unter:"",ganz:true}]:[]});
+  for(const c of K){const b=[];for(const f of c.fotos)b.push({src:leicht?"":await WK.jpeg(f,1200,{filter:fl.css,quadrat:fl.q}),unter:f.notiz||""});t.push({titel:c.d.titel||c.titelStd,text:c.d.text||c.d.entwurf,bilder:b})}if($("#fazit").value)t.push({titel:"Fazit",text:$("#fazit").value,bilder:[]});if($("#tipps").value)t.push({nurWeb:true,titel:"Praktische Tipps",text:$("#tipps").value,bilder:[]});return{titel:$("#titel").value||"Unsere Reise",autor:"",teile:t}}};
+BF.video(BF_OPT);BF.online(BF_OPT);
 WK.start("#kiSperre","#alle,#rahmen,[data-voll]",zeigen);
 </script>
 </body></html>

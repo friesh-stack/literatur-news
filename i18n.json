@@ -1070,7 +1070,9 @@
 "fo_p_p": "Direkt aus der Werkstatt speichern: zum Lesen, Verschicken und Ausdrucken, auf jedem Gerät.",
 "bw_kost": "Während der Einführung kostenlos zum Ausprobieren. Die Buch-Werkstatt wird später kostenpflichtig, die Preise folgen.",
 "kb_n": "Kinderbuch",
-"tb_n": "Tagebuch"
+"tb_n": "Tagebuch",
+"fo_w_4": "Mit einem Knopf online stellen und jederzeit weiter bearbeiten",
+"wb_meine": "Meine Web-Bücher"
 },
 "en": {
 "n_heute": "Today",
@@ -2146,7 +2148,9 @@
 "fo_p_p": "Save it straight from the workshop: to read, send and print, on any device.",
 "bw_kost": "Free to try during the introduction. The Book Workshop will later be a paid service; prices to follow.",
 "kb_n": "Children’s book",
-"tb_n": "Diary"
+"tb_n": "Diary",
+"fo_w_4": "Put it online with one button and keep editing at any time",
+"wb_meine": "My web books"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3222,7 +3226,9 @@
 "fo_p_p": "Salvalo direttamente dal laboratorio: da leggere, inviare e stampare, su ogni dispositivo.",
 "bw_kost": "Gratis in prova durante il lancio. In seguito il laboratorio sarà a pagamento; i prezzi seguiranno.",
 "kb_n": "Libro per bambini",
-"tb_n": "Diario"
+"tb_n": "Diario",
+"fo_w_4": "Mettilo online con un pulsante e modificalo quando vuoi",
+"wb_meine": "I miei web book"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4298,7 +4304,9 @@
 "fo_p_p": "Enregistrez-le directement depuis l’atelier : à lire, envoyer et imprimer, sur tout appareil.",
 "bw_kost": "Essai gratuit pendant le lancement. L’atelier deviendra ensuite payant ; les prix suivront.",
 "kb_n": "Livre pour enfants",
-"tb_n": "Journal"
+"tb_n": "Journal",
+"fo_w_4": "Mettez-le en ligne d’un clic et modifiez-le à tout moment",
+"wb_meine": "Mes livres web"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5374,7 +5382,9 @@
 "fo_p_p": "Guárdalo directamente desde el taller: para leer, enviar e imprimir, en cualquier dispositivo.",
 "bw_kost": "Gratis para probar durante el lanzamiento. Más adelante el taller será de pago; los precios se anunciarán.",
 "kb_n": "Libro infantil",
-"tb_n": "Diario"
+"tb_n": "Diario",
+"fo_w_4": "Publícalo con un botón y sigue editándolo cuando quieras",
+"wb_meine": "Mis libros web"
 },
 "da": {
 "n_heute": "I dag",
@@ -6450,7 +6460,9 @@
 "fo_p_p": "Gem den direkte fra værkstedet: til at læse, sende og udskrive på alle enheder.",
 "bw_kost": "Gratis at prøve i introduktionen. Bogværkstedet bliver senere en betalt tjeneste; priserne følger.",
 "kb_n": "Børnebog",
-"tb_n": "Dagbog"
+"tb_n": "Dagbog",
+"fo_w_4": "Læg den online med én knap, og rediger når som helst",
+"wb_meine": "Mine webbøger"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7526,7 +7538,9 @@
 "fo_p_p": "Spara direkt från verkstaden: för att läsa, skicka och skriva ut på alla enheter.",
 "bw_kost": "Gratis att prova under introduktionen. Bokverkstaden blir senare en betaltjänst; priser kommer.",
 "kb_n": "Barnbok",
-"tb_n": "Dagbok"
+"tb_n": "Dagbok",
+"fo_w_4": "Lägg ut den med en knapp och fortsätt redigera när du vill",
+"wb_meine": "Mina webböcker"
 },
 "no": {
 "n_heute": "I dag",
@@ -8602,6 +8616,8 @@
 "fo_p_p": "Lagre rett fra verkstedet: for å lese, sende og skrive ut på alle enheter.",
 "bw_kost": "Gratis å prøve i introduksjonen. Bokverkstedet blir senere en betalt tjeneste; prisene kommer.",
 "kb_n": "Barnebok",
-"tb_n": "Dagbok"
+"tb_n": "Dagbok",
+"fo_w_4": "Legg den ut med én knapp og rediger når du vil",
+"wb_meine": "Mine nettbøker"
 }
 }
