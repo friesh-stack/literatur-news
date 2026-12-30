@@ -1,0 +1,35 @@
+[
+ {
+  "stufe": "einfach",
+  "angefragt": "claude-haiku-5-5",
+  "modell": null,
+  "sek": 0.4,
+  "usage": null,
+  "stop": null,
+  "text": "",
+  "fehler": 400,
+  "info": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011CiXtnE49mYSuFaMse5RX4\"}"
+ },
+ {
+  "stufe": "mittel",
+  "angefragt": "claude-sonnet-5-6",
+  "modell": null,
+  "sek": 0.2,
+  "usage": null,
+  "stop": null,
+  "text": "",
+  "fehler": 400,
+  "info": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011CiXtnEzhvduFEUAB24q5S\"}"
+ },
+ {
+  "stufe": "hoch",
+  "angefragt": "claude-opus-5-6",
+  "modell": null,
+  "sek": 0.2,
+  "usage": null,
+  "stop": null,
+  "text": "",
+  "fehler": 400,
+  "info": "{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"You have reached your specified API usage limits. You will regain access on 2027-01-01 at 00:00 UTC.\"},\"request_id\":\"req_011CiXtnFnqKUBj6QcsTSBaZ\"}"
+ }
+]
