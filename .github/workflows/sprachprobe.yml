@@ -1,5 +1,5 @@
-name: Sprachprobe (ein Kapitel in drei Stufen)
-# Lässt dasselbe Kapitel von drei Modellen schreiben und zeigt Länge, Dauer und Tokenverbrauch im Protokoll.
+name: Probe Rezept-Werkstatt
+# Schreibt zwei Beispielrezepte mit den echten Anweisungen und zeigt sie im Protokoll.
 on: { workflow_dispatch: {} }
 permissions: { contents: read }
 jobs:

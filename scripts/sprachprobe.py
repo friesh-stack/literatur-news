@@ -1,18 +1,13 @@
-import json,time,urllib.request
+"""Probe der Rezept-Werkstatt mit den echten Anweisungen aus rezepte.html (erfundene Eingaben, keine Kundendaten)."""
+import json,os,re,time,urllib.request
 URL="https://blue-lagune-proxy.friesh.workers.dev"
-AUF="""Buch: „Das Haus am Bodden“ – Roman.
-Idee: Lene, 38, erbt das alte Reetdachhaus ihres Großvaters auf der Halbinsel Mönchgut und findet dort einen ungeöffneten Brief.
-Kapitel 1 „Der Brief“: Lene kommt an einem nebligen Novembermorgen am Haus an, schließt zum ersten Mal auf, geht durch die Räume und entdeckt den Brief hinter der Standuhr. Auf dem Umschlag steht ihr eigener Name, in der Handschrift des Großvaters. Das Kapitel endet, bevor sie ihn öffnet.
-%s
-Schreibe dieses Kapitel mit etwa 2000 Wörtern auf Deutsch. Vermeide Klischees und erkläre keine Gefühle, die man zeigen kann. Nur der Kapiteltext, ohne Überschrift."""
-ST=[("einfach","claude-haiku-5-5","Schreibe in einfacher Sprache: kurze Sätze, bekannte Wörter, klar und angenehm zu lesen."),
-("mittel","claude-sonnet-5-6","Schreibe in lebendiger, abwechslungsreicher Sprache mit bildhaften Beschreibungen, wie ein guter Roman."),
-("hoch","claude-opus-5-6","Schreibe in literarischer Hochsprache: reicher, genauer Wortschatz, kunstvoll gebaute Sätze mit wechselndem Rhythmus, Andeutung statt Erklärung.")]
-out=[]
-for n,m,s in ST:
-    b={"model":m,"max_tokens":10000,"messages":[{"role":"user","content":AUF%s}]}
-    t=time.time();r=urllib.request.Request(URL,data=json.dumps(b).encode(),headers={"Content-Type":"application/json","Origin":"https://eu-b2r.com","User-Agent":"Mozilla/5.0"})
-    try: j=json.load(urllib.request.urlopen(r,timeout=300))
-    except urllib.error.HTTPError as e: j={"fehler":e.code,"text":e.read().decode()[:300]}
-    x={"stufe":n,"angefragt":m,"modell":j.get("model"),"sek":round(time.time()-t,1),"usage":j.get("usage"),"stop":j.get("stop_reason"),"text":"".join(c.get("text","") for c in j.get("content",[])),"fehler":j.get("fehler") or j.get("error"),"info":j.get("text")}
-    out.append(x);print(n,m,x["modell"],x["sek"],(x["usage"] or {}).get("output_tokens"),x["stop"],len(x["text"].split()),"Wörter",x["fehler"],x["info"])
+H=open(os.path.join(os.path.dirname(__file__),"..","rezepte.html"),encoding="utf-8").read()
+R=re.search(r"const REGELN=`(.*?)`;",H,re.S)[1]
+EN="\n\nSPRACHE DER ANTWORT: Schreibe alle Texte und alle JSON-Werte auf Englisch. Unverändert bleiben nur JSON-Schlüssel."
+P=[("de","Schreibe ein gut gelingendes Rezept aus diesen vorhandenen Zutaten: Hähnchenbrust, Reis, 2 Paprika, halber Becher Sahne\nEs müssen nicht alle verwendet werden. Übliche Vorräte sind da.\nPersonen: 4\nErnährung: laktosefrei\nAuf keinen Fall verwenden: Nüsse\n"+R),
+("en",("Schreibe ein gut gelingendes Rezept für: Rote Grütze\nPersonen: 6\n"+R).replace("auf Deutsch","auf Englisch")+EN)]
+for n,t in P:
+    b={"model":"claude-sonnet-5-6","max_tokens":3500,"messages":[{"role":"user","content":t}]};s=time.time()
+    r=urllib.request.Request(URL,data=json.dumps(b).encode(),headers={"Content-Type":"application/json","Origin":"https://eu-b2r.com","User-Agent":"Mozilla/5.0"})
+    j=json.load(urllib.request.urlopen(r,timeout=200));x="".join(c.get("text","") for c in j.get("content",[]))
+    print(n,round(time.time()-s,1),"s",j.get("usage",{}).get("output_tokens"),j.get("stop_reason"));print(json.dumps(json.loads(x[x.index("{"):x.rindex("}")+1]),ensure_ascii=False,indent=1))
