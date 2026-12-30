@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Eigenes Buch schreiben – Buch-Werkstatt | Literarisches Trio</title>
+<meta name="description" content="Buch-Werkstatt des Literarischen Trios: Aufbau und Spannungsbogen wählen, Sprache festlegen – auch in Ihrer eigenen Handschrift – und mit KI Gliederung und Kapitel entwerfen.">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf8,#0f1715);--paper:light-dark(#f3f1ea,#16211e);--ink:light-dark(#14201d,#e8eee9);--muted:light-dark(#56645f,#a3b2ac);--brand:#17423b;--accent:#e9a42a;--line:light-dark(#dcdcd2,#2a3834)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}h1{font-size:clamp(32px,5.5vw,54px)}h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 6px}h3{font-size:19px}
+a{color:inherit}.wrap{max-width:1100px;margin:0 auto}.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}.alt{background:var(--paper)}.muted{color:var(--muted)}.small{font-size:14px}
+.top{background:var(--brand);color:#f3f1ea;padding:12px max(5vw,16px);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:600}.top a{text-decoration:none}
+.hero{background:var(--brand);color:#f3f1ea;padding:clamp(28px,6vw,70px) max(5vw,16px) clamp(26px,5vw,50px)}.hero p{max-width:760px;font-size:clamp(16px,1.6vw,19px);opacity:.92}.kick{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:700;color:var(--accent);margin:0 0 10px}
+.steps{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.steps a{font-size:13.5px;padding:6px 12px;border-radius:999px;background:#ffffff1f;text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}.btn.gold{background:var(--accent);border-color:var(--accent);color:#1d1503}.btn.dark{background:var(--brand);border-color:var(--brand);color:#fff}.btn:disabled{opacity:.5;cursor:default}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:12px;margin-top:16px}
+.card{text-align:left;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:inherit;font:inherit;cursor:pointer;display:grid;gap:6px}.card:hover{border-color:var(--accent)}.card[aria-pressed=true]{border:2px solid var(--accent);background:light-dark(#fff6e3,#2a2414)}
+.card svg{width:100%;height:60px}.card b{font:700 17px/1.2 "Playfair Display",Georgia,serif}.card span{font-size:13.5px;color:var(--muted)}.grp{font:700 12px Inter;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:22px 0 0}
+.det{margin-top:18px;padding:18px;border-radius:14px;border:2px solid var(--accent);background:var(--bg)}.det svg{width:100%;height:auto;max-height:220px}
+.stat{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px;counter-reset:s}.stat li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;counter-increment:s}.stat li:before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--brand);color:#fff;font-weight:700;font-size:13px}
+.bsp{margin-top:14px;padding:12px 14px;border-radius:12px;background:var(--paper);font-size:15px}
+.f{display:grid;gap:5px;font-weight:600;font-size:15px}.f small{font-weight:400;color:var(--muted)}input,select,textarea{font:16px Inter,sans-serif;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}textarea{min-height:110px;resize:vertical}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}}
+.cnt{font-size:13px;font-weight:600}.cnt.ok{color:#2e7d4f}.cnt.no{color:#b5462b}
+.kap{border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px;background:var(--bg)}.kap .kh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.kap .kh input{font:700 18px "Playfair Display",Georgia,serif;flex:1;min-width:200px}.kap .tag{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--paper)}
+.kap textarea.txt{min-height:220px;font:17px/1.7 Georgia,serif;margin-top:8px}.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center}.msg{min-height:1.3em;font-size:14px;margin:6px 0 0}
+.hinweis{padding:12px 14px;border-radius:12px;border-left:4px solid var(--accent);background:var(--paper);font-size:14.5px;margin:12px 0 0}
+footer{padding:22px max(5vw,16px);border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+</style></head><body>
+<div class="top"><a href="/">Literarisches Trio · books to read</a><a href="/tagebuch.html">📔 Eigenes Tagebuch</a></div>
+<section class="hero"><div class="wrap"><p class="kick">Buch-Werkstatt</p><h1>Ihr eigenes Buch schreiben</h1>
+<p>Wählen Sie den Aufbau Ihres Buches und den Spannungsbogen, legen Sie die Sprache fest – einfach, mittel, wissenschaftlich oder in Ihrer eigenen Handschrift – und lassen Sie sich von der KI Gliederung und erste Kapitel entwerfen. Sie überarbeiten alles selbst; Ihr Entwurf bleibt auf Ihrem Gerät gespeichert.</p>
+<div class="steps"><a href="#aufbau">1 · Aufbau</a><a href="#sprache">2 · Sprache</a><a href="#buch">3 · Ihr Buch</a><a href="#kapitel">4 · Gliederung &amp; Kapitel</a><a href="#export">5 · Fertig</a></div></div></section>
+
+<section class="band" id="aufbau"><div class="wrap">
+<h2>1 · Aufbau und Spannungsbogen</h2><p class="muted">Tippen Sie einen Aufbau an – Sie sehen den Spannungsbogen, die Stationen und ein bekanntes Beispiel.</p>
+<div id="aufbauten"></div>
+<div class="det" id="det" hidden></div>
+</div></section>
+
+<section class="band alt" id="sprache"><div class="wrap">
+<h2>2 · Sprache</h2><p class="muted">In welchem Ton soll Ihr Buch geschrieben sein?</p>
+<div class="grid" id="sprachen"></div>
+<div id="handschrift" hidden style="margin-top:16px">
+<label class="f">Ihre Schreibprobe <small>Fügen Sie 200 bis 300 Wörter ein, die Sie selbst geschrieben haben – etwa einen Brief, einen Tagebucheintrag oder eine Geschichte. Daran erkennt die KI Ihren Satzbau, Ihre Wortwahl und Ihren Rhythmus.</small><textarea id="probe" style="min-height:180px"></textarea></label>
+<p class="cnt" id="probeCnt"></p></div>
+</div></section>
+
+<section class="band" id="buch"><div class="wrap">
+<h2>3 · Ihr Buch</h2>
+<div class="two" style="margin-top:12px">
+<label class="f">Arbeitstitel<input id="titel" maxlength="120" placeholder="z. B. Der Sommer am Bodden"></label>
+<label class="f">Art des Buches<select id="art"><option>Roman</option><option>Krimi</option><option>Liebesroman</option><option>Kinder- und Jugendbuch</option><option>Fantasy / Science-Fiction</option><option>Kurzgeschichten</option><option>Sachbuch</option><option>Ratgeber</option><option>Biografie / Memoir</option></select></label>
+</div>
+<label class="f" style="margin-top:12px">Worum geht es? <small>Idee, Handlung oder Thema in ein paar Sätzen – je genauer, desto besser.</small><textarea id="idee"></textarea></label>
+<div class="two" style="margin-top:12px">
+<label class="f">Hauptfiguren bzw. Zielgruppe<textarea id="figuren" style="min-height:80px" placeholder="z. B. Lene, 34, Tischlerin; ihr Bruder Jan …"></textarea></label>
+<div style="display:grid;gap:12px">
+<label class="f">Anzahl der Kapitel<input id="kapN" type="number" min="3" max="40" value="12"></label>
+<label class="f">Wörter je Kapitel<select id="woerter"><option value="800">ca. 800 (kurz)</option><option value="1500" selected>ca. 1.500</option><option value="2500">ca. 2.500</option></select></label>
+</div></div>
+</div></section>
+
+<section class="band alt" id="kapitel"><div class="wrap">
+<h2>4 · Gliederung und Kapitel</h2>
+<p class="muted">Die KI entwirft eine Gliederung nach dem gewählten Aufbau. Danach können Sie jedes Kapitel einzeln schreiben lassen und selbst überarbeiten.</p>
+<div id="kiSperre"></div>
+<div class="acts" id="kiActs"><button class="btn gold" id="glGo" type="button">✨ Gliederung erstellen</button><button class="btn" id="kapAdd" type="button">+ Kapitel von Hand</button><button class="btn" id="alleGo" type="button" hidden>Alle Kapitel schreiben</button></div>
+<p class="msg" id="glMsg" role="status"></p>
+<div id="kaps"></div>
+</div></section>
+
+<section class="band" id="export"><div class="wrap">
+<h2>5 · Fertig</h2><p class="muted">Ihr Entwurf wird automatisch auf diesem Gerät gespeichert. Hier laden Sie ihn herunter.</p>
+<div class="acts"><button class="btn dark" id="exWeb" type="button">📖 Als Web-Buch (HTML)</button><button class="btn" id="exTxt" type="button">📄 Als Text</button><button class="btn" id="exPrint" type="button">🖨 Drucken / PDF</button><a class="btn" href="/autoren-app.html">✍️ Zur Autorenseite</a><button class="btn" id="neu" type="button">Neu beginnen</button></div>
+<p class="hinweis">Texte, die die KI entwirft, sind ein Ausgangspunkt. Prüfen und überarbeiten Sie sie, bevor Sie veröffentlichen – und geben Sie bei Veröffentlichung an, dass KI beim Schreiben geholfen hat.</p>
+</div></section>
+<footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a> · Für die KI-Funktionen werden Ihre Angaben an unseren KI-Dienst übermittelt und nicht gespeichert.</div></footer>
+
+<script src="/mitglied.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let I18N={};const t=(k,v={})=>{let x=(I18N.de&&I18N.de[k])||k;for(const n in v)x=x.split("{"+n+"}").join(v[n]);return x};
+/* Spannungsbögen: Punkte (x 0..1, y 0..1 = Spannung), Stationen, Beispiel */
+const A=[
+{g:"Erzählung",id:"drei",n:"Drei-Akt-Struktur",k:"Anfang – Mitte – Ende mit zwei Wendepunkten; der Klassiker für Roman und Film.",p:[[0,.15],[.25,.35],[.5,.55],[.75,.8],[.88,1],[1,.2]],s:[["Exposition","Figur, Welt und Alltag werden vorgestellt."],["Auslösendes Ereignis","Etwas stört den Alltag und stellt eine Frage."],["1. Wendepunkt","Die Figur entscheidet sich – es gibt kein Zurück."],["Konfrontation","Hindernisse wachsen, Gegenspieler werden stärker."],["Mittelpunkt","Eine Erkenntnis oder ein falscher Sieg ändert die Richtung."],["2. Wendepunkt / Krise","Alles scheint verloren."],["Höhepunkt","Die entscheidende Konfrontation."],["Auflösung","Die neue Normalität nach dem Konflikt."]],b:"Rotkäppchen: Das Mädchen soll zur Großmutter (Exposition) – der Wolf spricht es an (auslösendes Ereignis) – es verlässt den Weg (1. Wendepunkt) – der Wolf frisst die Großmutter (Krise) – der Jäger rettet beide (Höhepunkt und Auflösung)."},
+{g:"Erzählung",id:"held",n:"Heldenreise",k:"Zwölf Stationen vom Ruf des Abenteuers bis zur Rückkehr mit dem Elixier.",p:[[0,.2],[.15,.3],[.3,.45],[.45,.6],[.55,.9],[.65,.5],[.8,.75],[.9,1],[1,.3]],s:[["Gewohnte Welt","Der Alltag der Heldin."],["Ruf des Abenteuers","Eine Aufgabe oder ein Problem taucht auf."],["Weigerung","Zweifel und Angst halten zurück."],["Begegnung mit dem Mentor","Rat, Hilfe oder ein Werkzeug."],["Überschreiten der Schwelle","Aufbruch in die fremde Welt."],["Prüfungen, Verbündete, Feinde","Neue Regeln werden gelernt."],["Vordringen zur tiefsten Höhle","Vorbereitung auf die größte Gefahr."],["Entscheidende Prüfung","Begegnung mit dem Tod oder der größten Angst."],["Belohnung","Der Schatz, das Wissen, die Versöhnung."],["Rückweg","Verfolgung oder neue Gefahr."],["Auferstehung","Letzte Prüfung – die Heldin hat sich verwandelt."],["Rückkehr mit dem Elixier","Das Gewonnene verändert auch die alte Welt."]],b:"Der Zauberer von Oz (1900): Dorothy wird von einem Wirbelsturm aus Kansas gerissen, findet Gefährten, besiegt die böse Hexe und kehrt mit der Erkenntnis heim, dass es nirgends so schön ist wie zu Hause."},
+{g:"Erzählung",id:"freytag",n:"Pyramide in fünf Akten",k:"Steigende Handlung bis zum Höhepunkt in der Mitte, dann der Fall – ideal für Tragödien.",p:[[0,.15],[.2,.35],[.5,1],[.7,.6],[.85,.45],[1,.1]],s:[["Exposition","Ausgangslage und Konflikt werden gezeigt."],["Steigende Handlung","Spannungen und Verwicklungen nehmen zu."],["Höhepunkt / Peripetie","Der Wendepunkt: das Glück kippt."],["Fallende Handlung","Die Folgen spitzen sich zu, ein letztes Aufhalten."],["Katastrophe oder Lösung","Das unausweichliche Ende."]],b:"Romeo und Julia: Verfeindete Familien – heimliche Hochzeit – Tybalts Tod und Romeos Verbannung als Wende – der Plan mit dem Schlaftrunk – der Tod beider Liebenden."},
+{g:"Erzählung",id:"beats",n:"Beat-Sheet in 15 Schritten",k:"Feine Taktung mit 15 festen Momenten – beliebt bei Spannungsromanen und Drehbüchern.",p:[[0,.15],[.1,.25],[.2,.4],[.3,.45],[.5,.7],[.6,.6],[.75,.25],[.85,.8],[.95,1],[1,.3]],s:[["Eröffnungsbild","Ein Bild vom Leben vorher."],["Thema wird genannt","Jemand spricht aus, worum es eigentlich geht."],["Aufbau","Figuren und Schwächen."],["Katalysator","Das Ereignis, das alles ändert."],["Debatte","Soll ich wirklich?"],["Aufbruch in Akt 2","Die Entscheidung fällt."],["Nebenhandlung","Oft eine Liebes- oder Freundschaftsgeschichte."],["Spaß und Spiele","Das Versprechen der Prämisse."],["Mittelpunkt","Scheinbarer Sieg oder Niederlage."],["Die Gegner rücken näher","Druck von außen und innen."],["Alles ist verloren","Der Tiefpunkt."],["Dunkle Nacht der Seele","Verzweiflung – und eine Einsicht."],["Aufbruch in Akt 3","Die Lösung wird sichtbar."],["Finale","Alles Gelernte wird eingesetzt."],["Schlussbild","Das Gegenbild zum Anfang."]],b:"Aschenputtel: Die schuftende Tochter (Eröffnungsbild) – die Einladung zum Ball (Katalysator) – die Hilfe der Tauben (Aufbruch) – der Tanz mit dem Prinzen (Mittelpunkt) – Mitternacht, alles ist verloren – der Schuh passt (Finale) – die Hochzeit (Schlussbild)."},
+{g:"Erzählung",id:"kisho",n:"Kishōtenketsu",k:"Vier Teile ohne zentralen Konflikt – die Spannung entsteht durch eine überraschende Wendung.",p:[[0,.3],[.3,.35],[.6,.4],[.75,.95],[1,.5]],s:[["Ki – Einführung","Figuren und Situation."],["Shō – Entwicklung","Die Situation wird vertieft."],["Ten – Wendung","Etwas Unerwartetes, scheinbar Unverbundenes tritt ein."],["Ketsu – Zusammenführung","Alles fügt sich zu einem neuen Bild."]],b:"Eine alte Frau gießt jeden Morgen die Blumen vor ihrem Haus (Ki) und grüßt den Briefträger (Shō). Eines Tages bleibt der Briefträger aus, stattdessen steht ein Kind mit einem Brief vor der Tür (Ten). Es ist ihr Urenkel – der Briefträger war ihr Sohn (Ketsu)."},
+{g:"Erzählung",id:"fichte",n:"Krisenkette",k:"Startet mitten im Geschehen; eine Krise folgt der nächsten bis zum großen Höhepunkt.",p:[[0,.45],[.12,.6],[.18,.4],[.3,.7],[.36,.5],[.5,.8],[.56,.6],[.72,.9],[.85,1],[1,.35]],s:[["Einstieg mitten im Geschehen","Keine lange Einführung – es passiert sofort etwas."],["Erste Krise","Ein Problem, das gelöst wird – aber Folgen hat."],["Zweite Krise","Höherer Einsatz, neue Hindernisse."],["Dritte Krise","Die Figur muss etwas aufgeben."],["Höhepunkt","Die größte Gefahr."],["Ausklang","Kurz – was bleibt nach dem Sturm."]],b:"Der Hund der Baskervilles (Arthur Conan Doyle): Ein Toter im Moor, ein Fußabdruck, ein Brief – Sherlock Holmes und Dr. Watson geraten von einem Rätsel ins nächste, bis zur Jagd auf den Hund in der Nebelnacht."},
+{g:"Erzählung",id:"rahmen",n:"Rahmenhandlung",k:"Eine äußere Geschichte umschließt eine oder mehrere innere Erzählungen.",p:[[0,.25],[.1,.3],[.2,.6],[.35,.5],[.45,.75],[.6,.55],[.7,.85],[.85,.6],[.95,.4],[1,.3]],s:[["Rahmen eröffnen","Wer erzählt wem, und warum?"],["Erste Binnengeschichte","Eine Geschichte in der Geschichte."],["Zurück im Rahmen","Reaktion der Zuhörenden, die Spannung steigt."],["Weitere Binnengeschichten","Sie spiegeln oder verändern den Rahmen."],["Rahmen schließen","Die äußere Geschichte findet ihr Ende."]],b:"Tausendundeine Nacht: Scheherazade erzählt dem König jede Nacht eine Geschichte und hört an der spannendsten Stelle auf – so rettet sie ihr Leben, bis der König sie nach tausend Nächten verschont."},
+{g:"Erzählung",id:"mosaik",n:"Episoden- oder Mosaikroman",k:"Abgeschlossene Episoden mit eigenen Bögen, verbunden durch Ort, Figur oder Thema.",p:[[0,.3],[.1,.6],[.2,.3],[.3,.65],[.4,.3],[.5,.7],[.6,.35],[.7,.75],[.8,.4],[.9,.85],[1,.4]],s:[["Verbindendes Element","Ein Ort, ein Haus, ein Gegenstand oder ein Thema."],["Episode 1","Eigene kleine Spannung und Auflösung."],["Episode 2 …","Jede Episode zeigt eine neue Facette."],["Letzte Episode","Führt Fäden zusammen und gibt dem Ganzen einen Sinn."]],b:"Dubliner (James Joyce, 1914): Fünfzehn Geschichten über Menschen in Dublin – von der Kindheit bis zum Alter; zusammen ergeben sie ein Porträt der ganzen Stadt."},
+{g:"Kurzform",id:"pointe",n:"Kurzgeschichte mit Pointe",k:"Schneller Einstieg, eine Situation, eine überraschende Wendung am Schluss.",p:[[0,.4],[.35,.55],[.7,.7],[.9,.8],[.95,1],[1,.6]],s:[["Einstieg ohne Umweg","Mitten in der Situation."],["Zuspitzung","Ein einziger Konflikt wird enger."],["Pointe","Die überraschende Wendung, die alles neu beleuchtet."]],b:"Das Geschenk der Weisen (O. Henry, 1905): Della verkauft ihr Haar, um Jim eine Uhrkette zu kaufen – Jim hat seine Uhr verkauft, um ihr Kämme für ihr Haar zu schenken."},
+{g:"Sachbuch",id:"problem",n:"Sachbuch: Problem – Lösung",k:"Vom Problem über Ursachen und Lösungswege zur Umsetzung im Alltag.",p:[[0,.5],[.2,.75],[.4,.6],[.6,.55],[.8,.45],[1,.35]],s:[["Das Problem","Mit einem Beispiel aus dem Leben der Leserinnen."],["Ursachen","Warum es so ist."],["Irrwege","Was nicht funktioniert – und warum."],["Die Lösung","Grundprinzip und Werkzeuge."],["Umsetzung","Schritte, Übungen, Beispiele."],["Ausblick","Was sich langfristig ändert."]],b:"Klare Kante, leise Stärke (Alfredo Schäfer): das Dilemma im heutigen Büro – warum weder Härte noch Anpassung weiterhelfen – Selbstwert, Positionierung und Kommunikation als Lösung – Übungen für Kritikgespräche und Nein-Sagen."},
+{g:"Sachbuch",id:"ratgeber",n:"Ratgeber Schritt für Schritt",k:"Ein Ziel, das in klaren Schritten erreicht wird; jedes Kapitel ist ein Schritt.",p:[[0,.2],[.2,.3],[.4,.4],[.6,.5],[.8,.6],[1,.75]],s:[["Das Ziel","Was am Ende erreicht ist."],["Voraussetzungen","Was man braucht."],["Schritt 1 …","Jeder Schritt mit Anleitung, Beispiel und typischen Fehlern."],["Prüfen","Woran man erkennt, dass es klappt."],["Weiter","Fortgeschrittene Ideen."]],b:"Gärtnern auf dem Balkon: Licht prüfen – Kästen und Erde wählen – säen und pflanzen – gießen und düngen – ernten – überwintern."},
+{g:"Sachbuch",id:"bio",n:"Biografie / Memoir",k:"Lebensgeschichte in Abschnitten, mit einem roten Faden und Rückblenden.",p:[[0,.3],[.15,.4],[.3,.35],[.45,.6],[.6,.5],[.75,.85],[.9,.6],[1,.5]],s:[["Prolog","Ein prägender Moment als Einstieg."],["Herkunft und Kindheit","Wo alles begann."],["Aufbruch","Ausbildung, erste Liebe, erste Entscheidungen."],["Prüfungen","Krisen, Verluste, Umwege."],["Wendepunkt","Das Ereignis, das alles veränderte."],["Ernte","Was daraus wurde."],["Epilog","Rückblick und Botschaft."]],b:"Ein Leben an der Küste: Das Unwetter von 1962 als Prolog – Kindheit im Fischerdorf – Lehre in der Stadt – Rückkehr und Neuanfang – der eigene Hof – Blick auf die Enkel."}];
+const SPR=[{id:"hand",n:"✍️ Ihre Handschrift",k:"Die KI schreibt im Stil Ihrer eigenen Schreibprobe (200–300 Wörter)."},{id:"einfach",n:"Einfach",k:"Kurze Sätze, bekannte Wörter – leicht und angenehm zu lesen."},{id:"mittel",n:"Mittel",k:"Abwechslungsreiche Sätze, bildhafte Sprache – wie ein guter Roman."},{id:"wiss",n:"Hochwissenschaftlich",k:"Präzise Begriffe, Fachsprache, Belege und sachlicher Ton."}];
+const K="lz_werkstatt";let S=(()=>{try{return JSON.parse(localStorage.getItem(K)||"null")}catch(e){return null}})()||{aufbau:"drei",sprache:"mittel",kap:[]};
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+function kurve(p,w,h,mark){const pts=p.map(([x,y])=>[8+x*(w-16),h-8-y*(h-16)]);let d="M"+pts[0].join(" ");for(let i=1;i<pts.length;i++){const[a,b]=pts[i-1],[c,e]=pts[i],m=(a+c)/2;d+=` C${m} ${b} ${m} ${e} ${c} ${e}`}
+  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><line x1="8" y1="${h-8}" x2="${w-8}" y2="${h-8}" stroke="currentColor" opacity=".25"/><path d="${d} L${w-8} ${h-8} L8 ${h-8}Z" fill="#e9a42a" opacity=".18"/><path d="${d}" fill="none" stroke="#e9a42a" stroke-width="${mark?3.5:3}" stroke-linecap="round"/>${mark?pts.map((q,i)=>`<circle cx="${q[0]}" cy="${q[1]}" r="5" fill="#17423b" stroke="#fff" stroke-width="2"/>`).join(""):""}</svg>`}
+function zeigeAufbauten(){let h="",g="";A.forEach(a=>{if(a.g!==g){if(g)h+="</div>";g=a.g;h+=`<p class="grp">${esc(g)}</p><div class="grid">`}h+=`<button class="card" type="button" data-a="${a.id}" aria-pressed="${a.id===S.aufbau}">${kurve(a.p,220,60)}<b>${esc(a.n)}</b><span>${esc(a.k)}</span></button>`});$("#aufbauten").innerHTML=h+"</div>";detail()}
+function detail(){const a=A.find(x=>x.id===S.aufbau);if(!a){$("#det").hidden=true;return}$("#det").hidden=false;
+  $("#det").innerHTML=`<h3>${esc(a.n)}</h3><p class="muted" style="margin:4px 0 10px">${esc(a.k)}</p>${kurve(a.p,640,200,true)}<p class="small muted" style="margin:4px 0 0">Spannungsbogen: von links (Anfang) nach rechts (Ende), oben = hohe Spannung.</p><ol class="stat">${a.s.map(s=>`<li><span><b>${esc(s[0])}</b> – ${esc(s[1])}</span></li>`).join("")}</ol><div class="bsp"><b>Beispiel:</b> ${esc(a.b)}</div><p style="margin:14px 0 0"><a class="btn gold" href="#sprache">Diesen Aufbau nehmen →</a></p>`;
+  if(!S.kap.length)$("#kapN").value=Math.max(3,Math.min(40,a.s.length))}
+$("#aufbauten").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;S.aufbau=b.dataset.a;save();$$("#aufbauten .card").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));detail();$("#det").scrollIntoView({behavior:"smooth",block:"nearest"})});
+function zeigeSprachen(){$("#sprachen").innerHTML=SPR.map(s=>`<button class="card" type="button" data-s="${s.id}" aria-pressed="${s.id===S.sprache}"><b>${esc(s.n)}</b><span>${esc(s.k)}</span></button>`).join("");$("#handschrift").hidden=S.sprache!=="hand";zaehl()}
+$("#sprachen").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;S.sprache=b.dataset.s;save();zeigeSprachen()});
+const wz=s=>(String(s).trim().match(/\S+/g)||[]).length;
+function zaehl(){const n=wz($("#probe").value),c=$("#probeCnt");c.textContent=`${n} Wörter`+(n<200?` – noch ${200-n} bis zum Minimum`:n>400?" – bitte etwas kürzen":" – passt");c.className="cnt "+(n>=200&&n<=400?"ok":"no")}
+["titel","art","idee","figuren","kapN","woerter","probe"].forEach(id=>{const el=$("#"+id);if(S[id]!=null)el.value=S[id];el.addEventListener("input",()=>{S[id]=el.value;save();if(id==="probe")zaehl()})});
+/* ---------- Kapitel ---------- */
+function zeigeKapitel(){$("#kaps").innerHTML=S.kap.map((k,i)=>`<div class="kap" data-i="${i}"><div class="kh"><span class="tag">Kapitel ${i+1}${k.station?" · "+esc(k.station):""}</span><input data-f="titel" value="${esc(k.titel||"")}" placeholder="Titel des Kapitels"></div>
+  <textarea data-f="inhalt" style="min-height:70px;margin-top:8px" placeholder="Was passiert in diesem Kapitel?">${esc(k.inhalt||"")}</textarea>
+  <textarea class="txt" data-f="text" placeholder="Hier steht der Kapiteltext – lassen Sie ihn schreiben oder schreiben Sie selbst.">${esc(k.text||"")}</textarea>
+  <div class="acts"><button class="btn dark" type="button" data-schreib="${i}">✨ ${k.text?"Neu schreiben":"Kapitel schreiben"}</button><button class="btn" type="button" data-hoch="${i}"${i?"":" disabled"}>↑</button><button class="btn" type="button" data-weg="${i}">Entfernen</button><span class="small muted">${wz(k.text)} Wörter</span></div><p class="msg" data-m="${i}"></p></div>`).join("");
+  $("#alleGo").hidden=!S.kap.length}
+$("#kaps").addEventListener("input",e=>{const f=e.target.dataset.f;if(!f)return;const i=+e.target.closest(".kap").dataset.i;S.kap[i][f]=e.target.value;save()});
+$("#kaps").addEventListener("click",async e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.hoch){const i=+b.dataset.hoch;[S.kap[i-1],S.kap[i]]=[S.kap[i],S.kap[i-1]];save();zeigeKapitel()}
+  if(b.dataset.weg){const i=+b.dataset.weg;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich entfernen?";return}S.kap.splice(i,1);save();zeigeKapitel()}
+  if(b.dataset.schreib)await schreibe(+b.dataset.schreib)});
+$("#kapAdd").addEventListener("click",()=>{S.kap.push({titel:"",inhalt:"",text:""});save();zeigeKapitel()});
+function stilAnweisung(){const s=S.sprache;if(s==="hand"){const p=($("#probe").value||"").trim();return `Schreibe im persönlichen Stil der folgenden Schreibprobe des Autors. Übernimm Satzlänge, Wortwahl, Rhythmus, Bilder und Ton, aber keine Inhalte daraus:\n<<<\n${p}\n>>>`}
+  return {einfach:"Schreibe in einfacher Sprache: kurze Sätze, bekannte Wörter, klar und angenehm zu lesen.",mittel:"Schreibe in lebendiger, abwechslungsreicher Sprache mit bildhaften Beschreibungen, wie ein guter Roman bzw. ein gut lesbares Sachbuch.",wiss:"Schreibe hochwissenschaftlich: präzise Fachbegriffe, sachlicher Ton, klare Argumentation; kennzeichne Annahmen und erfinde keine Quellen oder Zahlen."}[s]||""}
+function basis(){const a=A.find(x=>x.id===S.aufbau)||A[0];return `Buch: „${$("#titel").value||"(ohne Titel)"}“ – ${$("#art").value}.\nIdee: ${$("#idee").value}\nFiguren/Zielgruppe: ${$("#figuren").value}\nAufbau: ${a.n} mit den Stationen: ${a.s.map(s=>s[0]).join(" · ")}.`}
+function bereit(){if(!Mitglied.get()){$("#glMsg").textContent="Bitte tragen Sie zuerst Ihre Daten ein (Trio-Profil).";return false}
+  if(S.sprache==="hand"&&wz($("#probe").value)<200){$("#glMsg").textContent="Für Ihre Handschrift braucht die KI mindestens 200 Wörter Schreibprobe.";location.hash="sprache";return false}
+  if(wz($("#idee").value)<5){$("#glMsg").textContent="Bitte beschreiben Sie kurz, worum es in Ihrem Buch geht.";location.hash="buch";return false}return true}
+$("#glGo").addEventListener("click",async()=>{if(!bereit())return;const b=$("#glGo");b.disabled=true;$("#glMsg").textContent="Die KI entwirft Ihre Gliederung …";
+  try{const n=Math.max(3,Math.min(40,+$("#kapN").value||12));
+    const x=await Mitglied.ki({max_tokens:3500,messages:[{role:"user",content:`${basis()}\nErstelle eine Gliederung mit genau ${n} Kapiteln, die dem Aufbau folgt; ordne jedes Kapitel einer Station zu. Antworte nur mit JSON: {"kapitel":[{"titel":"…","station":"…","inhalt":"2–3 Sätze, was im Kapitel passiert"}]}. Schreibe auf Deutsch.`}]});
+    const a=x.indexOf("{"),z=x.lastIndexOf("}"),j=JSON.parse(x.slice(a,z+1));
+    if(S.kap.some(k=>k.text)&&!confirm("Vorhandene Kapitel ersetzen?"))throw new Error("abgebrochen");
+    S.kap=(j.kapitel||[]).map(k=>({titel:String(k.titel||""),station:String(k.station||""),inhalt:String(k.inhalt||""),text:""}));save();zeigeKapitel();$("#glMsg").textContent="Fertig – jetzt können Sie die Kapitel schreiben lassen."}
+  catch(e){$("#glMsg").textContent="Das hat nicht geklappt: "+e.message}b.disabled=false});
+async function schreibe(i){const k=S.kap[i],m=$(`[data-m="${i}"]`);if(!bereit()){m.textContent=$("#glMsg").textContent;return}
+  m.textContent="Die KI schreibt Kapitel "+(i+1)+" …";const w=+$("#woerter").value||1500;
+  try{const davor=S.kap.slice(Math.max(0,i-2),i).map((x,j)=>`Kapitel ${i-1+j}: ${x.titel} – ${x.inhalt}${x.text?"\nSchluss: "+x.text.slice(-500):""}`).join("\n");
+    const txt=await Mitglied.ki({max_tokens:Math.min(4000,Math.round(w*1.9)),messages:[{role:"user",content:`${basis()}\n${stilAnweisung()}\n\nGesamte Gliederung:\n${S.kap.map((x,j)=>`${j+1}. ${x.titel} (${x.station||""}): ${x.inhalt}`).join("\n")}\n\n${davor?"Vorherige Kapitel:\n"+davor+"\n\n":""}Schreibe jetzt Kapitel ${i+1} „${k.titel}“: ${k.inhalt}\nLänge: etwa ${w} Wörter. Nur der Kapiteltext, ohne Überschrift, ohne Kommentar. Auf Deutsch.`}]});
+    k.text=txt.trim();save();zeigeKapitel();$(`[data-m="${i}"]`).textContent="✓ Geschrieben – bitte lesen und überarbeiten."}
+  catch(e){m.textContent="Das hat nicht geklappt: "+e.message}}
+$("#alleGo").addEventListener("click",async()=>{const b=$("#alleGo");b.disabled=true;for(let i=0;i<S.kap.length;i++){if(!S.kap[i].text)await schreibe(i)}b.disabled=false});
+/* ---------- Export ---------- */
+const datei=(name,inhalt,typ)=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([inhalt],{type:typ}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)};
+const titel=()=>$("#titel").value.trim()||"Mein Buch",slug=()=>titel().toLowerCase().replace(/[^a-z0-9äöüß]+/g,"-").replace(/^-|-$/g,"")||"buch";
+$("#exTxt").addEventListener("click",()=>datei(slug()+".txt",titel()+"\n\n"+S.kap.map((k,i)=>`Kapitel ${i+1}: ${k.titel}\n\n${k.text||k.inhalt}`).join("\n\n\n"),"text/plain;charset=utf-8"));
+$("#exWeb").addEventListener("click",()=>{const p=s=>esc(s).split(/\n\s*\n/).map(x=>`<p>${x.replace(/\n/g,"<br>")}</p>`).join("");
+  datei(slug()+".html",`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(titel())}</title><style>body{margin:0;background:#fffdf8;color:#1b1b1b;font:19px/1.75 Georgia,serif}main{max-width:680px;margin:0 auto;padding:6vh 20px}h1{font-size:42px;line-height:1.1}h2{margin-top:2.4em}nav a{display:block;color:#17423b}@media(prefers-color-scheme:dark){body{background:#111;color:#e8e8e8}nav a{color:#e9a42a}}</style></head><body><main><h1>${esc(titel())}</h1><nav>${S.kap.map((k,i)=>`<a href="#k${i+1}">${i+1}. ${esc(k.titel)}</a>`).join("")}</nav>${S.kap.map((k,i)=>`<h2 id="k${i+1}">${i+1}. ${esc(k.titel)}</h2>${p(k.text||k.inhalt)}`).join("")}<p style="margin-top:4em;font-size:14px;opacity:.7">Erstellt in der Buch-Werkstatt des Literarischen Trios.</p></main></body></html>`,"text/html;charset=utf-8")});
+$("#exPrint").addEventListener("click",()=>{const w=window.open("","_blank");if(!w)return;w.document.write(`<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>${esc(titel())}</title><style>body{font:12pt/1.6 Georgia,serif;max-width:16cm;margin:2cm auto}h2{page-break-before:always}</style></head><body><h1>${esc(titel())}</h1>${S.kap.map((k,i)=>`<h2>${i+1}. ${esc(k.titel)}</h2>${esc(k.text||k.inhalt).split(/\n\s*\n/).map(x=>`<p>${x}</p>`).join("")}`).join("")}</body></html>`);w.document.close();w.focus();setTimeout(()=>w.print(),400)});
+$("#neu").addEventListener("click",e=>{const b=e.target;if(b.dataset.c!=="1"){b.dataset.c="1";b.textContent="Wirklich alles löschen?";return}S={aufbau:"drei",sprache:"mittel",kap:[]};save();location.reload()});
+/* ---------- Start ---------- */
+(async()=>{try{const r=await fetch("/i18n.json",{cache:"no-cache"});I18N=await r.json()}catch(e){}
+  zeigeAufbauten();zeigeSprachen();zeigeKapitel();
+  const gate=()=>{const m=Mitglied.get();$("#kiSperre").innerHTML=m?"":Mitglied.sperre(t,s=>esc(s)).replace('href="./#werke"','href="/#werke"');$("#glGo").disabled=!m};gate();document.addEventListener("mitglied",gate);Mitglied.start()})();
+</script>
+</body></html>

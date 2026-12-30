@@ -1026,7 +1026,13 @@
 "w_aus": "Auch auf",
 "w_aus_les": "Leseprobe",
 "w_ueb": "Übersetzung",
-"w_ueb_von": "Übersetzung von „{t}“"
+"w_ueb_von": "Übersetzung von „{t}“",
+"ws_h": "Schreiben mit der Buch-Werkstatt",
+"ws_p": "Ihr eigenes Buch: Aufbau und Spannungsbogen wählen – von der Drei-Akt-Struktur bis zur Heldenreise –, die Sprache festlegen, einfach, mittel, wissenschaftlich oder in Ihrer eigenen Handschrift, und mit KI Gliederung und Kapitel entwerfen.",
+"ws_btn": "Eigenes Buch schreiben",
+"tb_h": "Ihr Tagebuch aus Fotos",
+"tb_p": "Fotos hochladen – sie werden nach Datum und Ort sortiert, nach Ihren Wünschen bearbeitet, und die KI schreibt zu jedem Tag einen Text in der Länge, die Sie vorgeben. Die Fotos bleiben auf Ihrem Gerät.",
+"tb_btn": "Tagebuch erstellen"
 },
 "en": {
 "n_heute": "Today",
@@ -2058,7 +2064,13 @@
 "w_aus": "Also in",
 "w_aus_les": "Sample",
 "w_ueb": "Translation",
-"w_ueb_von": "translation of “{t}”"
+"w_ueb_von": "translation of “{t}”",
+"ws_h": "Write with the Book Workshop",
+"ws_p": "Your own book: choose a structure and story arc – from three acts to the hero’s journey –, set the language: simple, medium, academic or in your own voice, and draft outline and chapters with AI.",
+"ws_btn": "Write my own book",
+"tb_h": "Your diary from photos",
+"tb_p": "Upload photos – they are sorted by date and place, edited to your wishes, and the AI writes a text for each day in the length you choose. The photos stay on your device.",
+"tb_btn": "Create a diary"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3090,7 +3102,13 @@
 "w_aus": "Anche in",
 "w_aus_les": "Estratto",
 "w_ueb": "Traduzione",
-"w_ueb_von": "traduzione di «{t}»"
+"w_ueb_von": "traduzione di «{t}»",
+"ws_h": "Scrivere con il laboratorio del libro",
+"ws_p": "Il tuo libro: scegli struttura e arco narrativo – dai tre atti al viaggio dell’eroe –, la lingua: semplice, media, scientifica o nella tua voce, e crea con l’IA schema e capitoli.",
+"ws_btn": "Scrivi il tuo libro",
+"tb_h": "Il tuo diario dalle foto",
+"tb_p": "Carica le foto: vengono ordinate per data e luogo, ritoccate come desideri, e l’IA scrive per ogni giorno un testo della lunghezza scelta. Le foto restano sul tuo dispositivo.",
+"tb_btn": "Crea il diario"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4122,7 +4140,13 @@
 "w_aus": "Aussi en",
 "w_aus_les": "Extrait",
 "w_ueb": "Traduction",
-"w_ueb_von": "traduction de « {t} »"
+"w_ueb_von": "traduction de « {t} »",
+"ws_h": "Écrire avec l’atelier du livre",
+"ws_p": "Votre propre livre : choisissez la structure et l’arc narratif – des trois actes au voyage du héros –, le style : simple, moyen, scientifique ou votre propre plume, et rédigez plan et chapitres avec l’IA.",
+"ws_btn": "Écrire mon livre",
+"tb_h": "Votre journal à partir de photos",
+"tb_p": "Téléversez vos photos : elles sont triées par date et lieu, retouchées selon vos souhaits, et l’IA écrit pour chaque jour un texte de la longueur choisie. Les photos restent sur votre appareil.",
+"tb_btn": "Créer un journal"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5154,7 +5178,13 @@
 "w_aus": "También en",
 "w_aus_les": "Fragmento",
 "w_ueb": "Traducción",
-"w_ueb_von": "traducción de «{t}»"
+"w_ueb_von": "traducción de «{t}»",
+"ws_h": "Escribir con el taller del libro",
+"ws_p": "Tu propio libro: elige estructura y arco narrativo –de los tres actos al viaje del héroe–, el lenguaje: sencillo, medio, científico o con tu propia voz, y crea con IA el esquema y los capítulos.",
+"ws_btn": "Escribir mi libro",
+"tb_h": "Tu diario a partir de fotos",
+"tb_p": "Sube fotos: se ordenan por fecha y lugar, se editan como quieras y la IA escribe para cada día un texto de la extensión que elijas. Las fotos se quedan en tu dispositivo.",
+"tb_btn": "Crear diario"
 },
 "da": {
 "n_heute": "I dag",
@@ -6186,7 +6216,13 @@
 "w_aus": "Også på",
 "w_aus_les": "Læseprøve",
 "w_ueb": "Oversættelse",
-"w_ueb_von": "oversættelse af »{t}«"
+"w_ueb_von": "oversættelse af »{t}«",
+"ws_h": "Skriv med bogværkstedet",
+"ws_p": "Din egen bog: vælg opbygning og spændingskurve – fra tre akter til heltens rejse –, sproget: enkelt, mellem, videnskabeligt eller din egen stil, og lav disposition og kapitler med AI.",
+"ws_btn": "Skriv min egen bog",
+"tb_h": "Din dagbog af fotos",
+"tb_p": "Upload fotos – de sorteres efter dato og sted, redigeres efter dine ønsker, og AI skriver en tekst til hver dag i den længde, du vælger. Fotoene bliver på din enhed.",
+"tb_btn": "Lav dagbog"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7218,7 +7254,13 @@
 "w_aus": "Även på",
 "w_aus_les": "Läsprov",
 "w_ueb": "Översättning",
-"w_ueb_von": "översättning av ”{t}”"
+"w_ueb_von": "översättning av ”{t}”",
+"ws_h": "Skriv med bokverkstaden",
+"ws_p": "Din egen bok: välj uppbyggnad och spänningskurva – från tre akter till hjältens resa –, språket: enkelt, mellan, vetenskapligt eller din egen stil, och skapa disposition och kapitel med AI.",
+"ws_btn": "Skriv min egen bok",
+"tb_h": "Din dagbok av foton",
+"tb_p": "Ladda upp foton – de sorteras efter datum och plats, redigeras som du vill och AI skriver en text för varje dag i den längd du väljer. Fotona stannar på din enhet.",
+"tb_btn": "Skapa dagbok"
 },
 "no": {
 "n_heute": "I dag",
@@ -8250,6 +8292,12 @@
 "w_aus": "Også på",
 "w_aus_les": "Leseprøve",
 "w_ueb": "Oversettelse",
-"w_ueb_von": "oversettelse av «{t}»"
+"w_ueb_von": "oversettelse av «{t}»",
+"ws_h": "Skriv med bokverkstedet",
+"ws_p": "Din egen bok: velg oppbygning og spenningskurve – fra tre akter til heltens reise –, språket: enkelt, middels, vitenskapelig eller din egen stil, og lag disposisjon og kapitler med KI.",
+"ws_btn": "Skriv min egen bok",
+"tb_h": "Din dagbok av bilder",
+"tb_p": "Last opp bilder – de sorteres etter dato og sted, redigeres slik du vil, og KI skriver en tekst for hver dag i lengden du velger. Bildene blir på enheten din.",
+"tb_btn": "Lag dagbok"
 }
 }
