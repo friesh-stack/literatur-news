@@ -71,7 +71,7 @@ def lauf(l,K):
     open(f"texte/ws-{l}.js","w").write("window.WSTX="+json.dumps(D,ensure_ascii=False,sort_keys=True)+";\n")
     print(l,len(D),"von",len(K),"offen:",[k[:50] for k in K if k not in D][:8],"Tokens",aus)
 if __name__=="__main__":
-    K=schluessel();print(len(K),"Texte",sum(map(len,K)),"Zeichen")
+    os.makedirs("texte",exist_ok=True);K=schluessel();print(len(K),"Texte",sum(map(len,K)),"Zeichen")
     if "--liste" in sys.argv: json.dump(K,open("/tmp/ws-de.json","w"),ensure_ascii=False,indent=0);sys.exit()
     with cf.ThreadPoolExecutor(7) as ex: list(ex.map(lambda l:lauf(l,K),SPR))
     h=hashlib.sha1("".join(open(f"texte/ws-{l}.js").read() for l in SPR).encode()).hexdigest()[:8]
