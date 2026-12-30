@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-30T19:38:05.911687+00:00",
+ "aktualisiert": "2026-12-30T19:39:35.846452+00:00",
  "beispiel": false,
  "meldungen": [
   {
@@ -291,15 +291,6 @@
    "international": false
   },
   {
-   "titel": "Tommy Gullord, forfatter på Totens Blad - Side 30 av 30",
-   "quelle": "Totens Blad",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yNnZPendGVTNZM0EycTlnZ29CWm9SaFhnRHpNTUtxUWVVaThmeTJuSUh2REZfUldxc3N0THFsYnZvRXVTRTdGV00zM0VvUVpTUnRnbkNYdVg2ZVU?oc=5",
-   "datum": "2026-12-30T15:15:41+00:00",
-   "land": "DK",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "Veiledning: Slik får du mest mulig ut av Midjourney",
    "quelle": "Futura, le média qui explore le monde",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXN3d0tWamQ2c0lmMm95OGQ1UGtxN2JwYkZXUndVakNsV1N4SVBkWV9YRTZLNnlWN2NvZmFYSkd0ZUYtTWVVU1BOeXQxdnh2X2xDbkUyRFFZcG1haGxpd0RMR00yeWgzLTB5elF0Tjh0bHgxTjVQTU1fck92aGQ3UEl0QU8zYmI5eUZxYUNVNnBrMS1yRFRVTGJn?oc=5",
@@ -327,10 +318,19 @@
    "international": false
   },
   {
-   "titel": "Nasjonal eksamen for fremragende studenter i litteratur: Dyp, men ikke skarp nok.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLU5tMjNQVkN0WFMtSEN0UVpZQl9ydkhubzl0eWlNQXlJdlVSZXpTQXFUNWc4MkhxMnoyaWI2VnpVbW5jTWlVQkZkMml5R0RpX0lPeHBlTG9teUJjZzhzMk10RUZiWUt1c3RvWmZmM19Vc0JRbExqOFNXY0RpLXhRcmNHdGNIWkpsUTRKa3BIdzJ1MXVZZ0Y0endoUQ?oc=5",
-   "datum": "2026-12-30T13:03:45+00:00",
+   "titel": "Hedres for arbeid med språk og historie",
+   "quelle": "Ságat",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5yUUZVblU0YWxSZ3FZY1poMmFQVWJobWdQT1JhYS1CRE1IZmFSYzZyQVk2WWJsZmNpRDUzXzlBUlVfdmJpSlNGWlF5WjFSQ1piS1dRQ1NwbEJqNkVvbnhETW4tSmxtM1lSY2RYTWZfT2tPM3RtU2c0eA?oc=5",
+   "datum": "2026-12-30T11:04:00+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Hugselapp for 2027",
+   "quelle": "BOK365.no",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9faE5VQ3RiYnBac2RJenVvaEJpQjAtZUJWN1Myd0UyLXlodmtpZHNpTngtd3NNSHFlVHlXZnJZblUwd3NKbEFULU5INDBzSkUwQnNLWnphUGtyUQ?oc=5",
+   "datum": "2026-12-30T07:00:41+00:00",
    "land": "DK",
    "region": null,
    "international": false
@@ -422,6 +422,24 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9SdVVXcUFGSnpFeUNnMmxKWnl1SnV2MU1aWnRvRmk2akN0aEtrTmM2dTFUUEV3T2M2cUF4UF9zOVhUSWdkWDEyUjNOMlBMVUpWRjJpVzNtRlN4azJpekltUWh3N0ZsaFNIZC1fWFl4b0o1WVVPcXB1OHFn?oc=5",
    "datum": "2026-12-30T14:35:03+00:00",
    "land": "SE",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Tommy Gullord, forfatter på Totens Blad - Side 30 av 30",
+   "quelle": "Totens Blad",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yNnZPendGVTNZM0EycTlnZ29CWm9SaFhnRHpNTUtxUWVVaThmeTJuSUh2REZfUldxc3N0THFsYnZvRXVTRTdGV00zM0VvUVpTUnRnbkNYdVg2ZVU?oc=5",
+   "datum": "2026-12-30T15:15:41+00:00",
+   "land": "NO",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Nasjonal eksamen for fremragende studenter i litteratur: Dyp, men ikke skarp nok.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNLU5tMjNQVkN0WFMtSEN0UVpZQl9ydkhubzl0eWlNQXlJdlVSZXpTQXFUNWc4MkhxMnoyaWI2VnpVbW5jTWlVQkZkMml5R0RpX0lPeHBlTG9teUJjZzhzMk10RUZiWUt1c3RvWmZmM19Vc0JRbExqOFNXY0RpLXhRcmNHdGNIWkpsUTRKa3BIdzJ1MXVZZ0Y0endoUQ?oc=5",
+   "datum": "2026-12-30T13:03:45+00:00",
+   "land": "NO",
    "region": null,
    "international": false
   },
@@ -723,15 +741,6 @@
    "international": false
   },
   {
-   "titel": "Ruth Maier und Gunvor Hofmo: Die Geschichte hinter „Du eneste“",
-   "quelle": "Goethe-Institut",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ibm42dzQ3dVZBTGUtTmxNZnBWeGJnTUxvV0JqME40TVJ0dkNvb1BQOENnUUhFTkg1dVJWSUhlMm45SEpUSnpyZ3JkdnNxV2xraDZ2NldUN1JmNTFBRDVnT3BrZ0dGWkxHSGY1WS1ybHo2Umk0Q0FEZQ?oc=5",
-   "datum": "2026-12-29T22:25:16+00:00",
-   "land": "DE",
-   "region": "ruegen",
-   "international": false
-  },
-  {
    "titel": "…und nichts ist außer mir – Szenische Lesung mit Hagen Möckel",
    "quelle": "urbanite",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUnpITFppMlo3TUtZWVpWUGZQVW8wRjBDVktXempxTXpEQzNBREdFSFhBV04yQ0VFNmM3WTBEdkxVSVg2UHRFYldDU3V4NXowNlZaaWFCRnBmU1c5TEl6dkV3bmtBU2hUUFZ2U0tKQkJ0cG1JQVRlMm16Qy1vSUNxaFBRbll0WW1RN21rZG1sTFVkRGVsQ2IyRg?oc=5",
@@ -798,7 +807,7 @@
    "titel": "Libri da leggere 2027: oltre 350 novità in anteprima",
    "quelle": "ilLibraio.it",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15dUJQN3YzQWg0RHpGcGJTMEJZbGpBRWROemltSUc3eXFDU0VFOWE5eUlnSkpXOG9jTzJZblFTNU45VDRvSFVQcjlTald1dmdZeUxMUlJ1Sm1JOUJTamhLbVlPT3BoV3JXRk9mdkp3VDJIR1ZwajdneDhB?oc=5",
-   "datum": "2026-12-30T14:38:31+00:00",
+   "datum": "2026-12-30T17:40:57+00:00",
    "land": "IT",
    "region": "venedig",
    "international": false
