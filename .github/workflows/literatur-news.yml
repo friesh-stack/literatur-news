@@ -36,7 +36,7 @@ jobs:
       - name: Texte in alle Sprachen übersetzen
         run: python scripts/uebersetzen.py || true
       - name: Texte, Schlagzeilen und Bestseller fest ins HTML schreiben (Google, KI-Suche)
-        run: python scripts/statisch.py || git checkout -- "*.html"
+        run: python scripts/js_version.py; python scripts/statisch.py || git checkout -- "*.html"
       - name: Sitemap für Suchmaschinen
         run: python scripts/sitemap.py || true
       - name: Speichern, falls sich etwas geaendert hat

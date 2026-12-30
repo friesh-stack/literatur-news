@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Meine Web-Bücher – bearbeiten und online stellen | Literarisches Trio</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css">
+<title>Meine Web-Bücher – bearbeiten und online stellen | Literarisches Trio</title><link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/werkstatt.css?v=5734de2c">
 <style>
 [hidden]{display:none!important}
 .status{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(5vw,16px);display:flex;gap:8px;align-items:center;flex-wrap:wrap}.status .st{flex:1 1 150px;font-size:14px;color:var(--muted)}
@@ -38,7 +38,7 @@ details.k{border:1px solid var(--line);border-radius:14px;background:var(--bg);m
 <section class="band"><div class="wrap"><h2>Glossar</h2><p class="small muted" style="margin:0 0 8px">Ein Eintrag je Zeile: <b>Wort: Erklärung</b>. Tippt ein Leser auf das Wort, erscheint Ihre Erklärung. Für alle anderen Wörter hilft die KI.</p><textarea data-b="glossar" rows="5" placeholder="Bodden: flaches Küstengewässer an der Ostsee, durch Halbinseln und Inseln vom offenen Meer getrennt"></textarea>
 <div class="acts" style="margin-top:28px"><button class="btn" id="off" type="button" hidden>Offline nehmen</button><button class="btn" id="weg" type="button">Web-Buch löschen</button></div></div></section></div>
 <footer><div class="wrap">Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#werkzeuge">Datenschutz</a></div></footer>
-<script src="/mitglied.js"></script><script src="/werkstatt.js"></script><script src="/buchform.js"></script>
+<script src="/mitglied.js?v=cfee2925"></script><script src="/werkstatt.js?v=45b87545"></script><script src="/buchform.js?v=dd4ed25e"></script>
 <script>
 const {$,$$,esc}=WK,ID=(new URLSearchParams(location.search).get("id")||"").match(/^[a-f0-9]{16}$/)?new URLSearchParams(location.search).get("id"):"";
 let B=null,V=0,ONLINE="",STAND="",API="",dirty=false,laeuft=null,tm,KONF=false;const UNDO={},LK="lz_wbe_"+ID;
