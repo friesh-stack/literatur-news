@@ -221,7 +221,7 @@ async function wbAlleWeg(env, mid) { for (const k of await wbAlleKeys(env, "wb:"
 const KI_STUFEN = { einfach: "claude-haiku-5-5", mittel: "claude-sonnet-5-6", hoch: "claude-opus-5-6" };
 
 /* ---------- Literaturkreise: geschlossene Gruppen. kr:<id> Gruppe, kro:<mitglied>:<id> Zugehörigkeit, kra: offene Anfrage, krp:<id>:<zeit>-<rid> Beiträge ---------- */
-const KR_TYP = ["nachricht", "treffen", "text", "buchtipp", "angebot"], KR_ART = ["lesen", "schreiben", "beides"];
+const KR_TYP = ["nachricht", "treffen", "text", "buchtipp", "angebot", "ziel"], KR_ART = ["lesen", "schreiben", "beides", "coaching"];
 const krKurz = n => { const t = String(n || "").trim().split(/\s+/); return t.length > 1 ? t[0] + " " + t[t.length - 1][0] + "." : t[0]; };
 const krCode = () => zufallHex(5);
 const krLink = (v, re) => { const u = S(v, 300); return re.test(u) ? u : ""; };
@@ -231,7 +231,7 @@ const krSetze = (env, g) => env.AUTOREN.put("kr:" + g.id, JSON.stringify(g), { m
 const krOeffentlich = (id, m) => ({ id, name: m.name, ort: m.ort, cafe: m.cafe, art: m.art, rhythmus: m.rh, text: m.text, n: m.n, max: m.max });
 function krSicht(g, mid) {
   const leitet = g.leiter === mid;
-  return { id: g.id, name: g.name, ort: g.ort, cafe: g.cafe, text: g.text, rhythmus: g.rhythmus, buch: g.buch, art: g.art, max: g.max, offen: g.offen, wa: g.wa, code: g.code, leitet, ich: mid,
+  return { id: g.id, name: g.name, ort: g.ort, cafe: g.cafe, text: g.text, rhythmus: g.rhythmus, buch: g.buch, art: g.art, max: g.max, offen: g.offen, wa: g.wa, code: g.code, programm: g.programm || null, leitet, ich: mid,
     mitglieder: g.mitglieder.map(x => ({ id: x.id, name: x.name, ort: x.ort, leitet: x.id === g.leiter, ich: x.id === mid })), anfragen: leitet ? g.anfragen || [] : [] };
 }
 async function krLoesche(env, g) {
@@ -785,6 +785,11 @@ export default {
             const n = krFelder(b, g); n.max = Math.max(n.max, g.mitglieder.length); await krSetze(env, n);
             return json(req, { kreis: krSicht(n, mg.id) });
           }
+          if (was === "programm" && M === "POST") {
+            if (!leitet) return nurLeitung();
+            g.programm = /^[a-z0-9]{3,20}$/.test(b.id || "") ? { id: b.id, start: new Date().toISOString() } : null;
+            await krSetze(env, g); return sicht();
+          }
           if (was === "code" && M === "POST") { if (!leitet) return nurLeitung(); g.code = krCode(); await krSetze(env, g); return sicht(); }
           if (was === "austritt" && M === "POST") { await krRaus(env, g, mg.id, b.beitraege === true); return json(req, { ok: true }); }
           if (was === "mitglied" && (M === "POST" || M === "DELETE")) {
@@ -805,16 +810,22 @@ export default {
             if (!text && !titel) return fehler(req, 400, "leer", "Bitte etwas schreiben.");
             const x = { typ, titel, text, mid: mg.id, name: ich.name, datum: new Date().toISOString(), link: krLink(b.link, /^https?:\/\/[^\s"'<>]+$/), antworten: [] };
             if (typ === "treffen") { if (!Number.isFinite(Date.parse(b.wann))) return fehler(req, 400, "wann", "Bitte Tag und Uhrzeit angeben."); x.wann = new Date(b.wann).toISOString(); x.wo = S(b.wo, 160); x.zu = { [mg.id]: "ja" }; }
+            if (typ === "ziel") { if (!titel) return fehler(req, 400, "leer", "Bitte etwas schreiben."); x.bis = /^\d{4}-\d{2}-\d{2}$/.test(b.bis || "") ? b.bis : ""; x.schritt = S(b.schritt, 300); x.stand = "offen"; x.partner = ""; }
             const ks = await wbAlleKeys(env, pre); if (ks.length >= 400) await env.AUTOREN.delete(ks[0].name);
             const id = Date.now().toString(36).padStart(9, "0") + "-" + zufallHex(3);
             await env.AUTOREN.put(pre + id, JSON.stringify(x));
             return json(req, { beitrag: { ...x, id } }, 201);
           }
-          if (["beitrag", "antwort", "zusage"].includes(was) && ziel) {
+          if (["beitrag", "antwort", "zusage", "ziel"].includes(was) && ziel) {
             const x = await env.AUTOREN.get(pre + ziel, "json"); if (!x) return fehler(req, 404, "fehlt", "Beitrag nicht gefunden.");
             if (was === "beitrag" && M === "DELETE") { if (x.mid !== mg.id && !leitet) return fehler(req, 403, "fremd", "Das ist nicht Ihr Beitrag."); await env.AUTOREN.delete(pre + ziel); return json(req, { ok: true }); }
             if (was === "antwort" && M === "POST") { const t = S(b.text, 2000); if (!t) return fehler(req, 400, "leer", "Bitte etwas schreiben."); if (x.antworten.length >= 100) return fehler(req, 409, "voll", "Hier sind schon 100 Antworten."); x.antworten.push({ id: zufallHex(4), mid: mg.id, name: ich.name, text: t, datum: new Date().toISOString() }); }
             else if (was === "zusage" && M === "POST" && x.typ === "treffen") x.zu = { ...(x.zu || {}), [mg.id]: ["ja", "nein", "vielleicht"].includes(b.zu) ? b.zu : "ja" };
+            /* Schreibziel: Besitzer ändert Stand und nächsten Schritt, ein anderes Mitglied begleitet (Tandem) */
+            else if (was === "ziel" && M === "POST" && x.typ === "ziel") {
+              if (x.mid === mg.id) { if (["offen", "geschafft"].includes(b.stand)) x.stand = b.stand; if (typeof b.schritt === "string") x.schritt = S(b.schritt, 300); }
+              else if (typeof b.begleiten === "boolean") { if (x.partner && x.partner !== mg.id && g.mitglieder.some(y => y.id === x.partner)) return fehler(req, 409, "belegt", "Dieses Ziel wird schon begleitet."); x.partner = b.begleiten ? mg.id : ""; }
+            }
             else return fehler(req, 404, "route", "Unbekannt.");
             await env.AUTOREN.put(pre + ziel, JSON.stringify(x));
             return json(req, { beitrag: { ...x, id: ziel } });

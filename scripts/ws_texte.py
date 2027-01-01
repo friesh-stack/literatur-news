@@ -37,7 +37,7 @@ def schluessel():
         K+=[json.loads('"'+m+'"') for m in re.findall(r'\bTR\("((?:[^"\\]|\\.)*)"',t)]
         if f=="ws-sprache.js": K+=json.loads("["+re.search(r"const W=\[(.*?)\]",t)[1]+"]")
     return [k for k in dict.fromkeys(K+EXTRA) if k not in FEST and re.search(r"[A-Za-zÄÖÜäöüß]{2}",re.sub(r"\{\d+\}","",k)) and not NICHT.match(k.strip())]
-def ki(l,teil):
+def ki(l,teil,mehr=""):
     auf=f"""Übersetze die Oberflächentexte einer Webseite, auf der Hobbyautoren mit KI-Hilfe Bücher schreiben (Roman, Kinderbuch, Reisebericht, Sachbuch, Tagebuch, Web-Buch, Videobuch), aus dem Deutschen ins {SPR[l]}.
 Regeln:
 - Natürlich und knapp wie von einem Muttersprachler getextet, freundlich; Knöpfe kurz. Anrede: {"formal (vous)" if l=="fr" else "informell (tu/tú/du)" if l!="en" else "you"}.
@@ -46,7 +46,7 @@ Regeln:
 - „Literarisches Trio“ ist ein Markenname und bleibt so (auch wenn im Deutschen gebeugt: „Literarischen Trios“ → „Literarisches Trio“). „Trio-Profil“ sinngemäß mit „Trio“. Markierungen [Q1], [Q2, S. 45], [Abb D1], [Tab D1] und „[Beleg fehlt:“ bleiben unverändert.
 - Einheitlich: Buch-Werkstatt, Web-Buch, Videobuch, Handschrift (= persönlicher Schreibstil), Station (= Etappe im Handlungsaufbau).
 - Kurze Bruchstücke wie „ Wörter“, „Tab.“, „Abgerufen am“ gehören zu Zählern oder Literaturangaben.
-Antworte nur mit einem JSON-Array aus genau {len(teil)} Strings in derselben Reihenfolge.
+{"- "+mehr+chr(10) if mehr else ""}Antworte nur mit einem JSON-Array aus genau {len(teil)} Strings in derselben Reihenfolge.
 
 {json.dumps(teil,ensure_ascii=False,indent=0)}"""
     b={"model":"claude-opus-5-6" if l=="en" else "claude-sonnet-5-6","max_tokens":12000,"messages":[{"role":"user","content":auf}]}
@@ -56,7 +56,7 @@ Antworte nur mit einem JSON-Array aus genau {len(teil)} Strings in derselben Rei
     if len(a)!=len(teil): raise ValueError(f"Anzahl {len(a)} statt {len(teil)}")
     return a,j["usage"]
 def ok(k,v):
-    ph=lambda s:sorted(re.findall(r"\{\d+\}",s))
+    ph=lambda s:sorted(re.findall(r"\{\w+\}",s))
     return isinstance(v,str) and v.strip() and ph(k)==ph(v) and ("<" in k or '"' not in v) and sorted(re.findall(r"<[^>]+>",k))==sorted(re.findall(r"<[^>]+>",v))
 def lauf(l,K):
     f=f"texte/ws-{l}.json";D=json.load(open(f)) if os.path.isfile(f) else {};D={k:v for k,v in D.items() if k in K or k in FEST};D.update({k:v[list(SPR).index(l)] for k,v in FEST.items()});aus=[0,0]
@@ -73,9 +73,32 @@ def lauf(l,K):
     json.dump(D,open(f,"w"),ensure_ascii=False,indent=0,sort_keys=True)
     open(f"texte/ws-{l}.js","w").write("window.WSTX="+json.dumps(D,ensure_ascii=False,sort_keys=True)+";\n")
     print(l,len(D),"von",len(K),"offen:",[k[:50] for k in K if k not in D][:8],"Tokens",aus)
+# Literaturkreise: eigenes Wörterbuch kreis-texte.json, nur fehlende Texte werden ergänzt, nichts wird gelöscht
+KREIS_EXTRA=["Dieses Ziel wird schon begleitet.","Schreiben mit Coaching","Ziel","🎯 Coaching","Programm wirklich beenden?"]
+def kreise():
+    K=list(KREIS_EXTRA);p=P();p.feed(open("literaturkreis.html",encoding="utf-8").read());K+=[k.split(" | ")[0] for k in p.t]
+    for f in("literaturkreis.html","kreis-coaching.js"): K+=[json.loads('"'+m+'"') for m in re.findall(r'\b[TN]\("((?:[^"\\]|\\.)*)"',open(f,encoding="utf-8").read())]
+    K=[k for k in dict.fromkeys(K) if re.search(r"[A-Za-zÄÖÜäöüß]{2}",k) and not re.match(r"Literarisches Trio|Deutsch$|English$|Italiano$|Français$|Español$|Dansk$|Svenska$|Norsk$|Sprache / Language",k)]
+    D=json.load(open("kreis-texte.json"))
+    def eins(l):
+        aus=[0,0]
+        for runde in range(3):
+            f=[k for k in K if k not in D[l]]
+            for i in range(0,len(f),40 if runde==0 else 12):
+                teil=f[i:i+(40 if runde==0 else 12)]
+                try: a,u=ki(l,teil,"Bereich: kostenlose Literaturkreise (geschlossene Gruppen von bis zu 20 Lesern und Hobbyautoren) mit gegenseitigem Coaching. Einheitlich bleiben: "+"; ".join(f"{x} = {D[l][x]}" for x in("Literaturkreise","Kreis gründen","Leitung","Treffen","Mitglieder") if x in D[l])+". Methodennamen (GROW, WOOP, Critical Response Process, Literature Circles) und Personennamen bleiben.")
+                except Exception as e: print(l,"Kreis",i,"Fehler",repr(e)[:160]);continue
+                aus[0]+=u["input_tokens"];aus[1]+=u["output_tokens"]
+                for k,v in zip(teil,a):
+                    if ok(k,v): D[l][k]=v
+        print("Kreis",l,"offen:",[k[:50] for k in K if k not in D[l]][:8],"Tokens",aus)
+    with cf.ThreadPoolExecutor(7) as ex: list(ex.map(eins,SPR))
+    json.dump(D,open("kreis-texte.json","w"),ensure_ascii=False,indent=0)
+    return K
 if __name__=="__main__":
     os.makedirs("texte",exist_ok=True);K=schluessel();print(len(K),"Texte",sum(map(len,K)),"Zeichen")
     if "--liste" in sys.argv: json.dump(K,open("/tmp/ws-de.json","w"),ensure_ascii=False,indent=0);sys.exit()
     with cf.ThreadPoolExecutor(7) as ex: list(ex.map(lambda l:lauf(l,K),SPR))
+    kreise()
     h=hashlib.sha1("".join(open(f"texte/ws-{l}.js").read() for l in SPR).encode()).hexdigest()[:8]
     s=open("ws-sprache.js").read();open("ws-sprache.js","w").write(re.sub(r'const V="[^"]*"',f'const V="{h}"',s))

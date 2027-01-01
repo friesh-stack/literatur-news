@@ -12,5 +12,5 @@ jobs:
       - run: python3 scripts/ws_texte.py && python3 scripts/js_version.py
       - run: |
           git config user.name friesh-stack; git config user.email friesh-stack@users.noreply.github.com
-          git add texte ws-sprache.js *.html; git commit -m "Werkstatt-Texte übersetzt" || exit 0
+          git add texte kreis-texte.json ws-sprache.js *.html; git commit -m "Werkstatt-Texte übersetzt" || exit 0
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
