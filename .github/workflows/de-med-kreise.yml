@@ -1,0 +1,48 @@
+name: de-med Gesprächskreise zu Cloudflare hochladen
+# Lädt nur den Worker „de-med-kreise“ aus dem Repo friesh-stack/de-med hoch. Die Literaturseite bleibt unberührt.
+# Der Worker fragt beim Autoren-Dienst nur nach, ob der Verwaltungsschlüssel stimmt.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/de-med-kreise.yml"]
+permissions:
+  contents: read
+concurrency: de-med-kreise
+jobs:
+  hochladen:
+    runs-on: ubuntu-latest
+    env:
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: friesh-stack/de-med
+          persist-credentials: false
+      - name: Hochladen
+        run: |
+          API="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/workers/scripts/de-med-kreise"
+          alt=$(curl -s -o /dev/null -w '%{http_code}' "$API/settings" -H "Authorization: Bearer $CF_API_TOKEN")
+          ALT="$alt" python3 - <<'PY'
+          import json, os
+          m = {"main_module": "kreise.js", "compatibility_date": "2024-11-01", "bindings": [
+              {"type": "durable_object_namespace", "name": "KREISE", "class_name": "Kreise"},
+              {"type": "service", "name": "AUTOREN", "service": "autoren-api"}]}
+          if os.environ["ALT"] != "200":
+              m["migrations"] = {"new_tag": "v1", "new_sqlite_classes": ["Kreise"]}
+          json.dump(m, open("/tmp/meta.json", "w"))
+          PY
+          pruefen() { python3 -c "import json,sys;d=json.load(open(sys.argv[1]));print('Erfolg:',d.get('success'));[print('Fehler:',e.get('code'),e.get('message')) for e in d.get('errors') or []];sys.exit(not d.get('success'))" "$1"; }
+          curl -s -o /tmp/a.json -X PUT "$API" -H "Authorization: Bearer $CF_API_TOKEN" -F "metadata=@/tmp/meta.json;type=application/json" -F "kreise.js=@worker/kreise.js;type=application/javascript+module"
+          pruefen /tmp/a.json
+          curl -s -o /tmp/b.json -X POST "$API/subdomain" -H "Authorization: Bearer $CF_API_TOKEN" -H "Content-Type: application/json" -d '{"enabled":true}'
+          pruefen /tmp/b.json
+      - name: Testabruf
+        run: |
+          sleep 15
+          A=https://de-med-kreise.friesh.workers.dev
+          curl -s --fail-with-body $A/stand; echo
+          curl -s --fail-with-body $A/kreise -H "Origin: https://de-med.de"; echo
+          curl -s -o /dev/null -w "falscher Schlüssel: %{http_code}\n" $A/admin/alles -H "X-Admin-Key: nicht-richtig"
+          curl -s -o /dev/null -w "fremde Seite: %{http_code}\n" $A/kreise -H "Origin: https://example.org"
