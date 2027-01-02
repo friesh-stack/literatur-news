@@ -1,7 +1,16 @@
 {
- "aktualisiert": "2027-01-02T11:29:06.340124+00:00",
+ "aktualisiert": "2027-01-02T11:44:12.134917+00:00",
  "beispiel": false,
  "meldungen": [
+  {
+   "titel": "Antonio Fian: Eau de Cologne",
+   "quelle": "Der Standard",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rZnhVczhhRkh0TDEzdGtHRGxneGtpdDNFRnM0bUtMRmZURmxDT3V6eVYyVklkR2gxTC1jVFplZ09DMkNqX19UMllreUZCTDVXelEwaHdSTGlKUlpDV09XZUpFTXRPU0NiZXVCbkVZaVNtbGVIT1AyUjJjRXc0amM?oc=5",
+   "datum": "2027-01-02T11:34:00+00:00",
+   "land": "DE",
+   "region": null,
+   "international": false
+  },
   {
    "titel": "Kulturstall Netzen: Lesung und Vernissage im Januar",
    "quelle": "meetingpoint. Brandenburg",
@@ -62,24 +71,6 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT3ZfLTZlSXE3dlkwSThnakw3TS1QTVF2ckN0M3Vhay1yOENUOTFrb1FwZVhENC1LOWFJVFYzMTV5Qmg5RW1seEJkQWRFYnBCQXlBSFhwSnZrQ2pBQjQyUVU2RmZTbkpCOHBtMTg0dXNINVdNSnpjbWhYeFRhdlBRZHZqbUlRbFk3dktVdlpNNVlFTGplMkJxX0pGN3psLXJsVFJJYg?oc=5",
    "datum": "2027-01-01T20:47:46+00:00",
    "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Anna Loos & Jan Josef Liefers – Eheberatung",
-   "quelle": "IN München",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVNtcDBvREdJQUg0c3lWTmVmRUNmQXBvUHlYYlFVcnlibWxtWklQaXk0ZHpDTlQ1ZDlWMmlhX0FrYVFlT1FkUWpVbm5oM09lanliTEdZZ1pNczBGWGdUVjV0VUJMTlhHcWVwM0F2TmNCLU0xSmxVQVdac3JPUjFvd3VQWnVydnlTTU84ampRc3ZGaWJWWXdDcjlxSQ?oc=5",
-   "datum": "2027-01-01T20:37:13+00:00",
-   "land": "DE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Das Unrecht der Mächtigen als Thema der rabbinischen Tradition",
-   "quelle": "FAZ",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQelZFaUZkYWN2QTlTMEJiQkxjb1JNYWJrR3pyYWN4WmZhM3JlT2o5QmFIYV9ULUJNa0xCbEVqbzB3bUFpdUstMXpCYW1ycXUzWU1zQWliTUlZdXh6UWUwa18yeDNyZFVhc0lKOEQ5dkY0UTF5dmV4VkQ1V0p3c09SSDVnRTBqZHlHeVJQNEJyaW9FQmZzRF9ZYURkNWZpcmh3d3Y0RlY0YmhYcFlFOVBYcU1FWDRJV0drVFFTazBRU2p5ZjByVzhTaVV2UQ?oc=5",
-   "datum": "2027-01-02T10:42:05+00:00",
-   "land": "AT",
    "region": null,
    "international": false
   },
@@ -174,74 +165,11 @@
    "international": false
   },
   {
-   "titel": "Spectacle Y a-t-il un flic pour sauver la littérature ? à Paris, Théâtre Stéphane Gildas : billets, réservations, dates",
-   "quelle": "jds.fr",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMFFvYXdrT3VsSU9zengtemVpUUVVdTc1VVRMcnR0dGU4OXdoeHRXYy10NkNSZ3ZzaXdHOGJ6d25Od0xtWU80cXM0QWFXcWhOZjIxemtRdDc3M0JlWVFsSERSLU8yZURjOGwtQkRITlVKTDdRcEk0NS1XYU1lUmVCVE1iTk90a1FkOWxDLXdmMEFSWTNfeXRYRHI5Tmg?oc=5",
-   "datum": "2027-01-02T11:22:15+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie",
-   "quelle": "France 24",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM3FnYjNBYW5PTC1fVVJkSUQ5b01EWUZjN3N5Rkl1cXFTMGoyT2EyVDMtU05nWTc3OGxEcjYxbXk4U1NCSWVfWUlKWlZRb0NNenVCZFcyZHRuekQ3eHNiZW0tZUw1NE0zbGlrLVJsaXg4Z1ZKOEMxWXl6UXFTbmhCT0I2VmdsSVpxWnBoWFAzRFNUYVZBR3VIb3NZNnNoZFZGTEZfZjZuemtXT18wdld5bkRPYXZkUDgyajNBZlltT0J4VENQ?oc=5",
-   "datum": "2027-01-02T10:40:16+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "\"Je suis ravi qu'il reste en France\" : le manuscrit du roman sans \"e\" vendu à la BnF",
-   "quelle": "Actu.fr",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWGduZG02eTJwa25mUjhneUZoNDNvRXhHU0pVbFJSSmh1OUc3T0dwYjBIUmlycF9IUWh6aGVXem10TmtCUTlPYjhzUGxxd0pwWEp5TWd4QTlnUC0tcU9uWWhPN0VsTkkxclc2cnZTaGNsbUZxYnM3c2pXNmVnemNCMVdxaW5oTnZFaUQ4ZDBlcnVOWXpyQkRGTDBqWGtKV1B2THEzZXpucUR6eERhcWhRbkdSRFBzb2lIdndWbjJ3S08zdW53TVFZ?oc=5",
-   "datum": "2027-01-02T10:39:44+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Romain Sardou : « C’est ma cabane », le fils de Michel Sardou a fait aménager un fourgon avec un lit, un bureau et jusqu’à 600 livres",
-   "quelle": "Le Journal de la Maison",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPaVY4LVlBUUw4WkJKWVBSNlQyUlB5YWxQZkg3MW1yYXAyLV94ZU9YdXF2R2NVMlhQQkx4cmpPN2Q2TTI2MUs1YTN1Z3dCNl9raGo3bUpGUUxKXzVVWHdrQXYzQTlDN0NGVzNFYUZTbnlpTFgyc3lJY2xsaXpYTXJncUU4aWI1UkVBRzBSZHR4N0c2bGoxWVBOaTNhMXgtMmREV05HckdVUS1nWkN5MHAyOFVXRmx5SVlvRzNvU2xNNDM2UlQ5MnlHN3VMT05hemk1Nmpqc0ZUbHJQZUZFWVlnbDVFaHY1alRMbzhFTDBCWjRzNFNKUnoyeldxeGFpSVhIM1UwU1NVcGRjOFlEaFl5LWk0a1lzaVNJME9DY2xQWjZ5ekU?oc=5",
-   "datum": "2027-01-02T10:30:33+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Janvier à l’Institut Cervantes : Littérature, histoire et cinéma",
-   "quelle": "webdo",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSXViczYwUUtTV3JmWWg0S2d2djBKN0g1Um9rZkM5TmZuMDY0VVdpWWYtMjBPLU14LWhjbTFwMnFUeHBuM0JUbVEydjkxa1hWZlZ6bWFGUkwzYXlkQ3B0dkc5MHhMQVh6WEtTLURFTjMxejJLMERScFlZd3dBNHd5Y3lDNTRmM3l0cHNsbERtV01qaHZoZHBlY1lGRG5lYVFuYnRkWjFmM3FpQjczSDhZ?oc=5",
-   "datum": "2027-01-02T09:12:00+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "« Picabia a fait de la fête une expérience artistique » : l'écrivaine Anne Berest nous raconte les folles nuits dada de son arrière-grand-père",
-   "quelle": "Beaux Arts Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT2t0VVAtN09fUEpkS2lRRkVTTjF6MVRsVHVqUDZRR1Q0b0RjM3ZEam9iV2VrTW5xUTZCN1RBQjZDS0lrZVFLVEZEUUMzNmFYUldOQnQtYnk4VkJDZmVtXzhDcXBSOEhaNTNpNEpsTHpoYmZaTDFwZ0ZCNTBjRmhmU0FlbXRHS2dYUU9jcnhBZFVmTW1ZdGNkMUdqMVdnbDFBYXYtWmhDNDh6RFlPNUxwMjFmaGJXcXo1WlQ2NFJwYkZxUG9aLWR4Q3BoQzhheml3Tlp1RDRxdF94cmxxVjRUN1NnMUcxRm9rTDFlN0hwUld1UVU?oc=5",
-   "datum": "2027-01-02T09:00:21+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Tanguy Viel, Ruben Barrouk, la bio de Vivant Denon, les injures et les petits noms en politique… La sélection de livres de « Sud Ouest »",
-   "quelle": "Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTUlOQUw4VHlUZlNLUER6U2JCVTZDUFlYcm5sU1VvODhPRlJobGNPMEIyU3B5OWxGT1FSQmtibnJDME9vQjByazY5S1ZTTUR4eTNRTk5kUDd2WWZTNDhaWUNQc1hKQXIxX2Rnb3hJQWtfWmVNNW5vdFAxX2dxV1QybFEzY0p1eUxKbElkSlY0VXhDdjlNZmww?oc=5",
-   "datum": "2027-01-02T07:06:00+00:00",
-   "land": "FR",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Musique, littérature, spectacles… Les événements culturels à ne pas manquer dans le Morbihan en 2027",
-   "quelle": "maville.com",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdDY4OHRkZDlIY25GRHE0ZU1xdDc2c0RrcTVSMFJfblNWam92bzd1VmlvRlkwOWRCcTVFWVJkMUxEUC0zOVJ2cHhvOHhaYmJsV0JnSERYaGZLVG5VUU5Nckwyd3JtWXFlX1BHU2ExTFVTUkxQNl85RUNuVnpFNXUxTllhNUE2cVhidHBHUUQzWTN4LVFpYV8xY1ZDX2JQaG1Cd3NwNGVWbmd0NmhNaGxEamFKRGFxaFhxY0JJRHAxbHlMcGFtbUFDLXN5TXBDYXhQbGt6LWZ2a0Y4YkJOd2s2M1hab3hoaHlmWTZicWY4Snc?oc=5",
-   "datum": "2027-01-02T06:33:00+00:00",
-   "land": "FR",
+   "titel": "Arrecife aprueba por unanimidad iniciar los trámites para declarar a Agustín de la Hoz hijo predilecto",
+   "quelle": "diariodelanzarote.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY3BuWG9uRWNORmZ5dDVrMW1KZTJobXJUUVhfRl9NaWVuQmo1azlXT1FUZU02UHVRV0VjNi1halN6ZzY2ekdxX2RmdlZEY082ZUhJVXd3SVBmYzVCM1c3emg3OGx2ZjZkd3pkYktWMFY5bm9ick1wbXF5UW1IU25oWVRTSm95blhFalZ4X3NXMHFkdGpvNjRad1dJSG1lT0dzczF2SG5qU2lJdWNYRjJSUU5TMFpRd0RvLUs5dnNScDZpNlVkVXVNcy1VcWl2ajA1Y3Qw?oc=5",
+   "datum": "2027-01-02T11:34:28+00:00",
+   "land": "ES",
    "region": null,
    "international": false
   },
@@ -309,11 +237,83 @@
    "international": false
   },
   {
-   "titel": "Elia Barceló tiene nueva novela para 2027: Donde habita el silencio llegará junto al regreso de una de sus novelas de éxito",
-   "quelle": "El Placer de la Lectura",
-   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQM0RQLXMyR25SV3ktZ3pjMHNFeUJHX3NMUnZXbEZFcVljanZLRkE3SGRQTU1QOU1rNU5lbHEwR1dYS0paZHFBX0EyS2VISHBVNXVpR1AxLU84a1JPZldJWXV6a01WSnpQdThpOTBRQVBudUJ2bWNXX251cHJsVzlRa2ZVazhkc2FDQVdfNmJTak1fVlFraDFsUTFPemN3Si1EdVZ4QUpDb0NRT2R5OHJUS28zc3NRSXpoQjZVQnN4ZmJ6SkoxMVhhYWtaUHoxMzQta05uQlNxNEdkNDd4ZUpLX3cxLTlkeU5yTUFKSzV0WWZIT1AtZF80RU92NA?oc=5",
-   "datum": "2027-01-02T09:02:10+00:00",
-   "land": "ES",
+   "titel": "Opptak 2027: Uventede konverteringsrater for IELTS-poengsum ved Hung Vuong-universitetet i Ho Chi Minh-byen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTdpUUJXVWl4eDRjeHlXUTJnaXlHM1ZfWXFIN05YVjFTV1lWSTlOeWVmZkJmRHNrakxkVmlPMkNNdnBRUC1YbDd1bW1FcHFKUkFHeVIwNVpTU2xmSHdYREhhTjZ2dU5TU2hoTzRfNkc1bnp5d2lvcHFHdUFvM09CN05QSFpqdFhjdUd5RG5BSmRrYzBLUzdneEhuZDFsWEJpc3lpQWg0X05kbEdRaC1z?oc=5",
+   "datum": "2027-01-02T07:20:29+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Avkoding av strukturen til opptaksprøven for 10. trinn i Ho Chi Minh-byen i 2027.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU281ay1Eb1lvZ2VnUExULThVWGdSS0hJTW9NOWNQb2J1WElnVWhmYThsS0gyTHRqczBqS1lxOHJ6YlNwUnpyQUJVUzM4MDVYWmdqc2FVaEE1UlZ4SzJWZHhHcXJpdmJHQnBBOGtIY3VieDlsWDBxRmEyQjVvVWtRa3BnVXVyT0lFUTVWSg?oc=5",
+   "datum": "2027-01-02T05:27:02+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Opptaksprøve for 10. trinn: Proaktiv gjennomgang før den nye opptaksprosessen.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEVxNXR5MEw4ZHVrZldDbmstMjBGVzdLajFNR3RqM0U1OHVJY3FjZXdPYTdORk9GTWMtN29CRGhvWGhwdnl6M0hMRjFSdlhTemxQRi1Rek5pT2tDSGVHSWtjWG5DWjExRVNGTGFsblQ0VHRwbW9zb3FKTldLSDMxZnNlVmFWN29R?oc=5",
+   "datum": "2027-01-02T04:41:10+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Dong Nais avtrykk gjennom kunstnerisk fotografi.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnhCOGNUNEFPNGVtWExjUFMwUThUZVJPY3poQzZfVk5pWTBUOW43ZW9NajUtQ1VaWTUtaDh4VUNwTzQyVWNDTnJFMzBRZHNOLUdOU2VUUFRlSWg3dEpmdWlyNmhvV0t0M3BmUVJjWmlLRDA?oc=5",
+   "datum": "2027-01-02T04:22:19+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar",
+   "quelle": "Sør-Varanger Avis",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNck44eDUzZVlaekRBVk14N2FWTzJYYnVBZnBEaUNQUGdRaFp4Skl1X2Y0ZVJ4eFpvcXJfTlEtZFBUbzV4Nzh1Z0lyTGs1UjNwTlJlQVZDdFpLUllBOGIwQWZ5RGVnY1FkQXNXN1BNdk5wNDd1MW5ZM0hLQjhtQW9nLTk3QmJwazY1Ny1zQWwwdjd6QTYzcWpaeHo1Z0hILWttdjVheUdFYmFwc3ktdE1zekZrOEY1OFhhODV4LW5EOTIzczdZTHY3QnJuX01OSTlmSHNYZElianJFM28?oc=5",
+   "datum": "2027-01-02T03:30:00+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Bokanbefaling, Litteratur | Hvorfor ikke lese noen eventyr sammen for å senke skuldrene",
+   "quelle": "Hammerfestingen",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNlBELXNZaV94aWk4ZThyUmx2LW1mS05JY2EwbGp2X2RKd1dvRWNvLVdOMWd5bWJtdFdGRXluNlNiVk93am5ZVlNBRlFFRERzOC1YVWcxYk9NRURwSHVrbUw2R2s1S2RGNE9BNnBuYjBxeFNLaGhJcEZtYmlHSUJUd1RreHp1RUxPQXY0RUVTeTlGVWZfdzNObEV5VUluT1RZQXlyaWZ0V0o?oc=5",
+   "datum": "2027-01-02T03:05:00+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Lokal utdanning er ikke lenger et eget utdanningsinnhold; det er integrert i andre fag.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVNjZl9FSE9sT04wQk1xemxLaWhPZHJyZHdCeGRaZlRVV2tzN0ZRRklPMEFNelloMzJJenRYWmd3V2RPRjJJeGtTdm1QR0FvS1cwcl9WOTJjelZVU3A0RlZ2QmVDX2ktVzJXaVBVRjBFaFJ4MHE5TEZnVzU2TWcxc3dnYjBTcE5aQ0taa2FFUDUxT05zb2lsVW1fdXNlc0tYdzljbjZ1cmFFaFE?oc=5",
+   "datum": "2027-01-02T01:51:21+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Gråt og tenners gnissel",
+   "quelle": "Klassekampen",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIXzVKRGlhT0V4QVBBZnBoc2FadTdTT3d3LWNzOFZiazhBM1lXNDJIVXdRXzdWMU9qQ3RiU3VrYkdncEhiencxU0lJTi1pbTJXMFoydmlGRjhROVJZdkVrVWZkUnMxbmdUbWNYVEttUXYySDQ?oc=5",
+   "datum": "2027-01-02T00:48:21+00:00",
+   "land": "DK",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Förslag: Byt titel på undersköterskor till diplomerade äldrevårdare",
+   "quelle": "News55",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmMxTXY3M0FfamdoSUVuNE1xWVZfMFlROTJ6aG1nVXZSY2xnQTFTRzZpcFc3U19mdzVkRVZBM1NWSTRxRVljVXlsczZkb0poVEd5X2pxbGNFSDdkeWRSY0diT3JjdVdNdGV0VFV2b1M2X2pxUk5mVHVROGlzNDY4QnFyVmYtaU1ZSHJvNTZFT0RrVENnNmVTbEdRcUlSRFVKaFE?oc=5",
+   "datum": "2027-01-02T11:34:29+00:00",
+   "land": "SE",
    "region": null,
    "international": false
   },
@@ -331,15 +331,6 @@
    "quelle": "UNT",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPampkX29Yd041MUpzc2drLTRUVVc3b2tWUGx4d0ZDOFBqdnMxbUFrYUdUSGw3a3JuZGJvSUdGeTMxbmZTRWRlWnFTTm1OTGdBQ3BaV3lSSUJjMDFibVhUTl80SGRwR1A4YVhIcTVQb045bGdpRFNBSE1kaE9aNS1YTUFpVzR5b0VjN0hBSncyZ0ZvRllTZ1J0MXVTYw?oc=5",
    "datum": "2027-01-02T10:00:00+00:00",
-   "land": "SE",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Förslag: Byt titel på undersköterskorna till diplomerade äldrevårdare",
-   "quelle": "News55",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZmMxTXY3M0FfamdoSUVuNE1xWVZfMFlROTJ6aG1nVXZSY2xnQTFTRzZpcFc3U19mdzVkRVZBM1NWSTRxRVljVXlsczZkb0poVEd5X2pxbGNFSDdkeWRSY0diT3JjdVdNdGV0VFV2b1M2X2pxUk5mVHVROGlzNDY4QnFyVmYtaU1ZSHJvNTZFT0RrVENnNmVTbEdRcUlSRFVKaFE?oc=5",
-   "datum": "2027-01-02T08:40:44+00:00",
    "land": "SE",
    "region": null,
    "international": false
@@ -381,92 +372,20 @@
    "international": false
   },
   {
-   "titel": "Fakta eller fantasi? Vem bryr sig?",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlFqd18wU0RzRUdPTkhqUzZQUktPY19EdFZFSHVxMldMYW43dlpSN3phYjFPdko4VTFZYWxwMGVoWklNeVZPLXRsZHBydk8xbThkOC1zOTFlUldmenN3SmNpMHZKTEIzX000bFRvWjdNNVJWWnFLTDVDQXg5TUZnRDhIWThybERUTVhZa0o3SG4zTUVYRS12QXpYLWZRS1d0alJkcERIaXFoclFZeDZnWTVNUQ?oc=5",
-   "datum": "2027-01-02T05:34:16+00:00",
+   "titel": "Avkodning av strukturen för inträdesprovet för årskurs 10 2027 i Ho Chi Minh-staden.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWFCbE5aTUlVZ2tUcFE3VXVwTzQ1Rlktank4YXhNWU1PVUZ5b2lTd1Brc01kZGI1ZHFrMHMzcGF0SHFPcHJqd2lKVC16SGRFQ0JPZ2JEOUI5cmV6czNaY3E5Q09FMFlZT29pQWI5MXl6Zm0zdDdFWUJjMGluSFQxRS1faEo4NjRlQkotLQ?oc=5",
+   "datum": "2027-01-02T05:20:58+00:00",
    "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "Opptak 2027: Uventede konverteringsrater for IELTS-poengsum ved Hung Vuong-universitetet i Ho Chi Minh-byen.",
+   "titel": "Mysteriet med graven til en adelskvinne fra det sene Ming-dynastiet.",
    "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTdpUUJXVWl4eDRjeHlXUTJnaXlHM1ZfWXFIN05YVjFTV1lWSTlOeWVmZkJmRHNrakxkVmlPMkNNdnBRUC1YbDd1bW1FcHFKUkFHeVIwNVpTU2xmSHdYREhhTjZ2dU5TU2hoTzRfNkc1bnp5d2lvcHFHdUFvM09CN05QSFpqdFhjdUd5RG5BSmRrYzBLUzdneEhuZDFsWEJpc3lpQWg0X05kbEdRaC1z?oc=5",
-   "datum": "2027-01-02T07:20:29+00:00",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wcjkxeExBakdmeFg1c0pEdjNZd0FNcmx3MTZOODVvWFlKRmx2Q2M0b0xRa0dZTmhaV3p6aTlnWVVNZG9sa2lJWl96Z2hZbHhsaGFOTFZYSHR1azlCcWt2QjI4N2E4MDlNYV9KSUszMA?oc=5",
+   "datum": "2027-01-02T10:29:13+00:00",
    "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Avkoding av strukturen til opptaksprøven for 10. trinn i Ho Chi Minh-byen i 2027.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNU281ay1Eb1lvZ2VnUExULThVWGdSS0hJTW9NOWNQb2J1WElnVWhmYThsS0gyTHRqczBqS1lxOHJ6YlNwUnpyQUJVUzM4MDVYWmdqc2FVaEE1UlZ4SzJWZHhHcXJpdmJHQnBBOGtIY3VieDlsWDBxRmEyQjVvVWtRa3BnVXVyT0lFUTVWSg?oc=5",
-   "datum": "2027-01-02T05:27:02+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Opptaksprøve for 10. trinn: Proaktiv gjennomgang før den nye opptaksprosessen.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTEVxNXR5MEw4ZHVrZldDbmstMjBGVzdLajFNR3RqM0U1OHVJY3FjZXdPYTdORk9GTWMtN29CRGhvWGhwdnl6M0hMRjFSdlhTemxQRi1Rek5pT2tDSGVHSWtjWG5DWjExRVNGTGFsblQ0VHRwbW9zb3FKTldLSDMxZnNlVmFWN29R?oc=5",
-   "datum": "2027-01-02T04:41:10+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Dong Nais avtrykk gjennom kunstnerisk fotografi.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3ZnhCOGNUNEFPNGVtWExjUFMwUThUZVJPY3poQzZfVk5pWTBUOW43ZW9NajUtQ1VaWTUtaDh4VUNwTzQyVWNDTnJFMzBRZHNOLUdOU2VUUFRlSWg3dEpmdWlyNmhvV0t0M3BmUVJjWmlLRDA?oc=5",
-   "datum": "2027-01-02T04:22:19+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Plutselig tok en ukjent kvinne fra andre siden av jorda kontakt: – Litt av et arbeid han har gjort, denne Steinar",
-   "quelle": "Sør-Varanger Avis",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNck44eDUzZVlaekRBVk14N2FWTzJYYnVBZnBEaUNQUGdRaFp4Skl1X2Y0ZVJ4eFpvcXJfTlEtZFBUbzV4Nzh1Z0lyTGs1UjNwTlJlQVZDdFpLUllBOGIwQWZ5RGVnY1FkQXNXN1BNdk5wNDd1MW5ZM0hLQjhtQW9nLTk3QmJwazY1Ny1zQWwwdjd6QTYzcWpaeHo1Z0hILWttdjVheUdFYmFwc3ktdE1zekZrOEY1OFhhODV4LW5EOTIzczdZTHY3QnJuX01OSTlmSHNYZElianJFM28?oc=5",
-   "datum": "2027-01-02T03:30:00+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Bokanbefaling, Litteratur | Hvorfor ikke lese noen eventyr sammen for å senke skuldrene",
-   "quelle": "Hammerfestingen",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNlBELXNZaV94aWk4ZThyUmx2LW1mS05JY2EwbGp2X2RKd1dvRWNvLVdOMWd5bWJtdFdGRXluNlNiVk93am5ZVlNBRlFFRERzOC1YVWcxYk9NRURwSHVrbUw2R2s1S2RGNE9BNnBuYjBxeFNLaGhJcEZtYmlHSUJUd1RreHp1RUxPQXY0RUVTeTlGVWZfdzNObEV5VUluT1RZQXlyaWZ0V0o?oc=5",
-   "datum": "2027-01-02T03:05:00+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Lokal utdanning er ikke lenger et eget utdanningsinnhold; det er integrert i andre fag.",
-   "quelle": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbVNjZl9FSE9sT04wQk1xemxLaWhPZHJyZHdCeGRaZlRVV2tzN0ZRRklPMEFNelloMzJJenRYWmd3V2RPRjJJeGtTdm1QR0FvS1cwcl9WOTJjelZVU3A0RlZ2QmVDX2ktVzJXaVBVRjBFaFJ4MHE5TEZnVzU2TWcxc3dnYjBTcE5aQ0taa2FFUDUxT05zb2lsVW1fdXNlc0tYdzljbjZ1cmFFaFE?oc=5",
-   "datum": "2027-01-02T01:51:21+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Gråt og tenners gnissel",
-   "quelle": "Klassekampen",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIXzVKRGlhT0V4QVBBZnBoc2FadTdTT3d3LWNzOFZiazhBM1lXNDJIVXdRXzdWMU9qQ3RiU3VrYkdncEhiencxU0lJTi1pbTJXMFoydmlGRjhROVJZdkVrVWZkUnMxbmdUbWNYVEttUXYySDQ?oc=5",
-   "datum": "2027-01-02T00:48:21+00:00",
-   "land": "NO",
-   "region": null,
-   "international": false
-  },
-  {
-   "titel": "Jim Heffernan column: A shower of thoughts for the new year",
-   "quelle": "Duluth News Tribune",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm1HcTBUVm5uVUlYYTRoUkFnTDhWVmhpRms3anFVZUY5NjJjWERZS0g1QmtPWnRCdFVrTk9fMjVkMjdQR3RWbWV6Sk54TmJYazNNb0doRklKd1Z5b2plS0Q2U082djEzdDM2dTFUOWM0RS1TdDB0MEZoVC1GY2h6TmFDV3VjXzFpTnQySEM5RUstZm1kLXM3bmZZbUVjdG1YWko5Uw?oc=5",
-   "datum": "2027-01-02T11:01:04+00:00",
-   "land": "GB",
    "region": null,
    "international": false
   },
@@ -516,6 +435,15 @@
    "international": false
   },
   {
+   "titel": "German Book Prize goes to Anne Weber",
+   "quelle": "DW.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5md0QxUjROODJuelphMEFTTEx3ZFNudzRrQ2I0aXNsRnRpZmFLSm5jRkdpMFJybjdUN0N4ZHZJRTFXLXRrakFNT3dfVVc4TDJrSjJWZlo4czFGLUl5Wk03ZEVGSHNRTDJqSWhaS19RZk4yNDFWanJRX1BULS1yZw?oc=5",
+   "datum": "2027-01-02T02:51:17+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
    "quelle": "The Guardian",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWjZZUTkyMDVlWldZRlhiTnFiVFlfdk4wWl9SY2xvVWNKUDZIYUNTd05yOGdhVlRvLVhYUUE0RTQyTV9OYmdTSXc0OTFXSnZfZnVMV21aLUM2ZXV5U1hUVk9ONUtsN0YzQVc1ZWFXTHVGallFM2Q4WWxydlVaY2NLOGpzWTRHTkp0cS1XLV9nTGY0ZUxIM3dBamdtbw?oc=5",
@@ -525,18 +453,27 @@
    "international": false
   },
   {
-   "titel": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3 Download",
+   "titel": "Odeal - FOR A GOOD TIME (Album) | MP3 Download",
    "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSOUFCR0JsNHZ4dndRbDNNREowd2o5M2tUNFM5TTM3ZGJubFIwUGc3aTRBSzVMaXNRMjE1ZXNBN0F1a2llMU1OWWRtMGZvN1NzVWU4TjZRbUxMTVloaEFBU2d6UDk4enBCZUJnMl9ibWJDZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40YzZhRDI0dU80U201Y3dvNWpCVVZ1YkE2cHJTUlY0YTZfVTI2bzBTbnVNZWFfSms2bTVIRVF5WkQ5ajBHMVpGdC1TT2E2SkF4UnpRcVhyWUVfb0NfTW8tbnJqMmlKRjl4?oc=5",
    "datum": "2027-01-02T00:00:00+00:00",
    "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "Tekno - Where Did Love Go? | 2026 Music Album | MP3 Download",
+   "titel": "Jim Heffernan column: A shower of thoughts for the new year",
+   "quelle": "Duluth News Tribune",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm1HcTBUVm5uVUlYYTRoUkFnTDhWVmhpRms3anFVZUY5NjJjWERZS0g1QmtPWnRCdFVrTk9fMjVkMjdQR3RWbWV6Sk54TmJYazNNb0doRklKd1Z5b2plS0Q2U082djEzdDM2dTFUOWM0RS1TdDB0MEZoVC1GY2h6TmFDV3VjXzFpTnQySEM5RUstZm1kLXM3bmZZbUVjdG1YWko5Uw?oc=5",
+   "datum": "2027-01-02T11:01:04+00:00",
+   "land": "US",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3 Download",
    "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSjVKeUVrSTdUUFpEWEl6YjBGOFEybHI1U0Zaa05zNXVPdHg2dEJDMGV6LXNyR05CZUMxQTNHeFc2Q05ROUk5b1hvWElsX3RtUU41T3VTaFFSbHREbE45N1BRV1h4Y2hSZl8w?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSOUFCR0JsNHZ4dndRbDNNREowd2o5M2tUNFM5TTM3ZGJubFIwUGc3aTRBSzVMaXNRMjE1ZXNBN0F1a2llMU1OWWRtMGZvN1NzVWU4TjZRbUxMTVloaEFBU2d6UDk4enBCZUJnMl9ibWJDZw?oc=5",
    "datum": "2027-01-02T00:00:00+00:00",
    "land": "US",
    "region": null,
@@ -705,19 +642,19 @@
    "international": true
   },
   {
-   "titel": "Ghana-born Margaret Busby receives damehood for services to literature",
-   "quelle": "NewsGhana",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVk5YzQxeF94MTRvRFhpNGd1YjdtOV80dnpQNG1nUC1mUDhaNS1rc1RWc3A3VDBvTEVqOG5FSmVGellnWUYweklGM0tFWjdJQmk4UGRvRnJLWXNCNXhfekM5UUU0cjdKZS1OWE1waWZ5bTVHaEN5UE9hYXFOblFiWXZQS28wMmZBSjhLdnp2TW1JYkhoV0xaM1RkU0w?oc=5",
-   "datum": "2027-01-01T15:04:48+00:00",
+   "titel": "Chennai Book Fair 2027: 50th Edition to Run from January 7 to 19 at Nandanam",
+   "quelle": "LiveChennai",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zQURjTndfVmp4d2lkSHVwUVEtQ0owUXo3U3JHcjVKRFItOTY2SENvVDdpZGI4MVNKYkFMWXFUd29xb3phLTZmYV8xbEtkNUJFNmZTc3lFbmJGOVJsT2ZRd3c2WXpMVG5rVkNmeGItdlhmRlJta3Z5d0VB?oc=5",
+   "datum": "2027-01-01T21:52:46+00:00",
    "land": null,
    "region": null,
    "international": true
   },
   {
-   "titel": "Chennai Book Fair 2027: 50th Edition to Run from January 7 to 19 at Nandanam",
-   "quelle": "LiveChennai",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcnpyM21lc0pFbERwa2N1NUFIN3pOZHpwMW1WeUJVWElWazRLNGxhVExUa2piaDI1SXVrZmtTV2s5ajFBS3o0N2dDNVJSWlhLeHdGMm1hRzZ4bVNSN1BXSHlDQmxoR3JTM2ZiYzhIdkJWODhTTkE4N2dR?oc=5",
-   "datum": "2027-01-01T12:27:50+00:00",
+   "titel": "Ghana-born Margaret Busby receives damehood for services to literature",
+   "quelle": "NewsGhana",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcVk5YzQxeF94MTRvRFhpNGd1YjdtOV80dnpQNG1nUC1mUDhaNS1rc1RWc3A3VDBvTEVqOG5FSmVGellnWUYweklGM0tFWjdJQmk4UGRvRnJLWXNCNXhfekM5UUU0cjdKZS1OWE1waWZ5bTVHaEN5UE9hYXFOblFiWXZQS28wMmZBSjhLdnp2TW1JYkhoV0xaM1RkU0w?oc=5",
+   "datum": "2027-01-01T15:04:48+00:00",
    "land": null,
    "region": null,
    "international": true
@@ -739,6 +676,15 @@
    "land": null,
    "region": null,
    "international": true
+  },
+  {
+   "titel": "Anna Loos & Jan Josef Liefers – Eheberatung",
+   "quelle": "IN München",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTVNtcDBvREdJQUg0c3lWTmVmRUNmQXBvUHlYYlFVcnlibWxtWklQaXk0ZHpDTlQ1ZDlWMmlhX0FrYVFlT1FkUWpVbm5oM09lanliTEdZZ1pNczBGWGdUVjV0VUJMTlhHcWVwM0F2TmNCLU0xSmxVQVdac3JPUjFvd3VQWnVydnlTTU84ampRc3ZGaWJWWXdDcjlxSQ?oc=5",
+   "datum": "2027-01-01T20:37:13+00:00",
+   "land": "DE",
+   "region": "ruegen",
+   "international": false
   },
   {
    "titel": "LESUNG: Kriminelles Lübeck",
@@ -768,6 +714,15 @@
    "international": false
   },
   {
+   "titel": "Neue Philharmonie Hamburg: Neujahrskonzert in Hamburg am 02.01.2027",
+   "quelle": "PRINZ Magazin",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEVjhUUkcwS1NzNkdzUXZOU2g2YUtQWXpMaWxubGMyN2FpRUxLOFJWOEh0WXNaZElUUDRGVmt1ZHRKRXJyM2ZLNjZtM0VHb09tRUtpYWpkblVvdDlRdUlvLXd0SnhoaG9SSGNkVkVR?oc=5",
+   "datum": "2027-01-02T09:09:55+00:00",
+   "land": "DE",
+   "region": "hamburg",
+   "international": false
+  },
+  {
    "titel": "Erbauliches und ein Evergreen: Orgelwerke und Lesungen zur Jahreswende in Erlangen",
    "quelle": "NN.de",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWTJvX3UxTExJR0lUb3NYNEdBWExyMElyeHMySmhuMWNqMUxoWTNLNzgya1lNQlFfbFV3cVZwbjJjLU91LVZubk9WTUJYYUJrUUpLWlUtS2xSeGJHVVlndktrakFFTmcwUUFQb2pHM1dzOVRPNWNqdVkwb0ZTa05OOVF6Vk95bmVHVGdpeXVVYzdLSnhzcFhDM3k4eElzQ2hZSUVqTWNnV1MxQ3V3Yk41Z1JhUFo2QlRR?oc=5",
@@ -780,7 +735,7 @@
    "titel": "Libri da leggere 2027: oltre 350 novità in anteprima",
    "quelle": "ilLibraio.it",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE15dUJQN3YzQWg0RHpGcGJTMEJZbGpBRWROemltSUc3eXFDU0VFOWE5eUlnSkpXOG9jTzJZblFTNU45VDRvSFVQcjlTald1dmdZeUxMUlJ1Sm1JOUJTamhLbVlPT3BoV3JXRk9mdkp3VDJIR1ZwajdneDhB?oc=5",
-   "datum": "2027-01-02T10:49:00+00:00",
+   "datum": "2027-01-02T02:37:32+00:00",
    "land": "IT",
    "region": "venedig",
    "international": false
