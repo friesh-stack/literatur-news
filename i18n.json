@@ -1081,7 +1081,10 @@
 "bw_frei": "Bis zum Verkaufsstart ist alles noch kostenlos.",
 "rz_h": "Rezepte & Kochbuch",
 "rz_p": "Rezepte aus dem, was im Haus ist, nach Ihrer Idee oder vom alten Familienzettel. Mit Mengenrechner, Einkaufsliste und Kochmodus, und aus allen zusammen wird Ihr Kochbuch.",
-"rz_btn": "Rezept erstellen"
+"rz_btn": "Rezept erstellen",
+"sp_h": "Schreibmethode 1: Speedplotten",
+"sp_p": "In 7 Schritten zur eigenen Geschichte. Von Claudia-Maria Schneider, kostenlos zum Lesen, Anhören und als PDF mit Vorlage.",
+"sp_b": "Lesen und anhören"
 },
 "en": {
 "n_heute": "Today",
@@ -2168,7 +2171,10 @@
 "bw_frei": "Until sales start, everything is still free.",
 "rz_h": "Recipes & cookbook",
 "rz_p": "Recipes from what you have at home, from your own idea or from an old family note. With portion calculator, shopping list and cooking mode, and together they become your cookbook.",
-"rz_btn": "Create a recipe"
+"rz_btn": "Create a recipe",
+"sp_h": "Writing method 1: speed plotting",
+"sp_p": "Your own story in 7 steps. By Claudia-Maria Schneider, free to read, listen to and download as a PDF with template (in German).",
+"sp_b": "Read and listen"
 },
 "it": {
 "n_heute": "Oggi",
@@ -3255,7 +3261,10 @@
 "bw_frei": "Fino all’inizio delle vendite è tutto ancora gratuito.",
 "rz_h": "Ricette e ricettario",
 "rz_p": "Ricette con quello che avete in casa, da una vostra idea o da un vecchio foglietto di famiglia. Con calcolo delle porzioni, lista della spesa e modalità cucina: insieme diventano il vostro ricettario.",
-"rz_btn": "Crea una ricetta"
+"rz_btn": "Crea una ricetta",
+"sp_h": "Metodo di scrittura 1: speed plotting",
+"sp_p": "La tua storia in 7 passi. Di Claudia-Maria Schneider, gratis da leggere, ascoltare e scaricare in PDF con modello (in tedesco).",
+"sp_b": "Leggi e ascolta"
 },
 "fr": {
 "n_heute": "Aujourd’hui",
@@ -4342,7 +4351,10 @@
 "bw_frei": "Jusqu’au début de la vente, tout reste gratuit.",
 "rz_h": "Recettes et livre de cuisine",
 "rz_p": "Des recettes avec ce que vous avez à la maison, selon votre idée ou d’après une vieille fiche de famille. Avec calcul des portions, liste de courses et mode cuisine ; ensemble, elles forment votre livre de cuisine.",
-"rz_btn": "Créer une recette"
+"rz_btn": "Créer une recette",
+"sp_h": "Méthode d’écriture 1 : le speed plotting",
+"sp_p": "Votre histoire en 7 étapes. Par Claudia-Maria Schneider, gratuit : à lire, à écouter et en PDF avec modèle (en allemand).",
+"sp_b": "Lire et écouter"
 },
 "es": {
 "n_heute": "Hoy",
@@ -5429,7 +5441,10 @@
 "bw_frei": "Hasta el inicio de la venta, todo sigue siendo gratis.",
 "rz_h": "Recetas y recetario",
 "rz_p": "Recetas con lo que tiene en casa, según su idea o a partir de una vieja nota familiar. Con cálculo de raciones, lista de la compra y modo cocina; todas juntas forman su recetario.",
-"rz_btn": "Crear una receta"
+"rz_btn": "Crear una receta",
+"sp_h": "Método de escritura 1: speed plotting",
+"sp_p": "Tu propia historia en 7 pasos. De Claudia-Maria Schneider, gratis para leer, escuchar y descargar en PDF con plantilla (en alemán).",
+"sp_b": "Leer y escuchar"
 },
 "da": {
 "n_heute": "I dag",
@@ -6516,7 +6531,10 @@
 "bw_frei": "Indtil salget starter, er alt stadig gratis.",
 "rz_h": "Opskrifter og kogebog",
 "rz_p": "Opskrifter ud fra det, du har i huset, din egen idé eller en gammel familieseddel. Med portionsberegner, indkøbsliste og madlavningstilstand, og tilsammen bliver de til din kogebog.",
-"rz_btn": "Lav en opskrift"
+"rz_btn": "Lav en opskrift",
+"sp_h": "Skrivemetode 1: speedplotting",
+"sp_p": "Din egen historie i 7 trin. Af Claudia-Maria Schneider, gratis at læse, lytte til og hente som PDF med skabelon (på tysk).",
+"sp_b": "Læs og lyt"
 },
 "sv": {
 "n_heute": "I dag",
@@ -7603,7 +7621,10 @@
 "bw_frei": "Tills försäljningen startar är allt fortfarande gratis.",
 "rz_h": "Recept och kokbok",
 "rz_p": "Recept av det du har hemma, efter din egen idé eller från en gammal familjelapp. Med portionsräknare, inköpslista och matlagningsläge, och tillsammans blir de din kokbok.",
-"rz_btn": "Skapa ett recept"
+"rz_btn": "Skapa ett recept",
+"sp_h": "Skrivmetod 1: speedplotting",
+"sp_p": "Din egen berättelse i 7 steg. Av Claudia-Maria Schneider, gratis att läsa, lyssna på och ladda ner som PDF med mall (på tyska).",
+"sp_b": "Läs och lyssna"
 },
 "no": {
 "n_heute": "I dag",
@@ -8690,6 +8711,9 @@
 "bw_frei": "Fram til salget starter er alt fortsatt gratis.",
 "rz_h": "Oppskrifter og kokebok",
 "rz_p": "Oppskrifter av det du har hjemme, etter din egen idé eller fra en gammel familielapp. Med porsjonskalkulator, handleliste og kokemodus, og sammen blir de din kokebok.",
-"rz_btn": "Lag en oppskrift"
+"rz_btn": "Lag en oppskrift",
+"sp_h": "Skrivemetode 1: speedplotting",
+"sp_p": "Din egen historie i 7 trinn. Av Claudia-Maria Schneider, gratis å lese, høre på og laste ned som PDF med mal (på tysk).",
+"sp_b": "Les og lytt"
 }
 }

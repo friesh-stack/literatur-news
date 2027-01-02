@@ -1,0 +1,12 @@
+/* Eingelesenen Text abspielen (voz/voz.json, erzeugt von scripts/stimme.py); das gesprochene Wort wird nach Wortlänge und Pausen geschätzt markiert */
+(async()=>{let J;try{const r=await fetch("voz/voz.json",{cache:"no-cache"});if(!r.ok)return;J=await r.json()}catch(e){return}
+const $=i=>document.getElementById(i),P=[...document.querySelectorAll("#texto h2,#texto h3,#texto p,#texto li")],NAM={cedar:"Männerstimme",marin:"Frauenstimme"},V=Object.keys(J.stimmen).filter(k=>J.stimmen[k].length===P.length);if(!V.length)return;
+const W=P.map(p=>{const w=p.textContent.split(/\s+/).filter(Boolean);p.textContent="";const s=w.map((x,i)=>{const e=document.createElement("span");e.className="vw";e.textContent=x;p.append(e,i<w.length-1?" ":"");return e});let c=0;const g=w.map(x=>c+=2+x.length+(/[,;:]$/.test(x)?3:/[.!?…»]$/.test(x)?7:0));p.style.cursor="pointer";return{s,g:g.map(x=>x/c)}});
+const A=new Audio(),N=new Audio();N.preload="auto";let k=0,wort=null,raf=0;const S=$("vozS")||{value:V[0]};if($("vozS")){S.innerHTML=V.map(v=>`<option value="${v}">${NAM[v]||v}</option>`).join("");S.hidden=V.length<2}$("voz").hidden=$("vozN").hidden=false;if(J.gesamt&&$("mp3"))$("mp3").hidden=false;
+const src=i=>"voz/"+J.stimmen[S.value][i].d,mark=e=>{if(e===wort)return;wort&&wort.classList.remove("an");wort=e;if(e){e.classList.add("an");const r=e.getBoundingClientRect();if(r.top<70||r.bottom>innerHeight-110)e.scrollIntoView({block:"center",behavior:"smooth"})}};
+const knopf=()=>{const l=!A.paused;$("voz").textContent=l?"❚❚ Pause":k||A.currentTime?"▶ Weiter":"🔊 Anhören";$("vozB").textContent=l?"❚❚ Pause":"▶ Weiter";$("vozB").hidden=!l&&!wort};
+const lauf=()=>{if(A.paused)return;const d=A.duration;if(d){const p=Math.max(0,(A.currentTime-.12)/(d-.3)),i=W[k].g.findIndex(x=>p<x);mark(W[k].s[i<0?W[k].s.length-1:i])}raf=requestAnimationFrame(lauf)};
+const ab=i=>{k=i;A.src=src(k);A.play().catch(()=>{});if(k+1<P.length)N.src=src(k+1)};
+A.onplay=()=>{knopf();cancelAnimationFrame(raf);lauf()};A.onpause=knopf;A.onended=()=>{if(k+1<P.length)setTimeout(()=>ab(k+1),/^H/.test(P[k].tagName)?600:350);else{k=0;mark(null);A.removeAttribute("src");knopf()}};
+$("voz").onclick=$("vozB").onclick=()=>{if(!A.paused)A.pause();else if(A.getAttribute("src")&&!A.ended)A.play();else ab(k)};S.onchange=()=>{const l=!A.paused;A.pause();A.removeAttribute("src");if(l)ab(k)};
+P.forEach((p,i)=>p.addEventListener("click",()=>{if(!getSelection().toString())ab(i)}))})();

@@ -53,5 +53,13 @@ async def main():
     gut={x["d"] for l in neu["stimmen"].values() for x in l}
     for f in os.listdir(ziel):
         if f.endswith(".mp3") and f not in gut: os.remove(os.path.join(ziel,f))
+    # eine einzige Hördatei zum Herunterladen: GESAMT="datei.mp3|Titel|Autor" (erste Stimme)
+    if os.environ.get("GESAMT"):
+        d,titel,autor=os.environ["GESAMT"].split("|");neu["gesamt"]=d;tags=re.findall(r"<(h2|h3|p|li)\b",re.search(r'<article id="texto">(.*?)</article>',open(os.path.join(ORDNER,"index.html"),encoding="utf-8").read(),re.S)[1]);roh=b""
+        for i,x in enumerate(neu["stimmen"][STIMMEN[0]]):
+            p=subprocess.run(["ffmpeg","-loglevel","error","-i",os.path.join(ziel,x["d"]),"-f","s16le","-ar","24000","-ac","1","-"],capture_output=True,check=True).stdout
+            if i and tags[i]=="h2": roh+=b"\0"*48000
+            roh+=p+b"\0"*(33600 if tags[i][0]=="h" else 21600)
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-f","s16le","-ar","24000","-ac","1","-i","-","-b:a","64k","-metadata","title="+titel,"-metadata","artist="+autor,"-metadata","comment=Gelesen von einer KI-Stimme","-id3v2_version","3",os.path.join(ORDNER,d)],input=roh,check=True);print("Gesamtdatei",round(len(roh)/48000/60,1),"Minuten")
     json.dump(neu,open(pf,"w"),indent=0);print("Fertig:",{k:round(sum(x["s"] for x in l)/60,1) for k,l in neu["stimmen"].items()},"Minuten; ungenau:",schlecht)
 asyncio.run(main())
