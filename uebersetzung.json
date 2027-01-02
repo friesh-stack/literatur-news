@@ -2,6 +2,16 @@
 "stand": "2027-01-02",
 "hinweis": "Automatische Übersetzungen (scripts/uebersetzen.py). Schlüssel = Originaltext.",
 "t": {
+"Kulturstall Netzen: Lesung und Vernissage im Januar": {
+"de": "Kulturstall Netzen: Lesung und Vernissage im Januar",
+"en": "Kulturstall Netzen: Reading and Vernissage in January",
+"it": "Kulturstall Netzen: lettura e vernissage a gennaio",
+"fr": "Kulturstall Netzen : lecture et vernissage en janvier",
+"es": "Kulturstall Netzen: lectura y vernissage en enero",
+"da": "Kulturstall Netzen: Oplæsning og vernissage i januar",
+"sv": "Kulturstall Netzen: Uppläsning och vernissage i januari",
+"no": "Kulturstall Netzen: Opplesning og vernissasje i januar"
+},
 "Lesezeichen (Literatur): Samstag, 02.01., 09:30, ORF eins": {
 "de": "Lesezeichen (Literatur): Samstag, 02.01., 09:30, ORF eins",
 "en": "Lesezeichen (Literature): Saturday, 2 January, 09:30, ORF eins",
@@ -31,16 +41,6 @@
 "da": "Filosofi om Michael Endes bog: At se verden som Momo",
 "sv": "Filosofi om Michael Endes bok: Att se världen som Momo",
 "no": "Filosofi om Michael Endes bok: Å se verden som Momo"
-},
-"Entschlüsselung der Struktur der Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt im Jahr 2027.": {
-"de": "Entschlüsselung der Struktur der Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt im Jahr 2027.",
-"en": "Decoding the structure of the 10th-grade entrance exam in Ho Chi Minh City in 2027.",
-"it": "Decifrare la struttura dell'esame di ammissione alla 10ª classe a Ho Chi Minh City nel 2027.",
-"fr": "Décryptage de la structure de l'examen d'entrée en 10e année à Hô Chi Minh-Ville en 2027.",
-"es": "Desvelando la estructura del examen de admisión para el 10.º curso en Ciudad Ho Chi Minh en 2027.",
-"da": "Afkodning af strukturen i optagelsesprøven til 10. klasse i Ho Chi Minh-byen i 2027.",
-"sv": "Avkodning av strukturen på antagningsprovet till årskurs 10 i Ho Chi Minh-staden 2027.",
-"no": "Dekoding av strukturen på opptaksprøven til 10. klasse i Ho Chi Minh-byen i 2027."
 },
 "Der Einfluss von Dong Nai durch künstlerische Fotografie.": {
 "de": "Der Einfluss von Dong Nai durch künstlerische Fotografie.",
@@ -72,6 +72,16 @@
 "sv": "Uppläsning till förmån för kyrkans renovering",
 "no": "Opplesning til fordel for kirkerenoveringen"
 },
+"Anna Loos & Jan Josef Liefers – Eheberatung": {
+"de": "Anna Loos & Jan Josef Liefers – Eheberatung",
+"en": "Anna Loos & Jan Josef Liefers – Marriage Counselling",
+"it": "Anna Loos & Jan Josef Liefers – Consulenza matrimoniale",
+"fr": "Anna Loos & Jan Josef Liefers – Conseil conjugal",
+"es": "Anna Loos & Jan Josef Liefers – Terapia de pareja",
+"da": "Anna Loos & Jan Josef Liefers – Parterapi",
+"sv": "Anna Loos & Jan Josef Liefers – Äktenskapsrådgivning",
+"no": "Anna Loos & Jan Josef Liefers – Ekteskapsrådgivning"
+},
 "Das Unrecht der Mächtigen als Thema der rabbinischen Tradition": {
 "de": "Das Unrecht der Mächtigen als Thema der rabbinischen Tradition",
 "en": "The Injustice of the Powerful as a Theme in the Rabbinic Tradition",
@@ -81,6 +91,16 @@
 "da": "De magtfuldes uretfærdighed som tema i den rabbinske tradition",
 "sv": "De mäktigas orättfärdighet som tema i den rabbinska traditionen",
 "no": "De mektiges urett som tema i den rabbinske tradisjonen"
+},
+"Entschlüsselung der Struktur der Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt im Jahr 2027.": {
+"de": "Entschlüsselung der Struktur der Aufnahmeprüfung für die 10. Klasse in Ho-Chi-Minh-Stadt im Jahr 2027.",
+"en": "Decoding the structure of the 10th-grade entrance exam in Ho Chi Minh City in 2027.",
+"it": "Decifrare la struttura dell'esame di ammissione alla 10ª classe a Ho Chi Minh City nel 2027.",
+"fr": "Décryptage de la structure de l'examen d'entrée en 10e année à Hô Chi Minh-Ville en 2027.",
+"es": "Desvelando la estructura del examen de admisión para el 10.º curso en Ciudad Ho Chi Minh en 2027.",
+"da": "Afkodning af strukturen i optagelsesprøven til 10. klasse i Ho Chi Minh-byen i 2027.",
+"sv": "Avkodning av strukturen på antagningsprovet till årskurs 10 i Ho Chi Minh-staden 2027.",
+"no": "Dekoding av strukturen på opptaksprøven til 10. klasse i Ho Chi Minh-byen i 2027."
 },
 "Elif Shafak dreht den Spieß um: Emma Bovary erzählt Flauberts Leben": {
 "de": "Elif Shafak dreht den Spieß um: Emma Bovary erzählt Flauberts Leben",
@@ -181,6 +201,16 @@
 "da": "Forestillingen “Y a-t-il un flic pour sauver la littérature ?” i Paris, Théâtre Stéphane Gildas: billetter, reservation, datoer",
 "sv": "Föreställningen ”Y a-t-il un flic pour sauver la littérature ?” i Paris, Théâtre Stéphane Gildas: biljetter, bokning, datum",
 "no": "Forestillingen «Y a-t-il un flic pour sauver la littérature ?» i Paris, Théâtre Stéphane Gildas: billetter, reservasjon, datoer"
+},
+"Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie": {
+"de": "Boualem Sansal kehrt zum Roman zurück und fühlt sich fern von Algerien „nutzlos“",
+"en": "Boualem Sansal returns to the novel and feels \"useless\" far from Algeria",
+"it": "Boualem Sansal torna al romanzo e si sente \"inutile\" lontano dall'Algeria",
+"fr": "Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie",
+"es": "Boualem Sansal vuelve a la novela y se siente \"inútil\" lejos de Argelia",
+"da": "Boualem Sansal vender tilbage til romanen og føler sig \"unyttig\" langt fra Algeriet",
+"sv": "Boualem Sansal återvänder till romanen och känner sig \"onyttig\" långt från Algeriet",
+"no": "Boualem Sansal vender tilbake til romanen og føler seg \"unyttig\" langt unna Algerie"
 },
 "\"Je suis ravi qu'il reste en France\" : le manuscrit du roman sans \"e\" vendu à la BnF": {
 "de": "„Ich freue mich, dass es in Frankreich bleibt“: Das Manuskript des Romans ohne „e“ an die BnF verkauft",
@@ -322,6 +352,76 @@
 "sv": "Elia Barceló har en ny roman på gång för 2027: Donde habita el silencio kommer samtidigt som en av hennes framgångsrika romaner görs tillgänglig igen",
 "no": "Elia Barceló har ny roman i 2027: Donde habita el silencio kommer samtidig med comebacket til en av hennes suksessromaner"
 },
+"Det lönar sig att dra ut på mordet i deckarboomen": {
+"de": "Im Krimiboom lohnt es sich, den Mord hinauszuzögern",
+"en": "In the crime fiction boom, it pays to drag out the murder",
+"it": "Nel boom del giallo conviene tirare in lungo l'omicidio",
+"fr": "Dans le boom du polar, il est payant de faire traîner le meurtre",
+"es": "En el boom de la novela negra compensa alargar el asesinato",
+"da": "Det kan betale sig at trække mordet ud i krimiboomet",
+"sv": "Det lönar sig att dra ut på mordet i deckarboomen",
+"no": "Det lønner seg å trekke ut mordet i krimboomen"
+},
+"Syskonen Pellings morfar stred i tre krig": {
+"de": "Der Großvater mütterlicherseits der Geschwister Pelling kämpfte in drei Kriegen",
+"en": "The Pelling siblings' maternal grandfather fought in three wars",
+"it": "Il nonno materno dei fratelli Pelling combatté in tre guerre",
+"fr": "Le grand-père maternel des frères et sœurs Pelling a combattu dans trois guerres",
+"es": "El abuelo materno de los hermanos Pelling luchó en tres guerras",
+"da": "Søskendene Pellings morfar kæmpede i tre krige",
+"sv": "Syskonen Pellings morfar stred i tre krig",
+"no": "Søsknene Pellings morfar kjempet i tre kriger"
+},
+"Förslag: Byt titel på undersköterskorna till diplomerade äldrevårdare": {
+"de": "Vorschlag: Den Titel der Pflegehilfskräfte in „diplomierte Altenpfleger“ ändern",
+"en": "Proposal: Change the title of assistant nurses to certified elder care workers",
+"it": "Proposta: cambiare il titolo degli assistenti infermieri in operatori diplomati dell'assistenza agli anziani",
+"fr": "Proposition : remplacer le titre d'aide-soignant par celui d'auxiliaire diplômé auprès des personnes âgées",
+"es": "Propuesta: cambiar el título de los auxiliares de enfermería por el de cuidadores de mayores diplomados",
+"da": "Forslag: Skift titlen for plejeassistenterne til diplomerede ældreplejere",
+"sv": "Förslag: Byt titel på undersköterskorna till diplomerade äldrevårdare",
+"no": "Forslag: Bytt tittelen på hjelpepleierne til diplomerte eldrepleiere"
+},
+"Anton Honkonen prisas för podden ”100 döda författare”": {
+"de": "Anton Honkonen wird für den Podcast „100 döda författare“ ausgezeichnet",
+"en": "Anton Honkonen awarded for the podcast “100 döda författare”",
+"it": "Anton Honkonen premiato per il podcast «100 döda författare»",
+"fr": "Anton Honkonen récompensé pour le podcast « 100 döda författare »",
+"es": "Anton Honkonen, premiado por el pódcast «100 döda författare»",
+"da": "Anton Honkonen hædres for podcasten ”100 döda författare”",
+"sv": "Anton Honkonen prisas för podden ”100 döda författare”",
+"no": "Anton Honkonen hedres for podkasten «100 döda författare»"
+},
+"Här är romanerna att hålla kolla på i vår": {
+"de": "Diese Romane sollte man im Frühjahr im Auge behalten",
+"en": "These are the novels to keep an eye on this spring",
+"it": "Ecco i romanzi da tenere d'occhio in primavera",
+"fr": "Voici les romans à surveiller ce printemps",
+"es": "Estas son las novelas a las que seguir la pista esta primavera",
+"da": "Her er romanerne, du skal holde øje med i foråret",
+"sv": "Här är romanerna att hålla kolla på i vår",
+"no": "Her er romanene å følge med på i vår"
+},
+"Antagningar 2027: Oväntade IELTS-poängkonverteringsfrekvenser vid Hung Vuong-universitetet, Ho Chi Minh-staden.": {
+"de": "Zulassungen 2027: Unerwartete Umrechnungsraten für IELTS-Punkte an der Hung-Vuong-Universität, Ho-Chi-Minh-Stadt.",
+"en": "Admissions 2027: Unexpected IELTS score conversion rates at Hung Vuong University, Ho Chi Minh City.",
+"it": "Ammissioni 2027: tassi di conversione inattesi dei punteggi IELTS all'Università Hung Vuong, Ho Chi Minh City.",
+"fr": "Admissions 2027 : des taux de conversion inattendus des scores IELTS à l'université Hung Vuong, Hô Chi Minh-Ville.",
+"es": "Admisiones 2027: tasas de conversión inesperadas de las puntuaciones del IELTS en la Universidad Hung Vuong, Ciudad Ho Chi Minh.",
+"da": "Optag 2027: Uventede omregningssatser for IELTS-point på Hung Vuong-universitetet, Ho Chi Minh-byen.",
+"sv": "Antagningar 2027: Oväntade IELTS-poängkonverteringsfrekvenser vid Hung Vuong-universitetet, Ho Chi Minh-staden.",
+"no": "Opptak 2027: Uventede omregningssatser for IELTS-poeng ved Hung Vuong-universitetet, Ho Chi Minh-byen."
+},
+"RECENSION: Träffsäkra pikar i en föreställning som spretar": {
+"de": "REZENSION: Treffsichere Spitzen in einer Aufführung, die ausfranst",
+"en": "REVIEW: Sharp jabs in a sprawling show",
+"it": "RECENSIONE: Frecciate centrate in uno spettacolo dispersivo",
+"fr": "CRITIQUE : Des piques qui font mouche dans un spectacle qui part dans tous les sens",
+"es": "RESEÑA: Pullas certeras en un espectáculo disperso",
+"da": "ANMELDELSE: Præcise hip i en forestilling, der flår ud til alle sider",
+"sv": "RECENSION: Träffsäkra pikar i en föreställning som spretar",
+"no": "ANMELDELSE: Treffsikre stikk i en forestilling som sprikker"
+},
 "Opptak 2027: Uventede konverteringsrater for IELTS-poengsum ved Hung Vuong-universitetet i Ho Chi Minh-byen.": {
 "de": "Zulassung 2027: Unerwartete Umrechnungsraten für IELTS-Punktzahlen an der Hung-Vuong-Universität in Ho-Chi-Minh-Stadt.",
 "en": "Admissions 2027: Unexpected conversion rates for IELTS scores at Hung Vuong University in Ho Chi Minh City.",
@@ -402,86 +502,6 @@
 "sv": "Gråt och tandagnisslan",
 "no": "Gråt og tenners gnissel"
 },
-"Det lönar sig att dra ut på mordet i deckarboomen": {
-"de": "Im Krimiboom lohnt es sich, den Mord hinauszuzögern",
-"en": "In the crime fiction boom, it pays to drag out the murder",
-"it": "Nel boom del giallo conviene tirare in lungo l'omicidio",
-"fr": "Dans le boom du polar, il est payant de faire traîner le meurtre",
-"es": "En el boom de la novela negra compensa alargar el asesinato",
-"da": "Det kan betale sig at trække mordet ud i krimiboomet",
-"sv": "Det lönar sig att dra ut på mordet i deckarboomen",
-"no": "Det lønner seg å trekke ut mordet i krimboomen"
-},
-"Syskonen Pellings morfar stred i tre krig": {
-"de": "Der Großvater mütterlicherseits der Geschwister Pelling kämpfte in drei Kriegen",
-"en": "The Pelling siblings' maternal grandfather fought in three wars",
-"it": "Il nonno materno dei fratelli Pelling combatté in tre guerre",
-"fr": "Le grand-père maternel des frères et sœurs Pelling a combattu dans trois guerres",
-"es": "El abuelo materno de los hermanos Pelling luchó en tres guerras",
-"da": "Søskendene Pellings morfar kæmpede i tre krige",
-"sv": "Syskonen Pellings morfar stred i tre krig",
-"no": "Søsknene Pellings morfar kjempet i tre kriger"
-},
-"Förslag: Byt titel på undersköterskorna till diplomerade äldrevårdare": {
-"de": "Vorschlag: Den Titel der Pflegehilfskräfte in „diplomierte Altenpfleger“ ändern",
-"en": "Proposal: Change the title of assistant nurses to certified elder care workers",
-"it": "Proposta: cambiare il titolo degli assistenti infermieri in operatori diplomati dell'assistenza agli anziani",
-"fr": "Proposition : remplacer le titre d'aide-soignant par celui d'auxiliaire diplômé auprès des personnes âgées",
-"es": "Propuesta: cambiar el título de los auxiliares de enfermería por el de cuidadores de mayores diplomados",
-"da": "Forslag: Skift titlen for plejeassistenterne til diplomerede ældreplejere",
-"sv": "Förslag: Byt titel på undersköterskorna till diplomerade äldrevårdare",
-"no": "Forslag: Bytt tittelen på hjelpepleierne til diplomerte eldrepleiere"
-},
-"Anton Honkonen prisas för podden ”100 döda författare”": {
-"de": "Anton Honkonen wird für den Podcast „100 döda författare“ ausgezeichnet",
-"en": "Anton Honkonen awarded for the podcast “100 döda författare”",
-"it": "Anton Honkonen premiato per il podcast «100 döda författare»",
-"fr": "Anton Honkonen récompensé pour le podcast « 100 döda författare »",
-"es": "Anton Honkonen, premiado por el pódcast «100 döda författare»",
-"da": "Anton Honkonen hædres for podcasten ”100 döda författare”",
-"sv": "Anton Honkonen prisas för podden ”100 döda författare”",
-"no": "Anton Honkonen hedres for podkasten «100 döda författare»"
-},
-"Här är romanerna att hålla kolla på i vår": {
-"de": "Diese Romane sollte man im Frühjahr im Auge behalten",
-"en": "These are the novels to keep an eye on this spring",
-"it": "Ecco i romanzi da tenere d'occhio in primavera",
-"fr": "Voici les romans à surveiller ce printemps",
-"es": "Estas son las novelas a las que seguir la pista esta primavera",
-"da": "Her er romanerne, du skal holde øje med i foråret",
-"sv": "Här är romanerna att hålla kolla på i vår",
-"no": "Her er romanene å følge med på i vår"
-},
-"Antagningar 2027: Oväntade IELTS-poängkonverteringsfrekvenser vid Hung Vuong-universitetet, Ho Chi Minh-staden.": {
-"de": "Zulassungen 2027: Unerwartete Umrechnungsraten für IELTS-Punkte an der Hung-Vuong-Universität, Ho-Chi-Minh-Stadt.",
-"en": "Admissions 2027: Unexpected IELTS score conversion rates at Hung Vuong University, Ho Chi Minh City.",
-"it": "Ammissioni 2027: tassi di conversione inattesi dei punteggi IELTS all'Università Hung Vuong, Ho Chi Minh City.",
-"fr": "Admissions 2027 : des taux de conversion inattendus des scores IELTS à l'université Hung Vuong, Hô Chi Minh-Ville.",
-"es": "Admisiones 2027: tasas de conversión inesperadas de las puntuaciones del IELTS en la Universidad Hung Vuong, Ciudad Ho Chi Minh.",
-"da": "Optag 2027: Uventede omregningssatser for IELTS-point på Hung Vuong-universitetet, Ho Chi Minh-byen.",
-"sv": "Antagningar 2027: Oväntade IELTS-poängkonverteringsfrekvenser vid Hung Vuong-universitetet, Ho Chi Minh-staden.",
-"no": "Opptak 2027: Uventede omregningssatser for IELTS-poeng ved Hung Vuong-universitetet, Ho Chi Minh-byen."
-},
-"RECENSION: Träffsäkra pikar i en föreställning som spretar": {
-"de": "REZENSION: Treffsichere Spitzen in einer Aufführung, die ausfranst",
-"en": "REVIEW: Sharp jabs in a sprawling show",
-"it": "RECENSIONE: Frecciate centrate in uno spettacolo dispersivo",
-"fr": "CRITIQUE : Des piques qui font mouche dans un spectacle qui part dans tous les sens",
-"es": "RESEÑA: Pullas certeras en un espectáculo disperso",
-"da": "ANMELDELSE: Præcise hip i en forestilling, der flår ud til alle sider",
-"sv": "RECENSION: Träffsäkra pikar i en föreställning som spretar",
-"no": "ANMELDELSE: Treffsikre stikk i en forestilling som sprikker"
-},
-"Avkodning av strukturen för inträdesprovet för årskurs 10 2027 i Ho Chi Minh-staden.": {
-"de": "Die Struktur der Aufnahmeprüfung für die 10. Klasse 2027 in Ho-Chi-Minh-Stadt entschlüsselt.",
-"en": "Decoding the structure of the 2027 10th-grade entrance exam in Ho Chi Minh City.",
-"it": "Decifrata la struttura dell'esame di ammissione alla 10ª classe del 2027 a Ho Chi Minh City.",
-"fr": "Décryptage de la structure de l'examen d'entrée en 10e année 2027 à Hô Chi Minh-Ville.",
-"es": "Descifrando la estructura del examen de ingreso a 10.º grado de 2027 en Ciudad Ho Chi Minh.",
-"da": "Afkodning af strukturen i optagelsesprøven til 10. klasse 2027 i Ho Chi Minh-byen.",
-"sv": "Avkodning av strukturen för inträdesprovet för årskurs 10 2027 i Ho Chi Minh-staden.",
-"no": "Avkoding av strukturen i opptaksprøven til 10. klasse 2027 i Ho Chi Minh-byen."
-},
 "Jim Heffernan column: A shower of thoughts for the new year": {
 "de": "Kolumne von Jim Heffernan: Ein Gedankenregen zum neuen Jahr",
 "en": "Jim Heffernan column: A shower of thoughts for the new year",
@@ -561,16 +581,6 @@
 "da": "Tekno - Where Did Love Go? | Musikalbum 2026 | MP3-download",
 "sv": "Tekno - Where Did Love Go? | Musikalbum 2026 | MP3-nedladdning",
 "no": "Tekno - Where Did Love Go? | Musikkalbum 2026 | MP3-nedlasting"
-},
-"Odeal - FOR A GOOD TIME (Album) | MP3 Download": {
-"de": "Odeal - FOR A GOOD TIME (Album) | MP3-Download",
-"en": "Odeal - FOR A GOOD TIME (Album) | MP3 Download",
-"it": "Odeal - FOR A GOOD TIME (Album) | Download MP3",
-"fr": "Odeal - FOR A GOOD TIME (Album) | Téléchargement MP3",
-"es": "Odeal - FOR A GOOD TIME (Álbum) | Descarga MP3",
-"da": "Odeal - FOR A GOOD TIME (Album) | MP3-download",
-"sv": "Odeal - FOR A GOOD TIME (Album) | MP3-nedladdning",
-"no": "Odeal - FOR A GOOD TIME (Album) | MP3-nedlasting"
 },
 "The books to look out for in 2027": {
 "de": "Die Bücher, auf die man 2027 achten sollte",
@@ -772,6 +782,16 @@
 "sv": "Bokmässan i Chennai 2027: 50:e upplagan pågår 7–19 januari i Nandanam",
 "no": "Bokmessen i Chennai 2027: 50. utgave arrangeres fra 7. til 19. januar i Nandanam"
 },
+"The power of a book: Booker Prizes authors on their life-changing reads": {
+"de": "Die Macht eines Buches: Booker-Preis-Autorinnen und -Autoren über Bücher, die ihr Leben veränderten",
+"en": "The power of a book: Booker Prizes authors on their life-changing reads",
+"it": "Il potere di un libro: gli autori dei Booker Prizes raccontano le letture che hanno cambiato la loro vita",
+"fr": "Le pouvoir d'un livre : les auteurs des Booker Prizes évoquent les lectures qui ont changé leur vie",
+"es": "El poder de un libro: autores de los Booker Prizes hablan de las lecturas que les cambiaron la vida",
+"da": "En bogs kraft: Booker Prizes-forfattere om de læsninger, der ændrede deres liv",
+"sv": "En boks kraft: Booker Prizes-författare om läsupplevelserna som förändrade deras liv",
+"no": "En boks kraft: Booker Prizes-forfattere om lesningene som forandret livet deres"
+},
 "Awards and Honours 2026: Complete List of Important National and International Awards for Competitive Exams": {
 "de": "Auszeichnungen und Ehrungen 2026: Vollständige Liste wichtiger nationaler und internationaler Preise für Prüfungen",
 "en": "Awards and Honours 2026: Complete List of Important National and International Awards for Competitive Exams",
@@ -781,16 +801,6 @@
 "da": "Priser og udmærkelser 2026: Komplet liste over vigtige nationale og internationale priser til konkurrenceprøver",
 "sv": "Priser och utmärkelser 2026: Komplett lista över viktiga nationella och internationella priser inför konkurrensprov",
 "no": "Priser og utmerkelser 2026: Fullstendig liste over viktige nasjonale og internasjonale priser til konkurranseeksamener"
-},
-"Anna Loos & Jan Josef Liefers – Eheberatung": {
-"de": "Anna Loos & Jan Josef Liefers – Eheberatung",
-"en": "Anna Loos & Jan Josef Liefers – Marriage Counselling",
-"it": "Anna Loos & Jan Josef Liefers – Consulenza matrimoniale",
-"fr": "Anna Loos & Jan Josef Liefers – Conseil conjugal",
-"es": "Anna Loos & Jan Josef Liefers – Terapia de pareja",
-"da": "Anna Loos & Jan Josef Liefers – Parterapi",
-"sv": "Anna Loos & Jan Josef Liefers – Äktenskapsrådgivning",
-"no": "Anna Loos & Jan Josef Liefers – Ekteskapsrådgivning"
 },
 "LESUNG: Kriminelles Lübeck": {
 "de": "LESUNG: Kriminelles Lübeck",
@@ -3362,35 +3372,25 @@
 "sv": "En ny roman om en fiskarfamilj i Thiessow, berättad över tre somrar. Den som vill kan förhandsanmäla sig.",
 "no": "En ny roman om en fiskerfamilie i Thiessow, fortalt over tre somre. Den som vil, kan sette seg på forhåndslisten."
 },
-"Kulturstall Netzen: Lesung und Vernissage im Januar": {
-"de": "Kulturstall Netzen: Lesung und Vernissage im Januar",
-"en": "Kulturstall Netzen: Reading and Vernissage in January",
-"it": "Kulturstall Netzen: lettura e vernissage a gennaio",
-"fr": "Kulturstall Netzen : lecture et vernissage en janvier",
-"es": "Kulturstall Netzen: lectura y vernissage en enero",
-"da": "Kulturstall Netzen: Oplæsning og vernissage i januar",
-"sv": "Kulturstall Netzen: Uppläsning och vernissage i januari",
-"no": "Kulturstall Netzen: Opplesning og vernissasje i januar"
+"Fakta eller fantasi? Vem bryr sig?": {
+"de": "Fakt oder Fiktion? Wen kümmert das schon?",
+"en": "Fact or fiction? Who cares?",
+"it": "Realtà o finzione? Chi se ne importa?",
+"fr": "Fait ou fiction ? Qui s'en soucie ?",
+"es": "¿Hecho o ficción? ¿A quién le importa?",
+"da": "Fakta eller fiktion? Hvem går op i det?",
+"sv": "Fakta eller fantasi? Vem bryr sig?",
+"no": "Fakta eller fantasi? Hvem bryr seg?"
 },
-"Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie": {
-"de": "Boualem Sansal kehrt zum Roman zurück und fühlt sich fern von Algerien „nutzlos“",
-"en": "Boualem Sansal returns to the novel and feels \"useless\" far from Algeria",
-"it": "Boualem Sansal torna al romanzo e si sente \"inutile\" lontano dall'Algeria",
-"fr": "Boualem Sansal revient au roman et se sent \"inutile\" loin de l'Algérie",
-"es": "Boualem Sansal vuelve a la novela y se siente \"inútil\" lejos de Argelia",
-"da": "Boualem Sansal vender tilbage til romanen og føler sig \"unyttig\" langt fra Algeriet",
-"sv": "Boualem Sansal återvänder till romanen och känner sig \"onyttig\" långt från Algeriet",
-"no": "Boualem Sansal vender tilbake til romanen og føler seg \"unyttig\" langt unna Algerie"
-},
-"The power of a book: Booker Prizes authors on their life-changing reads": {
-"de": "Die Macht eines Buches: Booker-Preis-Autorinnen und -Autoren über Bücher, die ihr Leben veränderten",
-"en": "The power of a book: Booker Prizes authors on their life-changing reads",
-"it": "Il potere di un libro: gli autori dei Booker Prizes raccontano le letture che hanno cambiato la loro vita",
-"fr": "Le pouvoir d'un livre : les auteurs des Booker Prizes évoquent les lectures qui ont changé leur vie",
-"es": "El poder de un libro: autores de los Booker Prizes hablan de las lecturas que les cambiaron la vida",
-"da": "En bogs kraft: Booker Prizes-forfattere om de læsninger, der ændrede deres liv",
-"sv": "En boks kraft: Booker Prizes-författare om läsupplevelserna som förändrade deras liv",
-"no": "En boks kraft: Booker Prizes-forfattere om lesningene som forandret livet deres"
+"JAZZWRLD – Secrets Of The WRLD (Album) | MP3 Download": {
+"de": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3-Download",
+"en": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3 Download",
+"it": "JAZZWRLD – Secrets Of The WRLD (Album) | Download MP3",
+"fr": "JAZZWRLD – Secrets Of The WRLD (Album) | Téléchargement MP3",
+"es": "JAZZWRLD – Secrets Of The WRLD (Álbum) | Descarga MP3",
+"da": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3-download",
+"sv": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3-nedladdning",
+"no": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3-nedlasting"
 }
 }
 }
