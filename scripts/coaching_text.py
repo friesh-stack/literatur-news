@@ -32,6 +32,18 @@ V=[("Deine Grundidee",""),("Deine Hauptfigur","Name, Alter, fünf Eigenschaften,
 # eigene Zeichnung (kein fremdes Bild)
 SVG='''<svg viewBox="0 0 720 300" role="img" aria-label="Gezeichneter Schlüssel vor einer Kellertür im Regen"><rect width="720" height="300" rx="14" fill="#17423b"/><g stroke="#3f7168" stroke-width="2">'''+"".join(f'<path d="M{x} {y}l-9 26"/>' for x,y in [(60,30),(130,90),(40,170),(110,220),(190,40),(215,160),(560,50),(620,130),(680,40),(590,220),(665,210),(165,250)])+'''</g><path d="M300 272V112q0-76 78-76t78 76v160z" fill="#0d2a25" stroke="#a9782a" stroke-width="5"/><path d="M378 38v232M302 130h152M302 200h152" stroke="#21544b" stroke-width="3"/><circle cx="430" cy="172" r="8" fill="#e9a42a"/><path d="M430 176v16" stroke="#e9a42a" stroke-width="6"/><path d="M280 273h196" stroke="#a9782a" stroke-width="6"/><g transform="translate(150 190) rotate(-28)" fill="none" stroke="#e9a42a" stroke-width="13" stroke-linecap="round"><circle cx="0" cy="0" r="31"/><path d="M33 0h128M132 0v25M156 0v32"/></g></svg>'''
 e=html.escape
+# Fotos von Unsplash (Unsplash-Lizenz), direkt vom Bilddienst geladen; Schlüssel = Überschrift, unter der das Foto steht
+U="https://images.unsplash.com/photo-"
+FOTO={"start":("1741367637708-f448e4789e9c","an-open-book-lies-on-a-dark-wooden-table-UZ6hfdbuEqs","Aaron Burden","Aufgeschlagenes Buch auf einem dunklen Holztisch","Jede Geschichte beginnt mit einer Idee."),
+"Schritt 1: Eine Grundidee finden":("1632849369576-06cb097fe68f","a-golden-key-on-a-string-on-a-wooden-surface-LvDY2D-FmAA","Konstantin Evdokimov","Goldener Schlüssel an einer Schnur auf Holz","Mädchen, Weg, Schlüssel: Drei Wörter genügen."),
+"Schritt 3: Den Ort und die Zeit bestimmen":("1719038850147-2778f06ccae0","rain-drops-on-a-window-with-a-cloudy-sky-in-the-background-ukrCfB8h_E8","Bernd Dittrich","Regentropfen an einer Fensterscheibe","Ein regnerischer Nachmittag"),
+"Schritt 4: Einen Konflikt entwickeln":("1771970914166-6d9f46504613","a-long-empty-hallway-with-sunlight-streaming-in-EGWZEKy6YeA","Spencer Plouzek","Langer, leerer Flur mit Fenstern","Wohin führt der Flur der alten Schule?"),
+"Beispiel für einen fertigen Speedplot: Der geheimnisvolle Schlüssel":("1641035856325-dc9986c89885","a-rusty-old-key-on-a-wooden-table-tXzfkxQwqpg","Nick Russill","Rostiger alter Schlüssel auf einem Holztisch","Der geheimnisvolle Schlüssel"),
+"4. Konflikt":("1642341256891-36ca37645a49","an-old-wooden-door-in-a-stone-wall-j-6nFp2_L3I","Jürgen Scheeff","Alte Holztür in einer Steinmauer","Was verbirgt sich hinter der Tür?"),
+"vorlage":("1743385779312-73ea241025d8","an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k","Kelly Sikkema","Aufgeschlagenes Notizbuch mit Stiften auf einem Schreibtisch","")}
+def foto(k):
+    i,s,n,alt,t=FOTO[k];g=lambda w:f"{U}{i}?auto=format&amp;fit=crop&amp;w={w}&amp;h={w*9//16}&amp;q=75"
+    return f'<figure class="foto"><img src="{g(1200)}" srcset="{g(640)} 640w, {g(1200)} 1200w" sizes="(max-width:760px) 92vw, 720px" width="1200" height="675" alt="{e(alt)}"{"" if k=="start" else " loading=lazy"} decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.hidden=true"><figcaption>{"<span>"+e(t)+"</span>" if t else ""}<a href="https://unsplash.com/photos/{s}" target="_blank" rel="noopener">Foto: {e(n)} / Unsplash</a></figcaption></figure>'
 def artikel(druck=False):
     o=[];ul=False
     for x in T:
@@ -43,9 +55,10 @@ def artikel(druck=False):
         if t!="li" and ul: o.append("</ul>");ul=False
         m=re.match(r"(Beispiel:|Zum Beispiel|Anmerkung:|Genre:|Speedplotten)",s) if t=="p" and c!="ansage" else None;h=e(s)
         if m and druck: h="<b>"+e(m[1])+"</b>"+e(s[m.end():])
-        if s.startswith("Beispiel für einen"): o.append(f"<div class='bild'>{SVG}</div>")
+        if druck and s.startswith("Beispiel für einen"): o.append(f"<div class='bild'>{SVG}</div>")
         if druck and s=="Jetzt bist du dran!": c="neuseite"
         o.append(f'<{t}{" class="+chr(34)+c+chr(34) if c else ""}>{h}</{t}>')
+        if not druck and s in FOTO: o.append(foto(s))
     return "\n".join(o)
 def seite():
     f="".join(f'<label><b>{i}. {e(n)}</b><textarea rows="3" data-v="{i}" placeholder="{e(p)}"></textarea></label>' for i,(n,p) in enumerate(V,1))
@@ -63,7 +76,7 @@ def seite():
 .por{{font:600 16px Inter,sans-serif;margin:0}}.acts{{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 8px}}.btn{{display:inline-flex;align-items:center;min-height:46px;padding:0 18px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer}}.btn.gold{{background:var(--accent);border-color:var(--accent);color:#1d1503}}.btn.dark{{background:var(--brand);border-color:var(--brand);color:#fff}}
 .klein{{font:14px/1.5 Inter,sans-serif;color:var(--muted);margin:0 0 20px}}.ansage{{font:14px/1.5 Inter,sans-serif;color:var(--muted)}}h2{{font:700 clamp(25px,5vw,32px)/1.2 "Playfair Display",Georgia,serif;margin:44px 0 10px}}h3{{font:700 21px/1.3 "Playfair Display",Georgia,serif;margin:28px 0 4px}}
 article p{{margin:10px 0}}.bsp{{background:var(--paper);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:10px 14px}}article ul{{padding-left:22px}}li{{margin:6px 0}}.bild{{margin-top:44px}}.bild+h2{{margin-top:18px}}svg{{display:block;width:100%;height:auto}}
-.vor{{background:var(--paper);border-radius:18px;padding:20px;margin:36px 0}}.vor h2{{margin-top:0}}.vor label{{display:block;margin-top:14px;font:16px/1.5 Inter,sans-serif}}.vor textarea{{display:block;width:100%;margin-top:6px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif;resize:vertical}}
+.foto{{margin:18px 0 20px}}.foto img{{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:16px;background:var(--paper);box-shadow:0 18px 40px -24px #0009}}.foto figcaption{{display:flex;justify-content:space-between;gap:4px 14px;flex-wrap:wrap;font:14px/1.45 Inter,sans-serif;color:var(--muted);margin-top:8px}}.foto span{{font-style:italic}}.foto a{{color:inherit;font-size:12.5px}}.vor .foto{{margin-top:0}}.vor{{background:var(--paper);border-radius:18px;padding:20px;margin:36px 0}}.vor h2{{margin-top:0}}.vor label{{display:block;margin-top:14px;font:16px/1.5 Inter,sans-serif}}.vor textarea{{display:block;width:100%;margin-top:6px;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif;resize:vertical}}
 .vw.an{{background:#ffd873;color:#14201d;border-radius:4px;box-shadow:0 0 0 2px #ffd873}}#vozB{{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;box-shadow:0 8px 28px #0006}}
 footer{{margin-top:40px;padding:20px max(5vw,16px) 90px;border-top:1px solid var(--line);font:13px Inter,sans-serif;color:var(--muted)}}footer a{{color:inherit}}
 @media print{{.top,.acts,article,footer,#vozB,.klein,.kick,.nd{{display:none!important}}.vor{{background:none;padding:0}}}}
@@ -72,10 +85,11 @@ footer{{margin-top:40px;padding:20px max(5vw,16px) 90px;border-top:1px solid var
 <main class="wrap"><p class="kick">Schreibcoaching · Methode 1</p><h1>Speedplotten</h1><p class="por">In 7 Schritten zur eigenen Geschichte. Von Claudia-Maria Schneider, Autorin und Schreibcoach.</p>
 <div class="acts"><button type="button" class="btn gold" id="voz" hidden>🔊 Anhören</button><a class="btn" href="speedplotten.pdf" download>📄 PDF mit Vorlage</a><a class="btn" id="mp3" href="speedplotten.mp3" download hidden>⬇ Hördatei (MP3)</a></div>
 <p class="klein"><span id="vozN" hidden>Gelesen von einer KI-Stimme, nicht von Claudia-Maria Schneider selbst. Tippen Sie einen Absatz an, um ab dort zu hören. </span>© Claudia-Maria Schneider</p>
+{foto("start")}
 <article id="texto">
 {artikel()}
 </article>
-<section class="vor" id="vorlage"><h2>Dein eigener Speedplot</h2><p class="klein nd" style="margin:0">Deine Notizen bleiben auf diesem Gerät.</p>{f}<div class="acts"><button class="btn gold" type="button" id="druck">🖨 Drucken / als PDF</button><button class="btn" type="button" id="kop">Text kopieren</button></div><p class="klein" id="vm" role="status"></p></section>
+<section class="vor" id="vorlage"><div class="nd">{foto("vorlage")}</div><h2>Dein eigener Speedplot</h2><p class="klein nd" style="margin:0">Deine Notizen bleiben auf diesem Gerät.</p>{f}<div class="acts"><button class="btn gold" type="button" id="druck">🖨 Drucken / als PDF</button><button class="btn" type="button" id="kop">Text kopieren</button></div><p class="klein" id="vm" role="status"></p></section>
 <div class="acts"><a class="btn dark" href="/literaturkreis.html">👥 Im Literaturkreis ausprobieren</a><a class="btn" href="/#coaching">Persönliches Coaching</a></div></main>
 <footer>Literarisches Trio · <a href="/rechtliches.html#impressum">Impressum</a> · <a href="/rechtliches.html#datenschutz">Datenschutz</a></footer>
 <button type="button" class="btn dark" id="vozB" hidden>❚❚ Pause</button>
