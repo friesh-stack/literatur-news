@@ -39,7 +39,7 @@ FOTO={"start":("1741367637708-f448e4789e9c","an-open-book-lies-on-a-dark-wooden-
 "Schritt 3: Den Ort und die Zeit bestimmen":("1719038850147-2778f06ccae0","rain-drops-on-a-window-with-a-cloudy-sky-in-the-background-ukrCfB8h_E8","Bernd Dittrich","Regentropfen an einer Fensterscheibe","Ein regnerischer Nachmittag"),
 "Schritt 4: Einen Konflikt entwickeln":("1771970914166-6d9f46504613","a-long-empty-hallway-with-sunlight-streaming-in-EGWZEKy6YeA","Spencer Plouzek","Langer, leerer Flur mit Fenstern","Wohin führt der Flur der alten Schule?"),
 "Beispiel für einen fertigen Speedplot: Der geheimnisvolle Schlüssel":("1641035856325-dc9986c89885","a-rusty-old-key-on-a-wooden-table-tXzfkxQwqpg","Nick Russill","Rostiger alter Schlüssel auf einem Holztisch","Der geheimnisvolle Schlüssel"),
-"4. Konflikt":("1642341256891-36ca37645a49","an-old-wooden-door-in-a-stone-wall-j-6nFp2_L3I","Jürgen Scheeff","Alte Holztür in einer Steinmauer","Was verbirgt sich hinter der Tür?"),
+"4. Konflikt":("1746370636321-7cf8cb49326c","close-up-of-an-old-wooden-door-with-a-keyhole-EEcpWJJ5CiY","Sue Winston","Großes altes Schlüsselloch in einer verwitterten Holztür","Passt der Schlüssel? Und was verbirgt sich hinter der Tür?"),
 "vorlage":("1743385779312-73ea241025d8","an-open-notebook-and-pens-on-a-desk-hBdaqrr5Z3k","Kelly Sikkema","Aufgeschlagenes Notizbuch mit Stiften auf einem Schreibtisch","")}
 def foto(k):
     i,s,n,alt,t=FOTO[k];g=lambda w:f"{U}{i}?auto=format&amp;fit=crop&amp;w={w}&amp;h={w*9//16}&amp;q=75"
