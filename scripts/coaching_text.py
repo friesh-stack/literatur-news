@@ -29,8 +29,6 @@ T=[("p","Speedplotten: In sieben Schritten zur eigenen Geschichte. Ein Text von 
 ("p","Ein Beispiel für das Problem: In einem Brief steht eine Warnung vor einem Ereignis, das morgen passieren soll.","bsp"),("p","Die überraschende Wendung: Der Brief wurde von deiner Hauptfigur selbst geschrieben – aber in der Zukunft, 10 Jahre später.","bsp"),("p","Das Ende: Deine Hauptfigur kann das Ereignis verhindern.","bsp"),
 ("p","Anmerkung: Beim Speedplotten geht es zunächst nicht um perfekte Sätze, sondern darum, schnell eine spannende Handlung zu entwickeln, genauer: den Text schnell herunterzuschreiben. Es entsteht sozusagen eine Rohfassung. Wenn dir diese gefällt, kannst du dich daransetzen, einzelne Szenen genauer auszuarbeiten. Auch hierzu gibt es wiederum diverse Tricks und Kniffe, um die Geschichte spannend zu machen.")]
 V=[("Deine Grundidee",""),("Deine Hauptfigur","Name, Alter, fünf Eigenschaften, was will sie?"),("Ort und Zeit",""),("Das Problem","Zum Beispiel: In einem Brief steht eine Warnung vor einem Ereignis, das morgen passieren soll."),("Die überraschende Wendung","Der Brief wurde von deiner Hauptfigur selbst geschrieben – aber in der Zukunft (10 Jahre später)."),("Das Ende","Deine Hauptfigur kann das Ereignis verhindern.")]
-# eigene Zeichnung (kein fremdes Bild)
-SVG='''<svg viewBox="0 0 720 300" role="img" aria-label="Gezeichneter Schlüssel vor einer Kellertür im Regen"><rect width="720" height="300" rx="14" fill="#17423b"/><g stroke="#3f7168" stroke-width="2">'''+"".join(f'<path d="M{x} {y}l-9 26"/>' for x,y in [(60,30),(130,90),(40,170),(110,220),(190,40),(215,160),(560,50),(620,130),(680,40),(590,220),(665,210),(165,250)])+'''</g><path d="M300 272V112q0-76 78-76t78 76v160z" fill="#0d2a25" stroke="#a9782a" stroke-width="5"/><path d="M378 38v232M302 130h152M302 200h152" stroke="#21544b" stroke-width="3"/><circle cx="430" cy="172" r="8" fill="#e9a42a"/><path d="M430 176v16" stroke="#e9a42a" stroke-width="6"/><path d="M280 273h196" stroke="#a9782a" stroke-width="6"/><g transform="translate(150 190) rotate(-28)" fill="none" stroke="#e9a42a" stroke-width="13" stroke-linecap="round"><circle cx="0" cy="0" r="31"/><path d="M33 0h128M132 0v25M156 0v32"/></g></svg>'''
 e=html.escape
 # Fotos von Unsplash (Unsplash-Lizenz), direkt vom Bilddienst geladen; Schlüssel = Überschrift, unter der das Foto steht
 U="https://images.unsplash.com/photo-"
@@ -44,21 +42,27 @@ FOTO={"start":("1741367637708-f448e4789e9c","an-open-book-lies-on-a-dark-wooden-
 def foto(k):
     i,s,n,alt,t=FOTO[k];g=lambda w:f"{U}{i}?auto=format&amp;fit=crop&amp;w={w}&amp;h={w*9//16}&amp;q=75"
     return f'<figure class="foto"><img src="{g(1200)}" srcset="{g(640)} 640w, {g(1200)} 1200w" sizes="(max-width:760px) 92vw, 720px" width="1200" height="675" alt="{e(alt)}"{"" if k=="start" else " loading=lazy"} decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.hidden=true"><figcaption>{"<span>"+e(t)+"</span>" if t else ""}<a href="https://unsplash.com/photos/{s}" target="_blank" rel="noopener">Foto: {e(n)} / Unsplash</a></figcaption></figure>'
+def pfoto(k,w,h,cls):
+    """Foto fürs PDF: herunterladen und einbetten"""
+    import base64,subprocess
+    i,_,n,alt,t=FOTO[k];b=subprocess.run(["curl","-sSf","-m","60",f"{U}{i}?auto=format&fm=jpg&fit=crop&w={w}&h={h}&q=80"],capture_output=True,check=True).stdout
+    return f'<figure class="{cls}"><img src="data:image/jpeg;base64,{base64.b64encode(b).decode()}" alt="{e(alt)}"><figcaption>{e(t)+" · " if t and cls!="band" else ""}Foto: {e(n)} / Unsplash</figcaption></figure>'
 def artikel(druck=False):
     o=[];ul=False
     for x in T:
         t,s,c=(x+("",))[:3]
         if druck and c in("ansage",): continue
-        if druck and c=="neu": s="Versuche selbst, einen Speedplot zu entwickeln. Du kannst die Vorlage hier unten verwenden."
+        if druck and c=="neu": s="Versuche selbst, einen Speedplot zu entwickeln. Du kannst die Vorlage auf der nächsten Seite verwenden."
         if druck and c=="bsp" and s.startswith(("Ein Beispiel für das","Die überraschende","Das Ende:")): continue
         if t=="li" and not ul: o.append("<ul>");ul=True
         if t!="li" and ul: o.append("</ul>");ul=False
         m=re.match(r"(Beispiel:|Zum Beispiel|Anmerkung:|Genre:|Speedplotten)",s) if t=="p" and c!="ansage" else None;h=e(s)
         if m and druck: h="<b>"+e(m[1])+"</b>"+e(s[m.end():])
-        if druck and s.startswith("Beispiel für einen"): o.append(f"<div class='bild'>{SVG}</div>")
-        if druck and s=="Jetzt bist du dran!": c="neuseite"
+        if druck and t=="h2" and s in FOTO: o.append(pfoto(s,1500,560,"bild"))
+        if druck and s in("4. Konflikt","Schritt 5: Spannung und Wendepunkt einbauen"): c="neuseite"
         o.append(f'<{t}{" class="+chr(34)+c+chr(34) if c else ""}>{h}</{t}>')
         if not druck and s in FOTO: o.append(foto(s))
+        if druck and t=="h3" and s in FOTO: o.append(pfoto(s,700,467,"klein"))
     return "\n".join(o)
 def seite():
     f="".join(f'<label><b>{i}. {e(n)}</b><textarea rows="3" data-v="{i}" placeholder="{e(p)}"></textarea></label>' for i,(n,p) in enumerate(V,1))
@@ -106,9 +110,9 @@ def pdfhtml():
     return f'''<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><title>Speedplotten – Claudia-Maria Schneider</title><style>
 @page{{size:A4;margin:18mm 20mm 18mm}}body{{font:11.5pt/1.5 "Liberation Serif",Georgia,serif;color:#1b1b1b;margin:0}}h1{{font:bold 34pt/1.1 "Playfair Display",Georgia,serif;color:#17423b;margin:0 0 4pt}}h2{{font:bold 18pt/1.2 "Playfair Display",Georgia,serif;color:#17423b;margin:20pt 0 6pt;break-after:avoid}}h3{{font:bold 13pt/1.3 "Playfair Display",Georgia,serif;margin:12pt 0 2pt;break-after:avoid}}p{{margin:5pt 0;orphans:3;widows:3}}ul{{margin:4pt 0;padding-left:16pt}}li{{margin:2pt 0}}
 .bsp{{background:#f6f1e2;border-left:3pt solid #e9a42a;padding:5pt 9pt;break-inside:avoid}}.kopf{{display:grid;grid-template-columns:1fr 84pt;gap:16pt;align-items:start;border-bottom:1.5pt solid #e9a42a;padding-bottom:10pt;margin-bottom:10pt}}.kopf p{{margin:2pt 0}}.qr{{text-align:center;font:8.5pt/1.3 "Liberation Sans",sans-serif;color:#17423b;text-decoration:none;display:block}}.qr svg{{width:78pt;height:78pt;display:block;margin:0 auto 4pt}}
-.bild{{break-before:page}}.bild svg{{width:62%;height:auto}}.neuseite{{break-before:page;margin-top:0}}.vor h2{{font-size:15pt;margin-top:14pt}}.fe{{break-inside:avoid;margin-top:13pt}}.fe b{{display:block;font-size:12.5pt}}.fe i{{display:block;color:#5b6360;font-size:10.5pt}}.fe span{{display:block;height:20pt;border-bottom:.7pt solid #a9a99c}}
+figure{{margin:0;break-inside:avoid}}figure img{{display:block;width:100%;height:auto;border-radius:6pt}}figcaption{{font:8pt/1.3 "Liberation Sans",sans-serif;color:#5b6360;margin-top:3pt}}.klein{{float:right;width:52mm;margin:2pt 0 6pt 12pt}}h3,h2{{clear:none}}.bsp{{overflow:hidden}}.band{{margin:0 0 10pt}}.bild{{margin-top:20pt;break-after:avoid}}.bild+h2{{margin-top:12pt}}h3:has(+.klein){{clear:right}}.neuseite{{break-before:page;margin-top:0}}.vor{{break-before:page}}.vor h2{{margin-top:0}}.fe{{break-inside:avoid;margin-top:13pt}}.fe b{{display:block;font-size:12.5pt}}.fe i{{display:block;color:#5b6360;font-size:10.5pt}}.fe span{{display:block;height:22pt;border-bottom:.7pt solid #a9a99c}}
 </style></head><body><div class="kopf"><div><p style="font:10pt 'Liberation Sans',sans-serif;color:#5b6360">Literarisches Trio · Schreibcoaching</p><h1>Speedplotten</h1><p>In 7 Schritten zur eigenen Geschichte</p><p><b>Claudia-Maria Schneider</b>, Autorin und Schreibcoach</p></div><a class="qr" href="{URL}">{q}Scannen oder antippen und anhören</a></div>
-{artikel(True)}<section class="vor"><h2>Dein eigener Speedplot</h2>{l}</section></body></html>'''
+{pfoto("start",1500,480,"band")}{artikel(True)}<section class="vor">{pfoto("vorlage",1500,300,"band")}<h2>Dein eigener Speedplot</h2>{l}</section></body></html>'''
 if __name__=="__main__":
     open(os.path.join(Z,"index.html"),"w",encoding="utf-8").write(seite())
     from playwright.sync_api import sync_playwright
