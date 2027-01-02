@@ -1,0 +1,293 @@
+{
+"modell": "gpt-realtime-2.1",
+"stimmen": {
+"marin": [
+{
+"h": "e866b7a2c4",
+"d": "marin-e866b7a2c4.mp3",
+"s": 8.75
+},
+{
+"h": "d0963daf86",
+"d": "marin-d0963daf86.mp3",
+"s": 4.4
+},
+{
+"h": "6025b3f5c3",
+"d": "marin-6025b3f5c3.mp3",
+"s": 7.35
+},
+{
+"h": "357a865dde",
+"d": "marin-357a865dde.mp3",
+"s": 10.35
+},
+{
+"h": "fb46badaad",
+"d": "marin-fb46badaad.mp3",
+"s": 21.35
+},
+{
+"h": "fe0e3e1dc5",
+"d": "marin-fe0e3e1dc5.mp3",
+"s": 10.15
+},
+{
+"h": "fb6cfc6c24",
+"d": "marin-fb6cfc6c24.mp3",
+"s": 12.65
+},
+{
+"h": "073bfa55a6",
+"d": "marin-073bfa55a6.mp3",
+"s": 1.8
+},
+{
+"h": "860e7e3b6f",
+"d": "marin-860e7e3b6f.mp3",
+"s": 28.8
+},
+{
+"h": "427c7ab5cb",
+"d": "marin-427c7ab5cb.mp3",
+"s": 2.85
+},
+{
+"h": "5a4c1a4ced",
+"d": "marin-5a4c1a4ced.mp3",
+"s": 3.7
+},
+{
+"h": "87a40067ac",
+"d": "marin-87a40067ac.mp3",
+"s": 4.5
+},
+{
+"h": "88f680a2a4",
+"d": "marin-88f680a2a4.mp3",
+"s": 12.35
+},
+{
+"h": "9ca9089759",
+"d": "marin-9ca9089759.mp3",
+"s": 12.65
+},
+{
+"h": "b0a0f6ccd4",
+"d": "marin-b0a0f6ccd4.mp3",
+"s": 3.5
+},
+{
+"h": "df5c4987e4",
+"d": "marin-df5c4987e4.mp3",
+"s": 1.0
+},
+{
+"h": "e414429788",
+"d": "marin-e414429788.mp3",
+"s": 10.55
+},
+{
+"h": "22eb5c54ef",
+"d": "marin-22eb5c54ef.mp3",
+"s": 2.5
+},
+{
+"h": "1287112d3d",
+"d": "marin-1287112d3d.mp3",
+"s": 5.35
+},
+{
+"h": "71a71893de",
+"d": "marin-71a71893de.mp3",
+"s": 3.3
+},
+{
+"h": "e368a4ab60",
+"d": "marin-e368a4ab60.mp3",
+"s": 5.05
+},
+{
+"h": "78809f2377",
+"d": "marin-78809f2377.mp3",
+"s": 3.9
+},
+{
+"h": "9815ef61ef",
+"d": "marin-9815ef61ef.mp3",
+"s": 2.85
+},
+{
+"h": "5152cba8aa",
+"d": "marin-5152cba8aa.mp3",
+"s": 5.7
+},
+{
+"h": "8ffb68839a",
+"d": "marin-8ffb68839a.mp3",
+"s": 3.45
+},
+{
+"h": "642676d401",
+"d": "marin-642676d401.mp3",
+"s": 6.35
+},
+{
+"h": "bd8c7f759c",
+"d": "marin-bd8c7f759c.mp3",
+"s": 6.9
+},
+{
+"h": "d9af993203",
+"d": "marin-d9af993203.mp3",
+"s": 3.95
+},
+{
+"h": "c7166b3ed2",
+"d": "marin-c7166b3ed2.mp3",
+"s": 5.15
+},
+{
+"h": "82b8102bae",
+"d": "marin-82b8102bae.mp3",
+"s": 8.5
+},
+{
+"h": "f84cc1f5ec",
+"d": "marin-f84cc1f5ec.mp3",
+"s": 3.25
+},
+{
+"h": "ae032db3a4",
+"d": "marin-ae032db3a4.mp3",
+"s": 6.55
+},
+{
+"h": "334f2a69e4",
+"d": "marin-334f2a69e4.mp3",
+"s": 9.55
+},
+{
+"h": "932445234f",
+"d": "marin-932445234f.mp3",
+"s": 3.1
+},
+{
+"h": "1754b4b49d",
+"d": "marin-1754b4b49d.mp3",
+"s": 5.8
+},
+{
+"h": "8aaabb83f8",
+"d": "marin-8aaabb83f8.mp3",
+"s": 5.1
+},
+{
+"h": "19ee7a886d",
+"d": "marin-19ee7a886d.mp3",
+"s": 5.9
+},
+{
+"h": "ab5be27f8e",
+"d": "marin-ab5be27f8e.mp3",
+"s": 1.95
+},
+{
+"h": "a181ebdf29",
+"d": "marin-a181ebdf29.mp3",
+"s": 7.45
+},
+{
+"h": "438264a73e",
+"d": "marin-438264a73e.mp3",
+"s": 2.45
+},
+{
+"h": "d8f5510ecf",
+"d": "marin-d8f5510ecf.mp3",
+"s": 5.2
+},
+{
+"h": "d767c35534",
+"d": "marin-d767c35534.mp3",
+"s": 2.65
+},
+{
+"h": "e86b3339c6",
+"d": "marin-e86b3339c6.mp3",
+"s": 4.5
+},
+{
+"h": "c47aa60e00",
+"d": "marin-c47aa60e00.mp3",
+"s": 2.25
+},
+{
+"h": "4d3ee8805b",
+"d": "marin-4d3ee8805b.mp3",
+"s": 9.45
+},
+{
+"h": "87ff3114a1",
+"d": "marin-87ff3114a1.mp3",
+"s": 2.65
+},
+{
+"h": "cdb748e60c",
+"d": "marin-cdb748e60c.mp3",
+"s": 11.15
+},
+{
+"h": "ca9ba63ec2",
+"d": "marin-ca9ba63ec2.mp3",
+"s": 2.15
+},
+{
+"h": "8920efb48a",
+"d": "marin-8920efb48a.mp3",
+"s": 12.15
+},
+{
+"h": "eccabecff7",
+"d": "marin-eccabecff7.mp3",
+"s": 2.25
+},
+{
+"h": "57e9cbbc4c",
+"d": "marin-57e9cbbc4c.mp3",
+"s": 15.1
+},
+{
+"h": "1c6d14a775",
+"d": "marin-1c6d14a775.mp3",
+"s": 1.55
+},
+{
+"h": "4518a03b42",
+"d": "marin-4518a03b42.mp3",
+"s": 15.4
+},
+{
+"h": "f035cdafdd",
+"d": "marin-f035cdafdd.mp3",
+"s": 7.9
+},
+{
+"h": "88bc79c985",
+"d": "marin-88bc79c985.mp3",
+"s": 9.9
+},
+{
+"h": "35e9cf6a8d",
+"d": "marin-35e9cf6a8d.mp3",
+"s": 4.35
+},
+{
+"h": "58247a39a1",
+"d": "marin-58247a39a1.mp3",
+"s": 26.05
+}
+]
+},
+"gesamt": "speedplotten.mp3"
+}
