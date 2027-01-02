@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2027-01-02T10:55:06.656388+00:00",
+ "aktualisiert": "2027-01-02T11:15:49.683466+00:00",
  "beispiel": false,
  "meldungen": [
   {
@@ -75,6 +75,15 @@
    "international": false
   },
   {
+   "titel": "Das Unrecht der Mächtigen als Thema der rabbinischen Tradition",
+   "quelle": "FAZ",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQelZFaUZkYWN2QTlTMEJiQkxjb1JNYWJrR3pyYWN4WmZhM3JlT2o5QmFIYV9ULUJNa0xCbEVqbzB3bUFpdUstMXpCYW1ycXUzWU1zQWliTUlZdXh6UWUwa18yeDNyZFVhc0lKOEQ5dkY0UTF5dmV4VkQ1V0p3c09SSDVnRTBqZHlHeVJQNEJyaW9FQmZzRF9ZYURkNWZpcmh3d3Y0RlY0YmhYcFlFOVBYcU1FWDRJV0drVFFTazBRU2p5ZjByVzhTaVV2UQ?oc=5",
+   "datum": "2027-01-02T10:42:05+00:00",
+   "land": "AT",
+   "region": null,
+   "international": false
+  },
+  {
    "titel": "Elif Shafak dreht den Spieß um: Emma Bovary erzählt Flauberts Leben",
    "quelle": "Weser Kurier",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRGZyUU5FWjNzbTY3N1NoUXlwWW5nc1U0T19sbEdaMnZyeU9YTUplVEZCYlM2UTRFdDI3ZjFMQVJYMDFyUXRGZGxxZlhoQ3pQS3dKTFU1djZXRWtoOFJlWVpFR2pHQWN4LUdWZml1dFZaMFhCV2ZMNGtBZzZPaElHRzJMY3pPUW1RVXUxX3E4OVZ6eUtmT2xMM2pXTXp5RVFldFBiUFJnRVlJbW9PQVU3aEZHTGtqaWxtcHFuMzFMa0FwYW0waEhkVHMtZC15QXZaeHc?oc=5",
@@ -111,15 +120,6 @@
    "international": false
   },
   {
-   "titel": "Crash di Joël Dicker: trama, uscita e pagine",
-   "quelle": "UniversiNet Magazine",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TRDdlT1YtTGZ2QTFQdDFYVmZoUjlhVmdCUTNOOERSOTBsMkV0Tl9KdTRYMFpNX1Z2R09ndmFCT2gxMU9fMkRPU1R2djNlb1cxdGZIZjc3cGNWeUtkNWlISDVySXhCQk1rbXNn?oc=5",
-   "datum": "2027-01-02T08:40:58+00:00",
-   "land": "IT",
-   "region": null,
-   "international": false
-  },
-  {
    "titel": "I siti storici e le attrazioni turistiche di Hanoi attirano numerosi visitatori il giorno di Capodanno del 2027.",
    "quelle": "Vietnam.vn",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWURXNFVvdlRwYmJGNGNPQWRuTC1WcWdOS0ZDX0xoNHFnS092RXFqR2JFTXZmZ0FQSkR5eGpxcDIyNEFlYlkycHh6Vy1iay02OThPaGUyS0FrVmMtUlNoX1dkTUJOVjJqSl9sbU9yUFZiWFdXX29SX1JCSnZYREJwNmVCZjNSQkJsYWJLRnBxUzYxejV5NlNxVTM1WnZpWUk1cU9jQ2hBUGo?oc=5",
@@ -151,6 +151,15 @@
    "quelle": "Metropolitan Magazine Italia",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUTd5RHRSeERkVHZydllLc3NrYlZ4eDVuNzBBMnoyUlpZazJ2SlhRX1BCN0liYTN3dlBhZnJHSUdDX3JiSGV1UzNPdnZWbDFwSjRJcmdMeVRSSTF0YzV3M1NLX3RFZnFQQlRqajF1N0tkbzNndFFxX19Pa2xrRmZTWVJEZHZXV1NhLUp3S0l5QjVocUMzMWwzT1JDUGNfdTBQYjRNX3kxaUFRcUpDaVd3?oc=5",
    "datum": "2027-01-02T08:00:00+00:00",
+   "land": "IT",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "ACCADDE OGGI, 2 GENNAIO 1985. Imperia rende omaggio a Edmondo De Amicis: ricostruito a Palazzo municipale lo studio dello scrittore",
+   "quelle": "La Voce di Imperia",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPOFVjWlQ1VjQ5SktkdFA5NXVMWjNvTS0xcGwxUDhCQ0lKaFNvNHhIUWRQR3NUZ2lJSkVtUVh4bWJ5S2FzalZhQXlGajAzUXpJVmtxeWd6ekxkXzFXVmh3YmdjUU5xVXhpMVNwdHNZVzJCaEFJMTZUVldOcHdYM2dXMUc1TWhkQmhoSk15alNvSFVYNnQwUm5IVDc2MkVLUlFMZzNTMC11T01NWWxFOFl6N0pBZ1B5eXRqVUZmc3N0cU1aeWZuc3J0WWpsTDVRQWd0anM0ZTJQT0ZqM3ZYMjdDTHhReUs5TDh5NXZpN2JBTzAwUmZxTVBsTEtsZ2gyenFEb1duWnJsdlBkT0ZzV1HSAY4CQVVfeXFMTzhVY1pUNVY0OUpLZHRQOTV1TFozb00tMXBsMVA4QkNJSmhTbzR4SFFkUEdzVGdpSUpFbVFYeG1ieUthc2pWYUF5RmowM1F6SVZrcXlnenpMZF8xV1Zod2JnY1FOcVV4aTFTcHRzWVcyQmhBSTE2VFZXTnB3WDNnVzFHNU1oZEJoaEpNeWpTb0hVWDZ0MFJuSFQ3NjJFS1JRTGczUzAtdU9NTVlsRThZejdKQWdQeXl0alVGZnNzdHFNWnlmbnNydFlqbEw1UUFndGpzNGUyUE9GajN2WDI3Q0x4UXlLOUw4eTV2aTdiQU8wMFJmcU1QbExLbGdoMnpxRG9XblpybHZQZE9Gc1dR?oc=5",
+   "datum": "2027-01-02T06:54:00+00:00",
    "land": "IT",
    "region": null,
    "international": false
@@ -239,7 +248,7 @@
   {
    "titel": "Alistan edición ilustrada de Cien años de soledad a seis décadas de su primera publicación",
    "quelle": "La Jornada",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByX2tXcUQxVVhSY21OTDZoZldTSTdaZXFCVG9INldkenpYQ2JubUVIZVBIbXVDN2JGb1JlaXNIbGY4MXRFY0JiQThqcmp3akMzVmd4QXEwcy1Ld19QNVNpcTB0bGpyUUdvTHRPcXBDdXdGS0lZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02eXJuUjJkR29EbFg2dENhc21LSlR6Z0VjN1l3d1VLU21QdlE5RmtCT0t6OXpkdUctZHVmTlJFODh5X29IOW5JMkJEZWQxN2lSaHRRb2kydTAyMVgyQklZWTl6YWg?oc=5",
    "datum": "2027-01-02T10:00:00+00:00",
    "land": "ES",
    "region": null,
@@ -435,16 +444,25 @@
    "international": false
   },
   {
-   "titel": "Fakta eller fantasi? Vem bryr sig?",
-   "quelle": "Svenska Dagbladet",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlFqd18wU0RzRUdPTkhqUzZQUktPY19EdFZFSHVxMldMYW43dlpSN3phYjFPdko4VTFZYWxwMGVoWklNeVZPLXRsZHBydk8xbThkOC1zOTFlUldmenN3SmNpMHZKTEIzX000bFRvWjdNNVJWWnFLTDVDQXg5TUZnRDhIWThybERUTVhZa0o3SG4zTUVYRS12QXpYLWZRS1d0alJkcERIaXFoclFZeDZnWTVNUQ?oc=5",
-   "datum": "2027-01-02T05:34:16+00:00",
+   "titel": "Avkodning av strukturen för inträdesprovet för årskurs 10 2027 i Ho Chi Minh-staden.",
+   "quelle": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObWFCbE5aTUlVZ2tUcFE3VXVwTzQ1Rlktank4YXhNWU1PVUZ5b2lTd1Brc01kZGI1ZHFrMHMzcGF0SHFPcHJqd2lKVC16SGRFQ0JPZ2JEOUI5cmV6czNaY3E5Q09FMFlZT29pQWI5MXl6Zm0zdDdFWUJjMGluSFQxRS1faEo4NjRlQkotLQ?oc=5",
+   "datum": "2027-01-02T05:20:58+00:00",
    "land": "SE",
    "region": null,
    "international": false
   },
   {
-   "titel": "Acclaimed Irish novelist Colm Toibin wrote his new book, 'The Bridge,' in a month's time",
+   "titel": "Jim Heffernan column: A shower of thoughts for the new year",
+   "quelle": "Duluth News Tribune",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVm1HcTBUVm5uVUlYYTRoUkFnTDhWVmhpRms3anFVZUY5NjJjWERZS0g1QmtPWnRCdFVrTk9fMjVkMjdQR3RWbWV6Sk54TmJYazNNb0doRklKd1Z5b2plS0Q2U082djEzdDM2dTFUOWM0RS1TdDB0MEZoVC1GY2h6TmFDV3VjXzFpTnQySEM5RUstZm1kLXM3bmZZbUVjdG1YWko5Uw?oc=5",
+   "datum": "2027-01-02T11:01:04+00:00",
+   "land": "GB",
+   "region": null,
+   "international": false
+  },
+  {
+   "titel": "Acclaimed Irish novelist Colm Toibin revisits characters he wrote 20 years ago in his exhilarating new book",
    "quelle": "Toronto Star",
    "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPeHFjQk9qN08wbXhmc2I0c3YwYm5PQjMySGhUdGlzNjdIVlRNc0FPaFI0Y1dqV2t0NmF5N291anZ6bG0zcVRqc0RETGdQeHNMbnctTGNzd0ZMRHQzcnk1Q2c1eXVVWm5YbGJaT1pZTEgtX29GMUpvSjRFbFZETWhCOWVGZHJ3bWRpQWx4UlBydmVldFlGZVd3YnFaQnlzS29nTWEzOVg2WEcxSTRVazlwYjRFa2diOWx0dGc1X1B2QUdRV3h5c2N0VWVlR3VxaHBhUVVZOW1WQVVFVmdGZjBzZG84QXBNR0NWWFZRazl5OE9FUnZVM1dqQnBZeWhWcnQyekswU0RJNy05czlvRVpoMDJXUk1Qb2FONHlqT0tXTmNTTlVjdGZKaA?oc=5",
    "datum": "2027-01-02T10:00:00+00:00",
@@ -498,20 +516,20 @@
    "international": false
   },
   {
-   "titel": "Odeal - FOR A GOOD TIME (Album) | MP3 Download",
+   "titel": "Tekno - Where Did Love Go? | 2026 Music Album | MP3 Download",
    "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40YzZhRDI0dU80U201Y3dvNWpCVVZ1YkE2cHJTUlY0YTZfVTI2bzBTbnVNZWFfSms2bTVIRVF5WkQ5ajBHMVpGdC1TT2E2SkF4UnpRcVhyWUVfb0NfTW8tbnJqMmlKRjl4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JSjVKeUVrSTdUUFpEWEl6YjBGOFEybHI1U0Zaa05zNXVPdHg2dEJDMGV6LXNyR05CZUMxQTNHeFc2Q05ROUk5b1hvWElsX3RtUU41T3VTaFFSbHREbE45N1BRV1h4Y2hSZl8w?oc=5",
    "datum": "2027-01-02T00:00:00+00:00",
    "land": "GB",
    "region": null,
    "international": false
   },
   {
-   "titel": "JAZZWRLD – Secrets Of The WRLD (Album) | MP3 Download",
+   "titel": "Odeal - FOR A GOOD TIME (Album) | MP3 Download",
    "quelle": "Voxtrendy",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSOUFCR0JsNHZ4dndRbDNNREowd2o5M2tUNFM5TTM3ZGJubFIwUGc3aTRBSzVMaXNRMjE1ZXNBN0F1a2llMU1OWWRtMGZvN1NzVWU4TjZRbUxMTVloaEFBU2d6UDk4enBCZUJnMl9ibWJDZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE40YzZhRDI0dU80U201Y3dvNWpCVVZ1YkE2cHJTUlY0YTZfVTI2bzBTbnVNZWFfSms2bTVIRVF5WkQ5ajBHMVpGdC1TT2E2SkF4UnpRcVhyWUVfb0NfTW8tbnJqMmlKRjl4?oc=5",
    "datum": "2027-01-02T00:00:00+00:00",
-   "land": "GB",
+   "land": "US",
    "region": null,
    "international": false
   },
@@ -691,15 +709,6 @@
    "quelle": "LiveChennai",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBUcnpyM21lc0pFbERwa2N1NUFIN3pOZHpwMW1WeUJVWElWazRLNGxhVExUa2piaDI1SXVrZmtTV2s5ajFBS3o0N2dDNVJSWlhLeHdGMm1hRzZ4bVNSN1BXSHlDQmxoR3JTM2ZiYzhIdkJWODhTTkE4N2dR?oc=5",
    "datum": "2027-01-01T12:27:50+00:00",
-   "land": null,
-   "region": null,
-   "international": true
-  },
-  {
-   "titel": "Eight women of colour redrawing the literary map",
-   "quelle": "Trinidad Guardian",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQlQ3czdGeTV2YTBxY05GX3FRS2xWYkVFV291WmJhTEpHMnM1ZUEweXFVcUtmVVJlYncyVHFaWDFSeGFaVTZpVndwVUJwUVJhZlhBclg4ZzdMZndFVjNYb0h0R0h6Tlh6ZlJCclhpaFRiUlY5U3Y0ZURQUm95UU83NmI1Ui1yLWMtRmV3elR0b0JqWDB1SzMzS25nZlh4eGZnZy1GNUJBYzM?oc=5",
-   "datum": "2027-01-01T07:53:32+00:00",
    "land": null,
    "region": null,
    "international": true
